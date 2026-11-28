@@ -13294,5 +13294,40 @@
         "min": 5100
       }
     ]
+  },
+  "水戸の街に響け！300人の「第九」2026": {
+    "v": 2,
+    "t": "2026-11-28",
+    "ll": [
+      36.38048,
+      140.46531
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ホテル・ザ・ウエストヒルズ・水戸(リッチモンドホテルズ提携ホテル)",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D141247",
+        "km": 0.6,
+        "r": 4.44,
+        "rc": 1913,
+        "min": 5500
+      },
+      {
+        "n": "天然温泉 香梅の湯 ドーミーイン水戸(ドーミーイン・御宿野乃 ホテルズグループ)",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177822",
+        "km": 0.7,
+        "r": 4.44,
+        "rc": 1772,
+        "min": 6785
+      },
+      {
+        "n": "ダイワロイネットホテル水戸",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D44177",
+        "km": 1.5,
+        "r": 4.4,
+        "rc": 5605,
+        "min": 4750
+      }
+    ]
   }
 }
