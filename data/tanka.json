@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-29 07:13",
+  "at": "2026-11-29 17:16",
   "cats": [
     {
       "key": "water",
@@ -440,7 +440,7 @@
           "price": 4580,
           "per": 146.8,
           "amt": "650ml×48",
-          "rc": 394,
+          "rc": 395,
           "av": 4.72,
           "shop": "D-rink 北海道",
           "plain": "https://item.rakuten.co.jp/d-rink-hokkaido/10000032/",
@@ -485,7 +485,7 @@
       "seen": 60,
       "read": 46,
       "ok": 18,
-      "avg": 370.3,
+      "avg": 361.0,
       "rmin": 50,
       "top": [
         {
@@ -840,7 +840,7 @@
       "seen": 150,
       "read": 23,
       "ok": 3,
-      "avg": 2551.2,
+      "avg": 2584.1,
       "rmin": 100,
       "top": [
         {
@@ -921,7 +921,7 @@
       "seen": 88,
       "read": 19,
       "ok": 7,
-      "avg": 1337.7,
+      "avg": 1292.4,
       "rmin": 20,
       "top": [
         {
@@ -1147,8 +1147,8 @@
           "price": 2680,
           "per": 29.8,
           "amt": "150組×60箱",
-          "rc": 287,
-          "av": 4.75,
+          "rc": 288,
+          "av": 4.74,
           "shop": "坪野谷紙業",
           "plain": "https://item.rakuten.co.jp/tsubonoya/10000023/",
           "bd": "",
@@ -1232,9 +1232,9 @@
       "title": "おむつ",
       "unit": "1枚",
       "seen": 120,
-      "read": 43,
-      "ok": 43,
-      "avg": 60.0,
+      "read": 44,
+      "ok": 44,
+      "avg": 58.8,
       "rmin": 0,
       "top": [
         {
@@ -1252,17 +1252,31 @@
           "ship": ""
         },
         {
-          "name": "ムーニー マシュマロ肌ごこち モレ安心 オムツ（お誕生~5000gまで）304枚 76枚×4…",
-          "price": 8140,
-          "per": 26.8,
-          "amt": "304枚",
+          "name": "マミーポコ パンツ ドラえもん オムツ（6~13kg）144枚（48枚×3）［ケース品］",
+          "price": 3729,
+          "per": 25.9,
+          "amt": "144枚",
+          "rc": 0,
+          "av": 0.0,
+          "shop": "actonlineshop",
+          "plain": "https://item.rakuten.co.jp/actonlineshop/10025244/",
+          "bd": "マミーポコ",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00uq9uo.m2lhfa3d.g00uq9uo.m2lhg7fc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Factonlineshop%2Facton2687cebc142b%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Factonlineshop%2Fi%2F10025244%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/actonlineshop/cabinet/onesell027/acton2687cebc142b_0.jpg?_ex=300x300",
+          "ship": ""
+        },
+        {
+          "name": "ムーニー マシュマロ肌ごこち モレ安心 オムツ（4~8kg）280枚（70枚×4）…",
+          "price": 8142,
+          "per": 29.1,
+          "amt": "280枚",
           "rc": 0,
           "av": 0.0,
           "shop": "Rafinagift楽天市場店",
-          "plain": "https://item.rakuten.co.jp/rafinagift/10008629/",
+          "plain": "https://item.rakuten.co.jp/rafinagift/10008628/",
           "bd": "ムーニー",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00uq6jo.m2lhf5f0.g00uq6jo.m2lhgb59/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frafinagift%2Fhadb5c856024%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frafinagift%2Fi%2F10008629%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/rafinagift/cabinet/onesell043/hadb5c856024_0.jpg?_ex=300x300",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00uq6jo.m2lhf5f0.g00uq6jo.m2lhgb59/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frafinagift%2Fha9279bb3316%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frafinagift%2Fi%2F10008628%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/rafinagift/cabinet/onesell043/ha9279bb3316_0.jpg?_ex=300x300",
           "ship": ""
         },
         {
@@ -1294,45 +1308,17 @@
           "ship": ""
         },
         {
-          "name": "グーン ぐんぐん吸収パンツ おむつ (12~22kg) 156枚(52枚×3)…",
-          "price": 5471,
-          "per": 35.1,
-          "amt": "156枚",
+          "name": "ユニチャーム マミーポコパンツ ドラえもん オムツ 54枚 ビッグサイズ ベビーおむつ",
+          "price": 7180,
+          "per": 44.3,
+          "amt": "162枚",
           "rc": 0,
           "av": 0.0,
-          "shop": "actonlineshop",
-          "plain": "https://item.rakuten.co.jp/actonlineshop/10025258/",
-          "bd": "グーン",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00uq9uo.m2lhfa3d.g00uq9uo.m2lhg7fc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Factonlineshop%2Facton2631ea8557b2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Factonlineshop%2Fi%2F10025258%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/actonlineshop/cabinet/onesell027/acton2631ea8557b2_0.jpg?_ex=300x300",
-          "ship": ""
-        },
-        {
-          "name": "マミーポコ ビッグ サンリオ マミーポコ サンリオ マミーポコ パンツ…",
-          "price": 7603,
-          "per": 46.9,
-          "amt": "162枚",
-          "rc": 1,
-          "av": 5.0,
-          "shop": "花丸良品堂 楽天市場店",
-          "plain": "https://item.rakuten.co.jp/hanamaruryohin/10075183/",
+          "shop": "まとめ買い応援本舗 楽天市場店",
+          "plain": "https://item.rakuten.co.jp/kurashio-en2/10001410/",
           "bd": "マミーポコ",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tvu9o.m2lhfdfd.g00tvu9o.m2lhgc42/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhanamaruryohin%2F20260708145926_240%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhanamaruryohin%2Fi%2F10075183%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/hanamaruryohin/cabinet/r_2026070838/20260708145926_240_1.jpg?_ex=300x300",
-          "ship": ""
-        },
-        {
-          "name": "P&G パンパース XLサイズ ビッグ パンツ XL 156枚 52枚x3セット 紙おむつ…",
-          "price": 7478,
-          "per": 47.9,
-          "amt": "156枚",
-          "rc": 12,
-          "av": 4.92,
-          "shop": "TRYX3 2号店",
-          "plain": "https://item.rakuten.co.jp/try3-2/10009322/",
-          "bd": "パンパース",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00u65wo.m2lhf3c0.g00u65wo.m2lhgf2a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftry3-2%2F4987176155818%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftry3-2%2Fi%2F10009322%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/try3-2/cabinet/12383927/4987176386311.jpg?_ex=300x300",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00uv6ko.m2lhf536.g00uv6ko.m2lhg9ab/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashio-en2%2Fuc-mmpoko54b-tcs%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashio-en2%2Fi%2F10001410%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashio-en2/cabinet/gazo3/uc-mmpoko54b-tcs-1.jpg?_ex=300x300",
           "ship": ""
         }
       ],
@@ -1393,7 +1379,7 @@
           "price": 2280,
           "per": 1.4,
           "amt": "1600枚",
-          "rc": 9337,
+          "rc": 9339,
           "av": 4.49,
           "shop": "レックダイレクト 楽天市場店",
           "plain": "https://item.rakuten.co.jp/lecdirect/10001749/",
@@ -1441,7 +1427,7 @@
       "seen": 145,
       "read": 79,
       "ok": 5,
-      "avg": 18.3,
+      "avg": 18.8,
       "rmin": 50,
       "top": [
         {
@@ -1530,7 +1516,7 @@
           "price": 1250,
           "per": 31.2,
           "amt": "40本",
-          "rc": 137,
+          "rc": 138,
           "av": 4.82,
           "shop": "スマホケースや雑貨のウォッチミー",
           "plain": "https://item.rakuten.co.jp/watch-me/10006181/",
@@ -1737,7 +1723,7 @@
       "key": "pasta",
       "title": "パスタ",
       "unit": "1kg",
-      "seen": 126,
+      "seen": 127,
       "read": 78,
       "ok": 24,
       "avg": 677.3,
@@ -1956,9 +1942,9 @@
       "title": "ドッグフード",
       "unit": "1kg",
       "seen": 60,
-      "read": 28,
-      "ok": 28,
-      "avg": 2248.7,
+      "read": 27,
+      "ok": 27,
+      "avg": 2259.8,
       "rmin": 100,
       "top": [
         {
@@ -2051,7 +2037,7 @@
           "price": 5964,
           "per": 1491.0,
           "amt": "4kg",
-          "rc": 1019,
+          "rc": 1020,
           "av": 4.72,
           "shop": "スイートペットYahoo!店",
           "bd": "ロイヤルカナン",
