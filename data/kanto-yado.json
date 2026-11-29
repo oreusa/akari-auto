@@ -11506,25 +11506,6 @@
       }
     ]
   },
-  "第49回八街市産業まつり": {
-    "v": 2,
-    "t": "2026-11-24",
-    "ll": [
-      35.66575,
-      140.31639
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "HOTEL R9 The Yard 八街",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D193564",
-        "km": 1.0,
-        "r": 4.04,
-        "rc": 98,
-        "min": 4300
-      }
-    ]
-  },
   "港町バルinクリスマスマーケット": {
     "v": 2,
     "t": "2026-11-25",
@@ -11724,41 +11705,6 @@
         "r": 4.32,
         "rc": 2433,
         "min": 3630
-      }
-    ]
-  },
-  "さいたまOrganicCityFes.Vol.5（地元の有機農家のマルシェ）": {
-    "v": 2,
-    "t": "2026-11-25",
-    "ll": [
-      35.89335,
-      139.63933
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ホテルメトロポリタンさいたま新都心",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D161189",
-        "km": 0.6,
-        "r": 4.64,
-        "rc": 1530,
-        "min": 6950
-      },
-      {
-        "n": "レフ大宮 by ベッセルホテルズ|REF大宮|サウナ付大浴場(大宮駅東口)",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D179148",
-        "km": 1.8,
-        "r": 4.62,
-        "rc": 1381,
-        "min": 4973
-      },
-      {
-        "n": "ダイワロイネットホテル大宮西口",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D188736",
-        "km": 2.0,
-        "r": 4.57,
-        "rc": 1545,
-        "min": 6740
       }
     ]
   },
@@ -13327,6 +13273,76 @@
         "r": 4.4,
         "rc": 5605,
         "min": 4750
+      }
+    ]
+  },
+  "ACMファミリーシアター『スーホの白い馬』": {
+    "v": 2,
+    "t": "2026-11-29",
+    "ll": [
+      36.38048,
+      140.46531
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ホテル・ザ・ウエストヒルズ・水戸(リッチモンドホテルズ提携ホテル)",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D141247",
+        "km": 0.6,
+        "r": 4.44,
+        "rc": 1913,
+        "min": 5500
+      },
+      {
+        "n": "天然温泉 香梅の湯 ドーミーイン水戸(ドーミーイン・御宿野乃 ホテルズグループ)",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177822",
+        "km": 0.7,
+        "r": 4.44,
+        "rc": 1772,
+        "min": 6785
+      },
+      {
+        "n": "ダイワロイネットホテル水戸",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D44177",
+        "km": 1.5,
+        "r": 4.4,
+        "rc": 5605,
+        "min": 4750
+      }
+    ]
+  },
+  "幕張謎解迷宮": {
+    "v": 2,
+    "t": "2026-11-29",
+    "ll": [
+      35.65468,
+      140.03045
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "JR東日本ホテルメッツ プレミア 幕張豊砂",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D188719",
+        "km": 0.5,
+        "r": 4.77,
+        "rc": 1034,
+        "min": 4950
+      },
+      {
+        "n": "ホテル ザ・マンハッタン",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D928",
+        "km": 1.4,
+        "r": 4.66,
+        "rc": 3935,
+        "min": 5500
+      },
+      {
+        "n": "ホテルスプリングス幕張プレミア",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D191532",
+        "km": 1.4,
+        "r": 4.55,
+        "rc": 632,
+        "min": 7000
       }
     ]
   }
