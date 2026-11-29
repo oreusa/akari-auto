@@ -793,6 +793,52 @@
    "note": "休み：月曜（当年の祝日替休あり）。通常時の入館締切でなく展覧会の16:30を使う。",
    "day": "2026-11-29",
    "src": "https://www.city.sano.lg.jp/sp/yoshizawakinembijutsukan/2/1_7/27423.html"
+  },
+  "TOKYO SNOW DOME CITY": {
+   "time": "11/19〜2/28、点灯17:00〜24:00",
+   "note": "展示・体験はエリアにより時間が異なる。対象 https://kanto.townnote.app/o/e7c9b50e。",
+   "day": "2026-11-29",
+   "src": "https://www.tokyo-dome.co.jp/illumination/"
+  },
+  "第10回 うずまの竹あかり": {
+   "time": "10/24〜2/28、16:30〜22:00",
+   "note": "栃木市の巴波川の催し。観光協会の駐車場案内は個別に参照。対象 https://kanto.townnote.app/o/ef991144。",
+   "day": "2026-11-29",
+   "src": "https://www.tochigi-kankou.or.jp/news/20057"
+  },
+  "BALLPARK Xmas YOKOHAMA KANNAI 2026": {
+   "time": "11/20〜12/25、個別企画で時刻が異なる",
+   "note": "横浜公園が中心。OMO7とのDJ・演奏は11/28・12/19だけで、毎日ではない。対象 https://kanto.townnote.app/o/eb617dd2。",
+   "day": "2026-11-29",
+   "src": "https://dena.com/jp/news/5479/"
+  },
+  "栃木県立美術館 松本哲男展": {
+   "time": "10/24〜12/27、9:30〜17:00（最終入館16:30）",
+   "price": "一般1,250円、大高生600円、中学生以下無料",
+   "note": "休み：月曜。コレクション展とは料金別。対象 https://kanto.townnote.app/o/faf2548a。",
+   "day": "2026-11-29",
+   "src": "https://www.pref.tochigi.lg.jp/c10/houdou/202610-12artm-kikaku.html"
+  },
+  "湯河原温泉 みかん狩り": {
+   "time": "10/10〜12/17、組合案内所9:00〜15:00",
+   "park": "案内所に確認、あり",
+   "price": "大人500円、小人400円、幼児300円（食べ放題、持ち帰り別）",
+   "note": "休み：雨天・悪天候は中止、案内所も閉鎖。組合の受付日程で、単独農園の営業日とは異なる。対象 https://kanto.townnote.app/o/d0d1c110。",
+   "day": "2026-11-29",
+   "src": "https://www.yugawara.or.jp/sightseeing/701/"
+  },
+  "THE MOVEUM YOKOHAMA モネと浮世絵": {
+   "time": "10/24〜3/31、入場枠11:00〜18:00、土曜・祝前日のみ18:00〜19:00枠あり",
+   "price": "一般オンライン3,000円（別手数料）、現地3,800円",
+   "note": "休み：12/13ほか公式カレンダー。入場枠と上映時刻は別、午後の来場も検討。対象 https://kanto.townnote.app/o/ba790d6c。",
+   "day": "2026-11-29",
+   "src": "https://global.toyota/info/themoveum/events/immersive-monet/"
+  },
+  "シンシナティ美術館展": {
+   "time": "10/10〜1/10、10:00〜17:00（最終入館16:30）",
+   "note": "休み：会期中無休、12/31・1/1も開館。東京会場は上野の森美術館。対象 https://kanto.townnote.app/o/e2af9899。",
+   "day": "2026-11-29",
+   "src": "https://www.cincinnati-art2026.jp/outline.html"
   }
  }
 }
