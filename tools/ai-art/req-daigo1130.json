@@ -1,0 +1,200 @@
+{
+ "models": [
+  "@cf/black-forest-labs/flux-2-klein-4b"
+ ],
+ "style": "Photorealistic travel photograph, shot on a full-frame mirrorless camera, natural true-to-life colors, realistic soft light, high detail, vertical composition. No people, no text, no letters, no logos, no signs with writing",
+ "items": [
+  {
+   "name": "00-cover-a",
+   "prompt": "Night at Daigoji temple garden in Kyoto in late autumn: a small vermilion-lacquered Japanese temple hall standing at the edge of a pond, a vermilion arched wooden bridge, brilliantly illuminated crimson maples, everything reflected in the dark still water, deep blue night sky",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "00-cover-b",
+   "prompt": "Night at Daigoji temple garden in Kyoto in late autumn: a small vermilion-lacquered Japanese temple hall standing at the edge of a pond, a vermilion arched wooden bridge, brilliantly illuminated crimson maples, everything reflected in the dark still water, deep blue night sky Wide-angle view, deep layered composition with dark foreground maple branches, middle ground and distant background.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "00-cover-c",
+   "prompt": "Night at Daigoji temple garden in Kyoto in late autumn: a small vermilion-lacquered Japanese temple hall standing at the edge of a pond, a vermilion arched wooden bridge, brilliantly illuminated crimson maples, everything reflected in the dark still water, deep blue night sky Calm windless night, mirror-like still water, deep blue-violet night sky with many small natural stars.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "00-cover-d",
+   "prompt": "Night at Daigoji temple garden in Kyoto in late autumn: a small vermilion-lacquered Japanese temple hall standing at the edge of a pond, a vermilion arched wooden bridge, brilliantly illuminated crimson maples, everything reflected in the dark still water, deep blue night sky Low viewpoint looking slightly upward, gentle glow around the lights, rich but natural colors.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "01-pond-a",
+   "prompt": "A vermilion-lacquered small Benten hall on a pond at night in Kyoto, a vermilion arched bridge crossing to it, dense illuminated red and orange maples around, a perfect mirror reflection of the hall, bridge and maples in the still pond, wide water in the lower half, dark blue sky with stars",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "01-pond-b",
+   "prompt": "A vermilion-lacquered small Benten hall on a pond at night in Kyoto, a vermilion arched bridge crossing to it, dense illuminated red and orange maples around, a perfect mirror reflection of the hall, bridge and maples in the still pond, wide water in the lower half, dark blue sky with stars Wide-angle view, deep layered composition with dark foreground maple branches, middle ground and distant background.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "01-pond-c",
+   "prompt": "A vermilion-lacquered small Benten hall on a pond at night in Kyoto, a vermilion arched bridge crossing to it, dense illuminated red and orange maples around, a perfect mirror reflection of the hall, bridge and maples in the still pond, wide water in the lower half, dark blue sky with stars Calm windless night, mirror-like still water, deep blue-violet night sky with many small natural stars.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "01-pond-d",
+   "prompt": "A vermilion-lacquered small Benten hall on a pond at night in Kyoto, a vermilion arched bridge crossing to it, dense illuminated red and orange maples around, a perfect mirror reflection of the hall, bridge and maples in the still pond, wide water in the lower half, dark blue sky with stars Low viewpoint looking slightly upward, gentle glow around the lights, rich but natural colors.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "02-kondo-a",
+   "prompt": "The large national treasure Main Hall (Kondo) of Daigoji temple at night, a massive old wooden hall with a sweeping hipped tiled roof, softly lit from below with warm light, illuminated red maple branches in the dark foreground, gravel courtyard, deep blue night sky",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "02-kondo-b",
+   "prompt": "The large national treasure Main Hall (Kondo) of Daigoji temple at night, a massive old wooden hall with a sweeping hipped tiled roof, softly lit from below with warm light, illuminated red maple branches in the dark foreground, gravel courtyard, deep blue night sky Wide-angle view, deep layered composition with dark foreground maple branches, middle ground and distant background.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "02-kondo-c",
+   "prompt": "The large national treasure Main Hall (Kondo) of Daigoji temple at night, a massive old wooden hall with a sweeping hipped tiled roof, softly lit from below with warm light, illuminated red maple branches in the dark foreground, gravel courtyard, deep blue night sky Calm windless night, mirror-like still water, deep blue-violet night sky with many small natural stars.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "02-kondo-d",
+   "prompt": "The large national treasure Main Hall (Kondo) of Daigoji temple at night, a massive old wooden hall with a sweeping hipped tiled roof, softly lit from below with warm light, illuminated red maple branches in the dark foreground, gravel courtyard, deep blue night sky Low viewpoint looking slightly upward, gentle glow around the lights, rich but natural colors.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "03-pagoda-a",
+   "prompt": "Looking up at the five-storied pagoda of Daigoji at night, Kyoto's oldest wooden building, dark weathered wood with five wide tiled roofs, softly lit warm light, framed by glowing red and orange maple leaves in the foreground, deep blue night sky with stars",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "03-pagoda-b",
+   "prompt": "Looking up at the five-storied pagoda of Daigoji at night, Kyoto's oldest wooden building, dark weathered wood with five wide tiled roofs, softly lit warm light, framed by glowing red and orange maple leaves in the foreground, deep blue night sky with stars Wide-angle view, deep layered composition with dark foreground maple branches, middle ground and distant background.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "03-pagoda-c",
+   "prompt": "Looking up at the five-storied pagoda of Daigoji at night, Kyoto's oldest wooden building, dark weathered wood with five wide tiled roofs, softly lit warm light, framed by glowing red and orange maple leaves in the foreground, deep blue night sky with stars Calm windless night, mirror-like still water, deep blue-violet night sky with many small natural stars.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "03-pagoda-d",
+   "prompt": "Looking up at the five-storied pagoda of Daigoji at night, Kyoto's oldest wooden building, dark weathered wood with five wide tiled roofs, softly lit warm light, framed by glowing red and orange maple leaves in the foreground, deep blue night sky with stars Low viewpoint looking slightly upward, gentle glow around the lights, rich but natural colors.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "04-pagodamaple-a",
+   "prompt": "Night view of an illuminated grove of fiery red and orange Japanese maples, the dark silhouette of a five-storied wooden pagoda rising behind the trees, warm light on the leaves, deep blue night sky",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "04-pagodamaple-b",
+   "prompt": "Night view of an illuminated grove of fiery red and orange Japanese maples, the dark silhouette of a five-storied wooden pagoda rising behind the trees, warm light on the leaves, deep blue night sky Wide-angle view, deep layered composition with dark foreground maple branches, middle ground and distant background.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "04-pagodamaple-c",
+   "prompt": "Night view of an illuminated grove of fiery red and orange Japanese maples, the dark silhouette of a five-storied wooden pagoda rising behind the trees, warm light on the leaves, deep blue night sky Calm windless night, mirror-like still water, deep blue-violet night sky with many small natural stars.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "04-pagodamaple-d",
+   "prompt": "Night view of an illuminated grove of fiery red and orange Japanese maples, the dark silhouette of a five-storied wooden pagoda rising behind the trees, warm light on the leaves, deep blue night sky Low viewpoint looking slightly upward, gentle glow around the lights, rich but natural colors.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "05-path-a",
+   "prompt": "A stone garden path along a temple pond at night in Kyoto, illuminated red maple branches arching overhead like a tunnel, glowing leaves reflected in the water beside the path, fallen red leaves on the stones",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "05-path-b",
+   "prompt": "A stone garden path along a temple pond at night in Kyoto, illuminated red maple branches arching overhead like a tunnel, glowing leaves reflected in the water beside the path, fallen red leaves on the stones Wide-angle view, deep layered composition with dark foreground maple branches, middle ground and distant background.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "05-path-c",
+   "prompt": "A stone garden path along a temple pond at night in Kyoto, illuminated red maple branches arching overhead like a tunnel, glowing leaves reflected in the water beside the path, fallen red leaves on the stones Calm windless night, mirror-like still water, deep blue-violet night sky with many small natural stars.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "05-path-d",
+   "prompt": "A stone garden path along a temple pond at night in Kyoto, illuminated red maple branches arching overhead like a tunnel, glowing leaves reflected in the water beside the path, fallen red leaves on the stones Low viewpoint looking slightly upward, gentle glow around the lights, rich but natural colors.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "06-bridge-a",
+   "prompt": "Close view of a vermilion-lacquered arched wooden bridge over a dark pond at night, illuminated crimson maple branches hanging over it, the bridge and leaves reflected in the still water",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "06-bridge-b",
+   "prompt": "Close view of a vermilion-lacquered arched wooden bridge over a dark pond at night, illuminated crimson maple branches hanging over it, the bridge and leaves reflected in the still water Wide-angle view, deep layered composition with dark foreground maple branches, middle ground and distant background.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "06-bridge-c",
+   "prompt": "Close view of a vermilion-lacquered arched wooden bridge over a dark pond at night, illuminated crimson maple branches hanging over it, the bridge and leaves reflected in the still water Calm windless night, mirror-like still water, deep blue-violet night sky with many small natural stars.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "06-bridge-d",
+   "prompt": "Close view of a vermilion-lacquered arched wooden bridge over a dark pond at night, illuminated crimson maple branches hanging over it, the bridge and leaves reflected in the still water Low viewpoint looking slightly upward, gentle glow around the lights, rich but natural colors.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "07-muryoju-a",
+   "prompt": "A quiet Japanese temple garden pond at night, illuminated red and yellow maples along the shore reflected in the calm water, a small wooden temple building among the trees, deep blue sky",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "07-muryoju-b",
+   "prompt": "A quiet Japanese temple garden pond at night, illuminated red and yellow maples along the shore reflected in the calm water, a small wooden temple building among the trees, deep blue sky Wide-angle view, deep layered composition with dark foreground maple branches, middle ground and distant background.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "07-muryoju-c",
+   "prompt": "A quiet Japanese temple garden pond at night, illuminated red and yellow maples along the shore reflected in the calm water, a small wooden temple building among the trees, deep blue sky Calm windless night, mirror-like still water, deep blue-violet night sky with many small natural stars.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "07-muryoju-d",
+   "prompt": "A quiet Japanese temple garden pond at night, illuminated red and yellow maples along the shore reflected in the calm water, a small wooden temple building among the trees, deep blue sky Low viewpoint looking slightly upward, gentle glow around the lights, rich but natural colors.",
+   "W": 1088,
+   "H": 1680
+  }
+ ]
+}

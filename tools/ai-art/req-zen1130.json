@@ -1,0 +1,200 @@
+{
+ "models": [
+  "@cf/black-forest-labs/flux-2-klein-4b"
+ ],
+ "style": "Photorealistic travel photograph, shot on a full-frame mirrorless camera, natural true-to-life colors, realistic soft light, high detail, vertical composition. No people, no text, no letters, no logos, no signs with writing",
+ "items": [
+  {
+   "name": "00-cover-a",
+   "prompt": "Night at a historic Japanese strolling garden in Tokyo in late autumn: a calm pond reflecting illuminated red and yellow maples, a small thatched-roof wooden tea house on the shore, warm soft light, deep blue night sky",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "00-cover-b",
+   "prompt": "Night at a historic Japanese strolling garden in Tokyo in late autumn: a calm pond reflecting illuminated red and yellow maples, a small thatched-roof wooden tea house on the shore, warm soft light, deep blue night sky Wide-angle view, deep layered composition with dark foreground maple branches, middle ground and distant background.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "00-cover-c",
+   "prompt": "Night at a historic Japanese strolling garden in Tokyo in late autumn: a calm pond reflecting illuminated red and yellow maples, a small thatched-roof wooden tea house on the shore, warm soft light, deep blue night sky Calm windless night, mirror-like still water, deep blue-violet night sky with many small natural stars.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "00-cover-d",
+   "prompt": "Night at a historic Japanese strolling garden in Tokyo in late autumn: a calm pond reflecting illuminated red and yellow maples, a small thatched-roof wooden tea house on the shore, warm soft light, deep blue night sky Low viewpoint looking slightly upward, gentle glow around the lights, rich but natural colors.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "01-pond-a",
+   "prompt": "A Japanese garden pond at night in Tokyo, illuminated crimson, orange and yellow maples on the far bank perfectly reflected in mirror-like still water, a small traditional wooden tea house among the trees, wide water in the lower half, deep blue sky with stars",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "01-pond-b",
+   "prompt": "A Japanese garden pond at night in Tokyo, illuminated crimson, orange and yellow maples on the far bank perfectly reflected in mirror-like still water, a small traditional wooden tea house among the trees, wide water in the lower half, deep blue sky with stars Wide-angle view, deep layered composition with dark foreground maple branches, middle ground and distant background.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "01-pond-c",
+   "prompt": "A Japanese garden pond at night in Tokyo, illuminated crimson, orange and yellow maples on the far bank perfectly reflected in mirror-like still water, a small traditional wooden tea house among the trees, wide water in the lower half, deep blue sky with stars Calm windless night, mirror-like still water, deep blue-violet night sky with many small natural stars.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "01-pond-d",
+   "prompt": "A Japanese garden pond at night in Tokyo, illuminated crimson, orange and yellow maples on the far bank perfectly reflected in mirror-like still water, a small traditional wooden tea house among the trees, wide water in the lower half, deep blue sky with stars Low viewpoint looking slightly upward, gentle glow around the lights, rich but natural colors.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "02-garden-a",
+   "prompt": "Walking down into a Japanese garden at night, a gentle stone path descending among illuminated red maples, a traditional wooden tea house glowing softly beyond the leaves",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "02-garden-b",
+   "prompt": "Walking down into a Japanese garden at night, a gentle stone path descending among illuminated red maples, a traditional wooden tea house glowing softly beyond the leaves Wide-angle view, deep layered composition with dark foreground maple branches, middle ground and distant background.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "02-garden-c",
+   "prompt": "Walking down into a Japanese garden at night, a gentle stone path descending among illuminated red maples, a traditional wooden tea house glowing softly beyond the leaves Calm windless night, mirror-like still water, deep blue-violet night sky with many small natural stars.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "02-garden-d",
+   "prompt": "Walking down into a Japanese garden at night, a gentle stone path descending among illuminated red maples, a traditional wooden tea house glowing softly beyond the leaves Low viewpoint looking slightly upward, gentle glow around the lights, rich but natural colors.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "03-tengoan-a",
+   "prompt": "A small rustic Japanese tea house with a thatched roof and paper shoji windows glowing warmly at night, beside a pond, illuminated red maple branches overhanging, a narrow path behind the pond",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "03-tengoan-b",
+   "prompt": "A small rustic Japanese tea house with a thatched roof and paper shoji windows glowing warmly at night, beside a pond, illuminated red maple branches overhanging, a narrow path behind the pond Wide-angle view, deep layered composition with dark foreground maple branches, middle ground and distant background.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "03-tengoan-c",
+   "prompt": "A small rustic Japanese tea house with a thatched roof and paper shoji windows glowing warmly at night, beside a pond, illuminated red maple branches overhanging, a narrow path behind the pond Calm windless night, mirror-like still water, deep blue-violet night sky with many small natural stars.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "03-tengoan-d",
+   "prompt": "A small rustic Japanese tea house with a thatched roof and paper shoji windows glowing warmly at night, beside a pond, illuminated red maple branches overhanging, a narrow path behind the pond Low viewpoint looking slightly upward, gentle glow around the lights, rich but natural colors.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "04-kujokan-a",
+   "prompt": "A refined traditional Japanese wooden residence-style tea house with a tiled roof at night, shoji screens glowing warmly, illuminated maples beside it, a raked gravel garden in front",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "04-kujokan-b",
+   "prompt": "A refined traditional Japanese wooden residence-style tea house with a tiled roof at night, shoji screens glowing warmly, illuminated maples beside it, a raked gravel garden in front Wide-angle view, deep layered composition with dark foreground maple branches, middle ground and distant background.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "04-kujokan-c",
+   "prompt": "A refined traditional Japanese wooden residence-style tea house with a tiled roof at night, shoji screens glowing warmly, illuminated maples beside it, a raked gravel garden in front Calm windless night, mirror-like still water, deep blue-violet night sky with many small natural stars.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "04-kujokan-d",
+   "prompt": "A refined traditional Japanese wooden residence-style tea house with a tiled roof at night, shoji screens glowing warmly, illuminated maples beside it, a raked gravel garden in front Low viewpoint looking slightly upward, gentle glow around the lights, rich but natural colors.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "05-okyokan-a",
+   "prompt": "A large traditional Japanese wooden guest hall with a hipped tiled roof at night, warm light glowing through shoji screens, illuminated autumn trees around",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "05-okyokan-b",
+   "prompt": "A large traditional Japanese wooden guest hall with a hipped tiled roof at night, warm light glowing through shoji screens, illuminated autumn trees around Wide-angle view, deep layered composition with dark foreground maple branches, middle ground and distant background.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "05-okyokan-c",
+   "prompt": "A large traditional Japanese wooden guest hall with a hipped tiled roof at night, warm light glowing through shoji screens, illuminated autumn trees around Calm windless night, mirror-like still water, deep blue-violet night sky with many small natural stars.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "05-okyokan-d",
+   "prompt": "A large traditional Japanese wooden guest hall with a hipped tiled roof at night, warm light glowing through shoji screens, illuminated autumn trees around Low viewpoint looking slightly upward, gentle glow around the lights, rich but natural colors.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "06-tea-a",
+   "prompt": "A bowl of frothy green matcha tea on a red felt-covered bench at the edge of a pond at night, illuminated red maples reflected in the water behind, shallow depth of field",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "06-tea-b",
+   "prompt": "A bowl of frothy green matcha tea on a red felt-covered bench at the edge of a pond at night, illuminated red maples reflected in the water behind, shallow depth of field Wide-angle view, deep layered composition with dark foreground maple branches, middle ground and distant background.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "06-tea-c",
+   "prompt": "A bowl of frothy green matcha tea on a red felt-covered bench at the edge of a pond at night, illuminated red maples reflected in the water behind, shallow depth of field Calm windless night, mirror-like still water, deep blue-violet night sky with many small natural stars.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "06-tea-d",
+   "prompt": "A bowl of frothy green matcha tea on a red felt-covered bench at the edge of a pond at night, illuminated red maples reflected in the water behind, shallow depth of field Low viewpoint looking slightly upward, gentle glow around the lights, rich but natural colors.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "07-path-a",
+   "prompt": "A garden path around a Japanese pond at night, illuminated red and yellow maples on both sides, stone lanterns glowing softly, leaves reflected in the water",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "07-path-b",
+   "prompt": "A garden path around a Japanese pond at night, illuminated red and yellow maples on both sides, stone lanterns glowing softly, leaves reflected in the water Wide-angle view, deep layered composition with dark foreground maple branches, middle ground and distant background.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "07-path-c",
+   "prompt": "A garden path around a Japanese pond at night, illuminated red and yellow maples on both sides, stone lanterns glowing softly, leaves reflected in the water Calm windless night, mirror-like still water, deep blue-violet night sky with many small natural stars.",
+   "W": 1088,
+   "H": 1680
+  },
+  {
+   "name": "07-path-d",
+   "prompt": "A garden path around a Japanese pond at night, illuminated red and yellow maples on both sides, stone lanterns glowing softly, leaves reflected in the water Low viewpoint looking slightly upward, gentle glow around the lights, rich but natural colors.",
+   "W": 1088,
+   "H": 1680
+  }
+ ]
+}
