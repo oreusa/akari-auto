@@ -235,7 +235,7 @@ h2 small{{font-family:"Zen Kaku Gothic New",sans-serif;font-size:11px;color:#8C7
 <div class="cnt"><span>おでかけ<b>{n_all}</b>か所</span><span>宿<b>{n_inn}</b>軒</span></div><div class="upd">{upd} 更新</div></header>
 <div class="flt" id="flt">{btns}</div>
 <div class="wk"><button type="button" id="wk" aria-pressed="false">この週末に開いている所だけ</button></div>
-<p class="pr">宿は楽天トラベルの評価3.5以上・口コミ10件以上から、評価の高い順に3軒。<br>値段は1泊の最安の目安で、日や人数で変わります。{dnote}宿のリンクは広告（PR）です。</p>
+<p class="pr">宿は楽天トラベルの評価3.5以上・口コミ10件以上から、評価の高い順に3軒。<br>値段は1泊の最安の目安で、日や人数で変わります。楽天トラベルの値段は「1人分（2名1室で泊まる時など）」の宿が多く、家族の合計ではありません。{dnote}宿のリンクは広告（PR）です。</p>
 {"".join(secs)}
 <div class="none" id="none">この週末に開いている所はありません。</div>
 <div class="note">おでかけの日にちや時間は、出かける前に必ず公式ページで確かめてください。宿の空きや値段は楽天トラベルでご確認ください。</div>
