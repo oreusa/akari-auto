@@ -31,7 +31,18 @@ PCOL = ["#D9775A", "#9C7BB8", "#4F86C6", "#5FA06A", "#3FA3B5", "#E09A3E", "#C25B
 
 def rows(name):
     p = os.path.join(HERE, "data", name + ".tsv")
-    return [r for r in csv.reader(open(p, encoding="utf-8"), delimiter="\t") if r and not r[0].startswith("#")]
+    return [[_clean(c) for c in r] for r in csv.reader(open(p, encoding="utf-8"), delimiter="\t") if r and not r[0].startswith("#")]
+
+
+# 11/30 夜が自分用に書く「not checked」「未確認」の区切りはお客さんに出さない（行に残っていても消す）
+_NG = r"not checked|not verified|未確認|確認できず"
+
+
+def _clean(c):
+    if not re.search(_NG, c):
+        return c
+    c = re.sub(r"\s*[（(][^（）()]*(?:" + _NG + r")[^（）()]*[）)]", "", c)
+    return "; ".join(x for x in re.split(r"(?<=[;。；])\s*", c) if x and not re.search(_NG, x)).replace(";;", ";").strip("; ")
 
 
 def sid(*xs):
