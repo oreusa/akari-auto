@@ -13,9 +13,9 @@ PJ = os.path.join(HERE, "data", "photos.json")
 T = datetime.date.today()
 P = json.load(open(PJ, encoding="utf-8")) if os.path.exists(PJ) else {}
 TRIED = P.setdefault("_tried", {})
-LIM = int(os.environ.get("NEWBIZ_PH", "120"))
-if P.get("_v") != 2:  # 11/30 探し方を変えた（候補を何通りも試す）→ 前の「試した」を消す
-    TRIED.clear(); P["_v"] = 2
+LIM = int(os.environ.get("NEWBIZ_PH", "400"))
+if P.get("_v") != 3:  # 11/30 探し方を変えた（候補を何通りも試す）→ 前の「試した」を消す
+    TRIED.clear(); P["_v"] = 3
 
 
 def rows(name):
@@ -45,6 +45,32 @@ def pick(q, theme):
         if any(lic.startswith(x) for x in B.OK) and ii.get("width", 0) >= 800:
             c = {"thumb": ii.get("thumburl"), "page": ii.get("descriptionurl"), "license": lic, "artist": re.sub(r"<[^>]+>", "", md.get("Artist", {}).get("value", "")).strip(), "title": t}
     return c
+
+
+def csearch(q):
+    # ウィキデータに無い会場：コモンズの写真をファイル名で探す（名前がファイル名に入っている物だけ・使ってよい許可・横800以上）
+    import urllib.parse
+    k = lambda x: re.sub(r"[\s_・]+", "", x or "").lower()
+    try:
+        hs = B.js(B.API + urllib.parse.urlencode({"action": "query", "format": "json", "list": "search", "srnamespace": 6, "srlimit": 20, "srsearch": q})).get("query", {}).get("search", [])
+    except Exception as ex:
+        print("ERR search", q, ex); return None
+    ts = [h["title"] for h in hs if re.search(r"\.(jpe?g|png|webp)$", h["title"], re.I) and k(q) in k(h["title"])]
+    if not ts:
+        return None
+    inf = B.info(ts[:10])
+    for t in ts[:10]:
+        ii = (inf.get(t) or {}).get("ii") or {}
+        md = ii.get("extmetadata", {})
+        lic = md.get("LicenseShortName", {}).get("value", "")
+        if any(lic.startswith(x) for x in B.OK) and ii.get("width", 0) >= 800 and ii.get("width", 0) >= ii.get("height", 1) * 0.6:
+            return {"thumb": ii.get("thumburl"), "page": ii.get("descriptionurl"), "license": lic, "artist": re.sub(r"<[^>]+>", "", md.get("Artist", {}).get("value", "")).strip(), "title": t}
+    return None
+
+
+def city_of(venue):
+    m = re.search(r"(?:北海道|東京都|京都府|大阪府|[^\s・]{2,3}県)\s*([^\s・]+?[市区町村])", venue)
+    return m.group(1) if m else ""
 
 
 def save(url, key):
@@ -88,12 +114,17 @@ def cands(q, ja=False):
 
 qs = []
 for r in rows("en"):
-    qs.append((r[0], tuple(cands(r[0], True)), "night" if re.search(r"Illumination|Light|ライトアップ|イルミ", r[1] + r[0]) else ""))
+    enq = re.sub(r",\s*\w+$|\s*\(.*?\)", "", r[1]).strip()
+    qs.append((r[0], tuple(cands(r[0], True)) + (enq, re.sub(r"\s+(Temple|Shrine|Garden|Park|Castle)\b.*$", "", enq)), "night" if re.search(r"Illumination|Light|ライトアップ|イルミ", r[1] + r[0]) else ""))
 for r in rows("oshi"):
     if len(r) > 2:
         q = venue_q(r[2])
         if len(q) >= 3:
             qs.append((q, tuple(cands(q)), ""))
+        ct = city_of(r[2])
+        if ct:  # 会場の写真が無い時のための街の写真（「写真（新宿区の街）」と書いて出す）
+            pf = re.match(r"(北海道|東京都|京都府|大阪府|[^\s・]{2,3}県)", r[2])
+            qs.append(("街:" + ct, (ct, (pf.group(1) if pf else "") + ct), ""))
 n = got = 0
 for key, q, th in dict.fromkeys(qs):
     if key in P or n >= LIM:
@@ -108,6 +139,11 @@ for key, q, th in dict.fromkeys(qs):
             c = pick(q1, th or B.theme_of(q1))
             if c:
                 break
+        if not c and not key.startswith("街:"):
+            for q1 in q:
+                c = csearch(q1)
+                if c:
+                    break
         if not c:
             print("写真なし", q)
             continue
