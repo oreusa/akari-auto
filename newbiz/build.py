@@ -54,7 +54,7 @@ def page(site, path, title, desc, body, canon, ld=None, lang="ja"):
     ldj = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>" if ld else ""
     open(full, "w", encoding="utf-8").write(
         f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
-        f"<title>{E(title)}</title><meta name=\"description\" content=\"{E(desc)}\"><link rel=\"canonical\" href=\"{canon}\">"
+        f"<meta name=\"robots\" content=\"noindex,nofollow\"><title>{E(title)}</title><meta name=\"description\" content=\"{E(desc)}\"><link rel=\"canonical\" href=\"{canon}\">"
         f'<meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{canon}"><meta name="twitter:card" content="summary">'
         f"<style>{CSS}</style>{ldj}</head><body><div class=\"w\"><header><a href=\"/\">{brand[0]}</a><small>{'更新' if lang == 'ja' else 'Updated'} {TODAY:%Y/%m/%d}</small></header>{body}"
         f'<p class="note">{"公式の発表で確かめた事だけを書いています。行く前に必ず公式ページで最新の情報を見てください。" if lang == "ja" else "We only list what the official pages say. Always check the official page before you go."}</p></div></body></html>')
@@ -150,5 +150,5 @@ if __name__ == "__main__":
         us = fn()
         sm = '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>" for u in us) + "</urlset>"
         open(os.path.join(OUT, site, "sitemap.xml"), "w").write(sm)
-        open(os.path.join(OUT, site, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: https://{site}.townnote.app/sitemap.xml\n")
+        open(os.path.join(OUT, site, "robots.txt"), "w").write("User-agent: *\nDisallow: /\n"  # 11/30 owner「本番じゃないよな？」→ 仕上げてOKが出るまで見本（検索に載せない）)
         print(site, len(us), "ページ")
