@@ -35,7 +35,7 @@ def rows(name):
 
 
 # 11/30 夜が自分用に書く「not checked」「未確認」の区切りはお客さんに出さない（行に残っていても消す）
-_NG = r"not checked|not verified|未確認|確認できず"
+_NG = r"not checked|not verified|未確認|未照合|確認できず"
 
 
 def _clean(c):
