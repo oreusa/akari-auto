@@ -156,6 +156,8 @@ def venue_q(venue):
 
 def photo(key):
     p = PHOTOS.get(key)
+    if re.search(r"(口|駅|広場|通り)$", key or ""):
+        return {}  # 建物でない場所の写真（看板など）は会場の写真として出さない
     return {"im": p["im"], "cr": p["cr"], "cu": p["cu"]} if p and not key.startswith("_") else {}
 
 
@@ -274,7 +276,7 @@ def oshi():
     wk = (TODAY + datetime.timedelta(days=7)).isoformat()
     ns = sum(1 for x in items if x["w"] == "soon" and x["s"] <= wk)
     page = {"h1": "全国のコラボカフェ・ポップアップ", "sub": f"推しに会える場所 2026-27・{len(live)}作品・{nv}会場", "K": K, "cnt": "件", "unit": "件", "view": "list",
-            "tabs": [["all", f"すべて {len(items)}", "", ""]] + ([["now", f"開催中 {nn}", "w", "now"], ["soon", f"これから {len(items) - nn}", "w", "soon"]] if nn else []),
+            "tabs": [["all", f"すべて {len(items)}", "", ""]] + ([["now", f"開催中 {nn}", "w", "now"]] if nn else []) + [[k, f"{K[k][0]} {c}", "k", k] for k in ("cafe", "pop") for c in [sum(1 for x in items if x["k"] == k)] if c],
             "tiles": [t for t in [["いま開催中", nn, "w", "now"], ["1週間以内に始まる", ns, "w", "soon"], ["会場", nv, "w", "all"]] if t[1]],
             "note": "期間・予約・特典は各作品・各会場の公式の発表です。確かめられていない所は「公式で確認」です。",
             "pr": {"h": "会場に行く前に", "t": "推しのグッズを楽天市場で見る", "u": rk("コラボカフェ グッズ"), "n": "楽天市場の検索ページです（広告・PR）。"},
@@ -485,8 +487,8 @@ def japan():
     urls.append(write(site, "", "Japan Open Today — winter hours & closed days in Kyoto, Nara, Osaka", "Is it open today? Winter opening hours, tickets and closed days for temples and sights in Kyoto, Nara and Osaka, from the official pages.",
                       cfg("/"), {"h1": "Is it open today?", "sub": "Kyoto · Nara · Osaka — winter 2026–27", "html": h, "js": OPEN_JS}, "doc", base, lang="en"))
     for x in items:
-        big = "".join(f'<div class="w"><span>{k}</span><b>{E(v)}</b></div>' for k, v in [("Hours", x["hours"] or "Check the official page"), ("Admission", x["fee"] or "Check the official page"),
-                                                                                       ("Closed", x["closed"] or "Check the official page"), ("Getting there", x["access"]), ("Good to know", x["tip"])] if v)
+        big = "".join(f'<div class="w"><span>{k}</span><b>{E(v)}</b></div>' for k, v in [("Hours", x["hours"]), ("Admission", x["fee"]), ("Closed", x["closed"]), ("Getting there", x["access"]), ("Good to know", x["tip"]),
+                                                                                       ("Not listed yet", ", ".join(n for n, f in [("hours", "hours"), ("admission", "fee"), ("closed days", "closed")] if not x[f]).capitalize() + " — see the official page")] if v and v != " — see the official page")
         ph = photo(x["ja"])
         fig = (f'<figure class="kph"><img src="/assets/ph/{ph["im"]}" alt="" fetchpriority="high" decoding="async"><figcaption> Photo: <a href="{E(ph["cu"])}" target="_blank" rel="noopener">{E(ph["cr"].replace("撮影者", "photographer").replace("（", " (").replace("）", ")").replace("・", ", "))}</a></figcaption></figure>' if ph else "")
         h = (OPEN_CSS + f'<section class="dsec osp">{fig}<div {x["at"]}><span class="ob"></span></div><div class="big">{big}</div>'
