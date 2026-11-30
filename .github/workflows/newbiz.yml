@@ -23,7 +23,7 @@ jobs:
           python3 newbiz/photos.py
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add newbiz/ph newbiz/data/photos.json
-          if ! git diff --cached --quiet; then git commit -qm "新しいHPの写真（自動）"; for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep $((i*5)); done; fi
+          if ! git diff --cached --quiet; then git commit -qm "新しいHPの写真（自動）"; for i in 1 2 3; do if git pull --rebase -q origin main; then git push -q origin HEAD:main && break; else git rebase --abort || true; git checkout -q --theirs newbiz/data/photos.json 2>/dev/null || true; fi; sleep $((i*5)); done; git rebase --abort 2>/dev/null || true; python3 -c "import json;json.load(open('newbiz/data/photos.json'))" || git checkout -q origin/main -- newbiz/data/photos.json; fi
       - run: python3 newbiz/build.py
       - name: Pages に出す
         env:

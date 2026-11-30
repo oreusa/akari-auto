@@ -8,6 +8,11 @@ S = os.path.join(R, "site")
 FU = ("東京", "神奈川", "埼玉", "千葉", "茨城", "栃木", "群馬")
 lj = lambda p, d: json.load(open(p, encoding="utf-8")) if os.path.exists(p) else d
 VP = lj(os.path.join(R, "data", "venue_photos.json"), {})
+VP = {k: v for k, v in VP.items() if not v.get("auto") or v.get("me")}   # 11/30 owner「全部適当に付けるなよ」：自動で付いた写真は月が目で見た物（me）だけ
+try:   # 月が目で見て「場所違い・季節違い」と決めた物は写真なし（usagi tools/photo/override.json と同じ考え）
+    NOPH = {re.sub(r"\s+", "", x) for x in json.load(open(os.path.join(R, "data", "photo_none.json"), encoding="utf-8"))}
+except Exception:
+    NOPH = set()
 AL = lj(os.path.join(R, "data", "venue_alias.json"), {})
 IG = lj(os.path.join(R, "data", "ig.json"), {})  # 11/18 主催者の公式インスタ（公式ページから igfind.py で拾った物。写真の無い催しの1件ページに埋め込む）
 
@@ -35,7 +40,7 @@ def add(name, p, s, e, u, m, oid=""):
     if not key or key in out: return
     o = {"n": name, "u": u, "s": s, "e": e, "p": p}
     if oid: o["id"] = oid
-    vn = name if name in VP else venue(m, name)   # 11/21 催しの名前そのもので目で選んだ写真（六義園・新宿御苑など、場所が「文京区」だけの物）
+    vn = "（写真なし）" if key in NOPH else (name if name in VP else venue(m, name))   # 11/21 催しの名前そのもので目で選んだ写真（六義園・新宿御苑など、場所が「文京区」だけの物）
     if vn not in VP:
         # 「A・B」「A〜B」の並びや「◯◯駅周辺」は、写真のある方・駅の名前に寄せる（11/18）
         for c in re.split(r"[・〜～]", vn):
