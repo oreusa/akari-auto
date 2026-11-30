@@ -12440,5 +12440,40 @@
         "min": 7000
       }
     ]
+  },
+  "CrystalGarden2026-2027（アイガーデンエア）": {
+    "v": 2,
+    "t": "2026-11-30",
+    "ll": [
+      35.7004,
+      139.7473
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "庭のホテル 東京",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D78211",
+        "km": 0.8,
+        "r": 4.63,
+        "rc": 2311,
+        "min": 14300
+      },
+      {
+        "n": "sequence SUIDOBASHI",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D181148",
+        "km": 0.5,
+        "r": 4.56,
+        "rc": 462,
+        "min": 6138
+      },
+      {
+        "n": "ホテルメトロポリタン エドモント",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D391",
+        "km": 0.2,
+        "r": 4.54,
+        "rc": 5404,
+        "min": 6800
+      }
+    ]
   }
 }
