@@ -355,7 +355,7 @@ def oshi():
         rws += [["予約", c["resv"] or "公式で確認"], ["特典", c["perk"] or "公式で確認"]]
         ph = next((photo(venue_q(v["venue"])) for v in [nxt] + ls if photo(venue_q(v["venue"]))), {}) or {k: vv for k, vv in vphoto(nxt).items() if k != "cap"}
         items.append(dict({"t": re.sub(r"（.+?）", "", c["work"]).strip(), "p": "・".join(ars[:2]) + ("ほか" if len(ars) > 2 else ""), "ps": ars + list(dict.fromkeys(short(v["pf"]) for v in ls)), "a": places, "v": nxt["shop"],
-                           "k": "cafe" if "カフェ" in c["kind"] else "pop", "u": nxt["url"], "ub": "公式の発表を見る", "id": c["id"], "rows": rws,
+                           "k": "cafe" if "カフェ" in c["kind"] else "pop", "u": nxt["url"], "ub": "グッズの絵を公式で見る", "id": c["id"], "rows": rws,
                            "mq": f"{nxt['shop']} {nxt['pf']}", "s": nxt["s"] if nw else s0, "e": e0, "w": "now" if nw else "soon",
                            "hk": f"{c['kind']}・{len(ls)}会場", "sp": f"/c/{c['id']}/"}, **ph))
     items.sort(key=lambda x: (x["s"] or "9", x["t"]))
@@ -421,7 +421,7 @@ def oshi():
         pv = next((v for v in c["ls"] if photo(venue_q(v["venue"]))), c["ls"][0])
         ph = vphoto(pv)
         fig = (f'<figure class="kph"><img src="/assets/ph/{ph["im"]}" alt="" fetchpriority="high" decoding="async"><figcaption> 写真（{E(ph["cap"])}）：<a href="{E(ph["cu"])}" target="_blank" rel="noopener">{E(ph["cr"])}</a></figcaption></figure>' if ph else "")
-        h = (f'<section class="dsec osp">{fig}<div class="big">{big}</div><div class="oact"><a class="dbtn" href="{E(u0)}" target="_blank" rel="noopener" data-k="作品｜公式">公式の発表を見る ↗</a></div>'
+        h = (f'<section class="dsec osp">{fig}<div class="big">{big}</div><div class="oact"><a class="dbtn" href="{E(u0)}" target="_blank" rel="noopener" data-k="作品｜公式">グッズ・メニューの絵を公式で見る ↗</a></div>'
              '<p class="dnote">各作品・各会場の公式の発表をもとにしています。変わることがあるので、出かける前に公式の案内をご確認ください。「公式で確認」は、まだ確かめられていない所です。</p></section>')
         h += f'<section class="dsec"><h2>会場ごとの期間（{len(c["ls"])}か所）</h2><div class="drel">' + "".join(
             (f'<a href="/v/{VPAGES[(v["pf"], vname(v["shop"], 99))]}/" data-k="作品｜会場">' if (v["pf"], vname(v["shop"], 99)) in VPAGES else f'<a href="{E(maps(v["shop"] + " " + v["pf"]))}" target="_blank" rel="noopener" data-k="作品｜地図">') + f'{E(vname(v["shop"], 40))}'
