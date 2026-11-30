@@ -1,39 +1,4 @@
 {
-  "宝徳寺秋の床もみじ特別公開": {
-    "v": 2,
-    "t": "2026-11-30",
-    "ll": [
-      36.45272,
-      139.31725
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "HOTEL R9 The Yard 桐生",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D196188",
-        "km": 6.6,
-        "r": 4.58,
-        "rc": 105,
-        "min": 3600
-      },
-      {
-        "n": "新桐生ビジネスホテル シティ",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D40642",
-        "km": 6.4,
-        "r": 4.27,
-        "rc": 296,
-        "min": 3900
-      },
-      {
-        "n": "桐生 ホテル桐盛館",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D38960",
-        "km": 5.0,
-        "r": 4.24,
-        "rc": 373,
-        "min": 2500
-      }
-    ]
-  },
   "千葉まちアンソロジー": {
     "v": 2,
     "t": "2026-11-28",
@@ -524,41 +489,6 @@
         "r": 4.43,
         "rc": 345,
         "min": 11495
-      }
-    ]
-  },
-  "長瀞紅葉まつり2026": {
-    "v": 2,
-    "t": "2026-11-24",
-    "ll": [
-      36.11468,
-      139.10965
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "小さなホテル セラヴィ",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D68504",
-        "km": 1.1,
-        "r": 5.0,
-        "rc": 179,
-        "min": 33500
-      },
-      {
-        "n": "秩父長瀞温泉 大人の隠れ癒し宿 花湯別邸",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178289",
-        "km": 0.8,
-        "r": 4.64,
-        "rc": 459,
-        "min": 20200
-      },
-      {
-        "n": "長瀞温泉 花のおもてなし 長生館",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D9485",
-        "km": 2.2,
-        "r": 4.45,
-        "rc": 1340,
-        "min": 11500
       }
     ]
   },
@@ -2284,41 +2214,6 @@
       }
     ]
   },
-  "筑波山の紅葉": {
-    "v": 2,
-    "t": "2026-11-28",
-    "ll": [
-      36.21312,
-      140.10127
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "筑波山温泉 筑波山ホテル 青木屋",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D13479",
-        "km": 0.2,
-        "r": 4.31,
-        "rc": 480,
-        "min": 13310
-      },
-      {
-        "n": "亀の井ホテル 筑波山",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D38574",
-        "km": 0.3,
-        "r": 4.22,
-        "rc": 1075,
-        "min": 6610
-      },
-      {
-        "n": "筑波山温泉 筑波山江戸屋",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D10637",
-        "km": 0.1,
-        "r": 4.16,
-        "rc": 558,
-        "min": 6050
-      }
-    ]
-  },
   "メッツァの北欧クリスマス2026": {
     "v": 2,
     "t": "2026-11-28",
@@ -3769,41 +3664,6 @@
         "r": 4.29,
         "rc": 215,
         "min": 6600
-      }
-    ]
-  },
-  "横濱中華街美食節2026": {
-    "v": 2,
-    "t": "2026-11-28",
-    "ll": [
-      35.44058,
-      139.64444
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ダイワロイネットホテル横浜公園",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D80777",
-        "km": 0.4,
-        "r": 4.48,
-        "rc": 5184,
-        "min": 4880
-      },
-      {
-        "n": "TRAN.SCENDER HOTEL Yokohama",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D197381",
-        "km": 0.4,
-        "r": 4.47,
-        "rc": 94,
-        "min": 4370
-      },
-      {
-        "n": "global cabin横浜中華街(ドーミーインチェーン)",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167844",
-        "km": 0.2,
-        "r": 4.38,
-        "rc": 383,
-        "min": 4168
       }
     ]
   },
