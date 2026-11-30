@@ -115,7 +115,13 @@
   "baseyard tokyo あべのキューズモール": "2026-11-30",
   "baseyard tokyo 河原町オーパ": "2026-11-30",
   "東京ドームシティ": "2026-11-30",
-  "イオンモール和歌山": "2026-11-30"
+  "イオンモール和歌山": "2026-11-30",
+  "三十三間堂": "2026-11-30",
+  "泉涌寺": "2026-11-30",
+  "竹中大工道具館": "2026-11-30",
+  "大和文華館": "2026-11-30",
+  "中之島香雪美術館": "2026-11-30",
+  "大阪市立美術館": "2026-11-30"
  },
  "南禅寺": {
   "im": "b6159a86.webp",
@@ -782,6 +788,36 @@
   "im": "6c121332.webp",
   "cr": "アラツク（CC BY-SA 4.0・Wikimedia Commons）",
   "cu": "https://commons.wikimedia.org/wiki/File:AEON_MALL_Wakayama.JPG",
+  "d": "2026-11-30"
+ },
+ "三十三間堂": {
+  "im": "d106305d.webp",
+  "cr": "663highland（CC BY 2.5・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:Sanjusangendo_temple01s1408.jpg",
+  "d": "2026-11-30"
+ },
+ "泉涌寺": {
+  "im": "2bcdba90.webp",
+  "cr": "663highland（CC BY 2.5・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:Sennyuji_Kyoto02bs4350.jpg",
+  "d": "2026-11-30"
+ },
+ "竹中大工道具館": {
+  "im": "1eb57762.webp",
+  "cr": "663highland（CC BY 2.5・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:160312_Takenaka_Carpentry_Tools_Museum_Kobe_Japan03s3.jpg",
+  "d": "2026-11-30"
+ },
+ "大和文華館": {
+  "im": "88a55216.webp",
+  "cr": "663highland（CC BY 2.5・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:Yamato_Bunkakan01s4592.jpg",
+  "d": "2026-11-30"
+ },
+ "大阪市立美術館": {
+  "im": "7ed54084.webp",
+  "cr": "663highland（CC BY 2.5・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:Osaka_municipal_museum_of_art01s3200.jpg",
   "d": "2026-11-30"
  }
 }
