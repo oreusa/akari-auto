@@ -1,5 +1,5 @@
 name: newbiz
-# 11/30 新しい事業のHP（推し活ノート oshi.townnote.app・Japan Open Today japan.townnote.app）を作って出す。元＝newbiz/data/*.tsv
+# 11/30 新しい事業のHP（推し活 NOTE oshi.townnote.app・JAPAN NOTE japan.townnote.app）を作って出す。元＝newbiz/data/*.tsv
 on:
   schedule:
     - cron: "7 15 * * *"   # 毎日 0:07（日本）に作り直す：「あと何日」「冬の時間」は日付で変わる
