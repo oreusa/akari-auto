@@ -23,8 +23,8 @@ PORDER = "北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 
 WD = "月火水木金土日"
 TPL = open(os.path.join(ROOT, "scripts/shin/page.tpl.html"), encoding="utf-8").read()
 PARTS = {"shin/shin.css": "site/shin/shin.css", "shin/shin.js": "site/shin/shin.js", "shin/list.js": "site/shin/list.js", "shin/doc.js": "site/shin/doc.js",
-         "shin/bx.js": "site/shin/bx.js", "shin/look.css": "site/shin/look.css", "shin/look.js": "site/shin/look.js", "shin/mirai.js": "site/shin/mirai.js", "shin/ip.js": "site/shin/ip.js", "logo-s.png": "site/logo-s.png", "logo-s-night.png": "site/logo-s-night.png",
-         "assets/icon-192.png": "site/assets/icon-192.png", "assets/icon-180.png": "site/assets/icon-180.png", "townnotes/grain.png": "site/townnotes/grain.png"}
+         "shin/bx.js": "site/shin/bx.js", "shin/look.css": "site/shin/look.css", "shin/look.js": "site/shin/look.js", "shin/mirai.js": "site/shin/mirai.js", "shin/ip.js": "site/shin/ip.js", "logo-s.png": "newbiz/brand/logo-s.png", "logo-s-night.png": "newbiz/brand/logo-s-night.png",
+         "assets/icon-192.png": "newbiz/brand/icon-192.png", "assets/icon-180.png": "newbiz/brand/icon-180.png", "townnotes/grain.png": "site/townnotes/grain.png"}
 # 府県の色（TOWN の地域の色と同じ考え：濃い色＝印、薄い色＝地）
 PCOL = ["#D9775A", "#9C7BB8", "#4F86C6", "#5FA06A", "#3FA3B5", "#E09A3E", "#C25B86", "#6A7FD1", "#8A9A3E", "#B5794F"]
 
