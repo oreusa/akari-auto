@@ -192,7 +192,26 @@
   "タワーレコードあべのHoop": "2026-11-30",
   "吉城園": "2026-11-30",
   "奈良市杉岡華邨書道美術館": "2026-11-30",
-  "奈良市美術館": "2026-11-30"
+  "奈良市美術館": "2026-11-30",
+  "大阪浮世絵美術館": "2026-11-30",
+  "大阪中之島美術館": "2026-11-30",
+  "神戸市立須磨離宮公園": "2026-11-30",
+  "新宿三丁目ロフト ロフトマーケット": "2026-11-30",
+  "川崎ロフト バラエティ雑貨売場": "2026-11-30",
+  "大宮ロフト バラエティ雑貨売場": "2026-11-30",
+  "新潟ロフト キャラクター雑貨売場": "2026-11-30",
+  "栄ロフト バラエティ雑貨売場": "2026-11-30",
+  "サンシャイン60展望台 てんぼうパーク": "2026-11-30",
+  "大阪市阿倍野区 あべのHoop": "2026-11-30",
+  "ららぽーと愛知東郷": "2026-11-30",
+  "イオンモール福津 専門店街": "2026-11-30",
+  "イオンモール倉敷": "2026-11-30",
+  "イオンモール新潟亀田インター": "2026-11-30",
+  "COCONO SUSUKINO": "2026-11-30",
+  "アリオ八尾": "2026-11-30",
+  "ららぽーと沼津": "2026-11-30",
+  "新宿マルイメン": "2026-11-30",
+  "松坂屋名古屋店 北館": "2026-11-30"
  },
  "南禅寺": {
   "im": "b6159a86.webp",
@@ -1039,6 +1058,60 @@
   "im": "e2d4388c.webp",
   "cr": "Rebirth10（CC BY-SA 3.0・Wikimedia Commons）",
   "cu": "https://commons.wikimedia.org/wiki/File:Nara_City_Museum_2020,9.jpg",
+  "d": "2026-11-30"
+ },
+ "大阪中之島美術館": {
+  "im": "c855aed5.webp",
+  "cr": "Прикли（CC BY 4.0・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:Nakanoshima_Museum_of_Art_Osaka.jpg",
+  "d": "2026-11-30"
+ },
+ "神戸市立須磨離宮公園": {
+  "im": "baa0588d.webp",
+  "cr": "663highland（CC BY 2.5・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:Kobe_Suma_Rikyu_Park16s4592.jpg",
+  "d": "2026-11-30"
+ },
+ "イオンモール福津 専門店街": {
+  "im": "c8db68e0.webp",
+  "cr": "わたらせみずほ（CC BY-SA 3.0・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:AEON_MALL_Fukutsu.jpg",
+  "d": "2026-11-30"
+ },
+ "イオンモール倉敷": {
+  "im": "cc627aa0.webp",
+  "cr": "Phronimoi（CC BY-SA 3.0・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:AEON_Mall_Kurashiki.jpg",
+  "d": "2026-11-30"
+ },
+ "イオンモール新潟亀田インター": {
+  "im": "5d3c0b3b.webp",
+  "cr": "DAMASA（CC BY-SA 3.0・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:%C3%86ON_NIIGATA_MINAMI_SHOPPING_CENTER.jpg",
+  "d": "2026-11-30"
+ },
+ "COCONO SUSUKINO": {
+  "im": "22284f4d.webp",
+  "cr": "禁樹なずな（CC BY-SA 4.0・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:COCONO_SUSUKINO.jpg",
+  "d": "2026-11-30"
+ },
+ "アリオ八尾": {
+  "im": "7f1a8ec6.webp",
+  "cr": "Own work（CC BY-SA 3.0・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:Ario_Yao.JPG",
+  "d": "2026-11-30"
+ },
+ "ららぽーと沼津": {
+  "im": "b372d385.webp",
+  "cr": "月上之陵（CC BY-SA 4.0・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:%E3%82%89%E3%82%89%E3%81%BD%E3%83%BC%E3%81%A8%E6%B2%BC%E6%B4%A5.jpg",
+  "d": "2026-11-30"
+ },
+ "新宿マルイメン": {
+  "im": "b41fcb55.webp",
+  "cr": "gogo_tank（CC BY 3.0・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%AE%BF%E3%83%9E%E3%83%AB%E3%82%A4_%E6%9C%AC%E9%A4%A8_-_panoramio.jpg",
   "d": "2026-11-30"
  }
 }
