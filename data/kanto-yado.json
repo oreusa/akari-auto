@@ -12475,5 +12475,32 @@
         "min": 6800
       }
     ]
+  },
+  "「シナぷしゅ」×スノーパラダイス": {
+    "v": 2,
+    "t": "2026-11-30",
+    "ll": [
+      35.6054,
+      139.20756
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "割烹旅館 五本松",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D136925",
+        "km": 2.3,
+        "r": 5.0,
+        "rc": 67,
+        "min": 11000
+      },
+      {
+        "n": "PICAさがみ湖",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D166903",
+        "km": 0.1,
+        "r": 4.07,
+        "rc": 80,
+        "min": 6500
+      }
+    ]
   }
 }

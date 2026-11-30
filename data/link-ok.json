@@ -3903,7 +3903,7 @@
  "https://www.haramuseum.or.jp/jp/arc/exhibition/2275/": {
   "at": "2026-11-30",
   "ok": false,
-  "sec": 0.7,
+  "sec": 0.6,
   "why": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
  },
  "https://www.hkc.or.jp/takaosan/momiji_fes/": {
@@ -4132,6 +4132,12 @@
   "at": "2026-11-30",
   "ok": true,
   "sec": 1.3,
+  "why": ""
+ },
+ "https://www.sagamiko-resort.jp/snow/": {
+  "at": "2026-11-30",
+  "ok": true,
+  "sec": 1.0,
   "why": ""
  },
  "https://www.saitama-bungaku.jp/event/39634/": {
