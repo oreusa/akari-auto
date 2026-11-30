@@ -28,7 +28,7 @@ MAXOPEN = 60
 
 # 題で選ぶ・外す言葉
 WANT = re.compile(r"オープン|ＯＰＥＮ|OPEN|開店|閉店|出店|新店|移転|開業|グランドオープン|リニューアル")
-NOT = re.compile(r"オンライン|ＥＣ|EC|Amazon|楽天市場|TikTok|アプリ|サイト|チャンネル|ウェビナー|セミナー|説明会|募集|求人|採用|大会|"
+NOT = re.compile(r"インタビュー|オンライン|ＥＣ|EC|Amazon|楽天市場|TikTok|アプリ|サイト|チャンネル|ウェビナー|セミナー|説明会|募集|求人|採用|大会|"
                  r"出店者|催事|販売開始|発売|予約開始|配信|放送|連載|ラボ|オープンイノベーション|オープンハウス|オープンキャンパス|"
                  r"オープンソース|オープンデータ|オープンAPI|記念|周年|特許|株式|決算|資金調達|提携|受賞|ランキング|調査|アンケート")
 SHOPLOC = re.compile(r"店舗・民間施設")
@@ -217,7 +217,27 @@ def from_release(u, t, pub, h):
         x["end"] = ds[1].isoformat()
     if re.search(r"リニューアル", t):
         x["sub"] = "リニューアル"
+    # 11/30 外の発表の題に中の言葉（オーナー など）があると ngcheck で関東HP全体の公開が止まる → その1件だけ載せない
+    _t = x["n"] + " " + x["pt"]
+    for a in _ALLOW: _t = _t.replace(a, "")
+    if _NGIN and _NGIN.search(_t):
+        print("中の言葉で外した", x["n"], x["pt"][:40]); return None
     return x
+
+
+def _ngin():
+    try:
+        d = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ngwords.json"), encoding="utf-8"))
+        rs = [r[0] for r in d.get("words", []) if isinstance(r, list) and len(r) > 1 and "中の名前" in r[1]]
+        return re.compile("|".join("(?:" + r + ")" for r in rs)) if rs else None
+    except Exception as e:
+        print("ngwords", e)
+    return None
+
+
+_NGIN = _ngin()
+try: _ALLOW = [a for a in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ngwords.json"), encoding="utf-8")).get("allow", []) if isinstance(a, str)]
+except Exception: _ALLOW = []
 
 
 def lawson(have):
