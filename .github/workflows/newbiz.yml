@@ -1,0 +1,24 @@
+name: newbiz
+# 11/30 新しい事業のHP（推し活ノート oshi.townnote.app・Japan Open Today japan.townnote.app）を作って出す。元＝newbiz/data/*.tsv
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['newbiz/**']
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 newbiz/build.py
+      - name: Pages に出す
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          W="npx -y wrangler@3.80.0"
+          $W pages project create townnote-new --production-branch main || true
+          $W pages deploy newbiz/site --project-name townnote-new --branch main --commit-dirty=true
+      - name: 確かめ
+        run: |
+          sleep 20
+          for u in https://townnote-new.pages.dev/oshi/ https://townnote-new.pages.dev/japan/ https://oshi.townnote.app/ https://japan.townnote.app/ https://oshi.townnote.app/seal/; do echo "$u $(curl -s -o /dev/null -w '%{http_code}' $u)"; done

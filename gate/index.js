@@ -6,6 +6,9 @@ const ADS_PUB = 'pub-7967681108376417';
 const ADS_TXT = 'google.com, ' + ADS_PUB + ', DIRECT, f08c47fec0942fa0\n';
 const ADS_HEAD = '<meta name="google-adsense-account" content="ca-' + ADS_PUB + '"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-' + ADS_PUB + '" crossorigin="anonymous"></script>';
 const VERIFY = ['google89ea47473ae57497.html']; // 汐が報告した確認ファイルの名前（関西・関東とも同じ名前）
+// 11/30 新しい事業のHP（20事業のA）。1つの Pages「townnote-new」の中のフォルダへ取り次ぐ（newbiz/build.py）
+const NEW = { 'oshi.townnote.app': '/oshi', 'japan.townnote.app': '/japan' };
+const NEWUP = 'townnote-new.pages.dev';
 const MAP = { 'kansai.townnote.app': 'townnote.pages.dev', 'kanto.townnote.app': 'lifenote-kanto.pages.dev' };
 const TOP = `<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TOWN NOTE｜関西・関東</title>
 <meta name="description" content="関西の TOWN NOTE と、関東の LIFE NOTE。日付と地図でさがせる、おでかけと暮らしのノートです。">
@@ -94,6 +97,17 @@ export default {
     if (gv && VERIFY.includes(gv[1])) return new Response('google-site-verification: ' + gv[1], { headers: { 'content-type': 'text/html; charset=utf-8' } });
     if (gv) return new Response('Not Found', { status: 404 }); // ほかの名前は必ず 404（Google が確かめに来る）
     if (u.pathname === '/ads.txt') return new Response(ADS_TXT, { headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'public, max-age=3600' } });
+    if (NEW[u.hostname]) {
+      const t = 'https://' + NEWUP + NEW[u.hostname] + u.pathname + u.search;
+      const r = await fetch(t, { method: req.method === 'HEAD' ? 'HEAD' : 'GET', redirect: 'manual' });
+      const out = new Response(r.body, r);
+      const loc = out.headers.get('location');
+      if (loc) out.headers.set('location', loc.replace('https://' + NEWUP + NEW[u.hostname], '').replace(NEW[u.hostname] + '/', '/'));
+      if ((out.headers.get('content-type') || '').includes('text/html') && req.method === 'GET') {
+        return new HTMLRewriter().on('head', { element(e) { e.append(ADS_HEAD, { html: true }); } }).transform(out);
+      }
+      return out;
+    }
     const up = MAP[u.hostname];
     if (!up) {
       if (u.pathname === '/' || u.pathname === '/index.html') return new Response((u.searchParams.get('mihon') === '0' ? TOP : TOP2).replace('</head>', ADS_HEAD + '</head>'), { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': u.searchParams.get('mihon') === '0' ? 'no-store' : 'public, max-age=600' } });
