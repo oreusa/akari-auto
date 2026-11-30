@@ -183,6 +183,9 @@ def area(pf):
 
 
 PHOTOS = json.load(open(os.path.join(HERE, "data", "photos.json"), encoding="utf-8")) if os.path.exists(os.path.join(HERE, "data", "photos.json")) else {}
+# 11/30 owner「全部適当に付けるなよ」：機械が集めた写真は候補だけ。月が1枚ずつ目で見て合うと決めた物（photo_ok.json {名前: ファイル}）だけ出す
+_OK = json.load(open(os.path.join(HERE, "data", "photo_ok.json"), encoding="utf-8")) if os.path.exists(os.path.join(HERE, "data", "photo_ok.json")) else {}
+PHOTOS = {k: v for k, v in PHOTOS.items() if not k.startswith("_") and _OK.get(k) == v.get("im")}
 
 
 def venue_q(venue):
