@@ -199,7 +199,7 @@ PATCH = [('CFG.nav=[["おでかけ","map","/odekake"],["家と土地","inn","/fu
 
 # 英語のサイトだけ、shin.js の画面に出る日本語を英語に（ほかは同じ）
 EN_UI = [('"トップへ"', '"Top"'), ("トップ</a>", "Top</a>"), (">プライバシー<", ">Privacy<"), ("夜の画面にする", "Dark mode"), ("昼の画面にする", "Light mode"),
-         ('"メニュー"', '"Menu"'), (">閉じる<", ">Close<"), ("aria-label=\"閉じる\"", "aria-label=\"Close\""), ("リンクを写しました", "Link copied"), ("友だちに送る", "Share"), ("すぐ移動", "Quick links")]
+         ('"メニュー"', '"Menu"'), (">閉じる<", ">Close<"), ("aria-label=\"閉じる\"", "aria-label=\"Close\""), ("リンクを写しました", "Link copied"), (">お問い合わせ<", ">Contact<"), ("友だちに送る", "Share"), ("すぐ移動", "Quick links")]
 
 
 def prep(site):
