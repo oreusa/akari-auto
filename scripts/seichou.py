@@ -5,10 +5,11 @@
 数は機械や自分たちの分を分けられないので、小さい数は「未確認」と読む。使い方：python3 scripts/seichou.py [YYYY-MM-DD]
 """
 import json, os, re, sys
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-today = date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else date.today()
+# 11/30 機械は UTC で動く。7:30（日本）の回は UTC では前の日なので、きのうの数が1日ずれていた → 日本の日付で数える
+today = date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else datetime.now(timezone(timedelta(hours=9))).date()
 days = json.load(open(os.path.join(ROOT, "data", "page-stats.json"), encoding="utf-8")).get("days", {})
 POST = re.compile(r"^[xt]\d{4}$")
 ASK = ("申し込み", "査定", "売りたい", "相談")
