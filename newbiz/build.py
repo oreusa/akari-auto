@@ -54,6 +54,14 @@ def seal_sub(n, maker):
     return "・".join(x for x in ps if x)
 
 
+def vname(shop, n):
+    v = re.sub(r"^.*?・", "", shop).strip()
+    if len(v) <= n:
+        return v
+    c = v[:n].rsplit(" ", 1)[0] if " " in v[:n] else v[:n - 1]
+    return c + "…"
+
+
 def short_t(s, n):
     return s if len(s) <= n else s[:n - 1] + "…"
 
@@ -183,6 +191,7 @@ def reg(brand, prefs):
 
 # TOWN の shin.js は下のバーを「おでかけ・家と土地・おかいもの・開店閉店」の4つの部屋に、MENU の下を TOWN の SNS に決め打ちしている。
 # 新しいサイトでは、その2か所だけ cfg の rooms・sns で差し替える（ほかは1文字も変えない）。TOWN 側の形が変わって当たらなくなったら止める。
+LPATCH = [("x.p===S.p", "(x.ps?x.ps.indexOf(S.p)>=0:x.p==S.p)"), ("x.p!==S.p", "!(x.ps?x.ps.indexOf(S.p)>=0:x.p==S.p)"), ("x.p===p", "(x.ps?x.ps.indexOf(p)>=0:x.p==p)")]
 PATCH = [('CFG.nav=[["おでかけ","map","/odekake"],["家と土地","inn","/fudosan-list"],["おかいもの","yen","/okaimono"],["開店閉店","buy","/kaiten"]].map(function(x,i){return {t:x[0],ic:x[1],href:x[2],cur:i===_rm}});',
           'CFG.nav=(CFG.rooms||[["おでかけ","map","/odekake"],["家と土地","inn","/fudosan-list"],["おかいもの","yen","/okaimono"],["開店閉店","buy","/kaiten"]]).map(function(x,i){return {t:x[0],ic:x[1],href:x[2],cur:CFG.rooms?i===CFG.room:i===_rm}});'),
          ('_SN=_K2?[', '_SN=CFG.sns?CFG.sns:_K2?[')]
@@ -208,6 +217,14 @@ def prep(site):
             print("× TOWN の shin.js の形が変わった（差し替えの場所が見つからない）：" + a[:60])
             sys.exit(1)
         t = t.replace(a, b)
+    lj = os.path.join(OUT, site, "shin/list.js")
+    u = open(lj, encoding="utf-8").read()
+    for a, b in LPATCH:
+        if a not in u:
+            print("× TOWN の list.js の形が変わった：" + a)
+            sys.exit(1)
+        u = u.replace(a, b)
+    open(lj, "w", encoding="utf-8").write(u)
     if site == "japan":
         for a, b in EN_UI:
             t = t.replace(a, b)
@@ -263,22 +280,23 @@ def oshi():
     # 11/30 owner「改善点ないんか」：同じ作品が会場の数だけ並んだ（なめこ6回）→ 作品×地方で1枚。タブは地方（府県だと横にあふれる）。
     items = []
     for c in live:
-        g = {}
-        for v in c["ls"]:
-            if (v["e"] or "9") >= TD:
-                g.setdefault(area(v["pf"]), []).append(v)
-        for ar, ls in g.items():
-            ss = [v["s"] for v in ls if v["s"]]
-            es = [v["e"] for v in ls if v["e"]]
-            s0, e0 = (min(ss) if ss else ""), (max(es) if es else "")
-            places = short_t(re.sub(r'^.*?・', '', ls[0]['shop']), 14) + (f" ほか{len(ls) - 1}会場" if len(ls) > 1 else "")
-            rws = [[f"{short(v['pf'])}・{re.sub(r'^.*?・', '', v['shop'])}", (f"{md(v['s'])}〜{md(v['e'])}" if v["s"] else v["period"]) + (f"（休み {v['rest']}）" if v["rest"] else "")] for v in ls]
-            rws += [["予約", c["resv"] or "公式で確認"], ["特典", c["perk"] or "公式で確認"]]
-            ph = next((photo(venue_q(v["venue"])) for v in ls if photo(venue_q(v["venue"]))), {})
-            items.append(dict({"t": c["work"], "p": ar, "a": places, "v": ls[0]["shop"], "k": "cafe" if "カフェ" in c["kind"] else "pop",
-                               "u": ls[0]["url"], "ub": "公式の発表を見る", "id": sid(c["work"], ar), "rows": rws, "mq": f"{ls[0]['shop']} {ls[0]['pf']}",
-                               "s": s0, "e": e0, "w": "now" if s0 and s0 <= TD else "soon", "hk": f"{c['kind']}・{len(ls)}会場",
-                               "sp": f"/c/{c['id']}/"}, **ph))
+        ls = [v for v in c["ls"] if (v["e"] or "9") >= TD]
+        if not ls:
+            continue
+        ars = list(dict.fromkeys(area(v["pf"]) for v in ls))
+        ss = [v["s"] for v in ls if v["s"]]
+        es = [v["e"] for v in ls if v["e"]]
+        s0, e0 = (min(ss) if ss else ""), (max(es) if es else "")
+        nw = any(v["s"] and v["s"] <= TD for v in ls)
+        nxt = sorted(ls, key=lambda v: (not (v["s"] and v["s"] <= TD), v["s"] or "9"))[0]
+        places = vname(nxt["shop"], 16) + (f" ほか{len(ls) - 1}会場" if len(ls) > 1 else "")
+        rws = [[f"{short(v['pf'])}・{vname(v['shop'], 30)}", (f"{md(v['s'])}〜{md(v['e'])}" if v["s"] else v["period"]) + (f"（休み {v['rest']}）" if v["rest"] else "")] for v in ls]
+        rws += [["予約", c["resv"] or "公式で確認"], ["特典", c["perk"] or "公式で確認"]]
+        ph = next((photo(venue_q(v["venue"])) for v in ls if photo(venue_q(v["venue"]))), {})
+        items.append(dict({"t": re.sub(r"（.+?）", "", c["work"]).strip(), "p": "・".join(ars[:2]) + ("ほか" if len(ars) > 2 else ""), "ps": ars, "a": places, "v": nxt["shop"],
+                           "k": "cafe" if "カフェ" in c["kind"] else "pop", "u": nxt["url"], "ub": "公式の発表を見る", "id": c["id"], "rows": rws,
+                           "mq": f"{nxt['shop']} {nxt['pf']}", "s": nxt["s"] if nw else s0, "e": e0, "w": "now" if nw else "soon",
+                           "hk": f"{c['kind']}・{len(ls)}会場", "sp": f"/c/{c['id']}/"}, **ph))
     items.sort(key=lambda x: (x["s"] or "9", x["t"]))
     nv = sum(len(c["ls"]) for c in live)
     nn = sum(1 for x in items if x["w"] == "now")
@@ -308,8 +326,8 @@ def oshi():
         h = (f'<section class="dsec osp">{fig}<div class="big">{big}</div><div class="oact"><a class="dbtn" href="{E(u0)}" target="_blank" rel="noopener" data-k="作品｜公式">公式の発表を見る ↗</a></div>'
              '<p class="dnote">各作品・各会場の公式の発表をもとにしています。変わることがあるので、出かける前に公式の案内をご確認ください。「公式で確認」は、まだ確かめられていない所です。</p></section>')
         h += f'<section class="dsec"><h2>会場ごとの期間（{len(c["ls"])}か所）</h2><div class="drel">' + "".join(
-            f'<a href="{E(maps(v["shop"] + " " + v["pf"]))}" target="_blank" rel="noopener" data-k="作品｜地図">{E(v["pf"])}　{E(v["shop"])}'
-            f'<small>{E((mdw(v["s"]) + " 〜 " + mdw(v["e"])) if v["s"] else v["period"])}{"（休み " + E(v["rest"]) + "）" if v["rest"] else ""}・地図で開く</small></a>' for v in c["ls"]) + "</div></section>"
+            f'<a href="{E(maps(v["shop"] + " " + v["pf"]))}" target="_blank" rel="noopener" data-k="作品｜地図">{E(vname(v["shop"], 40))}'
+            f'<small>{E(short(v["pf"]))}・{E((md(v["s"]) + "〜" + md(v["e"])) if v["s"] else v["period"])}{"（休み " + E(v["rest"]) + "）" if v["rest"] else ""}・地図で開く</small></a>' for v in c["ls"]) + "</div></section>"
         # カレンダーの段は会場の段と同じ並びの2回目になり長くなるので置かない（使いづらい・見にくいはダメ 11/27）
         near = [x for x in live if x["id"] != c["id"] and set(x["pfs"]) & set(c["pfs"])][:6]
         if near:
@@ -318,7 +336,7 @@ def oshi():
         h += ('<section class="dsec"><h2>あわせて見る</h2><div class="drel"><a href="/" data-k="あわせて：一覧">全国のコラボカフェ・ポップアップ（一覧）</a>'
               '<a href="/seal" data-k="あわせて：シール">シールの入荷・発売日</a></div></section>')
         title = f"{c['work']} {c['kind']}｜{per}・{'・'.join(short(p) for p in c['pfs'][:3])}の会場と予約｜推し活ノート"
-        desc = f"{c['work']}の{c['kind']}。{per}、{'・'.join(c['pfs'])}の{len(c['ls'])}会場。予約：{c['resv'] or '公式で確認'}。会場ごとの期間・地図・カレンダー。"
+        desc = f"{c['work']}の{c['kind']}。{per}、{'・'.join(c['pfs'])}の{len(c['ls'])}会場。予約：{c['resv'] or '公式で確認'}。会場ごとの期間と地図。"
         ld = [{"@context": "https://schema.org", "@type": "Event", "name": f"{c['work']} {v['kind']}（{v['shop']}）", "startDate": v["s"], "endDate": v["e"],
                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled",
                "location": {"@type": "Place", "name": v["shop"], "address": v["venue"]}, "url": v["url"]} for v in c["ls"] if v["s"]]
@@ -439,12 +457,16 @@ def closed_days(c):
 OPEN_JS = r"""var t=new Date(Date.now()+9*36e5),T=t.toISOString().slice(0,10),hm=t.toISOString().slice(11,16),wd=t.getUTCDay();
 document.querySelectorAll('[data-o]').forEach(function(c){var D=c.dataset,b=c.querySelector('.ob');if(!b)return;var s='',k='';
 if(D.u&&T>D.u){s='Ended';k='x'}else if(D.f&&T<D.f){s='Starts '+(+D.f.slice(5,7))+'/'+(+D.f.slice(8));k='w'}
-else if(D.x&&D.x.split(' ').indexOf(T)>=0){s='Closed today';k='x'}else if(D.w&&D.w.split(' ').indexOf(String(wd))>=0){s='Usually closed today';k='x'}
+else if(D.x&&D.x.split(' ').indexOf(T)>=0){s='Closed today';k='x'}else if(D.w&&D.w.split(' ').indexOf(String(wd))>=0){s=c.closest('.drel')?'Closed today':'Usually closed today';k='x'}
 else if(hm>=D.o&&hm<D.c){s='Open till '+D.c;k='o'}else if(hm<D.o){s='Opens at '+D.o;k='w'}else{s='Closed for today';k='x'}
 b.textContent=s;b.className='ob '+k});
+var on=document.querySelectorAll('.drel [data-o] .ob.o').length,al=document.querySelectorAll('.drel [data-o]').length,jo=document.getElementById('jo');if(jo&&al)jo.textContent=on+' of '+al;
+var tb=document.getElementById('oo');if(tb)tb.onclick=function(){var f=tb.getAttribute('aria-pressed')!=='true';tb.setAttribute('aria-pressed',f);tb.textContent=f?'Show all places':'Show open now only';
+document.querySelectorAll('.drel [data-o]').forEach(function(a){var b=a.querySelector('.ob');a.hidden=f&&!(b&&/\bo\b/.test(b.className))});
+document.querySelectorAll('section[id]').forEach(function(sc){var v=sc.querySelectorAll('[data-o]:not([hidden])').length;sc.hidden=f&&!v})};
 var ck=document.getElementById('jt');if(ck)ck.textContent=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][wd]+' '+hm;"""
 OPEN_CSS = ('<style>.ob{display:inline-block;margin-top:4px;font-size:12px;font-weight:700;padding:1px 8px;border-radius:99px;background:var(--chip);color:var(--sub)}'
-            '.ob.o{background:rgba(31,138,91,.14);color:#1F8A5B}.ob.x{background:rgba(179,65,46,.12);color:#B3412E}html.nt .ob.o{color:#5DD39E}html.nt .ob.x{color:#FF8A73}.ob:empty{display:none}.drel a .jph{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:12px;margin:0 0 8px;display:block}</style>')
+            '.ob.o{background:rgba(31,138,91,.14);color:#1F8A5B}.ob.x{background:rgba(179,65,46,.12);color:#B3412E}html.nt .ob.o{color:#5DD39E}html.nt .ob.x{color:#FF8A73}.ob:empty{display:none}.drel a .jph{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:12px;margin:0 0 8px;display:block}.drel a .jn{background:linear-gradient(135deg,var(--chip),rgba(127,127,127,.06))}.drel>a{grid-column:auto!important}#oo{margin-top:14px;width:100%;padding:12px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:700}#oo[aria-pressed=true]{background:var(--ink);color:var(--bg)}</style>')
 
 
 # 町（夜の行に町の欄が無い間は、名前・行き方の言葉で決める）
@@ -486,12 +508,12 @@ def japan():
                 "foot": FOOT, "reg": REG, "rooms": [["All", "now", "/"]] + [[c, "map", f"/#{c.lower()}"] for c in cities[:3]], "room": 0 if cur == "/" else -1, "sns": []}
 
     def row(x):
-        return (f'<a href="/p/{x["id"]}/" {x["at"]} data-k="list｜place">' + (f'<img class="jph" src="/assets/ph/t/{photo(x["ja"])["im"]}" alt="" loading="lazy">' if photo(x["ja"]) else "") + f'{E(x["en"])}<small>{E(x["ja"])} · {E((x["th"][0] + "–" + x["th"][1]) if x["th"] else short_t(x["hours"], 40))}'
+        return (f'<a href="/p/{x["id"]}/" {x["at"]} data-k="list｜place">' + (f'<img class="jph" src="/assets/ph/t/{photo(x["ja"])["im"]}" alt="" loading="lazy">' if photo(x["ja"]) else '<span class="jph jn"></span>') + f'{E(x["en"])}<small>{E(x["ja"])} · {E((x["th"][0] + "–" + x["th"][1]) if x["th"] else "Hours vary")}'
                 f'</small><span class="ob"></span></a>')
 
     urls = []
     h = (OPEN_CSS + '<section class="dsec osp"><div class="big"><div class="w"><span>Japan time now</span><b id="jt"></b></div>'
-         f'<div class="w"><span>Places</span><b>{len(items)}</b></div></div><p class="dnote">Open / closed is worked out from Japan time and the hours listed on each official page.</p></section>'
+         f'<div class="w"><span>Open now</span><b id="jo">{len(items)} places</b></div></div><button id="oo" type="button" aria-pressed="false">Show open now only</button><p class="dnote">Open / closed is worked out from Japan time and the hours listed on each official page.</p></section>'
          + "".join(f'<section class="dsec" id="{c.lower()}"><h2>{c}</h2><div class="drel">' + "".join(row(x) for x in items if x["city"] == c) + "</div></section>" for c in cities))
     urls.append(write(site, "", "Japan Open Today — winter hours & closed days in Kyoto, Nara, Osaka", "Is it open today? Winter opening hours, tickets and closed days for temples and sights in Kyoto, Nara and Osaka, from the official pages.",
                       cfg("/"), {"h1": "Is it open today?", "sub": "Kyoto · Nara · Osaka — winter 2026–27", "html": h, "js": OPEN_JS}, "doc", base, lang="en"))
