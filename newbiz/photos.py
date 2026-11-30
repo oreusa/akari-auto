@@ -13,7 +13,9 @@ PJ = os.path.join(HERE, "data", "photos.json")
 T = datetime.date.today()
 P = json.load(open(PJ, encoding="utf-8")) if os.path.exists(PJ) else {}
 TRIED = P.setdefault("_tried", {})
-LIM = int(os.environ.get("NEWBIZ_PH", "30"))
+LIM = int(os.environ.get("NEWBIZ_PH", "120"))
+if P.get("_v") != 2:  # 11/30 探し方を変えた（候補を何通りも試す）→ 前の「試した」を消す
+    TRIED.clear(); P["_v"] = 2
 
 
 def rows(name):
@@ -67,14 +69,31 @@ def venue_q(venue):
     return v
 
 
+MALL = r"[^\s・]*?(マルイ|ロフト|パルコ|PARCO|OPA|オーパ|ビブレ|モディ|KITTE [A-Z]+|KITTE大阪|KITTE博多|ミオ|ルミネ|LUMINE|大丸|高島屋|髙島屋|阪急|阪神|そごう|西武|東急|イオンモール[^\s・]*|アミュプラザ[^\s・]*|ヨドバシ[^\s・]*|サンシャインシティ|渋谷ヒカリエ|グランフロント大阪|ルクア[^\s・]*)"
+
+
+def cands(q, ja=False):
+    c = [q]
+    if ja:
+        c += [re.split(r"[\s（(]", q)[0], re.sub(r"（.+?）|\(.+?\)", "", q).strip()]
+    else:
+        b = re.sub(r"\s*(ロフト|LOFT|Loft)$", "", q)
+        if len(b) >= 3 and b != q:
+            c.append(b)
+        m = re.search(MALL, q)
+        if m:
+            c.append(m.group(0))
+    return [x for x in dict.fromkeys(c) if len(x) >= 2]
+
+
 qs = []
 for r in rows("en"):
-    qs.append((r[0], r[0], "night" if re.search(r"Illumination|Light|ライトアップ|イルミ", r[1] + r[0]) else ""))
+    qs.append((r[0], tuple(cands(r[0], True)), "night" if re.search(r"Illumination|Light|ライトアップ|イルミ", r[1] + r[0]) else ""))
 for r in rows("oshi"):
     if len(r) > 2:
         q = venue_q(r[2])
         if len(q) >= 3:
-            qs.append((q, q, ""))
+            qs.append((q, tuple(cands(q)), ""))
 n = got = 0
 for key, q, th in dict.fromkeys(qs):
     if key in P or n >= LIM:
@@ -84,7 +103,11 @@ for key, q, th in dict.fromkeys(qs):
     n += 1
     TRIED[key] = T.isoformat()
     try:
-        c = pick(q, th or B.theme_of(q))
+        c = None
+        for q1 in q:
+            c = pick(q1, th or B.theme_of(q1))
+            if c:
+                break
         if not c:
             print("写真なし", q)
             continue
