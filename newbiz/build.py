@@ -552,7 +552,7 @@ OPEN_CSS = ('<style>.ob{display:inline-block;margin-top:4px;font-size:12px;font-
 CITY = [("Kyoto", r"京都|Kyoto|嵯峨|嵐山|Arashiyama|東山|Higashiyama|南禅寺|天龍寺|高台寺|清水寺|東寺|東福寺|To-ji|Tofuku|Keage|Kawaramachi"),
         ("Nara", r"奈良|Nara|長谷寺|室生寺|郡山|Koriyama|Muro|Hase"),
         ("Osaka", r"大阪|Osaka|万博|Expo|大仙|堺|Sakai|海遊館|Kaiyukan|HERBIS|Umeda|梅田"),
-        ("Kobe", r"神戸|Kobe|兵庫|Hyogo")]
+        ("Kobe", r"神戸|Kobe|兵庫|Hyogo|横尾|Oji-koen")]
 
 
 def city(x):
@@ -579,6 +579,7 @@ def japan():
 
     for x in items:
         x["city"] = city(x)
+        x["en"] = re.sub(r",\s*(Kyoto|Nara|Osaka|Kobe)$", "", x["en"])
     cities = [c for c, _ in CITY + [("More", "")] if any(x["city"] == c for x in items)]
 
     def cfg(cur):
