@@ -1,58 +1,4 @@
 {
-  "マザー牧場秋限定イベント": {
-    "v": 2,
-    "t": "2026-11-28",
-    "ll": [
-      35.24592,
-      139.93408
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "和心村ー古民家とグランピング と自然森山川海",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184655",
-        "km": 3.3,
-        "r": 4.8,
-        "rc": 25,
-        "min": 20890
-      }
-    ]
-  },
-  "鉄道でつなぐ開運六社めぐり": {
-    "v": 2,
-    "t": "2026-11-28",
-    "ll": [
-      35.92173,
-      139.61786
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "レフ大宮 by ベッセルホテルズ|REF大宮|サウナ付大浴場(大宮駅東口)",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D179148",
-        "km": 1.9,
-        "r": 4.62,
-        "rc": 1381,
-        "min": 4973
-      },
-      {
-        "n": "ダイワロイネットホテル大宮西口",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D188736",
-        "km": 2.1,
-        "r": 4.57,
-        "rc": 1545,
-        "min": 6740
-      },
-      {
-        "n": "イージーステイ大宮",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D173106",
-        "km": 1.7,
-        "r": 4.38,
-        "rc": 1332,
-        "min": 4300
-      }
-    ]
-  },
   "宝徳寺秋の床もみじ特別公開": {
     "v": 2,
     "t": "2026-11-30",
@@ -3764,25 +3710,6 @@
       }
     ]
   },
-  "竜神峡紅葉まつり": {
-    "v": 2,
-    "t": "2026-11-27",
-    "ll": [
-      36.68386,
-      140.46583
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "四季の湯宿 梅屋山荘",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D149460",
-        "km": 3.9,
-        "r": 4.39,
-        "rc": 55,
-        "min": 9350
-      }
-    ]
-  },
   "大谷クリスマスマーケット": {
     "v": 2,
     "t": "2026-11-27",
@@ -3842,41 +3769,6 @@
         "r": 4.29,
         "rc": 215,
         "min": 6600
-      }
-    ]
-  },
-  "ウルトラマルチバース地球防衛大作戦in横浜赤レンガ倉庫": {
-    "v": 2,
-    "t": "2026-11-28",
-    "ll": [
-      35.4524,
-      139.64292
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "インターコンチネンタル横浜Pier 8 by IHG",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177505",
-        "km": 0.4,
-        "r": 4.68,
-        "rc": 376,
-        "min": 18040
-      },
-      {
-        "n": "横浜ベイホテル東急",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D2003",
-        "km": 0.8,
-        "r": 4.65,
-        "rc": 10943,
-        "min": 9333
-      },
-      {
-        "n": "ホテルニューグランド",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D2013",
-        "km": 1.0,
-        "r": 4.65,
-        "rc": 3941,
-        "min": 10900
       }
     ]
   },
