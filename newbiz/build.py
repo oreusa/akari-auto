@@ -262,7 +262,7 @@ def oshi():
     wid = {c["work"]: c["id"] for c in cs}
     prefs = [a for a, _ in AREA if any(area(v["pf"]) == a for c in live for v in c["ls"] if (v["e"] or "9") >= TD)]
     REG = reg("推し活ノート", prefs)
-    MENU = {"k": "Oshikatsu", "items": [["コラボカフェ・ポップアップ", "/"], ["シールの入荷・発売日", "/seal"]],
+    MENU = {"k": "Oshikatsu", "items": [["コラボカフェ・ポップアップ", "/"], ["関東のコラボ・ポップアップ", "/area/kanto/"], ["関西のコラボ・ポップアップ", "/area/kansai/"], ["中部のコラボ・ポップアップ", "/area/chubu/"], ["シールの入荷・発売日", "/seal"]],
             "rel": [["関西のおでかけ TOWN NOTE", "https://kansai.townnote.app/"], ["関東のおでかけ LIFE NOTE", "https://lifenote-kanto.pages.dev/"], ["トップへ", "/"]]}
     FOOT = "期間・予約・特典は各作品・各会場の公式の発表をもとにしています。出かける前に公式の案内をご確認ください。<br>楽天市場へのリンクは広告です。"
 
@@ -270,9 +270,9 @@ def oshi():
         m = json.loads(json.dumps(MENU))
         m["items"] = [[t, u] + ([1] if u == cur else []) for t, u in m["items"]]
         n = nav or [{"t": "コラボ", "ic": "now", "href": "/"}, {"t": "シール", "ic": "gift", "href": "/seal"}]
-        rooms = [["コラボ", "now", "/"], ["シール", "gift", "/seal"], ["関西", "map", "https://kansai.townnote.app/odekake"], ["関東", "map", "https://lifenote-kanto.pages.dev/odekake"]]
+        rooms = [["コラボ", "now", "/"], ["シール", "gift", "/seal"], ["関西", "map", "/area/kansai/"], ["関東", "map", "/area/kanto/"]]
         return {"nav": [dict(x, cur=1) if x["href"] == cur else x for x in n], "menu": m, "foot": FOOT, "reg": REG,
-                "rooms": rooms, "room": 1 if cur.startswith("/seal") else (0 if cur in ("/", "") else -1), "sns": []}
+                "rooms": rooms, "room": 1 if cur.startswith("/seal") else 2 if cur == "/area/kansai/" else 3 if cur == "/area/kanto/" else (0 if cur in ("/", "") else -1), "sns": []}
 
     K = {"cafe": ["コラボカフェ", "#C2477A"], "pop": ["ポップアップ", "#6E58D8"], "seal": ["シール", "#D9822B"]}
     urls = []
@@ -293,7 +293,7 @@ def oshi():
         rws = [[f"{short(v['pf'])}・{vname(v['shop'], 30)}", (f"{md(v['s'])}〜{md(v['e'])}" if v["s"] else v["period"]) + (f"（休み {v['rest']}）" if v["rest"] else "")] for v in ls]
         rws += [["予約", c["resv"] or "公式で確認"], ["特典", c["perk"] or "公式で確認"]]
         ph = next((photo(venue_q(v["venue"])) for v in ls if photo(venue_q(v["venue"]))), {})
-        items.append(dict({"t": re.sub(r"（.+?）", "", c["work"]).strip(), "p": "・".join(ars[:2]) + ("ほか" if len(ars) > 2 else ""), "ps": ars, "a": places, "v": nxt["shop"],
+        items.append(dict({"t": re.sub(r"（.+?）", "", c["work"]).strip(), "p": "・".join(ars[:2]) + ("ほか" if len(ars) > 2 else ""), "ps": ars + list(dict.fromkeys(short(v["pf"]) for v in ls)), "a": places, "v": nxt["shop"],
                            "k": "cafe" if "カフェ" in c["kind"] else "pop", "u": nxt["url"], "ub": "公式の発表を見る", "id": c["id"], "rows": rws,
                            "mq": f"{nxt['shop']} {nxt['pf']}", "s": nxt["s"] if nw else s0, "e": e0, "w": "now" if nw else "soon",
                            "hk": f"{c['kind']}・{len(ls)}会場", "sp": f"/c/{c['id']}/"}, **ph))
@@ -308,8 +308,43 @@ def oshi():
             "note": "期間・予約・特典は各作品・各会場の公式の発表です。確かめられていない所は「公式で確認」です。",
             "pr": {"h": "会場に行く前に", "t": "推しのグッズを楽天市場で見る", "u": rk("コラボカフェ グッズ"), "n": "楽天市場の検索ページです（広告・PR）。"},
             "also": [["シールの入荷・発売日（お店ごと）", "/seal"], ["関西のおでかけ・イベント", "https://kansai.townnote.app/odekake"], ["関東のおでかけ・イベント", "https://lifenote-kanto.pages.dev/odekake"]]}
+    SLUG = {"北海道・東北": "hokkaido-tohoku", "関東": "kanto", "中部": "chubu", "関西": "kansai", "中国・四国": "chugoku-shikoku", "九州・沖縄": "kyushu-okinawa"}
+    page["also"] = [[f"{a2}のコラボ・ポップアップ", f"/area/{s2}/"] for a2, s2 in SLUG.items() if any(a2 in x["ps"] for x in items)] + page["also"]
     urls.append(write(site, "", "推し活ノート｜コラボカフェ・ポップアップストアの予定（全国・会場ごと）", f"全国のアニメ・キャラ・推しのコラボカフェとポップアップストア{nv}会場の期間・予約・特典を、公式の発表から会場ごとに。",
                       cfg("/"), {"items": items, "icons": {}, "page": page}, "list", base))
+    # ---- 地域ごとの一覧（検索の入口：「関西 コラボカフェ」など） ----
+    for ar, sl in SLUG.items():
+        its = [x for x in items if ar in x["ps"]]
+        if not its:
+            continue
+        an = sum(1 for x in its if x["w"] == "now")
+        nvv = sum(1 for c in live for v in c["ls"] if area(v["pf"]) == ar and (v["e"] or "9") >= TD)
+        pg = dict(page, h1=f"{ar}のコラボカフェ・ポップアップ", sub=f"2026-27・{len(its)}作品・{nvv}会場",
+                  tabs=[["all", f"すべて {len(its)}", "", ""]] + ([["now", f"開催中 {an}", "w", "now"]] if an else []) + [[k, f"{K[k][0]} {c}", "k", k] for k in ("cafe", "pop") for c in [sum(1 for x in its if x["k"] == k)] if c],
+                  tiles=[t for t in [["いま開催中", an, "w", "now"], ["会場", nvv, "w", "all"]] if t[1]],
+                  also=[[f"{a2}のコラボ・ポップアップ", f"/area/{s2}/"] for a2, s2 in SLUG.items() if a2 != ar and any(a2 in x["ps"] for x in items)][:4] + [["全国の一覧", "/"]])
+        urls.append(write(site, f"area/{sl}", f"{ar}のコラボカフェ・ポップアップストア 2026-27｜推し活ノート", f"{ar}で開かれるアニメ・キャラ・推しのコラボカフェとポップアップストア{nvv}会場の期間・予約・特典を、公式の発表から。",
+                          dict(cfg(f"/area/{sl}/"), reg=dict(REG, n=ar, pref=list(dict.fromkeys(short(v["pf"]) for c in live for v in c["ls"] if area(v["pf"]) == ar and (v["e"] or "9") >= TD)))), {"items": its, "icons": {}, "page": pg}, "list", base))
+    # ---- 会場ごとのページ（「なんばマルイ イベント」など。2つ以上の催しがある会場だけ） ----
+    vg = {}
+    for c in live:
+        for v in c["ls"]:
+            if (v["e"] or "9") >= TD:
+                vg.setdefault((v["pf"], vname(v["shop"], 99)), []).append((c, v))
+    VPAGES = {}
+    for (pf, vn), ev in vg.items():
+        if len({c["id"] for c, _ in ev}) < 2:
+            continue
+        vid = sid(pf, vn)
+        VPAGES[(pf, vn)] = vid
+        ev.sort(key=lambda t: t[1]["s"] or "9")
+        h = ('<section class="dsec"><h2>ここで開かれるコラボ・ポップアップ</h2><div class="drel">' + "".join(
+            f'<a href="/c/{c["id"]}/" data-k="会場｜作品">{E(re.sub(r"（.+?）", "", c["work"]).strip())}<small>{E(c["kind"])}・{E((md(v["s"]) + ("〜" + md(v["e"]) if v["e"] != v["s"] else "")) if v["s"] else v["period"])}</small></a>' for c, v in ev)
+            + f'</div><div class="oact"><a class="dbtn2" href="{E(maps(vn + " " + pf))}" target="_blank" rel="noopener" data-k="会場｜地図">地図で開く ↗</a></div>'
+            '<p class="dnote">各作品・各会場の公式の発表をもとにしています。出かける前に公式の案内をご確認ください。</p></section>'
+            f'<section class="dsec"><h2>あわせて見る</h2><div class="drel"><a href="/area/{SLUG.get(area(pf), "")}/" data-k="会場｜地域">{E(area(pf))}のコラボ・ポップアップ</a><a href="/" data-k="会場｜全国">全国の一覧</a></div></section>')
+        urls.append(write(site, f"v/{vid}", f"{vn}（{short(pf)}）のコラボ・ポップアップ 2026-27｜推し活ノート", f"{short(pf)}・{vn}で開かれるコラボカフェ・ポップアップストア{len(ev)}件の期間。公式の発表から。",
+                          cfg("/v/"), {"h1": vn, "sub": f"{short(pf)}・コラボとポップアップ {len(ev)}件", "html": h, "js": ""}, "doc", base))
     # ---- 作品ごとのページ（TOWN の 1件ページと同じ doc.js の部品） ----
     for c in cs:
         per = f"{md(c['s'])}〜{md(c['e'])}" if c["s"] else "公式で確認"
@@ -326,8 +361,8 @@ def oshi():
         h = (f'<section class="dsec osp">{fig}<div class="big">{big}</div><div class="oact"><a class="dbtn" href="{E(u0)}" target="_blank" rel="noopener" data-k="作品｜公式">公式の発表を見る ↗</a></div>'
              '<p class="dnote">各作品・各会場の公式の発表をもとにしています。変わることがあるので、出かける前に公式の案内をご確認ください。「公式で確認」は、まだ確かめられていない所です。</p></section>')
         h += f'<section class="dsec"><h2>会場ごとの期間（{len(c["ls"])}か所）</h2><div class="drel">' + "".join(
-            f'<a href="{E(maps(v["shop"] + " " + v["pf"]))}" target="_blank" rel="noopener" data-k="作品｜地図">{E(vname(v["shop"], 40))}'
-            f'<small>{E(short(v["pf"]))}・{E((md(v["s"]) + "〜" + md(v["e"])) if v["s"] else v["period"])}{"（休み " + E(v["rest"]) + "）" if v["rest"] else ""}・地図で開く</small></a>' for v in c["ls"]) + "</div></section>"
+            (f'<a href="/v/{VPAGES[(v["pf"], vname(v["shop"], 99))]}/" data-k="作品｜会場">' if (v["pf"], vname(v["shop"], 99)) in VPAGES else f'<a href="{E(maps(v["shop"] + " " + v["pf"]))}" target="_blank" rel="noopener" data-k="作品｜地図">') + f'{E(vname(v["shop"], 40))}'
+            f'<small>{E(short(v["pf"]))}・{E((md(v["s"]) + ("〜" + md(v["e"]) if v["e"] != v["s"] else "")) if v["s"] else v["period"])}{"（休み " + E(v["rest"]) + "）" if v["rest"] else ""}{"・ほかの催しも" if (v["pf"], vname(v["shop"], 99)) in VPAGES else "・地図で開く"}</small></a>' for v in c["ls"]) + "</div></section>"
         # カレンダーの段は会場の段と同じ並びの2回目になり長くなるので置かない（使いづらい・見にくいはダメ 11/27）
         near = [x for x in live if x["id"] != c["id"] and set(x["pfs"]) & set(c["pfs"])][:6]
         if near:
