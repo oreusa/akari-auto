@@ -23,4 +23,4 @@ jobs:
       - name: 確かめ
         run: |
           sleep 20
-          for u in https://townnote-new.pages.dev/oshi/ https://townnote-new.pages.dev/japan/ https://oshi.townnote.app/ https://japan.townnote.app/ https://oshi.townnote.app/seal/; do echo "$u $(curl -s -o /dev/null -w '%{http_code}' $u)"; done
+          bad=0; for u in https://oshi.townnote.app/ https://oshi.townnote.app/seal/ https://japan.townnote.app/ https://oshi.townnote.app/shin/shin.css https://oshi.townnote.app/shin/shin.js https://oshi.townnote.app/shin/list.js https://oshi.townnote.app/shin/look.css https://oshi.townnote.app/logo-s.png https://oshi.townnote.app/logo-s-night.png https://oshi.townnote.app/townnotes/grain.png https://japan.townnote.app/shin/doc.js https://japan.townnote.app/logo-s.png; do c=$(curl -s -o /dev/null -w '%{http_code} %{content_type}' "$u?v=$GITHUB_RUN_ID"); echo "$u $c"; case "$c" in 200*) ;; *) bad=1;; esac; done; [ $bad = 0 ] || { echo '× 開けない部品がある'; exit 1; }
