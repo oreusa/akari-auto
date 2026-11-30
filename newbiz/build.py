@@ -42,11 +42,20 @@ def rk(word):
     return RK + urllib.parse.quote("https://search.rakuten.co.jp/search/mall/" + urllib.parse.quote(word) + "/", safe="")
 
 
-def short(s, n=30):
-    if len(s) <= n:
-        return s
-    c = s[:n].rsplit(" ", 1)[0]
-    return c.rstrip(" ·,:") + "…"
+def seal_h1(n):
+    t = re.sub(r"（.+?）", "", n)
+    u = re.sub(r"\s+", " ", t.replace("ボンボンドロップシール", " ")).strip()
+    return u if u else t.strip()
+
+
+def seal_sub(n, maker):
+    m = re.search(r"（(.+?)）", n)
+    ps = ["ボンボンドロップシール" if "ボンボンドロップシール" in n else "", m.group(1) if m else "", unk(maker)]
+    return "・".join(x for x in ps if x)
+
+
+def short_t(s, n):
+    return s if len(s) <= n else s[:n - 1] + "…"
 
 
 def unk(s):
@@ -262,20 +271,20 @@ def oshi():
             ss = [v["s"] for v in ls if v["s"]]
             es = [v["e"] for v in ls if v["e"]]
             s0, e0 = (min(ss) if ss else ""), (max(es) if es else "")
-            places = "・".join(f"{short(v['pf'])} {re.sub(r'^.*?・', '', v['shop'])}" for v in ls[:2]) + (f" ほか{len(ls) - 2}会場" if len(ls) > 2 else "")
+            places = short_t(re.sub(r'^.*?・', '', ls[0]['shop']), 14) + (f" ほか{len(ls) - 1}会場" if len(ls) > 1 else "")
             rws = [[f"{short(v['pf'])}・{re.sub(r'^.*?・', '', v['shop'])}", (f"{md(v['s'])}〜{md(v['e'])}" if v["s"] else v["period"]) + (f"（休み {v['rest']}）" if v["rest"] else "")] for v in ls]
             rws += [["予約", c["resv"] or "公式で確認"], ["特典", c["perk"] or "公式で確認"]]
             ph = next((photo(venue_q(v["venue"])) for v in ls if photo(venue_q(v["venue"]))), {})
             items.append(dict({"t": c["work"], "p": ar, "a": places, "v": ls[0]["shop"], "k": "cafe" if "カフェ" in c["kind"] else "pop",
                                "u": ls[0]["url"], "ub": "公式の発表を見る", "id": sid(c["work"], ar), "rows": rws, "mq": f"{ls[0]['shop']} {ls[0]['pf']}",
-                               "s": s0, "e": e0, "w": "now" if s0 and s0 <= TD else "soon", "hk": f"{c['kind']}・{len(ls)}会場／予約：{c['resv'] or '公式で確認'}",
+                               "s": s0, "e": e0, "w": "now" if s0 and s0 <= TD else "soon", "hk": f"{c['kind']}・{len(ls)}会場",
                                "sp": f"/c/{c['id']}/"}, **ph))
     items.sort(key=lambda x: (x["s"] or "9", x["t"]))
     nv = sum(len(c["ls"]) for c in live)
     nn = sum(1 for x in items if x["w"] == "now")
     wk = (TODAY + datetime.timedelta(days=7)).isoformat()
     ns = sum(1 for x in items if x["w"] == "soon" and x["s"] <= wk)
-    page = {"h1": "全国のコラボカフェ・ポップアップ", "sub": f"推しに会える場所 2026-27・{len(live)}作品・{nv}会場", "K": K, "cnt": "件", "unit": "件", "view": "list",
+    page = {"h1": "全国のコラボカフェ・ポップアップ", "sub": f"2026-27・{len(live)}作品・{nv}会場", "K": K, "cnt": "件", "unit": "件", "view": "list",
             "tabs": [["all", f"すべて {len(items)}", "", ""]] + ([["now", f"開催中 {nn}", "w", "now"]] if nn else []) + [[k, f"{K[k][0]} {c}", "k", k] for k in ("cafe", "pop") for c in [sum(1 for x in items if x["k"] == k)] if c],
             "tiles": [t for t in [["いま開催中", nn, "w", "now"], ["1週間以内に始まる", ns, "w", "soon"], ["会場", nv, "w", "all"]] if t[1]],
             "note": "期間・予約・特典は各作品・各会場の公式の発表です。確かめられていない所は「公式で確認」です。",
@@ -314,7 +323,7 @@ def oshi():
                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled",
                "location": {"@type": "Place", "name": v["shop"], "address": v["venue"]}, "url": v["url"]} for v in c["ls"] if v["s"]]
         urls.append(write(site, f"c/{c['id']}", title, desc, cfg("", [{"t": "一覧へ", "ic": "now", "href": "/"}, {"t": "シール", "ic": "gift", "href": "/seal"}]),
-                          {"h1": re.sub(r"（.+?）|\(.+?\)", "", c["work"]).strip(), "sub": (f"{m.group(1)}・" if (m := re.search(r"（(.+?)）", c["work"])) else "") + f"{c['kind']}・{'・'.join(short(p) for p in c['pfs'][:4])}{'ほか' if len(c['pfs']) > 4 else ''}", "html": h, "js": ""}, "doc", base, ld=ld or None))
+                          {"h1": re.sub(r"（.+?）|\(.+?\)", "", c["work"]).strip(), "sub": (f"{short_t(m.group(1), 12)}・" if (m := re.search(r"（(.+?)）", c["work"])) else "") + f"{c['kind']}・{'・'.join(short(p) for p in c['pfs'][:3])}{'ほか' if len(c['pfs']) > 3 else ''}", "html": h, "js": ""}, "doc", base, ld=ld or None))
     # ---- シール ----
     seal = []
     for r in rows("seal"):
@@ -327,7 +336,7 @@ def oshi():
     sl = []
     for n, ls in sg.items():
         ls.sort(key=lambda x: x["d"])
-        sl.append(dict(id=sid(n), name=n, ls=ls, d=ls[0]["d"], maker=ls[0]["maker"], price=next((x["price"] for x in ls if x["price"]), "")))
+        sl.append(dict(id=sid(n), name=n, ls=ls, d=ls[0]["d"], maker=unk(ls[0]["maker"]), price=next((x["price"] for x in ls if x["price"]), "")))
     sl.sort(key=lambda s: (s["d"] or "9", s["name"]))
     sitems = []
     for s in sl:
@@ -339,10 +348,10 @@ def oshi():
         for d, xs in byd.items():
             shops = [x["shop"] for x in xs]
             pr = next((x["price"] for x in xs if x["price"]), "")
-            sitems.append({"t": s["name"], "p": mdw(d) if d else "日付は公式で", "a": "・".join(shops[:3]) + (f" ほか{len(shops)-3}店" if len(shops) > 3 else ""),
+            sitems.append({"t": re.sub(r"（.+?）", "", s["name"]).strip(), "p": mdw(d) if d else "日付は公式で", "a": shops[0] + (f" ほか{len(shops)-1}店" if len(shops) > 1 else ""),
                            "v": f"{len(shops)}店", "k": "seal", "u": xs[0]["url"], "ub": "お店の公式を見る",
                            "id": sid(s["name"], d or "x"), "rows": [[x["shop"], f"{x['day']}／{x['price'] or '値段は公式で確認'}／{x['how'] or '買い方は公式で確認'}"] for x in xs],
-                           "mq": xs[0]["shop"], "s": d, "e": d, "hk": f"{len(shops)}店／{pr or '値段は公式で確認'}", "sp": f"/seal/{s['id']}/"})
+                           "mq": xs[0]["shop"], "s": d, "e": d, "hk": (f"{m.group(1)}・" if (m := re.search(r"（(.+?)）", s["name"])) else "") + f"{len(shops)}店・{pr or '値段は公式で'}", "sp": f"/seal/{s['id']}/"})
     sreg = dict(REG, pref=list(dict.fromkeys(i["p"] for i in sitems)))
     sreg["pc"] = {p: PCOL[i % len(PCOL)] for i, p in enumerate(sreg["pref"])}
     sreg["fl"] = {p: c + "33" for p, c in sreg["pc"].items()}
@@ -356,16 +365,16 @@ def oshi():
     urls.append(write(site, "seal", "シールの入荷日・発売日（お店ごと）｜推し活ノート", "ボンボンドロップシールなど人気シールのお店ごとの入荷日・発売日・値段・買い方。",
                       sc, {"items": sitems, "icons": {}, "page": spage}, "list", base))
     for s in sl:
-        big = "".join(f'<div class="w"><span>{k}</span><b>{E(v)}</b></div>' for k, v in [("入荷・発売", mdw(s["d"]) if s["d"] else "公式で確認"), ("値段", s["price"] or "公式で確認"), ("メーカー", s["maker"]), ("お店", f"{len(s['ls'])}店")])
+        big = "".join(f'<div class="w"><span>{k}</span><b>{E(v)}</b></div>' for k, v in [("入荷・発売", mdw(s["d"]) if s["d"] else "公式で確認"), ("値段", s["price"] or "公式で確認"), ("メーカー", s["maker"] or "公式で確認"), ("お店", f"{len(s['ls'])}店")])
         h = (f'<section class="dsec osp"><div class="big">{big}</div><div class="oact"><a class="dbtn" href="{E(s["ls"][0]["url"])}" target="_blank" rel="noopener" data-k="シール｜公式">お店の公式を見る ↗</a></div>'
              '<p class="dnote">お店の公式の発表をもとにしています。入荷の日や買い方は変わることがあるので、行く前にお店の案内をご確認ください。</p></section>'
              f'<section class="dsec"><h2>お店ごとの入荷日（{len(s["ls"])}店）</h2><div class="drel">' + "".join(
                  f'<a href="{E(x["url"])}" target="_blank" rel="noopener" data-k="シール｜お店">{E(x["shop"])}<small>{E(x["day"])}・{E(x["how"] or "買い方はお店の公式で確認")}</small></a>' for x in s["ls"]) + "</div></section>"
              + '<section class="dsec"><h2>ほかのシール</h2><div class="drel">' + "".join(
                  f'<a href="/seal/{y["id"]}/" data-k="シール｜ほか">{E(y["name"])}<small>{mdw(y["d"]) if y["d"] else ""}・{len(y["ls"])}店</small></a>' for y in sl if y["id"] != s["id"]) + "</div></section>")
-        urls.append(write(site, f"seal/{s['id']}", f"{s['name']}｜入荷日 {mdw(s['d']) if s['d'] else ''}・お店と値段｜推し活ノート", f"{s['name']}（{s['maker']}）のお店ごとの入荷日・値段・買い方。",
-                          cfg("", [{"t": "一覧へ", "ic": "gift", "href": "/seal"}, {"t": "コラボ", "ic": "now", "href": "/"}]),
-                          {"h1": s["name"], "sub": f"シールの入荷・{s['maker']}", "html": h, "js": ""}, "doc", base))
+        urls.append(write(site, f"seal/{s['id']}", f"{s['name']}｜入荷日 {mdw(s['d']) if s['d'] else ''}・お店と値段｜推し活ノート", f"{s['name']}{'（' + s['maker'] + '）' if s['maker'] else ''}のお店ごとの入荷日・値段・買い方。",
+                          cfg("/seal/", [{"t": "一覧へ", "ic": "gift", "href": "/seal"}, {"t": "コラボ", "ic": "now", "href": "/"}]),
+                          {"h1": seal_h1(s["name"]), "sub": seal_sub(s["name"], s["maker"]), "html": h, "js": ""}, "doc", base))
     urls.append(write(site, "privacy", "プライバシー｜推し活ノート", "推し活ノートのプライバシーについて。", cfg(""),
                       {"h1": "プライバシー", "sub": "", "js": "", "html": '<section class="dsec"><p>このサイトは、見られたページの数を数えるために、個人が分からない形の記録だけを使います。名前・メールアドレスなどは集めません。楽天市場へのリンクは広告（アフィリエイト）です。</p></section>'}, "doc", base))
     return urls
@@ -477,8 +486,8 @@ def japan():
                 "foot": FOOT, "reg": REG, "rooms": [["All", "now", "/"]] + [[c, "map", f"/#{c.lower()}"] for c in cities[:3]], "room": 0 if cur == "/" else -1, "sns": []}
 
     def row(x):
-        return (f'<a href="/p/{x["id"]}/" {x["at"]} data-k="list｜place">' + (f'<img class="jph" src="/assets/ph/t/{photo(x["ja"])["im"]}" alt="" loading="lazy">' if photo(x["ja"]) else "") + f'{E(x["en"])}<small>{E(x["ja"])} · {E((x["th"][0] + "–" + x["th"][1]) if x["th"] else x["hours"][:60])}'
-                f'{(" · " + E(short(re.split(r"[;(,]", x["fee"])[0].strip()))) if x["fee"] else ""}</small><span class="ob"></span></a>')
+        return (f'<a href="/p/{x["id"]}/" {x["at"]} data-k="list｜place">' + (f'<img class="jph" src="/assets/ph/t/{photo(x["ja"])["im"]}" alt="" loading="lazy">' if photo(x["ja"]) else "") + f'{E(x["en"])}<small>{E(x["ja"])} · {E((x["th"][0] + "–" + x["th"][1]) if x["th"] else short_t(x["hours"], 40))}'
+                f'</small><span class="ob"></span></a>')
 
     urls = []
     h = (OPEN_CSS + '<section class="dsec osp"><div class="big"><div class="w"><span>Japan time now</span><b id="jt"></b></div>'
