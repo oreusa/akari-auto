@@ -6,4 +6,6 @@ routes = [
   { pattern = "kansai.townnote.app", custom_domain = true },
   { pattern = "kanto.townnote.app", custom_domain = true },
   { pattern = "townnote.app", custom_domain = true },
+  { pattern = "oshi.townnote.app", custom_domain = true },
+  { pattern = "japan.townnote.app", custom_domain = true },
 ]
