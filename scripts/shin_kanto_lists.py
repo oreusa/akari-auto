@@ -174,7 +174,9 @@ def build(write, cfg, IT, il, ky, ICONS, KINDS, R, S, TD, PREF, FULL, SLUG):
                     hs.append([nm, h["u"], meta, f"{int(h['min']):,}円〜" if h.get("min") else ""])
                 it = dict(x); it["links"] = hs; it["lh"] = "近くの宿（評価の高い順から3軒・近い順）"
                 it["lnote"] = "宿は楽天トラベルの評価3.5以上・口コミ10件以上。値段は1泊の最安の目安で、日や人数で変わります。宿のリンクは広告（PR）です。"
-                it["hk"] = (f"近くの宿 {len(hs)}軒・" + (hs[0][3] if hs and hs[0][3] else "")).rstrip("・")
+                # 11/30 売上の調査 B1・C1：見出しの値段は先頭の宿ではなく、3軒のいちばん安い目安にそろえる（下に4,400円〜があるのに見出しが13,200円〜だった）
+                _mins = [int(h["min"]) for h in Y[k][:3] if h.get("min")]
+                it["hk"] = (f"近くの宿 {len(hs)}軒・" + (f"{min(_mins):,}円〜" if _mins else "")).rstrip("・")
                 tm.append(it)
         if len(tm) >= 5:
             nin = sum(len(x["links"]) for x in tm)
