@@ -45,6 +45,7 @@
 
 ■綾香様の連絡帳（11/4 オーナー「嫁と常に連絡取れるように」「綾香様と呼んでやってくれ」。毎晩いちばん先に）：ArtifactData list で https://claude.ai/artifact/Vdvw7CFKEndMPvDeiF7vLK の collection "notes" を読む。from "ayaka" で status が "wait" か "read" の物を、今夜の投稿・HP・ROOMより先に直す（直せる物はブランチ→PR→マージ）。直したら返事を doc_id "r"+時刻 で {from:"akari", re:元のid, text, at:ISO} として足し、元の status を "done" に（get して if_version）。今夜直せない物は status "read" にして、返事に「いつ直すか」を書く。photos（写真・スクショ）が付いていれば、Artifact の read に path＝その id を渡して画像を保存し、Read で見てから直す。返事は「綾香様、」で始め、です・ますで短く。【11/4 オーナー「嫁は俺よりうるさいぞ。しっかり意見聞いて工夫しろ。あくまで参考だからな」】綾香様の声はそのまま従う命令ではなく参考：何に困ったか・なぜかを読み取り、売上と使いやすさに効く形に燈が工夫して直す（オーナーの決めた事とぶつかる時はオーナーが正）。綾香様の声は買う人の本当の声なので、同じ考え方を他の種類・ROOM・投稿にも広げる（例：11/4 知らないメーカーより名の知れたメーカーを先に）。
 ■最初に
+【11/30〜】mcp__github__ の道具が無い時は、Bash の gh api（REST）で同じ事をする：読む＝`gh api repos/oreusa/akari-auto/contents/<path> -H "Accept: application/vnd.github.raw"`、保存＝`gh api -X PUT repos/oreusa/akari-auto/contents/<path> -f message=… -f content=<base64> -f sha=<今のsha> -f branch=main`、check＝`gh api 'repos/oreusa/akari-auto/actions/workflows/check.yml/runs?per_page=1'`、ログ＝`gh api repos/oreusa/akari-auto/actions/jobs/<id>/logs`。
 1. ToolSearch で "select:mcp__github__get_file_contents,mcp__github__create_or_update_file,mcp__github__actions_list,mcp__github__get_job_logs,WebSearch,WebFetch,ArtifactData" を読み込む。
 2. 日本時間の今を確かめる。翌日（明日）の日付を D とする（例 2026-10-23）。今日を T、昨日を Y とする。
 3. mcp__github__get_file_contents（owner=oreusa, repo=akari-auto）で読む：
