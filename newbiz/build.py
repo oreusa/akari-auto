@@ -292,7 +292,7 @@ def prep(site):
     open(js, "w", encoding="utf-8").write(t)
 
 
-# ================= 推し活ノート =================
+# ================= 推し活 NOTE =================
 def oshi():
     site, base = "oshi", "https://oshi.townnote.app"
     prep(site)
@@ -322,7 +322,7 @@ def oshi():
     live = [c for c in cs if (c["e"] or "9") >= TD]
     wid = {c["work"]: c["id"] for c in cs}
     prefs = [a for a, _ in AREA if any(area(v["pf"]) == a for c in live for v in c["ls"] if (v["e"] or "9") >= TD)]
-    REG = reg("推し活ノート", prefs)
+    REG = reg("推し活 NOTE", prefs)
     MENU = {"k": "Oshikatsu", "items": [["コラボカフェ・ポップアップ", "/"], ["関東のコラボ・ポップアップ", "/area/kanto/"], ["関西のコラボ・ポップアップ", "/area/kansai/"], ["中部のコラボ・ポップアップ", "/area/chubu/"], ["シールの入荷・発売日", "/seal"]],
             "rel": [["関西のおでかけ TOWN NOTE", "https://kansai.townnote.app/"], ["関東のおでかけ LIFE NOTE", "https://lifenote-kanto.pages.dev/"], ["トップへ", "/"]]}
     FOOT = "期間・予約・特典は各作品・各会場の公式の発表をもとにしています。出かける前に公式の案内をご確認ください。<br>楽天市場へのリンクは広告です。"
@@ -371,7 +371,7 @@ def oshi():
             "also": [["シールの入荷・発売日（お店ごと）", "/seal"], ["関西のおでかけ・イベント", "https://kansai.townnote.app/odekake"], ["関東のおでかけ・イベント", "https://lifenote-kanto.pages.dev/odekake"]]}
     SLUG = {"北海道・東北": "hokkaido-tohoku", "関東": "kanto", "中部": "chubu", "関西": "kansai", "中国・四国": "chugoku-shikoku", "九州・沖縄": "kyushu-okinawa"}
     page["also"] = [[f"{a2}のコラボ・ポップアップ", f"/area/{s2}/"] for a2, s2 in SLUG.items() if a2 in ("関東", "関西", "中部") and any(a2 in x["ps"] for x in items)] + page["also"]
-    urls.append(write(site, "", "推し活ノート｜コラボカフェ・ポップアップストアの予定（全国・会場ごと）", f"全国のアニメ・キャラ・推しのコラボカフェとポップアップストア{nv}会場の期間・予約・特典を、公式の発表から会場ごとに。",
+    urls.append(write(site, "", "推し活 NOTE｜コラボカフェ・ポップアップストアの予定（全国・会場ごと）", f"全国のアニメ・キャラ・推しのコラボカフェとポップアップストア{nv}会場の期間・予約・特典を、公式の発表から会場ごとに。",
                       cfg("/"), {"items": items, "icons": {}, "page": page}, "list", base))
     # ---- 地域ごとの一覧（検索の入口：「関西 コラボカフェ」など） ----
     for ar, sl in SLUG.items():
@@ -384,7 +384,7 @@ def oshi():
                   tabs=[["all", f"すべて {len(its)}", "", ""]] + ([["now", f"開催中 {an}", "w", "now"], ["soon", f"これから {len(its) - an}", "w", "soon"]] if an else []),
                   tiles=[t for t in [["いま開催中", an, "w", "now"], ["1週間以内に始まる", sum(1 for x in its if x["w"] == "soon" and x["s"] <= wk), "w", "soon"], ["作品", len(its), "w", "all"]] if t[1]][:2],
                   also=[[f"{a2}のコラボ・ポップアップ", f"/area/{s2}/"] for a2, s2 in SLUG.items() if a2 != ar and any(a2 in x["ps"] for x in items)][:4] + [["全国の一覧", "/"]])
-        urls.append(write(site, f"area/{sl}", f"{ar}のコラボカフェ・ポップアップストア 2026-27｜推し活ノート", f"{ar}で開かれるアニメ・キャラ・推しのコラボカフェとポップアップストア{nvv}会場の期間・予約・特典を、公式の発表から。",
+        urls.append(write(site, f"area/{sl}", f"{ar}のコラボカフェ・ポップアップストア 2026-27｜推し活 NOTE", f"{ar}で開かれるアニメ・キャラ・推しのコラボカフェとポップアップストア{nvv}会場の期間・予約・特典を、公式の発表から。",
                           dict(cfg(f"/area/{sl}/"), reg=dict(REG, n=ar, pref=list(dict.fromkeys(short(v["pf"]) for c in live for v in c["ls"] if area(v["pf"]) == ar and (v["e"] or "9") >= TD)))), {"items": its, "icons": {}, "page": pg}, "list", base))
     # ---- 会場ごとのページ（「なんばマルイ イベント」など。2つ以上の催しがある会場だけ） ----
     vg = {}
@@ -405,7 +405,7 @@ def oshi():
             + f'</div><div class="oact"><a class="dbtn2" href="{E(maps(vn + " " + pf))}" target="_blank" rel="noopener" data-k="会場｜地図">地図で開く ↗</a></div>'
             '<p class="dnote">各作品・各会場の公式の発表をもとにしています。出かける前に公式の案内をご確認ください。</p></section>'
             f'<section class="dsec"><h2>あわせて見る</h2><div class="drel"><a href="/area/{SLUG.get(area(pf), "")}/" data-k="会場｜地域">{E(area(pf))}のコラボ・ポップアップ</a><a href="/" data-k="会場｜全国">全国の一覧</a></div></section>')
-        urls.append(write(site, f"v/{vid}", f"{vn}（{short(pf)}）のコラボ・ポップアップ 2026-27｜推し活ノート", f"{short(pf)}・{vn}で開かれるコラボカフェ・ポップアップストア{len(ev)}件の期間。公式の発表から。",
+        urls.append(write(site, f"v/{vid}", f"{vn}（{short(pf)}）のコラボ・ポップアップ 2026-27｜推し活 NOTE", f"{short(pf)}・{vn}で開かれるコラボカフェ・ポップアップストア{len(ev)}件の期間。公式の発表から。",
                           cfg("/v/"), {"h1": vn, "sub": f"{short(pf)}・コラボとポップアップ {len(ev)}件", "html": h, "js": ""}, "doc", base))
     # ---- 作品ごとのページ（TOWN の 1件ページと同じ doc.js の部品） ----
     for c in cs:
@@ -433,7 +433,7 @@ def oshi():
                 f'<a href="/c/{x["id"]}/" data-k="作品｜近く">{E(x["work"])}<small>{E(x["kind"])}・{md(x["s"]) + "〜" + md(x["e"]) if x["s"] else ""}・{E("・".join(short(p) for p in x["pfs"][:3]))}</small></a>' for x in near) + "</div></section>"
         h += ('<section class="dsec"><h2>あわせて見る</h2><div class="drel"><a href="/" data-k="あわせて：一覧">全国のコラボカフェ・ポップアップ（一覧）</a>'
               '<a href="/seal" data-k="あわせて：シール">シールの入荷・発売日</a></div></section>')
-        title = f"{c['work']} {c['kind']}｜{per}・{'・'.join(short(p) for p in c['pfs'][:3])}の会場と予約｜推し活ノート"
+        title = f"{c['work']} {c['kind']}｜{per}・{'・'.join(short(p) for p in c['pfs'][:3])}の会場と予約｜推し活 NOTE"
         desc = f"{c['work']}の{c['kind']}。{per}、{'・'.join(c['pfs'])}の{len(c['ls'])}会場。予約：{c['resv'] or '公式で確認'}。会場ごとの期間と地図。"
         ld = [{"@context": "https://schema.org", "@type": "Event", "name": f"{c['work']} {v['kind']}（{v['shop']}）", "startDate": v["s"], "endDate": v["e"],
                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled",
@@ -478,7 +478,7 @@ def oshi():
              "also": [["全国のコラボカフェ・ポップアップ", "/"]]}
     sc = cfg("/seal")
     sc["reg"] = sreg
-    urls.append(write(site, "seal", "シールの入荷日・発売日（お店ごと）｜推し活ノート", "ボンボンドロップシールなど人気シールのお店ごとの入荷日・発売日・値段・買い方。",
+    urls.append(write(site, "seal", "シールの入荷日・発売日（お店ごと）｜推し活 NOTE", "ボンボンドロップシールなど人気シールのお店ごとの入荷日・発売日・値段・買い方。",
                       sc, {"items": sitems, "icons": {}, "page": spage}, "list", base))
     for s in sl:
         big = "".join(f'<div class="w"><span>{k}</span><b>{E(v)}</b></div>' for k, v in [("入荷・発売", mdw(s["d"]) if s["d"] else "公式で確認"), ("値段", s["price"] or "公式で確認"), ("メーカー", s["maker"] or "公式で確認"), ("お店", f"{len(s['ls'])}店")])
@@ -488,15 +488,15 @@ def oshi():
                  f'<a href="{E(x["url"])}" target="_blank" rel="noopener" data-k="シール｜お店">{E(x["shop"])}<small>{E(x["day"])}・{E(x["how"] or "買い方はお店の公式で確認")}</small></a>' for x in s["ls"]) + "</div></section>"
              + '<section class="dsec"><h2>ほかのシール</h2><div class="drel">' + "".join(
                  f'<a href="/seal/{y["id"]}/" data-k="シール｜ほか">{E(y["name"])}<small>{mdw(y["d"]) if y["d"] else ""}・{len(y["ls"])}店</small></a>' for y in sl if y["id"] != s["id"]) + "</div></section>")
-        urls.append(write(site, f"seal/{s['id']}", f"{s['name']}｜入荷日 {mdw(s['d']) if s['d'] else ''}・お店と値段｜推し活ノート", f"{s['name']}{'（' + s['maker'] + '）' if s['maker'] else ''}のお店ごとの入荷日・値段・買い方。",
+        urls.append(write(site, f"seal/{s['id']}", f"{s['name']}｜入荷日 {mdw(s['d']) if s['d'] else ''}・お店と値段｜推し活 NOTE", f"{s['name']}{'（' + s['maker'] + '）' if s['maker'] else ''}のお店ごとの入荷日・値段・買い方。",
                           cfg("/seal/", [{"t": "一覧へ", "ic": "gift", "href": "/seal"}, {"t": "コラボ", "ic": "now", "href": "/"}]),
                           {"h1": seal_h1(s["name"]), "sub": seal_sub(s["name"], s["maker"]), "html": h, "js": ""}, "doc", base))
-    urls.append(write(site, "privacy", "プライバシー｜推し活ノート", "推し活ノートのプライバシーについて。", cfg(""),
+    urls.append(write(site, "privacy", "プライバシー｜推し活 NOTE", "推し活 NOTEのプライバシーについて。", cfg(""),
                       {"h1": "プライバシー", "sub": "", "js": "", "html": '<section class="dsec"><p>このサイトは、見られたページの数を数えるために、個人が分からない形の記録だけを使います。名前・メールアドレスなどは集めません。楽天市場へのリンクは広告（アフィリエイト）です。</p></section>'}, "doc", base))
     return urls
 
 
-# ================= Japan Open Today =================
+# ================= JAPAN NOTE =================
 MON = {m: i + 1 for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split())}
 
 
@@ -593,7 +593,7 @@ def japan():
                    f'data-w="{" ".join(str(n) for k, n in WK.items() if re.match(rf"\s*{k}s?\b", x["closed"] or ""))}"'
                    + (f' data-f="{r2[0]}" data-u="{r2[1]}"' if r2 else "")) if x["th"] else ""
         items.append(x)
-    REG = {"n": "Japan", "brand": "Japan Open Today", "logo": "/logo-s.png", "logon": "/logo-s-night.png", "pref": [], "pfs": "", "pc": {}, "fl": {}, "lb": {}, "sl": {}, "vb": "10 15 200 250"}
+    REG = {"n": "Japan", "brand": "JAPAN NOTE", "logo": "/logo-s.png", "logon": "/logo-s-night.png", "pref": [], "pfs": "", "pc": {}, "fl": {}, "lb": {}, "sl": {}, "vb": "10 15 200 250"}
     FOOT = "Hours, tickets and closed days come from each official page. They can change, so please check the official page before you go."
 
     for x in items:
@@ -641,7 +641,7 @@ def japan():
     jc["reg"] = JREG
     jc["rooms"] = [["All", "now", "/"]] + [[c, "map", f"/?p={c}"] for c in cities[:3]]
     jc["menu"]["items"] = [["Is it open today? (all places)", "/", 1]] + [[c, f"/?p={c}"] for c in cities]
-    urls.append(write(site, "", "Japan Open Today — winter hours & closed days in Kyoto, Nara, Osaka", "Is it open today? Winter opening hours, tickets and closed days for temples and sights in Kyoto, Nara and Osaka, from the official pages.",
+    urls.append(write(site, "", "JAPAN NOTE — open today? Winter hours & closed days in Kyoto, Nara, Osaka", "Is it open today? Winter opening hours, tickets and closed days for temples and sights in Kyoto, Nara and Osaka, from the official pages.",
                       jc, {"items": lit, "icons": {}, "page": page}, "list", base, lang="en"))
     for x in items:
         big = "".join(f'<div class="w"><span>{k}</span><b>{E(v)}</b></div>' for k, v in [("Hours", x["hours"]), ("Admission", x["fee"]), ("Closed", x["closed"]), ("Getting there", x["access"]), ("Good to know", x["tip"]),
@@ -657,7 +657,7 @@ def japan():
         ld = {"@context": "https://schema.org", "@type": "TouristAttraction", "name": x["en"], "alternateName": x["ja"], "url": x["url"]}
         urls.append(write(site, f"p/{x['id']}", f"{x['en']} ({x['ja']}) — hours, tickets & closed days, winter 2026–27", f"{x['en']}: hours {x['hours'] or 'see official site'}; admission {x['fee'] or 'see official site'}.",
                           cfg(""), {"h1": x["en"], "sub": f'{x["ja"]} · {x["city"]}', "html": h, "js": OPEN_JS}, "doc", base, lang="en", ld=ld))
-    urls.append(write(site, "privacy", "Privacy — Japan Open Today", "Privacy.", cfg(""), {"h1": "Privacy", "sub": "", "js": "", "html": '<section class="dsec"><p>We only count page views in an anonymous way. We do not collect names or email addresses.</p></section>'}, "doc", base, lang="en"))
+    urls.append(write(site, "privacy", "Privacy — JAPAN NOTE", "Privacy.", cfg(""), {"h1": "Privacy", "sub": "", "js": "", "html": '<section class="dsec"><p>We only count page views in an anonymous way. We do not collect names or email addresses.</p></section>'}, "doc", base, lang="en"))
     return urls
 
 
