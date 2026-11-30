@@ -150,5 +150,5 @@ if __name__ == "__main__":
         us = fn()
         sm = '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>" for u in us) + "</urlset>"
         open(os.path.join(OUT, site, "sitemap.xml"), "w").write(sm)
-        open(os.path.join(OUT, site, "robots.txt"), "w").write("User-agent: *\nDisallow: /\n"  # 11/30 owner「本番じゃないよな？」→ 仕上げてOKが出るまで見本（検索に載せない）)
+        open(os.path.join(OUT, site, "robots.txt"), "w").write("User-agent: *\nDisallow: /\n")  # 11/30 owner「本番じゃないよな？」→ 仕上げてOKが出るまで見本（検索に載せない）
         print(site, len(us), "ページ")
