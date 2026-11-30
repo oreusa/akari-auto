@@ -121,10 +121,7 @@ for r in rows("oshi"):
         q = venue_q(r[2])
         if len(q) >= 3:
             qs.append((q, tuple(cands(q)), ""))
-        ct = city_of(r[2])
-        if ct:  # 会場の写真が無い時のための街の写真（「写真（新宿区の街）」と書いて出す）
-            pf = re.match(r"(北海道|東京都|京都府|大阪府|[^\s・]{2,3}県)", r[2])
-            qs.append(("街:" + ct, (ct, (pf.group(1) if pf else "") + ct), ""))
+        # 11/30 owner「全部適当に付けるなよ」：会場の写真の代わりに街の写真を使うのはやめた
 n = got = 0
 for key, q, th in dict.fromkeys(qs):
     if key in P or n >= LIM:
