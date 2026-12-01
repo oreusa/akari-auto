@@ -250,7 +250,11 @@
   "東急プラザ渋谷": "2026-12-01",
   "大阪市北区 HEPナビオ": "2026-12-01",
   "SHIBUYA109渋谷店 B1 DISP!!!!": "2026-12-01",
-  "グランデュオ立川": "2026-12-01"
+  "グランデュオ立川": "2026-12-01",
+  "東京ソラマチ": "2026-12-01",
+  "福岡市博多区 キャナルシティオーパ博多 サウスビルB1 ツリービレッジ博多": "2026-12-01",
+  "横浜市西区 横浜ビブレ": "2026-12-01",
+  "MAGNET by SHIBUYA109": "2026-12-01"
  },
  "南禅寺": {
   "im": "b6159a86.webp",
@@ -1253,6 +1257,24 @@
   "im": "7b19fcbc.webp",
   "cr": "Syced（CC0・Wikimedia Commons）",
   "cu": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%80%A5%E6%B1%A0%E5%B0%BB%E5%A4%A7%E6%A9%8B%E3%83%93%E3%83%AB.jpg",
+  "d": "2026-12-01"
+ },
+ "東京ソラマチ": {
+  "im": "a6c84113.webp",
+  "cr": "Kakidai（CC BY-SA 3.0・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:Tokyo_Soramachi_2012.JPG",
+  "d": "2026-12-01"
+ },
+ "横浜市西区 横浜ビブレ": {
+  "im": "9b6257aa.webp",
+  "cr": "第四京浜（CC BY-SA 3.0・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:Yokohama_VIVRE.jpg",
+  "d": "2026-12-01"
+ },
+ "MAGNET by SHIBUYA109": {
+  "im": "8a294af8.webp",
+  "cr": "Dick Thomas Johnson from Tokyo, Japan（CC BY 2.0・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:MAGNET_by_SHIBUYA109_(49996929368).jpg",
   "d": "2026-12-01"
  }
 }
