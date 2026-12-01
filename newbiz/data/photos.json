@@ -279,7 +279,15 @@
   "なんば戎橋本店 コラボルーム": "2026-12-01",
   "東京スカイツリー": "2026-12-01",
   "きゃらドリ!!秋葉原": "2026-12-01",
-  "きゃらドリ!!大阪日本橋": "2026-12-01"
+  "きゃらドリ!!大阪日本橋": "2026-12-01",
+  "秋葉原ANNEX": "2026-12-01",
+  "名古屋": "2026-12-01",
+  "大阪日本橋": "2026-12-01",
+  "アニメイト通り": "2026-12-01",
+  "吉祥寺パルコ": "2026-12-01",
+  "ラシック福岡天神": "2026-12-01",
+  "HMV＆BOOKS SHIBUYA（渋谷モディ": "2026-12-01",
+  "バンダイナムコ Cross Store 博多": "2026-12-01"
  },
  "南禅寺": {
   "im": "b6159a86.webp",
@@ -1324,6 +1332,18 @@
   "im": "09af8b18.webp",
   "cr": "Akonnchiroll（CC0・Wikimedia Commons）",
   "cu": "https://commons.wikimedia.org/wiki/File:Tokyo_Skytree_2023.jpg",
+  "d": "2026-12-01"
+ },
+ "名古屋": {
+  "im": "20b7eb90.webp",
+  "cr": "File:Ferris Wheel - Port of Nagoya.JPG b（CC BY-SA 3.0・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:Japan_Nagoya.png",
+  "d": "2026-12-01"
+ },
+ "大阪日本橋": {
+  "im": "73445967.webp",
+  "cr": "Oilstreet（CC BY 2.5・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:Nipponbashi_Osaka_Japan01-r.jpg",
   "d": "2026-12-01"
  }
 }
