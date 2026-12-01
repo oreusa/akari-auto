@@ -240,7 +240,10 @@
   "大阪市北区 キデイランド大阪梅田店のPOP UP": "2026-11-30",
   "カフェタイムのみ": "2026-11-30",
   "mixx garden 池袋": "2026-11-30",
-  "大阪市浪速区 mixx garden 大阪日本橋": "2026-11-30"
+  "大阪市浪速区 mixx garden 大阪日本橋": "2026-11-30",
+  "下鴨神社": "2026-12-01",
+  "白鶴酒造資料館": "2026-12-01",
+  "大阪市中央区 なんばマルイ": "2026-12-01"
  },
  "南禅寺": {
   "im": "b6159a86.webp",
@@ -1220,5 +1223,23 @@
   "cr": "Hn161（CC BY-SA 4.0・Wikimedia Commons）",
   "cu": "https://commons.wikimedia.org/wiki/File:%E9%98%AA%E5%A0%BA%E9%9B%BB%E8%BB%8A707%EF%BC%88%E3%82%A2%E3%83%9D%E3%83%AD%E3%83%93%E3%83%AB%E3%83%BB%E3%83%AB%E3%82%B7%E3%82%A2%E3%82%B9%E3%83%93%E3%83%AB%EF%BC%88%E9%9D%92%EF%BC%89%EF%BC%89.jpg",
   "d": "2026-11-30"
+ },
+ "下鴨神社": {
+  "im": "5531b673.webp",
+  "cr": "くろふね（CC BY 3.0・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:%E4%B8%8B%E9%B4%A8%E7%A5%9E%E7%A4%BE_-_panoramio.jpg",
+  "d": "2026-12-01"
+ },
+ "白鶴酒造資料館": {
+  "im": "e5174ce5.webp",
+  "cr": "Bittercup（CC BY-SA 3.0・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:Hakuturu-sake-museum.jpg",
+  "d": "2026-12-01"
+ },
+ "大阪市中央区 なんばマルイ": {
+  "im": "19bba61e.webp",
+  "cr": "Oilstreet（CC BY 2.5・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:Namba_Marui_Osaka_Japan01-r.jpg",
+  "d": "2026-12-01"
  }
 }
