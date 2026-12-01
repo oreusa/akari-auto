@@ -291,7 +291,10 @@
   "MEDICOS SHOP新宿（新宿マルイ アネックス": "2026-12-01",
   "アベノラクバス（あべの Hoop）": "2026-12-01",
   "CAFE EPIC TALE（日本橋 エグゼレジデンスタワー": "2026-12-01",
-  "原宿 S-PiCK CAFE": "2026-12-01"
+  "原宿 S-PiCK CAFE": "2026-12-01",
+  "横浜スカイビル": "2026-12-01",
+  "横浜ワールドポーターズ": "2026-12-01",
+  "アニヴェルセルカフェ みなとみらい横浜": "2026-12-01"
  },
  "南禅寺": {
   "im": "b6159a86.webp",
@@ -1348,6 +1351,18 @@
   "im": "73445967.webp",
   "cr": "Oilstreet（CC BY 2.5・Wikimedia Commons）",
   "cu": "https://commons.wikimedia.org/wiki/File:Nipponbashi_Osaka_Japan01-r.jpg",
+  "d": "2026-12-01"
+ },
+ "横浜スカイビル": {
+  "im": "eb904abf.webp",
+  "cr": "User:妖精書士（Public domain・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:Yokohama-SkyBLDG.JPG",
+  "d": "2026-12-01"
+ },
+ "横浜ワールドポーターズ": {
+  "im": "0a7cbdbd.webp",
+  "cr": "Kakidai（CC BY-SA 3.0・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:Yokohama_World_Porters.JPG",
   "d": "2026-12-01"
  }
 }
