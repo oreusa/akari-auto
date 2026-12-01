@@ -11847,5 +11847,110 @@
         "min": 11900
       }
     ]
+  },
+  "地質標本館企画展「鉱（あらがね）眠る大地」": {
+    "v": 2,
+    "t": "2026-12-01",
+    "ll": [
+      36.08361,
+      140.07638
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ホテルベストランド",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D68560",
+        "km": 0.5,
+        "r": 4.44,
+        "rc": 2358,
+        "min": 5939
+      },
+      {
+        "n": "アパホテル〈つくば万博記念公園駅前〉",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178925",
+        "km": 3.2,
+        "r": 4.18,
+        "rc": 731,
+        "min": 3750
+      },
+      {
+        "n": "ホテルマークワンつくば研究学園",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D109034",
+        "km": 0.7,
+        "r": 4.12,
+        "rc": 1827,
+        "min": 5610
+      }
+    ]
+  },
+  "HARMONYOFLIGHT2026光の花あそび": {
+    "v": 2,
+    "t": "2026-12-01",
+    "ll": [
+      36.4366,
+      139.1716
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "赤城高原温泉 山屋蒼月",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D29836",
+        "km": 4.0,
+        "r": 4.43,
+        "rc": 180,
+        "min": 22880
+      },
+      {
+        "n": "オーベルジュ音羽倶楽部",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D141692",
+        "km": 4.1,
+        "r": 4.43,
+        "rc": 246,
+        "min": 7000
+      },
+      {
+        "n": "愛犬と泊まれる古民家リトリート 赤城山 - 懐 -",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D196541",
+        "km": 6.7,
+        "r": 4.4,
+        "rc": 95,
+        "min": 21600
+      }
+    ]
+  },
+  "見浜園の紅葉": {
+    "v": 2,
+    "t": "2026-12-01",
+    "ll": [
+      35.6449,
+      140.0298
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "JR東日本ホテルメッツ プレミア 幕張豊砂",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D188719",
+        "km": 1.5,
+        "r": 4.77,
+        "rc": 1034,
+        "min": 4700
+      },
+      {
+        "n": "ホテル ザ・マンハッタン",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D928",
+        "km": 1.0,
+        "r": 4.66,
+        "rc": 3935,
+        "min": 6100
+      },
+      {
+        "n": "ホテルスプリングス幕張プレミア",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D191532",
+        "km": 1.4,
+        "r": 4.55,
+        "rc": 632,
+        "min": 7000
+      }
+    ]
   }
 }
