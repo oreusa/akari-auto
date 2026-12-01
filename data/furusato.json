@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-01 22:14",
+  "at": "2026-12-01 23:58",
   "cats": [
     {
       "key": "rice",
@@ -16,8 +16,8 @@
           "price": 19000,
           "per": 10.5,
           "amt": "5kg×4",
-          "rc": 345,
-          "av": 4.24,
+          "rc": 347,
+          "av": 4.22,
           "shop": "熊本県甲佐町",
           "plain": "https://item.rakuten.co.jp/f434442-kosa/10000561/",
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00tg8do.m2lhfd67.g00tg8do.m2lhg685/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff434442-kosa%2Faa20220000018%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff434442-kosa%2Fi%2F10000561%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
@@ -136,7 +136,7 @@
           "price": 12000,
           "per": 2000.0,
           "amt": "25m×96ロール",
-          "rc": 204,
+          "rc": 205,
           "av": 4.7,
           "shop": "兵庫県たつの市",
           "plain": "https://item.rakuten.co.jp/f282294-tatsuno/10000003/",
@@ -209,10 +209,10 @@
       "key": "water",
       "title": "水",
       "unit": "L",
-      "seen": 179,
-      "read": 28,
+      "seen": 178,
+      "read": 27,
       "ok": 1,
-      "avg": 14.4,
+      "avg": 14.0,
       "page": false,
       "top": [
         {
