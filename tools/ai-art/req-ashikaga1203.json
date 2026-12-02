@@ -1,0 +1,80 @@
+{
+ "models": [
+  "@cf/black-forest-labs/flux-2-dev"
+ ],
+ "style": "Candid real smartphone night photograph, shot on a 26mm lens, bright vivid illumination, natural slight imperfections, wet ground reflections. Winter in December: deciduous trees are bare without leaves, no autumn leaves, no snow. No text, no letters, no signs, no logos, no watermark, no hands. People only from behind and far away, wearing winter coats.",
+ "items": [
+  {
+   "name": "ak-01",
+   "prompt": "Standing outside the main entrance gate at Ashikaga Flower Park in Tochigi at night during its winter illumination, looking in, a wide view of a garden glowing with millions of colorful LED lights shaped like flowers beyond the gate, deep blue night sky",
+   "W": 1088,
+   "H": 1920
+  },
+  {
+   "name": "ak-02",
+   "prompt": "Low angle looking up at Ashikaga Flower Park in Tochigi at night during its winter illumination, at a very tall 21 meter Christmas tree made of white and gold lights in an open plaza just past the entrance, the whole tree from base to star visible, small people at its base",
+   "W": 1088,
+   "H": 1920
+  },
+  {
+   "name": "ak-03",
+   "prompt": "Close-up through soft foreground bokeh at Ashikaga Flower Park in Tochigi at night during its winter illumination, of the glittering gold and white light strands on a giant Christmas tree, rich sparkle",
+   "W": 1088,
+   "H": 1920
+  },
+  {
+   "name": "ak-04",
+   "prompt": "High viewpoint at Ashikaga Flower Park in Tochigi at night during its winter illumination, overlooking a vast field of illuminated flower-shaped lights in pink, purple, white and blue stretching to the distance, ponds reflecting the lights",
+   "W": 1088,
+   "H": 1920
+  },
+  {
+   "name": "ak-05",
+   "prompt": "View over a railing from an observation deck of a small illuminated castle-like structure at Ashikaga Flower Park in Tochigi at night during its winter illumination, looking down on a carpet of glowing light flowers below",
+   "W": 1088,
+   "H": 1920
+  },
+  {
+   "name": "ak-06",
+   "prompt": "Inside a small fairy-tale castle structure covered in rose-pink lights at Ashikaga Flower Park in Tochigi at night during its winter illumination, warm pink glow all around, two people far away from behind",
+   "W": 1088,
+   "H": 1920
+  },
+  {
+   "name": "ak-07",
+   "prompt": "Low angle along a pathway lined with glowing light patterns on the ground at Ashikaga Flower Park in Tochigi at night during its winter illumination, leading toward a lit castle structure, only abstract light patterns, no words",
+   "W": 1088,
+   "H": 1920
+  },
+  {
+   "name": "ak-08",
+   "prompt": "Looking straight up from beneath a huge wisteria trellis at Ashikaga Flower Park in Tochigi at night during its winter illumination, whose hanging clusters are recreated entirely with cascading purple and lavender LED lights, filling the whole frame like a ceiling of light",
+   "W": 1088,
+   "H": 1920
+  },
+  {
+   "name": "ak-09",
+   "prompt": "Close-up of hanging wisteria-shaped LED light clusters at Ashikaga Flower Park in Tochigi at night during its winter illumination, gradient from pale purple to white, gently glowing, dark background",
+   "W": 1088,
+   "H": 1920
+  },
+  {
+   "name": "ak-10",
+   "prompt": "Through blurred three-dimensional rose-shaped lights in the foreground at Ashikaga Flower Park in Tochigi at night during its winter illumination, a very long wide wall of illuminated light mural in the background, red and pink roses of light",
+   "W": 1088,
+   "H": 1920
+  },
+  {
+   "name": "ak-11",
+   "prompt": "A huge 20 meter high wall of blue and white lights with a tower at Ashikaga Flower Park in Tochigi at night during its winter illumination, showing aurora-like ribbons and snowflake patterns made of LEDs, people small in front",
+   "W": 1088,
+   "H": 1920
+  },
+  {
+   "name": "ak-12",
+   "prompt": "Two people seen from behind far away at Ashikaga Flower Park in Tochigi at night during its winter illumination, looking at the giant Christmas tree of lights and the glowing flower fields, festive mood, the final wide scene",
+   "W": 1088,
+   "H": 1920
+  }
+ ]
+}
