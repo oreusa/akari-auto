@@ -22,7 +22,8 @@ permissions:
   actions: read     # 前に出した時刻を見る（下の gate）
 concurrency:
   group: akari-page
-  cancel-in-progress: true
+  # 12/2 15分ごとの呼び出しで、20分かかる公開が毎回途中で止められ、2:24 から1回も公開できていなかった→走っている回は止めず、待ちは最新の1回だけ
+  cancel-in-progress: false
 jobs:
   # 11/4 手で動かす回が1日20回ほどあり、page だけで1日約170分＝11月の2,000分を大きく超える見込み（notes/actions-minutes.md）。
   # 手で動かした時は、前の成功から3時間たっていなければ出さない（直しは次の回で出る）。force で急ぎだけ出せる。定時の回はいつも出す
