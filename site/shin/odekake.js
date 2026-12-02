@@ -15,10 +15,14 @@ var BYI={};IT.forEach(function(x){BYI[x.i]=x});
 function avg(b){try{var h=Uint8Array.from(atob(b),function(c){return c.charCodeAt(0)}),hd=h[0]|h[1]<<8|h[2]<<16,l=(hd&63)/63,p=((hd>>6)&63)/31.5-1,q=((hd>>12)&63)/31.5-1,bb=l-2/3*p,r=(3*l-bb+q)/2,g=r-q;
   var f=function(v){return Math.round(255*Math.max(0,Math.min(1,v)))};return "rgb("+f(r)+","+f(g)+","+f(bb)+")"}catch(e){return ""}}
 function img(x){return "/assets/ph/"+x.im}
+/* 12/2 owner「画像の読み込み遅い・画質は良く」：小さな枠は表示の3倍の細かさの小さい版（/assets/ph/m/ 幅720）、無ければ元の写真 */function sm(x){return x.im.indexOf("/")>=0?img(x):"/assets/ph/m/"+x.im}
 function tile(x){return '<div class="tile" style="--gc:'+x.g[1]+';--gt:'+x.g[2]+'"><svg viewBox="0 0 24 24">'+(D.icons[x.k]||D.icons.spot||"")+'</svg><b>'+x.g[3]+'</b></div>'}
-function lt(x){if(x.sh)return '<span class="lt sh">'+(x.sh==="休みの日"?"きょうはお休み":"きょうは休館")+'</span>';if(x.st==="up"){var n=diff(TD,x.s);return '<span class="lt">'+(n<=1?"あしたから":n+"日後から")+'</span>'}
+/* 11/24 夜：開く日だけの催し（希望が丘キッチンカー 11/14・15・28・29）が「11/29まで」だけで毎日やっているように読めた → 次に開く日を出す */
+function nx(x){if(!/^\d{4}-\d\d-\d\d(,\d{4}-\d\d-\d\d)*$/.test(x.dy||""))return "";var L=x.dy.split(",").filter(function(d){return d>=TD});return L[0]===TD?"":(L[0]||"")}
+function wdj(d){return "日月火水木金土".charAt(new Date(d+"T00:00:00Z").getUTCDay())}
+function lt(x){if(x.sh==="休みの日"&&nx(x)){var n0=diff(TD,nx(x));return '<span class="lt">'+(n0<=1?"次はあした":"次は"+md(nx(x)))+'</span>'}if(x.sh)return '<span class="lt sh">'+(x.sh==="休みの日"?"きょうはお休み":"きょうは休館")+'</span>';if(x.st==="up"){var n=diff(TD,x.s);return '<span class="lt">'+(n<=1?"あしたから":n+"日後から")+'</span>'}
   if(x.left===0)return '<span class="lt">きょうまで</span>';if(x.left<=7)return '<span class="lt">あと'+x.left+'日</span>';return '<span class="lt now">開催中</span>'}
-function when(x){return x.st==="up"?md(x.s)+"から":md(x.e)+"まで"}
+function when(x){if(x.dy&&/^\d{4}-/.test(x.dy)){var A=x.dy.split(","),L=A.filter(function(d){return d>=TD});if(L.length&&L.length<=6&&A[A.length-1]===x.e)return L.map(md).join("・")+"のみ"}return x.st==="up"?md(x.s)+"から":md(x.e)+"まで"}
 var Q=new URLSearchParams(location.search),S={p:Q.get("p")||PG.p||"",w:Q.get("w")||"now",g:Q.get("g")||"",n:24};
 if(REM&&!Q.get("p")){try{var _rp=localStorage.getItem(PK);if(_rp&&PREF.indexOf(_rp)>=0)S.p=_rp}catch(e){}}
 function saveQ(){var u=new URLSearchParams(location.search);["p","w","g"].forEach(function(k){if(S[k]&&!(k==="w"&&S[k]==="now"))u.set(k,S[k]);else u.delete(k)});
@@ -58,11 +62,14 @@ if(!M2)$(".tiles").addEventListener("click",function(e){var b=e.target.closest("
 var ST=(PG.st==="pref"?PREF.map(function(p){return [p,function(x){return x.p===p&&x.st==="now"}]}).concat([["無料",function(x){return x.f}],["これから",function(x){return x.st==="up"}]]):[["週末に行く",function(x){return x.s<=SUN&&x.e>=SAT}],["まもなく終了",function(x){return x.st==="now"&&x.left<=10}],["イルミ",function(x){return x.k==="light"}],["紅葉",function(x){return x.k==="koyo"}],["アート",function(x){return x.k==="art"}],["子どもと",function(x){return x.k==="play"||x.k==="animal"}],["無料",function(x){return x.f}],["近日開始",function(x){return x.st==="up"&&diff(TD,x.s)<=21}]])
  .map(function(s){var l=IT.filter(s[1]).sort(function(a,b){return (a.im?0:1)-(b.im?0:1)||TH(s[0],b)-TH(s[0],a)||(b.ok||0)-(a.ok||0)||(b.vb||0)-(a.vb||0)}).slice(0,10);return {t:s[0],l:l}}).filter(function(s){return s.l.length>=2});
 /* 11/21 丸の表紙：同じ写真を2つの丸に使わない（観覧車が2回出ていた）・一番きれいな写真を表紙に */(function(){var u={};ST.forEach(function(s){var k=-1;s.l.forEach(function(x,j){if(k<0&&x.im&&!u[x.im])k=j});if(k>0){var c=s.l.splice(k,1)[0];s.l.unshift(c)}if(s.l[0].im)u[s.l[0].im]=1})})();
-$("#st").innerHTML=ST.map(function(s,i){var c=s.l[0];return '<button data-s="'+i+'"><span class="rg">'+(c.im?'<img src="'+img(c)+'" alt="" loading="lazy">':'<span class="ph" style="display:block;background:radial-gradient(circle at 30% 25%,#fff8,transparent 55%),linear-gradient(135deg,'+((RG.fl&&RG.fl[s.t])||"#F2EEF8")+','+((RG.pc&&RG.pc[s.t])||c.g[1])+')"></span>')+'</span><span>'+esc(s.t)+'</span></button>'}).join("");
+$("#st").innerHTML=ST.map(function(s,i){var c=s.l[0];return '<button data-s="'+i+'"><span class="rg">'+(c.im?'<img src="'+sm(c)+'" onerror="this.onerror=null;this.src=this.src.replace(\'/ph/m/\',\'/ph/\')" alt="" loading="lazy">':'<span class="ph" style="display:block;background:radial-gradient(circle at 30% 25%,#fff8,transparent 55%),linear-gradient(135deg,'+((RG.fl&&RG.fl[s.t])||"#F2EEF8")+','+((RG.pc&&RG.pc[s.t])||c.g[1])+')"></span>')+'</span><span>'+esc(s.t)+'</span></button>'}).join("");
 var sv=$("#sv"),svS=null,svI=0,svA=null;
 function svShow(){var s=ST[svS],x=s.l[svI];$(".hd span",sv).textContent=s.t+"　"+(svI+1)+"/"+s.l.length;
   $(".bars",sv).innerHTML=s.l.map(function(_,i){return '<i><b style="transform:scaleX('+(i<svI?1:0)+')"></b></i>'}).join("");
-  $(".fr",sv).innerHTML=x.im?'<img src="'+img(x)+'" alt="">':tile(x);
+  /* 12/2 owner「ストーリー画質悪い・読み込み遅い」：横長の写真を縦の画面いっぱいに引きのばしていた（3倍以上）→ 写真はそのままの形で真ん中、まわりは同じ写真をぼかして敷く。次の2枚は先に読む */
+  var fr=$(".fr",sv);fr.style.background=x.th?avg(x.th):"#111";fr.innerHTML=x.im?'<img class="bg" src="'+img(x)+'" alt="" aria-hidden="true"><img class="fg" src="'+img(x)+'" alt="" decoding="async">':tile(x);
+  var fg=$(".fg",fr);if(fg){if(fg.complete)fg.classList.add("ok");else fg.onload=function(){fg.classList.add("ok")}}
+  for(var k=1;k<=2;k++){var nq=s.l[svI+k];if(nq&&nq.im){var pi=new Image();pi.src=img(nq)}}
   $(".tx",sv).innerHTML='<span class="tag" style="--gc:'+x.g[1]+'">'+x.g[3]+'</span><h3>'+esc(x.t)+'</h3><p>'+esc(x.hk||x.v||x.a)+'　'+when(x)+'</p><button data-i="'+x.i+'">くわしく見る</button>';
   try{var se=JSON.parse(localStorage.getItem("hx_seen")||"{}");se[x.t]=TD;localStorage.setItem("hx_seen",JSON.stringify(se))}catch(e){}
   if(svA)svA.cancel();var b=$$(".bars b",sv)[svI];svA=b.animate([{transform:"scaleX(0)"},{transform:"scaleX(1)"}],{duration:5200,fill:"forwards"});svA.onfinish=function(){svGo(1)}}
@@ -102,7 +109,7 @@ $("#chips").addEventListener("click",function(e){var b=e.target.closest(".chip")
 function sync(){drawChips();S_.navCur(S.w);saveQ();if(REM)try{if(S.p)localStorage.setItem(PK,S.p);else localStorage.removeItem(PK)}catch(e){}}
 var cache={};
 function card(x){if(cache[x.i])return cache[x.i];
-  var a=el('<a class="cd" href="'+(x.o?"/o/"+x.o:esc(x.u))+'" data-i="'+x.i+'" style="--gc:'+x.g[1]+'"><div class="im" style="background-color:'+(x.th?avg(x.th):x.g[2])+'">'+(x.im?'<img alt="" loading="lazy" decoding="async" src="'+img(x)+'">':tile(x))+'</div>'+
+  var a=el('<a class="cd" href="'+(x.o?"/o/"+x.o:esc(x.u))+'" data-i="'+x.i+'" style="--gc:'+x.g[1]+'"><div class="im" style="background-color:'+(x.th?avg(x.th):x.g[2])+'">'+(x.im?'<img alt="" loading="lazy" decoding="async" onerror="this.onerror=null;this.src=this.src.replace(\'/ph/m/\',\'/ph/\')" src="'+sm(x)+'">':tile(x))+'</div>'+
    '<span class="hv'+(HV[hvKey(x)]?" on":"")+'" role="button" tabindex="0" aria-label="♡で残す" aria-pressed="'+(HV[hvKey(x)]?"true":"false")+'">'+HVI+'</span><div class="lb"><span class="g">'+x.g[3]+'</span><span>'+esc(x.p)+'</span>'+lt(x)+'</div><h4>'+esc(x.t)+'</h4>'+(x.hk?'<p class="hk">'+esc(x.hk)+'</p>':'')+'<div class="dt">'+(x.sh?'<b class="shd">'+(x.sh==="休みの日"?"きょうはお休み":"きょうは休館")+'</b>':'')+when(x)+'</div><div class="vn">'+esc(vnOf(x))+'</div></a>');
   var im=$("img",a);if(im){if(im.complete)im.classList.add("ld");else im.onload=function(){im.classList.add("ld")}}
   return cache[x.i]=a}
@@ -139,7 +146,7 @@ function openItem(x,from){if(!x)return;var tot=Math.max(1,diff(x.s,x.e)),gone=Ma
   S_.sheet('<div class="pim" style="background-color:'+(x.th?avg(x.th):x.g[2])+'">'+(x.im?'<img src="'+img(x)+'" alt="">':tile(x))+'</div><div class="bd" style="--gc:'+x.g[1]+'">'+
    '<div class="lb"><span class="g">'+x.g[3]+'</span><span>'+esc(x.p)+'・'+esc(x.a)+'</span></div><h2>'+esc(x.t)+'</h2>'+(x.hk?'<p class="hk">'+esc(x.hk)+'</p>':"")+
    '<div class="per"><div class="row"><span>'+md(x.s)+'</span><span>'+md(x.e)+'</span></div><div class="tr"><i data-w="'+pc.toFixed(3)+'" style="background:'+x.g[1]+'"></i>'+(x.st==="now"?'<b style="left:'+(pc*100)+'%;border-color:'+x.g[1]+'"></b>':"")+'</div>'+
-   '<div class="big">'+(x.sh?(x.sh==="休みの日"?"きょうはお休み":"きょうは"+x.sh)+"・終わりまで あと"+x.left+"日":x.pk?(x.st==="up"?"見頃の時期まで あと"+diff(TD,x.s)+"日":"いまが見頃の時期です"):x.st==="up"?"あと"+diff(TD,x.s)+"日で始まります":x.left===0?"きょうまで":"終わりまで あと"+x.left+"日")+'</div></div>'+
+   '<div class="big">'+(x.sh==="休みの日"&&nx(x)?"きょうはお休み・次は "+(diff(TD,nx(x))===1?"あした ":"")+md(nx(x))+"（"+wdj(nx(x))+"）":x.sh?(x.sh==="休みの日"?"きょうはお休み":"きょうは"+x.sh)+"・終わりまで あと"+x.left+"日":x.pk?(x.st==="up"?"見頃の時期まで あと"+diff(TD,x.s)+"日":"いまが見頃の時期です"):x.st==="up"?"あと"+diff(TD,x.s)+"日で始まります":x.left===0?"きょうまで":"終わりまで あと"+x.left+"日")+'</div></div>'+
    '<dl class="kv">'+(x.v?'<dt>会場</dt><dd>'+esc(x.v)+'</dd>':"")+'<dt>場所</dt><dd>'+esc(x.a||x.p)+'</dd>'+(x.h?'<dt>時間</dt><dd>'+esc(x.h)+'</dd>':"")+(x.fe?'<dt>料金</dt><dd>'+esc(x.fe)+'</dd>':x.f?'<dt>料金</dt><dd>無料</dd>':"")+(x.pk?'<dt>見頃</dt><dd>'+esc(x.pk)+'</dd>':"")+'</dl>'+
    (x.ds?'<p class="ds">'+esc(x.ds)+'</p>':"")+
    '<div class="acts"><a class="pr" href="'+esc(x.u)+'" target="_blank" rel="noopener">公式サイトで確かめる</a><a href="https://www.google.com/maps/search/?api=1&query='+mq+'" target="_blank" rel="noopener">地図で開く</a>'+(x.o?'<a href="/o/'+x.o+'">くわしいページ</a>':'<button data-share="1">送る</button>')+'</div>'+
@@ -167,7 +174,7 @@ addEventListener("popstate",function(){if(mp&&mp.classList.contains("op")&&!(his
 function drawPins(){mpL=pick().filter(function(x){return x.xy});$("#mpn").textContent=(S.p||RG.n)+"・"+{now:"開催中",we:"今週末",up:"これから",end:"まもなく終わる",td:"きょうまで",new:"もうすぐ始まる"}[S.w]+" "+mpL.length+"か所";
   $$(".pf",mp).forEach(function(f){f.classList.toggle("dim",!!S.p&&f.dataset.p!==S.p)});
   $("#mpp").innerHTML=mpL.map(function(x,k){return '<g class="pin" data-k="'+k+'" transform="translate('+x.xy[0]+' '+x.xy[1]+')"><g class="pi" style="animation-delay:'+Math.min(k,40)*18+'ms"><circle class="ring" r="4.2" style="stroke:'+x.g[1]+'"/><circle class="dt2" r="2.1" style="fill:'+x.g[1]+'"/></g></g>'}).join("");
-  $("#mpc").innerHTML=mpL.map(function(x){return '<a class="mcd" href="#" data-i="'+x.i+'" style="--gc:'+x.g[1]+'"><span class="mim" style="background-color:'+(x.th?avg(x.th):x.g[2])+'">'+(x.im?'<img src="'+img(x)+'" alt="" loading="lazy">':tile(x))+'</span><span class="mtx"><span class="lb"><span class="g">'+x.g[3]+'</span><span>'+esc(x.p)+'</span>'+lt(x)+'</span><b>'+esc(x.t)+'</b><small>'+when(x)+'・'+esc(x.v||x.a)+'</small></span></a>'}).join("");
+  $("#mpc").innerHTML=mpL.map(function(x){return '<a class="mcd" href="#" data-i="'+x.i+'" style="--gc:'+x.g[1]+'"><span class="mim" style="background-color:'+(x.th?avg(x.th):x.g[2])+'">'+(x.im?'<img src="'+sm(x)+'" onerror="this.onerror=null;this.src=this.src.replace(\'/ph/m/\',\'/ph/\')" alt="" loading="lazy">':tile(x))+'</span><span class="mtx"><span class="lb"><span class="g">'+x.g[3]+'</span><span>'+esc(x.p)+'</span>'+lt(x)+'</span><b>'+esc(x.t)+'</b><small>'+when(x)+'・'+esc(x.v||x.a)+'</small></span></a>'}).join("");
   mpSel=-1;if(mpL.length)selPin(0,false,true);pinScale()}
 function selPin(k,fromPin,quiet){mpSel=k;$$(".pin",mp).forEach(function(p){p.classList.toggle("on",+p.dataset.k===k)});var on=$('.pin[data-k="'+k+'"]',mp);if(on)on.parentNode.appendChild(on);
   if(fromPin){var c=$("#mpc"),a=c.children[k];if(a)c.scrollTo({left:a.offsetLeft-(c.clientWidth-a.offsetWidth)/2,behavior:"smooth"})}

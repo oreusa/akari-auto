@@ -131,6 +131,8 @@ jobs:
           python3 scripts/pwa.py || true
           # 11/2 リクエスト・感想（/koe）：オーナーがOKした声だけを載せる
           cp data/koe_public.json site/koe-public.json || true
+      - name: 一覧の小さな枠用の写真の小さい版（12/2 owner「画像の読み込み遅い・画質は良く」）
+        run: pip install -q pillow 2>/dev/null; python3 scripts/shin_ph_small.py site/assets/ph || true
       - name: サイトマップの写し（11/12 月：Search Console で /sitemap.xml が「取得できませんでした」のまま。別の名前でも出して、送り直せるようにする）
         run: |
           cp site/sitemap.xml site/sitemap-all.xml || true
