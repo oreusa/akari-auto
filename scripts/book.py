@@ -1055,7 +1055,7 @@ def book_reel_sns(cfg, state, now):
     for svc, hhmm in REEL_SNS:
         if svc not in cfg["channels"]:
             continue
-        slot = hhmm or spec.get("time") or "07:30"
+        slot = hhmm or top.get("x_time") or spec.get("time") or "07:30"  # 12/3 Xが出なかった日、booked.json の x_time で出し直す（reel/D.json を触ると動画が作り直される）
         due = datetime.fromisoformat(f"{day}T{slot}").replace(tzinfo=JST)
         mins = (due - now).total_seconds() / 60
         rec = top.setdefault(svc, {"tries": 0})
