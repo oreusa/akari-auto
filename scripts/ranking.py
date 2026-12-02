@@ -112,7 +112,7 @@ def main():
         # 11/17 ROOM の台本が1日80件の予定なのに53件（新しいランキング物 10件）しか作れなかった：1ページ30件×11ジャンルを
         # 前14日で出し切った。ROOM 用だけ 2〜4ページ目（31〜120位）も取る（notes/ranking.md はそのまま上位30）。
         if src == "ランキング":
-            for pg in (2, 3, 4):
+            for pg in (2, 3, 4, 5, 6):  # 12/2 31〜180位まで（ROOM の台本を1日50件以上に）
                 more = []
                 for u in RANKING_URLS:
                     more, _ = call(u, {"genreId": gid, "page": pg})
