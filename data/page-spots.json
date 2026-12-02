@@ -4200,6 +4200,78 @@
       "note": "朝霞駅南口駅前広場・シンボルロード・朝霞中央公園ほか。16:30〜21:00（11/28点灯式17:30）",
       "url": "https://www.city.asaka.lg.jp/soshiki/52/asakairumitentou-2026.html",
       "checked": "2026-12-02"
+    },
+    {
+      "title": "百段階段 文化財建築特別公開",
+      "pref": "東京",
+      "place": "ホテル雅叙園東京 百段階段",
+      "when": "10/1〜3/30",
+      "start": "2026-10-01",
+      "ends": "2027-03-30T17:00",
+      "free": false,
+      "note": "目黒区｜水曜・12/28〜1/1休。一般1,800円、未就学児無料",
+      "url": "https://megurogajoen.co.jp/exhibition2026",
+      "checked": "2026-12-02"
+    },
+    {
+      "title": "皇室の至宝―美いづるところ",
+      "pref": "東京",
+      "place": "皇居三の丸尚蔵館",
+      "when": "11/3〜1/24",
+      "start": "2026-11-03",
+      "ends": "2027-01-24T17:00",
+      "free": false,
+      "note": "千代田区｜日時指定・当日券なし。一般2,500円、23歳未満無料",
+      "url": "https://shozokan.nich.go.jp/feature/grand-opening/beauty/",
+      "checked": "2026-12-02"
+    },
+    {
+      "title": "古代蓮の里イルミネーション2026",
+      "pref": "埼玉",
+      "place": "古代蓮の里 埼玉県行田市",
+      "when": "11/28〜2/7",
+      "start": "2026-11-28",
+      "ends": "2027-02-07T21:00",
+      "free": true,
+      "note": "行田市｜点灯16:30〜21:00",
+      "url": "https://www.ikiiki-zaidan.or.jp/kodaihasu/event/premium_26.html",
+      "checked": "2026-12-02"
+    },
+    {
+      "title": "榛名湖花火＆イルミ ウィンターフェス",
+      "pref": "群馬",
+      "place": "榛名湖 群馬県高崎市",
+      "when": "12/19〜12/26",
+      "start": "2026-12-19",
+      "ends": "2026-12-26T21:00",
+      "free": false,
+      "note": "高崎市｜17:00〜21:00。花火は12/19・20・25・26の20:00〜",
+      "url": "https://harunavi.jp/ilumi",
+      "checked": "2026-12-02"
+    },
+    {
+      "title": "いしおかオーガニックフェス in やさと",
+      "pref": "茨城",
+      "place": "朝日里山学校 茨城県石岡市",
+      "when": "12/5",
+      "start": "2026-12-05",
+      "ends": "2026-12-05T15:30",
+      "free": true,
+      "note": "石岡市｜10:00〜15:30。大根収穫体験（小学生以下先着100名）",
+      "url": "https://ishiokaorganicfesta.wepage.com/",
+      "checked": "2026-12-02"
+    },
+    {
+      "title": "茨城にゴジラ、再び。ゴジラ-0.0の世界を体験",
+      "pref": "茨城",
+      "place": "あみプレミアム・アウトレット",
+      "when": "11/3〜2/28",
+      "start": "2026-11-03",
+      "ends": "2027-02-28T20:00",
+      "free": true,
+      "note": "阿見町｜施設全体のスタンプラリー。10:00〜20:00",
+      "url": "https://www.premiumoutlets.co.jp/ami/sp/godzilla/",
+      "checked": "2026-12-02"
     }
   ]
 }
