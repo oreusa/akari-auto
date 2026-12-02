@@ -3279,6 +3279,12 @@
   "sec": 1.2,
   "why": "503"
  },
+ "https://hibiya.co.jp/news/post20261126-2/": {
+  "at": "2026-12-02",
+  "ok": true,
+  "sec": 1.5,
+  "why": ""
+ },
  "https://hokusai-museum.jp/modules/Exhibition/exhibitions/view/5021": {
   "at": "2026-11-22",
   "ok": true,
@@ -3649,13 +3655,13 @@
  "https://tokorozawa-sakuratown.com/event_all/christmasmarche2026.html": {
   "at": "2026-12-02",
   "ok": false,
-  "sec": 9.1,
+  "sec": 6.7,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-02",
   "ok": false,
-  "sec": 8.0,
+  "sec": 8.2,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
