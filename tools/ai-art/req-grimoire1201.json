@@ -1,0 +1,80 @@
+{
+ "models": [
+  "@cf/black-forest-labs/flux-2-dev"
+ ],
+ "style": "Photorealistic luxury product photograph, overhead flat-lay shot taken straight from above, warm cozy candlelight, rich deep colors, crisp clean details, elegant and refined, high-end editorial Christmas styling. No people, no hands, no text, no letters, no logos",
+ "items": [
+  {
+   "name": "cover-0",
+   "prompt": "Overhead view of a brand-new luxurious hardcover book, flawless smooth deep navy blue leather with no wear and no scratches, crisp shiny gold foil filigree border, ornate polished brass corner pieces, a large plain smooth round gold medallion in the upper center, a blank polished gold nameplate below it, a small polished brass clasp on the right edge, the book lies centered and fills the middle of the frame, on an elegant polished dark walnut wooden desk at Christmas night, around it: tall white pillar candles in polished brass holders glowing softly, fresh green fir sprigs, a few deep red and gold glass Christmas ornaments, a burgundy satin ribbon, tiny warm fairy lights softly blurred",
+   "W": 1088,
+   "H": 1920
+  },
+  {
+   "name": "open-0",
+   "prompt": "Overhead view of the same brand-new luxurious deep navy leather book with gold foil border lying open flat, two clean smooth cream ivory blank pages, gilded gold page edges, the open book centered and filling the middle of the frame, on an elegant polished dark walnut wooden desk at Christmas night, around it: tall white pillar candles in polished brass holders glowing softly, fresh green fir sprigs, a few deep red and gold glass Christmas ornaments, a burgundy satin ribbon, tiny warm fairy lights softly blurred",
+   "W": 1088,
+   "H": 1920
+  },
+  {
+   "name": "desk-0",
+   "prompt": "Overhead view of an elegant polished dark walnut wooden desk at Christmas night with a large empty clear space in the center, around it: tall white pillar candles in polished brass holders glowing softly, fresh green fir sprigs, a few deep red and gold glass Christmas ornaments, a burgundy satin ribbon, tiny warm fairy lights softly blurred, the decorations only around the edges",
+   "W": 1088,
+   "H": 1920
+  },
+  {
+   "name": "cover-1",
+   "prompt": "Overhead view of a brand-new luxurious hardcover book, flawless smooth deep navy blue leather with no wear and no scratches, crisp shiny gold foil filigree border, ornate polished brass corner pieces, a large plain smooth round gold medallion in the upper center, a blank polished gold nameplate below it, a small polished brass clasp on the right edge, the book lies centered and fills the middle of the frame, on an elegant polished dark walnut wooden desk at Christmas night, around it: slim white taper candles in brass candlesticks, fresh fir and cedar sprigs with small pine cones, gold glass baubles, dried orange slices, tiny warm string lights with soft bokeh",
+   "W": 1088,
+   "H": 1920
+  },
+  {
+   "name": "open-1",
+   "prompt": "Overhead view of the same brand-new luxurious deep navy leather book with gold foil border lying open flat, two clean smooth cream ivory blank pages, gilded gold page edges, the open book centered and filling the middle of the frame, on an elegant polished dark walnut wooden desk at Christmas night, around it: slim white taper candles in brass candlesticks, fresh fir and cedar sprigs with small pine cones, gold glass baubles, dried orange slices, tiny warm string lights with soft bokeh",
+   "W": 1088,
+   "H": 1920
+  },
+  {
+   "name": "desk-1",
+   "prompt": "Overhead view of an elegant polished dark walnut wooden desk at Christmas night with a large empty clear space in the center, around it: slim white taper candles in brass candlesticks, fresh fir and cedar sprigs with small pine cones, gold glass baubles, dried orange slices, tiny warm string lights with soft bokeh, the decorations only around the edges",
+   "W": 1088,
+   "H": 1920
+  },
+  {
+   "name": "cover-2",
+   "prompt": "Overhead view of a brand-new luxurious hardcover book, flawless smooth deep navy blue leather with no wear and no scratches, crisp shiny gold foil filigree border, ornate polished brass corner pieces, a large plain smooth round gold medallion in the upper center, a blank polished gold nameplate below it, a small polished brass clasp on the right edge, the book lies centered and fills the middle of the frame, on an elegant polished dark walnut wooden desk at Christmas night, around it: a brass lantern with a candle, fresh eucalyptus and fir branches, champagne-gold ornaments, a dark green velvet ribbon, scattered tiny warm fairy lights",
+   "W": 1088,
+   "H": 1920
+  },
+  {
+   "name": "open-2",
+   "prompt": "Overhead view of the same brand-new luxurious deep navy leather book with gold foil border lying open flat, two clean smooth cream ivory blank pages, gilded gold page edges, the open book centered and filling the middle of the frame, on an elegant polished dark walnut wooden desk at Christmas night, around it: a brass lantern with a candle, fresh eucalyptus and fir branches, champagne-gold ornaments, a dark green velvet ribbon, scattered tiny warm fairy lights",
+   "W": 1088,
+   "H": 1920
+  },
+  {
+   "name": "desk-2",
+   "prompt": "Overhead view of an elegant polished dark walnut wooden desk at Christmas night with a large empty clear space in the center, around it: a brass lantern with a candle, fresh eucalyptus and fir branches, champagne-gold ornaments, a dark green velvet ribbon, scattered tiny warm fairy lights, the decorations only around the edges",
+   "W": 1088,
+   "H": 1920
+  },
+  {
+   "name": "cover-3",
+   "prompt": "Overhead view of a brand-new luxurious hardcover book, flawless smooth deep navy blue leather with no wear and no scratches, crisp shiny gold foil filigree border, ornate polished brass corner pieces, a large plain smooth round gold medallion in the upper center, a blank polished gold nameplate below it, a small polished brass clasp on the right edge, the book lies centered and fills the middle of the frame, on an elegant polished dark walnut wooden desk at Christmas night, around it: white candles in cut-glass holders, fresh fir sprigs with frosted tips, red berries, small gold star ornaments, warm fairy lights glowing softly",
+   "W": 1088,
+   "H": 1920
+  },
+  {
+   "name": "open-3",
+   "prompt": "Overhead view of the same brand-new luxurious deep navy leather book with gold foil border lying open flat, two clean smooth cream ivory blank pages, gilded gold page edges, the open book centered and filling the middle of the frame, on an elegant polished dark walnut wooden desk at Christmas night, around it: white candles in cut-glass holders, fresh fir sprigs with frosted tips, red berries, small gold star ornaments, warm fairy lights glowing softly",
+   "W": 1088,
+   "H": 1920
+  },
+  {
+   "name": "desk-3",
+   "prompt": "Overhead view of an elegant polished dark walnut wooden desk at Christmas night with a large empty clear space in the center, around it: white candles in cut-glass holders, fresh fir sprigs with frosted tips, red berries, small gold star ornaments, warm fairy lights glowing softly, the decorations only around the edges",
+   "W": 1088,
+   "H": 1920
+  }
+ ]
+}
