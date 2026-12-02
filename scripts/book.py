@@ -1018,12 +1018,19 @@ REEL_SNS = (("twitter", None), ("threads", "10:30"))
 def reel_sns_texts(spec, svc):
     from lib import x_weight
     tx = spec.get("text") or {}
+    if not tx.get("place") and spec.get("caption"):
+        # 12/3 台本に text 欄が無く X が空の文で出た→キャプションから組む
+        cap = spec["caption"].split("\n")
+        tags = [t.lstrip("#") for t in (spec.get("ig_tags") or [])[1:2]]
+        info = [ln.lstrip("✦").strip() for ln in cap if ln.startswith("✦")]
+        tx = {"place": spec.get("place") or (tags[0] if tags else ""),
+              "title": [cap[0].strip()], "info": [[x, ""] for x in info]}
     place = (tx.get("place") or "").split("｜")
     name = place[0].strip()
     city = place[1].strip() if len(place) > 1 else ""
     head = f"{name}（{city}）" if city else name
     title = "。".join(t for t in (tx.get("title") or []) if t)
-    info = [f"・{a} {b}" for a, b in (tx.get("info") or []) if a and b]
+    info = [f"・{a} {b}".rstrip() for a, b in (tx.get("info") or []) if a]
     note = "出かける前に、公式ページで確かめてください。"
     if svc == "twitter":
         tags = "#関東おでかけ #" + name.replace(" ", "").replace("　", "")
