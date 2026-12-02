@@ -6,6 +6,7 @@
 import json
 import os
 import sys
+import time
 import urllib.parse
 
 sys.path.insert(0, os.path.dirname(__file__))
@@ -24,6 +25,12 @@ GENRES = [
     ("ダイエット・健康", "100938"),
     ("キッズ・ベビー", "100533"),
     ("ペット", "101213"),
+    # 12/3 月：ROOM の台本が23件（新しい0件）。ランキング1,884件のうち938件はもう載せ済み・残りは条件外で、出せる物が22件しかなかった
+    # → ジャンルを足し、ページを10（300位）まで取る（owner「何とかしてね」12/2 22:08）
+    ("スイーツ・お菓子", "551167"),
+    ("花・ガーデン・DIY", "100005"),
+    ("スポーツ・アウトドア", "101070"),
+    ("バッグ・小物", "216131"),
 ]
 RANKING_URLS = [
     "https://openapi.rakuten.co.jp/ichibaranking/api/IchibaItem/Ranking/20220601",
@@ -112,8 +119,9 @@ def main():
         # 11/17 ROOM の台本が1日80件の予定なのに53件（新しいランキング物 10件）しか作れなかった：1ページ30件×11ジャンルを
         # 前14日で出し切った。ROOM 用だけ 2〜4ページ目（31〜120位）も取る（notes/ranking.md はそのまま上位30）。
         if src == "ランキング":
-            for pg in (2, 3, 4, 5, 6):  # 12/2 31〜180位まで（ROOM の台本を1日50件以上に）
+            for pg in range(2, 11):  # 12/3 31〜300位まで（12/2 は180位まで＝出せる物が22件まで減った）
                 more = []
+                time.sleep(1)  # 楽天APIは1秒1回まで
                 for u in RANKING_URLS:
                     more, _ = call(u, {"genreId": gid, "page": pg})
                     if more:
