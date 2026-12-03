@@ -2471,13 +2471,13 @@
  "https://tokorozawa-sakuratown.com/event_all/christmasmarche2026.html": {
   "at": "2026-12-03",
   "ok": false,
-  "sec": 6.2,
+  "sec": 10.0,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-03",
   "ok": false,
-  "sec": 6.5,
+  "sec": 10.4,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
