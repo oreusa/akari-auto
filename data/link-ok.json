@@ -2135,6 +2135,12 @@
   "sec": 0.9,
   "why": ""
  },
+ "https://inutowatashi.wixsite.com/home/%E3%81%84%E3%81%AC%E3%81%AE%E3%81%8A%E3%81%BE%E3%81%A4%E3%82%8A": {
+  "at": "2026-12-03",
+  "ok": true,
+  "sec": 1.1,
+  "why": ""
+ },
  "https://ishiokaorganicfesta.wepage.com/": {
   "at": "2026-12-02",
   "ok": true,
@@ -2465,13 +2471,13 @@
  "https://tokorozawa-sakuratown.com/event_all/christmasmarche2026.html": {
   "at": "2026-12-03",
   "ok": false,
-  "sec": 7.7,
+  "sec": 8.4,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-03",
   "ok": false,
-  "sec": 7.1,
+  "sec": 6.7,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
@@ -2655,6 +2661,12 @@
   "sec": 1.7,
   "why": ""
  },
+ "https://www.city.kitamoto.lg.jp/material/files/group/1/koho-kitamoto-no1066-1-32-katamen-insatsuyou_compressed.pdf#page=11": {
+  "at": "2026-12-03",
+  "ok": true,
+  "sec": 2.1,
+  "why": ""
+ },
  "https://www.city.midori.gunma.jp/conodont": {
   "at": "2026-11-30",
   "ok": true,
@@ -2785,6 +2797,12 @@
   "at": "2026-12-01",
   "ok": true,
   "sec": 0.5,
+  "why": ""
+ },
+ "https://www.h-cadenza.jp/page20": {
+  "at": "2026-12-03",
+  "ok": true,
+  "sec": 1.2,
   "why": ""
  },
  "https://www.hama-midorinokyokai.or.jp/park/negishi/": {
