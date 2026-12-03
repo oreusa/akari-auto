@@ -375,6 +375,17 @@ def ambiguous(name, it=None):
         return False
 
 
+def on_sale_now(it):
+    """楽天の販売期間（startTime・endTime、日本時間）の外の物は外す。期間が無い物はそのまま"""
+    now = datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d %H:%M")
+    st, en = str(it.get("startTime") or "")[:16], str(it.get("endTime") or "")[:16]
+    if st and st > now:
+        return False
+    if en and en < now:
+        return False
+    return True
+
+
 def fetch(cat):
     key, _, kw, gid, unit, ng, (lo, hi) = cat
     rows, seen, n_all, err = [], set(), 0, ""
@@ -399,6 +410,8 @@ def fetch(cat):
                 continue
             aff = it.get("affiliateUrl") or ""
             if not aff.startswith("https://hb.afl.rakuten.co.jp/"):
+                continue
+            if not on_sale_now(it):  # 12/3 売上の調査 B2：楽天で「販売期間前」の物が最安に出て、今すぐ買えなかった
                 continue
             rows.append({"name": short(name), "price": price, "per": round(per, 1), "amt": am[1],
                          "rc": int(it.get("reviewCount") or 0), "av": float(it.get("reviewAverage") or 0),
