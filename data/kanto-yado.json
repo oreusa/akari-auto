@@ -4278,41 +4278,6 @@
       }
     ]
   },
-  "恵比寿ガーデンプレイスバカラシャンデリア": {
-    "v": 2,
-    "t": "2026-11-28",
-    "ll": [
-      35.64204,
-      139.71356
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "フレックステイイン白金",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D27747",
-        "km": 1.0,
-        "r": 4.31,
-        "rc": 507,
-        "min": 5050
-      },
-      {
-        "n": "東急ステイ渋谷 恵比寿",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D197838",
-        "km": 0.7,
-        "r": 4.25,
-        "rc": 32,
-        "min": 15580
-      },
-      {
-        "n": "プリンス スマート イン 恵比寿",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D179471",
-        "km": 0.7,
-        "r": 4.21,
-        "rc": 213,
-        "min": 14585
-      }
-    ]
-  },
   "横浜・みなとみらいWinterHoliday2026": {
     "v": 2,
     "t": "2026-11-28",
@@ -12690,6 +12655,33 @@
         "km": 1.5,
         "r": 4.47,
         "rc": 137,
+        "min": 4500
+      }
+    ]
+  },
+  "ノルンみなかみスキー場冬季営業": {
+    "v": 2,
+    "t": "2026-12-03",
+    "ll": [
+      36.74242,
+      138.9296
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "高原ハウス",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D67158",
+        "km": 4.0,
+        "r": 4.83,
+        "rc": 15,
+        "min": 9000
+      },
+      {
+        "n": "アジアンキャンプリゾートTapa",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D107669",
+        "km": 2.9,
+        "r": 4.27,
+        "rc": 40,
         "min": 4500
       }
     ]
