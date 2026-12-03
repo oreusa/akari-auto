@@ -2471,13 +2471,13 @@
  "https://tokorozawa-sakuratown.com/event_all/christmasmarche2026.html": {
   "at": "2026-12-03",
   "ok": false,
-  "sec": 8.4,
+  "sec": 10.5,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-03",
   "ok": false,
-  "sec": 6.7,
+  "sec": 8.2,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
@@ -2797,6 +2797,12 @@
   "at": "2026-12-01",
   "ok": true,
   "sec": 0.5,
+  "why": ""
+ },
+ "https://www.gyoda-kankoukyoukai.jp/33606": {
+  "at": "2026-12-03",
+  "ok": true,
+  "sec": 2.0,
   "why": ""
  },
  "https://www.h-cadenza.jp/page20": {

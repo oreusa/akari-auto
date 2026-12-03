@@ -89,6 +89,17 @@ document.querySelectorAll("a.c").forEach(function(a){function mv(e){var p=e.touc
 a.addEventListener("pointermove",mv);a.addEventListener("touchstart",function(e){mv(e);a.classList.add("on")},{passive:true});a.addEventListener("touchend",function(){a.classList.remove("on")})})})();
 </script></body></html>
 `;
+// 12/3 検索の帳面に「サーバーエラー（5xx）」関西9・関東13件、関西の robots.txt が1回 500 を返した（取り直すと 200）。
+// 元（Pages）が一瞬 5xx を返した時は、GET/HEAD だけもう2回まで取り直す（Google に 5xx を見せない）。
+async function up5(f, again) {
+  let r;
+  for (let i = 0; i < (again ? 3 : 1); i++) {
+    try { r = await f(); } catch (e) { r = null; }
+    if (r && r.status < 500) return r;
+    if (i < 2 && again) await new Promise(ok => setTimeout(ok, 250 * (i + 1)));
+  }
+  return r || new Response('Temporary error', { status: 503, headers: { 'retry-after': '60' } });
+}
 export default {
   async fetch(req) {
     const u = new URL(req.url);
@@ -99,7 +110,7 @@ export default {
     if (u.pathname === '/ads.txt') return new Response(ADS_TXT, { headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'public, max-age=3600' } });
     if (NEW[u.hostname]) {
       const t = 'https://' + NEWUP + NEW[u.hostname] + u.pathname + u.search;
-      const r = await fetch(t, { method: req.method === 'HEAD' ? 'HEAD' : 'GET', redirect: 'manual' });
+      const r = await up5(() => fetch(t, { method: req.method === 'HEAD' ? 'HEAD' : 'GET', redirect: 'manual' }), true);
       const out = new Response(r.body, r);
       const loc = out.headers.get('location');
       if (loc) out.headers.set('location', loc.replace('https://' + NEWUP + NEW[u.hostname], '').replace(NEW[u.hostname] + '/', '/'));
@@ -127,7 +138,7 @@ export default {
     }
     const t = new URL(req.url); t.hostname = up; t.protocol = 'https:'; t.port = '';
     const h = new Headers(req.headers); h.set('x-tn-host', u.hostname);
-    const r = await fetch(t.toString(), { method: req.method, headers: h, body: ['GET', 'HEAD'].includes(req.method) ? undefined : req.body, redirect: 'manual' });
+    const r = await up5(() => fetch(t.toString(), { method: req.method, headers: h, body: ['GET', 'HEAD'].includes(req.method) ? undefined : req.body, redirect: 'manual' }), ['GET', 'HEAD'].includes(req.method));
     const out = new Response(r.body, r);
     const loc = out.headers.get('location');
     if (loc && loc.includes(up)) out.headers.set('location', loc.split(up).join(u.hostname));
