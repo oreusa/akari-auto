@@ -2135,6 +2135,12 @@
   "sec": 0.9,
   "why": ""
  },
+ "https://inutowatashi.wixsite.com/home/%E3%81%84%E3%81%AC%E3%81%AE%E3%81%8A%E3%81%BE%E3%81%A4%E3%82%8A": {
+  "at": "2026-12-03",
+  "ok": true,
+  "sec": 1.1,
+  "why": ""
+ },
  "https://ishiokaorganicfesta.wepage.com/": {
   "at": "2026-12-02",
   "ok": true,
@@ -2465,7 +2471,7 @@
  "https://tokorozawa-sakuratown.com/event_all/christmasmarche2026.html": {
   "at": "2026-12-03",
   "ok": false,
-  "sec": 9.2,
+  "sec": 6.8,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
