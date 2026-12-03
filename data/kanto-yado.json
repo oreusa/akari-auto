@@ -12394,5 +12394,40 @@
         "min": 37950
       }
     ]
+  },
+  "北本総合公園イルミネーション": {
+    "v": 2,
+    "t": "2026-12-03",
+    "ll": [
+      35.99977,
+      139.37489
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "森林ホテル",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D179598",
+        "km": 4.9,
+        "r": 4.52,
+        "rc": 869,
+        "min": 10800
+      },
+      {
+        "n": "グランピング温泉テルマ―湯 滑川店",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184641",
+        "km": 6.6,
+        "r": 4.21,
+        "rc": 53,
+        "min": 16800
+      },
+      {
+        "n": "グランマーチ.Base東松山",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D198538",
+        "km": 3.4,
+        "r": 4.13,
+        "rc": 142,
+        "min": 4000
+      }
+    ]
   }
 }
