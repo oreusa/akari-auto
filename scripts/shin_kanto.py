@@ -729,7 +729,7 @@ def main():
     try:
         od_ = json.load(open(os.path.join(S, "okai-shin.json"), encoding="utf-8")); from okai_home import ICON
         KS = {c_["k"]: c_ for c_ in od_["cats"]}
-        ks = [{"k": k, "nm": KS[k]["nm"], "unit": KS[k]["unit"], "u": KS[k]["o"][0]["u"], "ic": ICON.get(k, "")} for k in ("rice", "water", "tissue") if k in KS and KS[k].get("o")]
+        ks = [{"k": k, "nm": KS[k]["nm"], "unit": KS[k]["unit"], "u": KS[k]["o"][0]["u"], "ic": ICON.get(k, ""), "img": KS[k]["o"][0].get("img", "")} for k in ("rice", "water", "tissue") if k in KS and KS[k].get("o")]  # 12/4 表紙の扉に品物の写真
         nkau = len(od_["cats"])
     except Exception:
         nkau = 0
