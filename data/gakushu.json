@@ -280,12 +280,12 @@
    "order": "夜の手順（docs/nightly-prompt.md）が 50KB。足した決まりと同じ数だけ、古い決まりを docs/history へ移す",
    "why": "足すだけだと毎晩の費用が増え、ぶつかる決まりで間違える",
    "kind": "作る",
-   "days": 3,
+   "days": 1,
    "wait": [
     "夜の手順を 56KB→45KB に（やめた4コマ・ROOMの台本書き・GPTの目標の決まりを history へ。上と下でぶつかっていた所を無くした）",
     "夜の手順を 49.9KB→46.2KB に（やめた21:00「HPのご紹介」の連載を docs/history/nightly-old-1115.md へ）"
    ],
-   "idle": 3,
+   "idle": 1,
    "hold": "1日3本まで"
   },
   {
