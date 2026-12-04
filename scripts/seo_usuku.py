@@ -1,5 +1,5 @@
 """12/4 検索の表示が 11/22 から ほぼ0（Google 11月のコアアップデート：同じ型を何百枚も繰り返すページが落ちた）。関西 usagi tools/seo/usuku.py と同じ考え。
-関東の実家ノート /jikka/<街> のうち、その市だけの欄（空き家バンク BANK・市の補助 CITY）が無い物＝どの街も同じ文 → noindex,follow・サイトマップから外す。
+関東の実家ノート /jikka/<街> のうち、その市だけの欄（空き家バンク BANK・市の補助 CITY・この街の数字）が無い物＝どの街も同じ文 → noindex,follow・サイトマップから外す。
 ページは残す（人は今まで通り開ける）。欄が入れば次の page.yml で自動で戻る。街の値段 /machi は検索に出ているので触らない。"""
 import os, re, sys
 S = sys.argv[1] if len(sys.argv) > 1 else 'site'
@@ -10,7 +10,7 @@ for base in (os.path.join(S, 'jikka'), os.path.join(S, 'shin', 'jikka')):
     for f in sorted(os.listdir(base)):
         if not re.match(r'^[a-z]+-\d+\.html$', f): continue
         p = os.path.join(base, f); s = open(p, encoding='utf-8').read()
-        thin = 'mk3">BANK' not in s and 'mk3">CITY' not in s
+        thin = 'mk3">BANK' not in s and 'mk3">CITY' not in s and '<h2 class="jh">この街の数字</h2>' not in s  # 12/4 この街の数字（地価公示・人口）も、その市だけの欄に数える
         if thin:
             T.append('jikka/' + f[:-5])
             if 'name="robots"' not in s: open(p, 'w', encoding='utf-8').write(s.replace('</head>', META + '</head>', 1))
