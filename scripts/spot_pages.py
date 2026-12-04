@@ -241,14 +241,24 @@ def access_of(sp, mo):
     t = "。".join(out[:3]).strip("、。 ")
     return t + "。" if t and ng_ok(t) else ""
 _MACHI = None
+MNUM = {}
 def machi_of(city):
     global _MACHI
     if _MACHI is None:
         _MACHI = {}
         for f in glob.glob(os.path.join(S, "machi", "*.html")):
-            try: m = re.search(r"<title>([^<｜|]*?)の地価", open(f, encoding="utf-8").read(3000))
+            try:
+                h = open(f, encoding="utf-8").read(3000)
+                m = re.search(r"<title>([^<｜|]*?)の地価", h)
             except Exception: m = None
-            if m: _MACHI[m.group(1)] = "/machi/" + os.path.basename(f)[:-5]
+            if m:
+                _MACHI[m.group(1)] = "/machi/" + os.path.basename(f)[:-5]
+                # 12/4 「この街の数字」：街のページの説明文にある数字（令和8年地価公示・人口）だけをそのまま使う（関西と同じ）
+                _de = html.unescape((re.search(r'<meta name="description" content="([^"]*)"', h) or [None, ""])[1])
+                _a = re.search(r"住宅地の地価は、(令和\d+年地価公示（[^）]*）)で前の年から([+\-−±]?[\d.]+%)", _de)
+                _b = re.search(r"人口([\d,]+人)（5年で([+\-−±]?[\d.]+%)）", _de)
+                MNUM[m.group(1)] = ((f"{m.group(1)}の住宅地の地価は、{_a.group(1)}で前の年から{_a.group(2)}。" if _a else "")
+                                    + (f"人口は{_b.group(1)}（5年で{_b.group(2)}）。" if _b else ""))
     ks = [k for k in _MACHI if city and (city.startswith(k) or k.startswith(city))]
     if not ks: return "", ""
     k = max(ks, key=len)
@@ -365,7 +375,10 @@ for sp in spots:
                + (f'<div class="act"><a class="g" href="https://www.google.com/maps/dir/?api=1&amp;destination={e(urllib.parse.quote(sp["q"]))}" target="_blank" rel="noopener" data-k="1件｜行き方">いる場所からの道順を地図アプリで見る</a></div>' if sp["q"] else ""))
     xs2 = ""
     if same: xs2 += f'<h2>{e(_city)}で同じ時期のおでかけ</h2><p class="cap">{e(nm)}と日程が重なる、同じ{e(_city)}のおでかけです。</p>' + "".join(card(o) for o in same)
-    if mu: xs2 += f'<h2>{e(mk)}の街のこと</h2><p class="lead">{e(mk)}の住宅地の地価や、家と土地の相場は、街のページにまとめています。</p><a class="back" href="{mu}" data-k="1件｜この街の相場">{e(mk)}の家と土地の相場を見る</a>'
+    # 12/4 この街の数字（街のページの数字をそのまま・1〜2行。関西と同じ）。数字はその催しの市区町村の街のページの時だけ。無い時はリンクだけ
+    mn = MNUM.get(mk, "") if mk and _city and _city.startswith(mk) else ""
+    if mn: xs2 += f'<h2>この街の数字</h2><p class="cap">{e(mn)}（国の地価公示などの公式の数字）</p><a class="back" href="{mu}" data-k="1件｜この街の数字">{e(mk)}の家と土地の相場を見る</a>'
+    elif mu: xs2 += f'<a class="back" href="{mu}" data-k="1件｜この街の相場">{e(mk)}の家と土地の相場を見る</a>'
     if len(faq) >= 2: xs2 += '<h2>よくある質問</h2>' + "".join(f'<p class="lead"><b>{e(q_)}</b><br>{e(a_)}</p>' for q_, a_ in faq)
     near = [o for o in spots if o is not sp and o["pref"] == p and o["id"] not in _sid][:6]
     graph = [ev, bc] + ([{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q_, "acceptedAnswer": {"@type": "Answer", "text": a_}} for q_, a_ in faq]}] if len(faq) >= 2 else [])

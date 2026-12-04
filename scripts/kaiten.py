@@ -446,6 +446,7 @@ def shop_links(x):
 
 # 11/27 月：1店のページから、その街の「家と土地の相場」（/machi/…）へ1本。検索の帳面で開店ページが一番見られている→街のページへ道を作る（Google が街のページを見つけやすく・売る相談への道）
 _MACHI = None
+_MDESC = {}  # 12/4 街のページの説明文（地価公示・人口の数字）。1店のページの「この街の数字」に使う（関西と同じ）
 def machi_link(pl2, x=None):
     global _MACHI
     if _MACHI is None:
@@ -453,15 +454,36 @@ def machi_link(pl2, x=None):
         import glob
         for f in glob.glob(os.path.join(os.path.join(SITE, "machi"), "*.html")):
             try:
-                m = re.search(r"<title>([^<｜|]*?)の地価", open(f, encoding="utf-8").read(3000))
+                h = open(f, encoding="utf-8").read(3000)
+                m = re.search(r"<title>([^<｜|]*?)の地価", h)
             except Exception:
                 m = None
-            if m: _MACHI[m.group(1)] = "/machi/" + os.path.basename(f)[:-5]
+            if m:
+                _MACHI[m.group(1)] = "/machi/" + os.path.basename(f)[:-5]
+                dm = re.search(r'<meta name="description" content="([^"]*)"', h)
+                _MDESC[_MACHI[m.group(1)]] = html.unescape(dm.group(1)) if dm else ""
     ks = [k for k in _MACHI if pl2 and pl2.startswith(k)]
     if not ks: return ""
     k = max(ks, key=len)
-    return (f'<section class="sp-sec"><h2>{E(k)}の街のこと</h2><p class="sp-chk">{E(k)}の住宅地の地価や、家と土地の相場は、街のページにまとめています。</p>'
-            f'<p class="sp-more"><a href="{_MACHI[k]}" data-k="1店｜この街の相場">{E(k)}の家と土地の相場も見る →</a></p></section>')
+    return f'<p class="sp-more"><a href="{_MACHI[k]}" data-k="1店｜この街の相場">{E(k)}の家と土地の相場も見る →</a></p>'
+
+
+def machi_nums(pl2):
+    """街のページ（/machi/…）の説明文にある数字（令和8年地価公示・人口）だけを、そのまま1〜2行に（関西と同じ）"""
+    machi_link(pl2)  # _MACHI を作る
+    ks = [k for k in _MACHI if pl2 and pl2.startswith(k)]
+    if not ks:
+        return "", "", ""
+    k = max(ks, key=len); u = _MACHI[k]
+    de = _MDESC.get(u, "")
+    s = []
+    m = re.search(r"住宅地の地価は、(令和\d+年地価公示（[^）]*）)で前の年から([+\-−±]?[\d.]+%)", de)
+    if m:
+        s.append(f"{k}の住宅地の地価は、{m.group(1)}で前の年から{m.group(2)}。")
+    m = re.search(r"人口([\d,]+人)（5年で([+\-−±]?[\d.]+%)）", de)
+    if m:
+        s.append(f"人口は{m.group(1)}（5年で{m.group(2)}）。")
+    return k, u, "".join(s)
 
 # ===== 12/4 1店のページを「そのお店だけの中身」に（Google 11月のコアアップデートで、同じ型の薄いページが検索からほぼ消えた） =====
 # 足すのはデータにある事実だけ：公式の発表の紹介文（data/kaiten_ogp.json の desc・短く引く）・駅と建物（pl）・同じ建物／同じ市区で前後30日に開くお店（data/kaiten.json）・街のページ・よくある質問。
@@ -662,13 +684,18 @@ def store_page(x, shell, near, nb=None):
     if sc:
         body += (f'<section class="sp-sec"><h2>{E(city2)}で同じ時期に開くお店</h2><p class="sp-chk">{E(rng)}、同じ{E(city2)}で開く・閉まるお店です。</p>'
                  + "".join(card(y) for y in sc) + "</section>")
+    mk, mu, mn = machi_nums(pl2)
+    if mn:  # 12/4 この街の数字（街のページの数字をそのまま・1〜2行。関西と同じ）
+        body += (f'<section class="sp-sec"><h2>この街の数字</h2><p class="sp-chk">{E(mn)}（国の地価公示などの公式の数字）</p>'
+                 f'<p class="sp-more"><a href="{mu}" data-k="1店｜この街の数字">{E(mk)}の家と土地の相場も見る →</a></p></section>')
     body += shop_links(x)
     if near:
         body += (f'<section class="sp-sec"><h2>{E(x["p"])}のほかの新しいお店</h2>' + "".join(near) + "</section>")
     pk = {"東京": "tokyo", "神奈川": "kanagawa", "埼玉": "saitama", "千葉": "chiba", "茨城": "ibaraki", "栃木": "tochigi", "群馬": "gunma"}.get(x["p"])
     if pk:  # 下の「あわせて見る」は一覧と同じ物がそのまま付くので、ここは府県のおでかけへの1本だけ
         body += f'<p class="sp-more"><a href="/odekake-{pk}" data-k="1店｜府県のおでかけ">{E(x["p"])}のおでかけ先も見る →</a></p>'
-    body += machi_link(pl2, x)
+    if not mn:
+        body += machi_link(pl2, x)
     faq = [((f"{x['n']}はいつ閉店しますか？" if fut else f"{x['n']}はいつ閉店しましたか？") if x["k"] == "close" else (f"{x['n']}はいつオープンしますか？" if fut else f"{x['n']}はいつオープンしましたか？"),
             f"{fz + '（日はまだ発表されていません）' if fz else wdate(d)}に{verb2}{'する予定です' if fz else ('します' if fut else 'しました')}。{srcname}の発表によります。")]
     if pl2:
