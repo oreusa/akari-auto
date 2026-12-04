@@ -253,7 +253,7 @@ def with_page(texts, service, cfg, slot="", due=None):
     if not url or not pg.get("promote", True) or len(texts) < 2:
         return list(texts)
     if any(url in t for t in texts):  # 文にHPのURLがある時は、一覧なら1件ページに付け替えるだけ（11/25）
-        return deepen(texts, service, slot, due)
+        return tag_urls(deepen(texts, service, slot, due), service, slot)
     path, lead = page_target(texts, due)
     deep = url.rstrip("/") + "/" + path if path else ""
     if slot:  # どの投稿から来たか分かる印（x0715 = Xの7:15の投稿、t0715 = Threadsの7:15）
@@ -265,6 +265,22 @@ def with_page(texts, service, cfg, slot="", due=None):
         if fits:
             return list(texts[:-1]) + [new]
     return list(texts)
+
+
+
+def tag_urls(texts, service, slot=""):
+    """12/4 文に初めから1件ページのURLがある投稿は印（?f=t0715 等）が付いていなかった→どの投稿から来たか数えられるよう付ける。
+    もう ?f= がある・文字数を超える時は付けない。"""
+    from lib import threads_len, x_weight
+    if not slot:
+        return list(texts)
+    tag = f"?f={'x' if service == 'twitter' else 't'}{slot.replace(':', '')}"
+    out = []
+    for t in texts:
+        new = re.sub(r"(https://kanto\.townnote\.app/[^\s?#]*)(#[^\s]*)?(?=\s|$)", lambda m: m.group(1) + tag + (m.group(2) or ""), t)
+        fits = (x_weight(new) <= 280) if service == "twitter" else (threads_len(new) <= 500)
+        out.append(new if fits else t)
+    return out
 
 
 PAGE_HEAD = PAGE_LINE.split("{")[0]
