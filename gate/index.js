@@ -130,7 +130,8 @@ export default {
       const order = KT.test(u.pathname) ? ['kanto', 'kansai'] : ['kansai', 'kanto'];
       for (const r of order) {
         try {
-          const h = await fetch('https://' + MAP[r + '.townnote.app'] + u.pathname, { method: 'HEAD', redirect: 'follow' });
+          // 12/4 関西の Pages は x-tn-host が無いと kansai.townnote.app へ 301 を返し、ここ（同じ Worker）へ戻って確かめられず、深いURLが全部入口に戻っていた → 印を付けて直接聞く
+          const h = await fetch('https://' + MAP[r + '.townnote.app'] + u.pathname, { method: 'HEAD', redirect: 'manual', headers: { 'x-tn-host': r + '.townnote.app' } });
           if (h.status < 400) return Response.redirect('https://' + r + '.townnote.app' + pq, 301);
         } catch (e) {}
       }
