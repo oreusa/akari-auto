@@ -10,7 +10,8 @@ for base in (os.path.join(S, 'jikka'), os.path.join(S, 'shin', 'jikka')):
     for f in sorted(os.listdir(base)):
         if not re.match(r'^[a-z]+-\d+\.html$', f): continue
         p = os.path.join(base, f); s = open(p, encoding='utf-8').read()
-        thin = 'mk3">BANK' not in s and 'mk3">CITY' not in s and '<h2 class="jh">この街の数字</h2>' not in s  # 12/4 この街の数字（地価公示・人口）も、その市だけの欄に数える
+        # 12/5 shin_kanto.py が印（mk3）と h2 の class を消すので、見出しの字で見る（前は消えた後に見て全部 noindex にしていた）
+        thin = not re.search(r'mk3">(BANK|CITY|NUMBERS)|>この街の数字</h2>|の空き家バンク</h2>|の解体の補助</h2>', s)
         if thin:
             T.append('jikka/' + f[:-5])
             if 'name="robots"' not in s: open(p, 'w', encoding='utf-8').write(s.replace('</head>', META + '</head>', 1))
