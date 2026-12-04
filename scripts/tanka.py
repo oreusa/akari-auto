@@ -358,6 +358,18 @@ CATS = [
     ]
 ]
 
+# 12/4 夜が出した新しい種類（scripts/yoru_okai_shurui.py が data/okai_cats_extra.json に入れる）。量が読めた物だけページに出る
+_RG = {"vol": (10, 20000), "wt": (10, 50000), "pcs": (0.1, 500), "hon": (0.5, 2000), "ko": (1, 3000), "len": (10, 20000)}
+try:
+    for _x in json.load(open(os.path.join(ROOT, "data", "okai_cats_extra.json"), encoding="utf-8")).get("cats", []):
+        if _x.get("on") and _x["kind"] in _RG and _x["k"] not in {c[0] for c in CATS}:
+            CATS.append((_x["k"], _x["t"], _x["q"], "", _x["u"], NG + tuple(_x.get("ng") or ()), _RG[_x["kind"]]))
+            KIND[_x["k"]] = _x["kind"]; MUST[_x["k"]] = tuple(_x.get("must") or ()) or None; RMIN[_x["k"]] = 20
+except FileNotFoundError:
+    pass
+except Exception as _e:
+    print("夜の種類を読めなかった", repr(_e))
+
 
 def esc(s):
     return html.escape(str(s or ""), quote=True)

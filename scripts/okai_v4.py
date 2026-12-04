@@ -38,6 +38,12 @@ NAME = {"water": "水", "soda": "炭酸水", "rice": "お米", "tp": "トイレ�
         "pasta": "パスタ", "beans": "コーヒー豆", "dogfood": "ドッグフード", "catfood": "キャットフード", "greentea": "緑茶の茶葉", "protein": "プロテイン",
         "mugicha": "麦茶", "sports": "スポーツドリンク", "cola": "コーラ・サイダー", "vjuice": "野菜ジュース", "soymilk": "豆乳", "noodle": "うどん・そば", "oatmeal": "オートミール", "nuts": "ミックスナッツ", "instcoffee": "インスタントコーヒー", "sugar": "砂糖", "flour": "小麦粉", "soy": "しょうゆ", "oil": "サラダ油", "bleach": "衣類の漂白剤", "toiletclean": "トイレ用洗剤", "alcohol": "除菌アルコール", "conditioner": "コンディショナー", "handsoap": "ハンドソープ", "mouthwash": "マウスウォッシュ", "toothpaste": "歯みがき粉", "toothbrush": "歯ブラシ", "menbou": "綿棒", "napkin": "生理用ナプキン", "adultdiaper": "大人用おむつ", "wettissue": "ウェットティッシュ", "trash70": "大きいゴミ袋", "freezer": "保存袋", "gloves": "使い捨て手袋", "kairo": "カイロ", "battery4": "乾電池（単4）", "catlitter": "猫砂", "petsheet": "ペットシーツ", "powdermilk": "粉ミルク",
         "sesameoil": "ごま油", "olive": "オリーブオイル", "vinegar": "お酢", "mirin": "みりん", "ryorishu": "料理酒", "mayo": "マヨネーズ", "miso": "みそ", "curry": "カレールウ", "dishwasher": "食洗機用洗剤", "kbleach": "キッチン用漂白剤", "wrap": "ラップ", "foil": "アルミホイル", "cooksheet": "クッキングシート", "papercup": "紙コップ", "paperplate": "紙皿", "powderdet": "粉末洗剤", "gelball": "ジェルボール", "bathclean": "お風呂用洗剤", "fabreeze": "消臭スプレー", "jusou": "重曹", "citric": "クエン酸", "floorsheet": "床のシート", "copypaper": "コピー用紙", "floss": "フロス", "interdental": "歯間ブラシ", "cottonpad": "コットン", "contactsol": "コンタクト保存液", "longmilk": "常温牛乳", "amazake": "甘酒", "chips": "ポテトチップス", "cupnoodle": "カップ麺", "dogtreat": "犬のおやつ", "churu": "ちゅ〜る"}
+try:  # 12/4 夜が出した新しい種類の名前（data/okai_cats_extra.json）
+    for _x in json.load(open(os.path.join(R, "data", "okai_cats_extra.json"), encoding="utf-8")).get("cats", []):
+        if _x.get("on"):
+            NAME.setdefault(_x["k"], _x["nm"])
+except Exception:
+    pass
 GROUPS = [("赤ちゃん", ["diaper", "wipes", "powdermilk"]),
           ("紙・日用品", ["tp", "tissue", "wettissue", "trash", "trash70", "gloves", "mask", "kairo", "battery", "battery4", "copypaper"]),
           ("洗濯・掃除", ["detergent", "softener", "bleach", "toiletclean", "alcohol", "powderdet", "gelball", "bathclean", "fabreeze", "jusou", "citric", "floorsheet"]),
