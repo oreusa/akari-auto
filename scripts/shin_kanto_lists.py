@@ -8,7 +8,7 @@ try:
 except ImportError:
     from shin_yari import sell_cfg  # 関東 scripts/shin_yari.py
 
-KIND = [("ie", "家と土地", "#C0532B"), ("hito", "人口", "#2E8B6E")]
+KIND = [("ie", "家と土地", "#C0532B"), ("hito", "人口", "#2E8B6E"), ("akiya", "空き家", "#8A6D3B"), ("kurashi", "世帯・年齢", "#5B6B8C")]
 ODE_NAV = lambda cur: [dict(n, **({"cur": 1} if n["href"] == cur else {})) for n in [
     {"t": "開催中", "ic": "now", "href": "/odekake"}, {"t": "今週末", "ic": "we", "href": "/odekake?w=we"},
     {"t": "いまから", "ic": "map", "href": "/ima"}, {"t": "泊まり", "ic": "inn", "href": "/tomari"}]]
@@ -198,14 +198,18 @@ def build(write, cfg, IT, il, ky, ICONS, KINDS, R, S, TD, PREF, FULL, SLUG):
         for t in towns:
             s_ = tk.get(jis.get(t["p"] + "|" + t["n"]) or "", {})
             if s_.get("p20") and s_.get("p25"): t["pg"] = round((s_["p25"] / s_["p20"] - 1) * 100, 1); t["pn"] = s_["p25"]
+            # 12/4 まちランキングを関西（66本）とそろえる：空き家・年齢・世帯も公式の数字で順位に
+            if s_.get("j23") and s_.get("a23") is not None: t["vr"] = round(s_["a23"] / s_["j23"] * 100, 1); t["an"] = int(s_["a23"])
+            if s_.get("o25") is not None: t["o25"] = round(s_["o25"], 1)
+            if s_.get("h20") and s_.get("h25"): t["hg"] = round((s_["h25"] / s_["h20"] - 1) * 100, 1); t["hn"] = int(s_["h25"])
         NOTE = "※ 市区町村の平均の目安です。家ごとの値段は物件で変わります。"
         POPU = "https://www.stat.go.jp/data/kokusei/2025/index.html"
         rl = []
 
-        def item(title, p, k, head, rows, val, extra, url, lead, ub="出どころの公式ページ"):
+        def item(title, p, k, head, rows, val, extra, url, lead, ub="出どころの公式ページ", fmt=None):
             rk = ranks(rows, val)
-            lines = [f"{r}位 {t['n']}{('（' + t['p'] + '）') if p == '関東' else ''} {pct(t[val])}" + (f"（{t['pn']:,}人）" if val == "pg" and t.get("pn") else "") for r, t in rk]
-            body = head + "\n\n" + "\n".join(lines) + ("\n\n" + extra if extra else "") + "\n\n" + NOTE
+            lines = [f"{r}位 {t['n']}{('（' + t['p'] + '）') if p == '関東' else ''} {fmt(t) if fmt else pct(t[val])}" + (f"（{t['pn']:,}人）" if val == "pg" and t.get("pn") and not fmt else "") for r, t in rk]
+            body = head + "\n\n" + "\n".join(lines) + ("\n\n" + extra if extra else "") + ("\n\n" + NOTE if k == "ie" else "")
             first = rk[0][1]
             rl.append({"t": title, "p": p, "k": k, "d": lead, "body": body, "u": url, "ub": ub, "nomap": 1,
                        "id": "k" + hashlib.sha1(title.encode()).hexdigest()[:6],
@@ -245,14 +249,50 @@ def build(write, cfg, IT, il, ky, ICONS, KINDS, R, S, TD, PREF, FULL, SLUG):
                 item(f"{FULL[p]}の人口｜5年で増えた割合1位は{ps[0]['n']}{pct(ps[0]['pg'])}", p, "hito",
                      f"国勢調査の人口・{FULL[p]}の市区町村の2020年から2025年の増えた割合", ps, "pg",
                      f"{len(ps)}の市区町村のうち、人口が増えた所は{sum(1 for t in ps if t['pg'] > 0)}です。", POPU, "国勢調査 2025年")
+        # 12/4 空き家・65歳以上の割合・世帯・人口の多さ・人口が減った割合（関東全体・東京23区・都県ごと）
+        AKIYA = "https://www.stat.go.jp/data/jyutaku/2023/index.html"
+        fv = lambda t: f"{t['vr']:.1f}%（空き家{t['an']:,}戸）"
+        fo = lambda t: f"{t['o25']:.1f}%"
+        fh = lambda t: pct(t["hg"]) + f"（{t['hn']:,}世帯）"
+        fp = lambda t: f"{t['pn']:,}人"
+        fpd = lambda t: pct(t["pg"]) + f"（{t['pn']:,}人）"
+
+        def more(p, nm, ts):
+            if len(ts) < 5: return
+            pl = p == "関東"; top = (lambda x: x[:30]) if pl else (lambda x: x)
+            v = sorted([t for t in ts if t.get("vr") is not None], key=lambda t: -t["vr"])
+            if len(v) >= 5:
+                item(f"{nm}の空き家の割合｜いちばん多いのは{v[0]['n']}{v[0]['vr']:.1f}%", p, "akiya", f"住宅・土地統計調査（2023年）・{nm}の市区町村の、住宅のうち空き家の割合" + ("。上位30" if pl else ""), top(v), "vr",
+                     f"いちばん少ないのは{v[-1]['n']}の{v[-1]['vr']:.1f}%です。", AKIYA, "住宅・土地統計調査 2023年", fmt=fv)
+            o = sorted([t for t in ts if t.get("o25") is not None], key=lambda t: t["o25"])
+            if len(o) >= 5:
+                item(f"{nm}の若い街｜65歳以上の割合がいちばん低いのは{o[0]['n']}{o[0]['o25']:.1f}%", p, "kurashi", f"国勢調査（2025年）・{nm}の市区町村の、65歳以上の人の割合が低い順" + ("。上位30" if pl else ""), top(o), "o25",
+                     f"いちばん高いのは{o[-1]['n']}の{o[-1]['o25']:.1f}%です。", POPU, "国勢調査 2025年", fmt=fo)
+            h = sorted([t for t in ts if t.get("hg") is not None], key=lambda t: -t["hg"])
+            if len(h) >= 5:
+                item(f"{nm}の世帯｜5年で増えた割合1位は{h[0]['n']}{pct(h[0]['hg'])}", p, "kurashi", f"国勢調査・{nm}の市区町村の、2020年から2025年の世帯の数の増えた割合" + ("。上位30" if pl else ""), top(h), "hg",
+                     f"{len(h)}の市区町村のうち、世帯が増えた所は{sum(1 for t in h if t['hg'] > 0)}です。", POPU, "国勢調査 2025年", fmt=fh)
+            n = sorted([t for t in ts if t.get("pn")], key=lambda t: -t["pn"])
+            if len(n) >= 5:
+                item(f"{nm}の人口の多い市区町村｜1位は{n[0]['n']}{n[0]['pn']:,}人", p, "hito", f"国勢調査（2025年）・{nm}の市区町村の人口の多い順（横浜市・さいたま市など区のある市は区ごと）" + ("。上位30" if pl else ""), top(n), "pn",
+                     f"{len(n)}の市区町村の人口の合計は{sum(t['pn'] for t in n):,}人です。", POPU, "国勢調査 2025年", fmt=fp)
+            d = sorted([t for t in ts if t.get("pg") is not None and t["pg"] < 0], key=lambda t: t["pg"])
+            if len(d) >= 5:
+                item(f"{nm}の人口が減った割合｜いちばん大きいのは{d[0]['n']}{pct(d[0]['pg'])}", p, "hito", f"国勢調査・{nm}の市区町村で、2020年から2025年に人口が減った所（減った割合が大きい順）" + ("。上位30" if pl else ""), top(d), "pg",
+                     f"{len([t for t in ts if t.get('pg') is not None])}の市区町村のうち、人口が減った所は{len(d)}です。", POPU, "国勢調査 2025年", fmt=fpd)
+
+        more("関東", "関東7都県", towns)
+        more("東京", "東京23区", [t for t in towns if t["p"] == "東京" and t["n"].endswith("区")])
+        for p in PREF:  # 東京都は23区と同じ1位が並ぶので、23区の外（多摩・島）だけで順位に
+            more(p, "東京の市町村（23区の外）" if p == "東京" else FULL[p], [t for t in towns if t["p"] == p and not (p == "東京" and t["n"].endswith("区"))])
         if len(rl) >= 5:
             c = copy.deepcopy(cfg("/fudosan-list"))
             c["nav"] = [{"t": "街をさがす", "ic": "find", "href": "/fudosan-list"}, {"t": "ランキング", "ic": "rank", "a": "top", "cur": 1}, {"t": "売りたい", "ic": "sell", "href": "/uru"}, {"t": "いくら？", "ic": "yen", "href": "/ikura"}]
             c["menu"] = {"k": "Home & Land", "items": [["まちランキング", "/ranking", 1]]}
-            c["foot"] = "数字はどれも国・都県の公式の発表です（地価公示・国勢調査）。街の平均で、1軒ずつの値段ではありません。"
+            c["foot"] = "数字はどれも国・都県の公式の発表です（地価公示・国勢調査・住宅・土地統計調査）。街の平均で、1軒ずつの値段ではありません。"
             c["sell"] = sell_cfg(1)
-            write("ranking.html", "/ranking", f"関東まちランキング｜地価・人口の順位を公式の数字で（{len(rl)}本）｜LIFE NOTE", c,
-                  {"items": rl, "page": {"h1": "関東まちランキング", "sub": f"地価・人口の順位を、公式の数字で・{len(rl)}本", "view": "list", "cnt": "本",
+            write("ranking.html", "/ranking", f"関東まちランキング｜地価・人口・空き家の順位を公式の数字で（{len(rl)}本）｜LIFE NOTE", c,
+                  {"items": rl, "page": {"h1": "関東まちランキング", "sub": f"地価・人口・空き家・世帯の順位を、公式の数字で・{len(rl)}本", "view": "list", "cnt": "本",
                                          "K": {k[0]: [k[1], k[2]] for k in KIND if any(x["k"] == k[0] for x in rl)},
                                          "note": "数字は国土交通省・各都県・総務省統計局の公式の発表です。押すと順位の全部と、出どころの公式ページが出ます。"}},
                   "list", f"関東の街を、住宅地の地価の動き・人口の増えた割合など公式の数字で順位にしました（{len(rl)}本）。")
