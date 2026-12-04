@@ -51,18 +51,6 @@
       "checked": "2026-10-24"
     },
     {
-      "title": "ドイツフェスティバル2026",
-      "pref": "東京",
-      "place": "都立青山公園",
-      "when": "10/31〜11/3",
-      "start": "2026-10-31",
-      "ends": "2026-11-03T20:00",
-      "free": true,
-      "note": "六本木の青山公園。11時から（最終日は20時まで）。入場無料（食べ物は別）",
-      "url": "https://www.deutschlandfest.com/",
-      "checked": "2026-10-24"
-    },
-    {
       "title": "六本木ヒルズ けやき坂イルミネーション",
       "pref": "東京",
       "place": "六本木ヒルズ けやき坂",
@@ -914,18 +902,6 @@
       "checked": "2026-11-19"
     },
     {
-      "title": "全国ふるさとフェア2026",
-      "pref": "神奈川",
-      "place": "横浜赤レンガ倉庫",
-      "when": "10/31〜11/3",
-      "start": "2026-10-31",
-      "ends": "2026-11-03T18:00",
-      "free": true,
-      "note": "横浜市中区｜全国の名物が集まる。入場無料",
-      "url": "https://www.furusatofair.com/",
-      "checked": "2026-10-30"
-    },
-    {
       "title": "やまとみらいまつり",
       "pref": "神奈川",
       "place": "大和市文化創造拠点シリウス",
@@ -938,18 +914,6 @@
       "checked": "2026-10-30"
     },
     {
-      "title": "湘南キャンドル2026",
-      "pref": "神奈川",
-      "place": "江の島サムエル・コッキング苑",
-      "when": "10/10〜11/3",
-      "start": "2026-10-10",
-      "ends": "2026-11-03T21:00",
-      "free": false,
-      "note": "藤沢市｜17時からの入苑は500円",
-      "url": "https://enoshima-seacandle.com/event/shonan-candle/",
-      "checked": "2026-10-30"
-    },
-    {
       "title": "湯河原温泉 みかん狩り",
       "pref": "神奈川",
       "place": "湯河原 みかん狩り案内所",
@@ -959,18 +923,6 @@
       "free": false,
       "note": "湯河原町｜食べ放題で大人500円",
       "url": "https://www.yugawara.or.jp/sightseeing/701/",
-      "checked": "2026-10-30"
-    },
-    {
-      "title": "KAWASAKI FESTIVAL 2026",
-      "pref": "神奈川",
-      "place": "川崎駅",
-      "when": "11/1・11/3",
-      "start": "2026-11-01",
-      "ends": "2026-11-03T20:00",
-      "free": false,
-      "note": "川崎市川崎区｜駅のまわりで街のフェス",
-      "url": "https://kawasaki-festival.jp/",
       "checked": "2026-10-30"
     },
     {
@@ -1037,18 +989,6 @@
       "checked": "2026-11-09"
     },
     {
-      "title": "全国ラーメンフェスタ秋の陣 2026 in 春日部",
-      "pref": "埼玉",
-      "place": "ヤマダデンキ Tecc LIFE SELECT 春日部本店",
-      "when": "10/31〜11/3",
-      "start": "2026-10-31",
-      "ends": "2026-11-03T18:00",
-      "free": true,
-      "note": "春日部市｜入場無料。ラーメンは1杯1,000円のチケット制",
-      "url": "https://sites.google.com/view/ramenfesta-archives/2026ramenfesta-akinojin/kasukabe2026",
-      "checked": "2026-10-31"
-    },
-    {
       "title": "大チーバくん展 さかざきちはるとチーバくんの20年",
       "pref": "千葉",
       "place": "千葉県立美術館",
@@ -1061,18 +1001,6 @@
       "checked": "2026-11-09",
       "days": "wd:023456h",
       "opennote": "月曜休館（祝日は開館）"
-    },
-    {
-      "title": "千葉開府900年記念 千葉湊大漁まつり",
-      "pref": "千葉",
-      "place": "千葉ポートパーク",
-      "when": "11/3",
-      "start": "2026-11-03",
-      "ends": "2026-11-03T15:30",
-      "free": true,
-      "note": "千葉市｜10:00〜15:30。小学生以下は稚魚の放流体験（先着100人）",
-      "url": "https://www.city.chiba.jp/keizainosei/keizai/kanko/r8_tairyoumatsuri.html",
-      "checked": "2026-10-31"
     },
     {
       "title": "究極のレインボー花畑 東京ドイツ村",
@@ -1277,18 +1205,6 @@
       "opennote": "月曜休館（祝日は開館）"
     },
     {
-      "title": "第19回かすみがうら祭",
-      "pref": "茨城",
-      "place": "第1常陸野公園",
-      "when": "11/3",
-      "start": "2026-11-03",
-      "ends": "2026-11-03T15:00",
-      "free": true,
-      "note": "かすみがうら市｜入場無料。熱気球体験は大人1,000円",
-      "url": "https://www.kasumigaura-kankou.jp/page/page000986.html",
-      "checked": "2026-11-02"
-    },
-    {
       "title": "こびとづかん こびと大発見",
       "pref": "千葉",
       "place": "東京ドイツ村",
@@ -1394,30 +1310,6 @@
       "free": false,
       "note": "区制80周年の秋の催し。中央区内の各所で行います。内容と料金は公式で確認",
       "url": "https://www.city.chuo.lg.jp/a0016/bunkakankou/kankoujouhou/event/kankousyougyoumaturi.html",
-      "checked": "2026-11-02"
-    },
-    {
-      "title": "神楽坂まち飛びフェスタ2026",
-      "pref": "東京",
-      "place": "神楽坂通り一帯 新宿区",
-      "when": "10/10〜11/3",
-      "start": "2026-10-10",
-      "ends": "2026-11-03T20:00",
-      "free": false,
-      "note": "全41企画の街の文化祭。路上お絵描きと善國寺のアートスクエアは無料。他の企画の料金は公式で確認",
-      "url": "https://www.kanko-shinjuku.jp/event/c085/article_6396.html",
-      "checked": "2026-11-02"
-    },
-    {
-      "title": "東京蚤の市'26 AUTUMN",
-      "pref": "東京",
-      "place": "国営昭和記念公園 みどりの文化ゾーン 立川市",
-      "when": "10/31〜11/3",
-      "start": "2026-10-31",
-      "ends": "2026-11-03T16:30",
-      "free": false,
-      "note": "300組超が出店する骨董・手仕事・古道具のマーケット。ライブステージもあり。入場料は公式のチケットページで確認",
-      "url": "https://tokyonominoichi.com/2026_autumn/",
       "checked": "2026-11-02"
     },
     {
@@ -1549,18 +1441,6 @@
       "checked": "2026-11-02"
     },
     {
-      "title": "第32回 KAWASAKIしんゆり映画祭2026",
-      "pref": "神奈川",
-      "place": "川崎市アートセンター 川崎市麻生区",
-      "when": "10/24〜11/3",
-      "start": "2026-10-24",
-      "ends": "2026-11-03T21:00",
-      "free": false,
-      "note": "10/24・25は小劇場、10/31〜11/3は映像館と小劇場で上映。一般1,300円（前売）〜",
-      "url": "https://kawasaki-ac.jp/movie/theater/detail/?id=002518",
-      "checked": "2026-11-02"
-    },
-    {
       "title": "原作出版80周年 きかんしゃトーマスの世界展",
       "pref": "埼玉",
       "place": "SKIPシティ 彩の国ビジュアルプラザ 映像ミュージアム 川口市",
@@ -1573,30 +1453,6 @@
       "checked": "2026-11-09",
       "days": "wd:023456h",
       "opennote": "月曜休館（祝日は開館）"
-    },
-    {
-      "title": "令和8年「本庄まつり」",
-      "pref": "埼玉",
-      "place": "金鑚神社・駅前通り・中山道 本庄市",
-      "when": "11/2〜11/3",
-      "start": "2026-11-02",
-      "ends": "2026-11-03T19:30",
-      "free": true,
-      "note": "中山道一の山車まつり。11/3は神楽奉納・御神幸祭・山車巡行・前パレード。同日に児玉の「こだま秋まつり」もあり",
-      "url": "https://www.honjo-kanko.jp/topics/none/20261014_10704/",
-      "checked": "2026-11-02"
-    },
-    {
-      "title": "第49回 日本スリーデーマーチ",
-      "pref": "埼玉",
-      "place": "東松山市立松山第一小学校（中央会場） 東松山市",
-      "when": "11/1〜11/3",
-      "start": "2026-11-01",
-      "ends": "2026-11-03T17:00",
-      "free": false,
-      "note": "日本最大のウォーキング大会。参加費は事前登録の大人3日間で3,000円（他区分は公式で確認）",
-      "url": "https://www.pref.saitama.lg.jp/spo-navi/event/higashimatsuyama/3-day-march-49r.html",
-      "checked": "2026-11-02"
     },
     {
       "title": "古舘春一 ハイキュー!!展 挑戦者たち",
@@ -1856,30 +1712,6 @@
       "checked": "2026-11-09",
       "days": "wd:023456h",
       "opennote": "月曜休館（祝日は開館）"
-    },
-    {
-      "title": "第73回 箱根大名行列",
-      "pref": "神奈川",
-      "place": "箱根湯本 箱根町",
-      "when": "11/3",
-      "start": "2026-11-03",
-      "ends": "2026-11-03T16:00",
-      "free": true,
-      "note": "箱根町観光協会の行事一覧に11/3と掲載。時間と場所は観光協会（0460-85-5700）で確認",
-      "url": "https://www.hakone.or.jp/8483",
-      "checked": "2026-11-02"
-    },
-    {
-      "title": "上野東照宮ぼたん苑 ダリア綾なす秋の園",
-      "pref": "東京",
-      "place": "上野東照宮ぼたん苑 台東区",
-      "when": "9/19〜11/3",
-      "start": "2026-09-19",
-      "ends": "2026-11-03T16:30",
-      "free": false,
-      "note": "ダリアと綾なすの秋の園。9:30〜16:30、中学生以上800円・小学生以下無料",
-      "url": "https://uenobotanen.com/schedule/autumn/",
-      "checked": "2026-11-02"
     },
     {
       "title": "都立9庭園 紅葉めぐりスタンプラリー2026",
