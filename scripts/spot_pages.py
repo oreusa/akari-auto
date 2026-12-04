@@ -209,6 +209,57 @@ for f in glob.glob(os.path.join(S, "o", "*.html")):
     _t = re.sub(r'<script type="application/ld\+json">.*?</script>', '', _t, flags=re.S)
     if 'name="robots"' not in _t: _t = _t.replace('</title>', '</title><meta name="robots" content="noindex,follow">', 1)
     open(f, "w", encoding="utf-8").write(_fresh(_t))
+# 12/4 1件ページを「その催しだけの中身」に（Google 11月のコアアップデートで、同じ型の薄いページが検索からほぼ消えた）。
+# 足すのはデータにある事実だけ：集めた時の紹介の文（data/page-spots.json の note・時間や料金でない所）・駅やバスの案内・同じ市区町村で同じ時期のおでかけ・街のページ・よくある質問。無い欄は出さない。
+_NGW = []
+try: _NGW = [re.compile(a) for a, _ in json.load(open(os.path.join(R, "scripts", "ngwords.json"), encoding="utf-8"))["words"]]
+except Exception: pass
+def ng_ok(t): return not any(r.search(t) for r in _NGW)
+_ACC = re.compile(r"(駅|バス停|インター|IC(?![A-Za-z])).{0,14}(徒歩|歩いて|\d+分|直結|下車|すぐ)|シャトルバス|無料バス|臨時バス|送迎バス|路線バス")
+_MEMO = re.compile(r"しない|混同|分ける|一律|ではない|別企画|確認|と異なる|要注意|注意|扱い|書かない|載せない|入れない|判断|不明|未定|だけ見")
+def _segs(note):
+    for sg in [x.strip() for x in (note or "").split("。") if x.strip()]:
+        sg = re.sub(r"^[^｜]{1,14}｜", "", sg)
+        for c in _chunks(sg): yield c
+def intro_of(sp):
+    """紹介の文：時間・料金・休み・駐車場・行き方でない、催しの中身を書いた所だけ"""
+    note = (PSD.get(sp["key"]) or {}).get("note", "")
+    out = []
+    for c in _segs(note):
+        if c.count("（") + c.count("(") != c.count("）") + c.count(")") or re.search(r"\d{1,2}/\d{1,2}|休|営業|日別|予約", c): continue
+        if len(c) < 8 or _MEMO.search(c) or _TM.search(c) or _PR.search(c) or _NT.search(c) or _ACC.search(c) or c.startswith("駐車場") or "公式" in c or re.match(r"^\d{1,2}/\d{1,2}", c): continue
+        if c in sp["name"] or c in (sp["place"] or "") or (sp["place"] and sp["place"].split(" ")[0] in c and len(c) < len(sp["place"]) + 4): continue
+        if c not in out: out.append(c)
+    t = "。".join(out[:3]).strip("、。 ")
+    return t + "。" if len(t) >= 12 and ng_ok(t) else ""
+def access_of(sp, mo):
+    """行き方：駅・バス・シャトルの案内（集めた時の文と、公式で確かめた文から）"""
+    out = []
+    for c in list(_segs((PSD.get(sp["key"]) or {}).get("note", ""))) + list(_segs(mo.get("note", ""))):
+        c = re.sub(r"^休み：", "", c)
+        if _ACC.search(c) and not re.search(r"予約|乗車駅|発車", c) and not _MEMO.search(c) and not _YEN.search(c) and len(c) <= 60 and c not in out: out.append(c)
+    t = "。".join(out[:3]).strip("、。 ")
+    return t + "。" if t and ng_ok(t) else ""
+_MACHI = None
+def machi_of(city):
+    global _MACHI
+    if _MACHI is None:
+        _MACHI = {}
+        for f in glob.glob(os.path.join(S, "machi", "*.html")):
+            try: m = re.search(r"<title>([^<｜|]*?)の地価", open(f, encoding="utf-8").read(3000))
+            except Exception: m = None
+            if m: _MACHI[m.group(1)] = "/machi/" + os.path.basename(f)[:-5]
+    ks = [k for k in _MACHI if city and (city.startswith(k) or k.startswith(city))]
+    if not ks: return "", ""
+    k = max(ks, key=len)
+    return k, _MACHI[k]
+def city_of(sp):
+    m = re.search(r"\s+(?:" + re.escape(FU[sp["pref"]]) + r")?(\S+[市区町村])$", sp["place"] or "")
+    return m.group(1) if m else ""
+def overlap(a, b):
+    """日程が重なるか（日の分からない物は外す）"""
+    if not (a["st"] and b["st"]): return False
+    return a["st"] <= (b["en"] or b["st"]) and b["st"] <= (a["en"] or a["st"])
 urls = []
 # 11/23 夜の見回り（関西と同じ）：料金・年齢の言葉（「小学生以下は無料」など）は場所に使わない
 for _o in spots:
@@ -293,10 +344,35 @@ for sp in spots:
     except Exception:
         msvg = ""
     mapd = f'<div class="tmap">{msvg}<p>{e(lbl)}の場所（{e(fu)}）</p></div>' if msvg and "<circle" in msvg else ""
-    page = head(title, desc, canon, {"@context": "https://schema.org", "@graph": [ev, bc]}, pc)
+    # 12/4 その催しだけの中身
+    _city = city_of(sp)
+    intro = intro_of(sp)
+    acc = access_of(sp, mo)
+    same = [o for o in spots if o is not sp and o["pref"] == p and _city and city_of(o) == _city and overlap(sp, o)][:6]
+    _sid = {o["id"] for o in same}
+    mk, mu = machi_of(_city)
+    faq = [(f"{nm}はいつ開かれますか？" if sp["st"] else f"{nm}はいつ行けばいいですか？", f"{when}です。" if sp["st"] else f"{when}です（年によって変わります）。"),
+           (f"{nm}の場所はどこですか？", f"{where}です。")]
+    if sp["free"]: faq.append((f"{nm}の入場料は？", "入場は無料です。" + (f"ほかに、{mo['price'].rstrip('。')}。" if mo.get("price") else "")))
+    elif mo.get("price"): faq.append((f"{nm}の料金は？", f"{mo['price'].rstrip('。')}です。"))
+    if mo.get("time"): faq.append((f"{nm}の時間は？", f"{mo['time'].rstrip('。')}です。"))
+    if mo.get("park"): faq.append((f"{nm}に駐車場はありますか？", f"駐車場は{mo['park'].rstrip('。')}です。"))
+    faq = [(q_, a_) for q_, a_ in faq if ng_ok(q_ + a_)]
+    xs = ""
+    if intro: xs += f'<h2>どんなおでかけ？</h2><p class="lead">{e(intro)}</p><p class="cap">集めた時に公式ページで確かめた内容です。</p>'
+    if acc:
+        xs += (f'<h2>行き方</h2><p class="lead">{e(acc)}</p>'
+               + (f'<div class="act"><a class="g" href="https://www.google.com/maps/dir/?api=1&amp;destination={e(urllib.parse.quote(sp["q"]))}" target="_blank" rel="noopener" data-k="1件｜行き方">いる場所からの道順を地図アプリで見る</a></div>' if sp["q"] else ""))
+    xs2 = ""
+    if same: xs2 += f'<h2>{e(_city)}で同じ時期のおでかけ</h2><p class="cap">{e(nm)}と日程が重なる、同じ{e(_city)}のおでかけです。</p>' + "".join(card(o) for o in same)
+    if mu: xs2 += f'<h2>{e(mk)}の街のこと</h2><p class="lead">{e(mk)}の住宅地の地価や、家と土地の相場は、街のページにまとめています。</p><a class="back" href="{mu}" data-k="1件｜この街の相場">{e(mk)}の家と土地の相場を見る</a>'
+    if len(faq) >= 2: xs2 += '<h2>よくある質問</h2>' + "".join(f'<p class="lead"><b>{e(q_)}</b><br>{e(a_)}</p>' for q_, a_ in faq)
+    near = [o for o in spots if o is not sp and o["pref"] == p and o["id"] not in _sid][:6]
+    graph = [ev, bc] + ([{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q_, "acceptedAnswer": {"@type": "Answer", "text": a_}} for q_, a_ in faq]}] if len(faq) >= 2 else [])
+    page = head(title, desc, canon, {"@context": "https://schema.org", "@graph": graph}, pc)
     page += f"""<div class="head"><img src="/logo-s.png" width="60" height="60" alt="LIFE NOTE のロゴ"><div class="en">{SLUG[p].upper()} ─ ODEKAKE</div>
 <h1>{e(nm)}<span>{"" if yr in nm else yr + " "}日程・場所</span></h1><p class="sub">{e(where)}</p><div class="upd">{UPD} 確認</div></div>
-<div class="big">{big}</div>{mapd}<p class="lead">{e(lead)}</p><div class="act">{act}</div>{yh}
+<div class="big">{big}</div>{mapd}<p class="lead">{e(lead)}</p><div class="act">{act}</div>{xs}{yh}{xs2}
 <h2>{e(p)}のほかのおでかけ</h2>{"".join(card(o) for o in near)}{prefnav(p)}
 <a class="back" href="/odekake-{SLUG[p]}">{e(p)}おでかけリストへ</a><a class="back" href="/odekake" style="margin-top:14px">関東おでかけリストへ</a>
 <div class="note">日程や料金は変わることがあります。出かける前に、必ず公式ページで確かめてください。{"<br>「近くの宿」のリンクは広告です。" if ads else ""}</div>
