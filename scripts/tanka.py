@@ -236,6 +236,13 @@ RMIN = {"water": 1000, "soda": 1000, "rice": 1000, "tp": 1000,
         "diaper": 0,
         "coffee": 50, "trash": 50, "pasta": 50, "battery": 50, "tissue": 50, "wipes": 50, "tea": 50}
 RMIN_NEW = 100
+# 12/4 足した種類（調味料・掃除用品など）は1商品のレビューが少ない（本番で キャノーラ油・薄力粉・70Lゴミ袋 が100件に届かず0件）
+#   → 20件・★4.0以上（名の知れたメーカーは10件）。前からの種類は今までどおり
+NEW1204 = ("mugicha sports cola vjuice soymilk noodle oatmeal nuts instcoffee sugar flour soy oil bleach toiletclean alcohol conditioner handsoap "
+           "mouthwash toothpaste toothbrush menbou napkin adultdiaper wettissue trash70 freezer gloves kairo battery4 catlitter petsheet powdermilk "
+           "sesameoil olive vinegar mirin ryorishu mayo miso curry dishwasher kbleach wrap foil cooksheet papercup paperplate powderdet gelball "
+           "bathclean fabreeze jusou citric floorsheet copypaper floss interdental cottonpad contactsol longmilk amazake chips cupnoodle dogtreat churu").split()
+RMIN.update({k: 20 for k in NEW1204})
 NGKW = "ふるさと 定期便 お試し サンプル"  # 楽天の検索で先に外す（30件の枠を使わない）
 NG = ("ふるさと", "定期", "お試し", "サンプル")
 KIND = {"tea": "vol", "coffee": "vol", "detergent": "vol", "softener": "vol", "shampoo": "vol", "bodysoap": "vol", "dish": "vol",
@@ -411,6 +418,7 @@ def _clean_names(o):
 
 def z2h(s):
     t = str(s).translate(str.maketrans("０１２３４５６７８９．，ｍｌＭＬｋｇＫＧｘＸ＊*", "0123456789.,mlMLkgKG××××"))
+    t = re.sub(r"(?<=[gLl個本枚袋])\s*[xX]\s*(?=\d)", "×", t)  # 12/4「1000gx2個」の x も掛ける
     t = re.sub(r"(?<=\d),(?=\d{3}(?!\d))", "", t)  # 2,580g → 2580g
     t = re.sub(r"1\s*(?:枚|本|個|kg|L)\s*(?:あたり|当たり)[^\s　]*", " ", t)  # 「1枚あたり12円」は量ではない
     # 11/3 「※お一人様5個まで」を5個入りと読んでいた（ドッグフード1.5kgが7.5kgに）→ 買える数の決まりは量ではない
@@ -934,8 +942,7 @@ def main():
         cats = [{"rmin": RMIN.get(c["key"], RMIN_NEW)} | c | {"yh": c.get("yahoo") or [], "amz": c.get("amazon") or []} for c in cached]
         # 12/4 オーナー「お買い物21種類？少なすぎない？」→ 種類を足した時は、足した物だけすぐ楽天に聞く（10時間待たない）。
         #   その回に取れなかった物は、次の取り直しまで聞き直さない（tried）
-        REDO, REDO_ID = {"cola", "napkin", "flour", "oatmeal", "nuts", "soy", "adultdiaper", "freezer", "alcohol", "oil", "toiletclean", "conditioner",
-                         "mouthwash", "menbou", "trash70"}, "1204b"  # 12/4 読みまちがい・0件を直した種類：前の結果を捨ててすぐ聞き直す（REDO_ID ごとに1回だけ）
+        REDO, REDO_ID = set(NEW1204), "1204c"  # 12/4 読みまちがい・0件を直した種類：前の結果を捨ててすぐ聞き直す（REDO_ID ごとに1回だけ）
         if d.get("redo") != REDO_ID:
             cats = [c for c in cats if c["key"] not in REDO]
             d["tried"] = [k for k in (d.get("tried") or []) if k not in REDO]
