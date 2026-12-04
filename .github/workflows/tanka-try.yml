@@ -1,5 +1,7 @@
 name: tanka-try
 on:
+  pull_request:
+    paths: ['.github/workflows/tanka-try.yml', 'scripts/tanka.py']
   push:
     branches: [claude/project-thread-bzimav]
 jobs:
