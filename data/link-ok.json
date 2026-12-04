@@ -134,7 +134,7 @@
  "https://event.gardenplace.jp/special/2026baccarat/": {
   "at": "2026-12-04",
   "ok": false,
-  "sec": 15.3,
+  "sec": 15.1,
   "why": "<urlopen error timed out>"
  },
  "https://files.city.shibuya.tokyo.jp/assets/12995aba8b194961be709ba879857f70/9ffc92f6b95640acbc0d7c6d20554a46/20261201_special_web_mix.pdf": {
@@ -2463,13 +2463,13 @@
  "https://tokorozawa-sakuratown.com/event_all/christmasmarche2026.html": {
   "at": "2026-12-04",
   "ok": false,
-  "sec": 8.7,
+  "sec": 9.9,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-04",
   "ok": false,
-  "sec": 6.9,
+  "sec": 7.9,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
