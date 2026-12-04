@@ -270,6 +270,8 @@ def overlap(a, b):
     """日程が重なるか（日の分からない物は外す）"""
     if not (a["st"] and b["st"]): return False
     return a["st"] <= (b["en"] or b["st"]) and b["st"] <= (a["en"] or a["st"])
+# 12/4 夜の回：同じ催しが2枚（重複 → 正）。2枚目は正のページへ canonical・サイトマップに入れない（関西 odekake_spot.py の SAME と同じ）
+SAME = {"79738df2": "a0f2dbd3", "69f9a5a0": "d5a37c41"}  # 上野スカイブリッジ・古代蓮の里
 urls = []
 # 11/23 夜の見回り（関西と同じ）：料金・年齢の言葉（「小学生以下は無料」など）は場所に使わない
 for _o in spots:
@@ -311,7 +313,7 @@ for sp in spots:
     if mo.get("note"): lead += mo["note"]
     title = f"{nm if yr in nm else nm + " " + yr}｜{'・'.join(has) + '・' if has else ''}日程・場所{'' if len(has) > 1 else ('・入場無料' if sp['free'] else '・アクセス')}（{fu}）｜LIFE NOTE"
     desc = f"{nm}（{where}）の{yr}年の日程は{when}。{'入場無料。' if sp['free'] else ''}{('時間は' + mo['time'] + '。') if mo.get('time') else ''}{('料金は' + mo['price'] + '。') if mo.get('price') else ''}公式ページ、地図、近くの宿をまとめました。{UPD}確認。"
-    canon = f"{BASE}/o/{sp['id']}"
+    canon = f"{BASE}/o/{SAME.get(sp['id'], sp['id'])}"
     ev = {"@type": "Event", "name": nm, "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled",
           "location": {"@type": "Place", "name": sp["place"] or fu, "address": {"@type": "PostalAddress", "addressRegion": fu, "addressCountry": "JP"}}, "url": sp["url"]}
     if sp["st"]: ev["startDate"] = sp["st"]
@@ -392,7 +394,7 @@ for sp in spots:
 <div class="ft">LIFE NOTE ─ 関東おでかけリスト</div></div></body></html>
 """
     open(os.path.join(S, "o", sp["id"] + ".html"), "w", encoding="utf-8").write(page)
-    urls.append(canon)
+    if sp['id'] not in SAME: urls.append(canon)
 
 # 都県ごとのページ（「東京 イベント 今週末」などで探す人向け）
 for p, fu in FU.items():
