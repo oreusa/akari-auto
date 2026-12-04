@@ -1,31 +1,31 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "now": {
-  "views": 304,
-  "come": 27,
+  "views": 303,
+  "come": 16,
   "post": 0,
-  "ask": 30,
+  "ask": 0,
   "cost": 0,
-  "open": 22,
+  "open": 0,
   "sent": 0,
   "buy": 0,
   "days": 7
  },
  "prev": {
-  "views": 420,
-  "come": 64,
+  "views": 433,
+  "come": 74,
   "post": 0,
-  "ask": 13,
+  "ask": 30,
   "cost": 0,
-  "open": 0,
+  "open": 22,
   "sent": 0,
   "buy": 1,
   "days": 7
  },
  "kino": {
-  "day": "2026-12-03",
-  "views": 22,
-  "come": 4,
+  "day": "2026-12-04",
+  "views": 94,
+  "come": 5,
   "post": 0,
   "ask": 0,
   "open": 0,
@@ -35,23 +35,23 @@
  "slots": [
   {
    "name": "x2116",
-   "n": 6
-  },
-  {
-   "name": "x0716",
-   "n": 4
+   "n": 5
   },
   {
    "name": "x1816",
    "n": 4
   },
   {
-   "name": "x1216",
-   "n": 3
+   "name": "t1815",
+   "n": 2
   },
   {
-   "name": "x0916",
-   "n": 2
+   "name": "x2100",
+   "n": 1
+  },
+  {
+   "name": "x1815",
+   "n": 1
   }
  ],
  "weak": "HPに来る人が少ない",
