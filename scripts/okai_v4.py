@@ -35,10 +35,9 @@ SITE = os.path.join(R, "site")
 NAME = {"water": "水", "soda": "炭酸水", "rice": "お米", "tp": "トイレットペーパー", "tea": "お茶", "coffee": "コーヒー",
         "detergent": "洗濯洗剤", "softener": "柔軟剤", "shampoo": "シャンプー", "bodysoap": "ボディソープ", "dish": "食器用洗剤",
         "tissue": "ティッシュ", "diaper": "おむつ", "wipes": "おしりふき", "trash": "ゴミ袋", "battery": "乾電池", "mask": "マスク",
-        "pasta": "パスタ", "beans": "コーヒー豆", "dogfood": "ドッグフード", "catfood": "キャットフード", "greentea": "緑茶の茶葉"}
-GROUPS = [("赤ちゃん", ["diaper", "wipes"]), ("紙・日用品", ["tp", "tissue", "trash", "mask", "battery"]),
-          ("洗濯・お風呂・台所", ["detergent", "softener", "shampoo", "bodysoap", "dish"]),
-          ("飲み物・食べ物", ["water", "tea", "greentea", "soda", "coffee", "beans", "rice", "pasta"]), ("ペット", ["dogfood", "catfood"])]
+        "pasta": "パスタ", "beans": "コーヒー豆", "dogfood": "ドッグフード", "catfood": "キャットフード", "greentea": "緑茶の茶葉", "protein": "プロテイン",
+        "mugicha": "麦茶", "sports": "スポーツドリンク", "cola": "コーラ・サイダー", "vjuice": "野菜ジュース", "soymilk": "豆乳", "noodle": "うどん・そば", "oatmeal": "オートミール", "nuts": "ミックスナッツ", "instcoffee": "インスタントコーヒー", "sugar": "砂糖", "flour": "小麦粉", "soy": "しょうゆ", "oil": "サラダ油", "bleach": "衣類の漂白剤", "toiletclean": "トイレ用洗剤", "alcohol": "除菌アルコール", "conditioner": "コンディショナー", "handsoap": "ハンドソープ", "mouthwash": "マウスウォッシュ", "toothpaste": "歯みがき粉", "toothbrush": "歯ブラシ", "menbou": "綿棒", "napkin": "生理用ナプキン", "adultdiaper": "大人用おむつ", "wettissue": "ウェットティッシュ", "trash70": "大きいゴミ袋", "freezer": "保存袋", "gloves": "使い捨て手袋", "kairo": "カイロ", "battery4": "乾電池（単4）", "catlitter": "猫砂", "petsheet": "ペットシーツ", "powdermilk": "粉ミルク"}
+GROUPS = [("赤ちゃん", ["diaper", "wipes", "powdermilk"]), ("紙・日用品", ["tp", "tissue", "wettissue", "trash", "trash70", "freezer", "gloves", "mask", "kairo", "battery", "battery4"]), ("洗濯・掃除", ["detergent", "softener", "bleach", "toiletclean", "alcohol"]), ("お風呂・洗面", ["shampoo", "conditioner", "bodysoap", "handsoap", "toothpaste", "toothbrush", "mouthwash", "menbou", "napkin", "adultdiaper"]), ("台所", ["dish", "soy", "oil", "sugar", "flour"]), ("飲み物", ["water", "tea", "mugicha", "soda", "cola", "sports", "vjuice", "soymilk", "coffee", "instcoffee", "beans", "greentea"]), ("食べ物", ["rice", "pasta", "noodle", "oatmeal", "nuts", "protein"]), ("ペット", ["dogfood", "catfood", "catlitter", "petsheet"])]
 POP = ["tissue", "tp", "diaper", "water", "detergent", "softener", "rice", "catfood"]
 # 探す言葉（ひらがな・言いかえ）→ 種類
 SYN = {"といれっとぺーぱー": "tp", "といぺ": "tp", "とイレ": "tp", "てぃっしゅ": "tissue", "はなかみ": "tissue", "おむつ": "diaper", "オムツ": "diaper",
@@ -48,7 +47,8 @@ SYN = {"といれっとぺーぱー": "tp", "といぺ": "tp", "とイレ": "tp"
        "洗濯": "detergent", "じゅうなん": "softener", "柔軟": "softener", "しゃんぷー": "shampoo", "ぼでぃそーぷ": "bodysoap",
        "ボディ": "bodysoap", "しょっき": "dish", "食器": "dish", "台所": "dish", "ごみ": "trash", "ゴミ": "trash", "ごみぶくろ": "trash",
        "でんち": "battery", "電池": "battery", "ますく": "mask", "ぱすた": "pasta", "スパゲッティ": "pasta", "ドッグ": "dogfood", "犬": "dogfood",
-       "いぬ": "dogfood", "茶葉": "greentea", "お茶っぱ": "greentea", "おちゃっぱ": "greentea", "煎茶": "greentea", "キャット": "catfood", "猫": "catfood", "ねこ": "catfood"}
+       "いぬ": "dogfood", "茶葉": "greentea", "お茶っぱ": "greentea", "おちゃっぱ": "greentea", "煎茶": "greentea", "キャット": "catfood", "猫": "catfood", "ねこ": "catfood",
+       "むぎちゃ": "mugicha", "ぽかり": "sports", "すぽーつ": "sports", "こーら": "cola", "さいだー": "cola", "やさい": "vjuice", "とうにゅう": "soymilk", "うどん": "noodle", "そば": "noodle", "そうめん": "noodle", "おーと": "oatmeal", "なっつ": "nuts", "いんすたんと": "instcoffee", "さとう": "sugar", "こむぎ": "flour", "はくりき": "flour", "しょうゆ": "soy", "醤油": "soy", "あぶら": "oil", "油": "oil", "ひょうはく": "bleach", "はいたー": "bleach", "といれせんざい": "toiletclean", "あるこーる": "alcohol", "除菌": "alcohol", "こんでぃしょなー": "conditioner", "りんす": "conditioner", "リンス": "conditioner", "はんどそーぷ": "handsoap", "手洗い": "handsoap", "まうすうぉっしゅ": "mouthwash", "うがい": "mouthwash", "はみがき": "toothpaste", "はぶらし": "toothbrush", "めんぼう": "menbou", "なぷきん": "napkin", "生理": "napkin", "かいご": "adultdiaper", "介護": "adultdiaper", "うぇっと": "wettissue", "じっぷろっく": "freezer", "ジップロック": "freezer", "ほぞん": "freezer", "てぶくろ": "gloves", "かいろ": "kairo", "たん4": "battery4", "単4": "battery4", "ねこずな": "catlitter", "ぺっとしーつ": "petsheet", "こなみるく": "powdermilk", "ミルク": "powdermilk", "ぷろていん": "protein"}
 # 1か月に使う量のボタン（その人が選ぶ。燈が決めつけない）。count=何個入りで数える物
 USE = {"tissue": ("箱", [2, 5, 10], "count"), "tp": ("ロール", [4, 8, 16], "count"), "diaper": ("枚", [150, 210, 300], "q"),
        "wipes": ("枚", [200, 400, 800], "q"), "trash": ("枚", [30, 60, 120], "q"), "battery": ("本", [2, 4, 8], "q"),

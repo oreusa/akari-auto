@@ -1,5 +1,5 @@
 """11/10 オーナーOK「いつもの物」（見本 v2）→ /okaimono のはじめの画面。
-?k= が無い時に出す：次のセールの帯・いつもの物（この端末に保存）・きょうお得な物・21種類の絵のボタン。
+?k= が無い時に出す：次のセールの帯・いつもの物（この端末に保存）・きょうお得な物・種類ごとの絵のボタン。
 初めての人は「いつも買う物をえらぶ」→「◯つで始める」。種類を押すと今までの くらべる画面（?k=）へ。
 しるし：値下がり中＝いちばん安い物の値段が、しらべた日の中で今いちばん安く、3%以上下がった（price-history）。
         お得＝しらべた物の平均より25%以上安い（L・kgが混ざる種類は単位がちがうので出さない）。
@@ -7,7 +7,7 @@
 okai_v4.py が読み込む（JS は v4 の JS の中で動く：C・st・MY・pick・months などを使う）。"""
 import json
 
-# 21種類の線の絵（24x24）
+# 種類ごとの線の絵（24x24）
 ICON = {
  "water": '<path d="M10 2.5h4v2.2l1.6 2.3V20a1 1 0 0 1-1 1H9.4a1 1 0 0 1-1-1V7l1.6-2.3z"/><path d="M8.4 11.5h7.2M8.4 16.5h7.2"/>',
  "soda": '<path d="M10 2.5h4v2.2l1.6 2.3V20a1 1 0 0 1-1 1H9.4a1 1 0 0 1-1-1V7l1.6-2.3z"/><circle cx="11" cy="16" r=".9"/><circle cx="13" cy="13" r=".7"/><circle cx="11.5" cy="10.5" r=".6"/>',
@@ -31,9 +31,43 @@ ICON = {
  "dogfood": '<path d="M8.6 8.6l6.8 6.8"/><circle cx="6.6" cy="8.4" r="2"/><circle cx="8.4" cy="6.6" r="2"/><circle cx="15.6" cy="17.4" r="2"/><circle cx="17.4" cy="15.6" r="2"/>',
  "catfood": '<path d="M4.5 13.5a7.5 5 0 0 0 15 0z"/><path d="M8 13.5l1-5 2 1.8h2l2-1.8 1 5"/>',
  "greentea": '<path d="M12 20c-4-3-6.5-6.5-6-11 3.5-.5 6.5 1.5 6 5.5"/><path d="M12 20c4-3 6.5-6.5 6-11-3.5-.5-6.5 1.5-6 5.5"/><path d="M12 20V10"/>',
+ "mugicha": "<path d=\"M10 2.5h4v2.2l1.6 2.3V20a1 1 0 0 1-1 1H9.4a1 1 0 0 1-1-1V7l1.6-2.3z\"/><path d=\"M8.4 11.5h7.2M8.4 16.5h7.2\"/><path d=\"M12 12.8v2.4\"/>",
+ "sports": "<path d=\"M10 2.5h4v2.2l1.6 2.3V20a1 1 0 0 1-1 1H9.4a1 1 0 0 1-1-1V7l1.6-2.3z\"/><path d=\"M8.4 12l7.2-2.5M8.4 16l7.2-2.5\"/>",
+ "cola": "<path d=\"M9.5 2.5h5M10 2.5v3c-1.6 1.2-2 2.6-2 4.5v10a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V10c0-1.9-.4-3.3-2-4.5v-3\"/><path d=\"M11 13.5h.01M13 16h.01M12.5 11.5h.01\"/>",
+ "vjuice": "<path d=\"M7 7l2-4h6l2 4v13.5H7z\"/><path d=\"M7 7h10\"/><path d=\"M12 17c-2-1-2.5-3-1.5-5 1.5.5 2.5 2 1.5 5zM12 17c1.5-1.5 3-1.5 3.5-1\"/>",
+ "soymilk": "<path d=\"M7 7l2-4h6l2 4v13.5H7z\"/><path d=\"M7 7h10\"/><ellipse cx=\"12\" cy=\"14\" rx=\"2.2\" ry=\"3\" transform=\"rotate(25 12 14)\"/>",
+ "noodle": "<path d=\"M4 12h16a8 8 0 0 1-16 0z\"/><path d=\"M7 12V5M10 12V4M13 12V4M16 12V5\"/>",
+ "oatmeal": "<path d=\"M4 12h16a8 8 0 0 1-16 0z\"/><path d=\"M8 9.5l1-1M11 9l1 .8M14.5 9.5l1-1M10 6.5l.8.8M13.5 6l.8.8\"/>",
+ "nuts": "<path d=\"M12 4c3.5 0 6 2.6 6 6.2 0 4.6-3.2 9.8-6 9.8s-6-5.2-6-9.8C6 6.6 8.5 4 12 4z\"/><path d=\"M12 4v16\"/>",
+ "instcoffee": "<path d=\"M7 7.5h10v11.5a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 7 19z\"/><path d=\"M6.5 4h11v3.5h-11z\"/><path d=\"M9.5 12.5h5v4h-5z\"/>",
+ "sugar": "<path d=\"M5 9l7-4 7 4v8l-7 4-7-4z\"/><path d=\"M5 9l7 4 7-4M12 13v8\"/>",
+ "flour": "<path d=\"M6 7.5c0-2 1.5-3 6-3s6 1 6 3V20a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z\"/><path d=\"M12 10v7M12 13l-2-2M12 13l2-2M12 16l-2-2M12 16l2-2\"/>",
+ "soy": "<path d=\"M10.5 2.5h3v3c2.5 1.5 3.5 3.5 3.5 6V20a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1v-8.5c0-2.5 1-4.5 3.5-6z\"/><path d=\"M7 14h10\"/>",
+ "oil": "<path d=\"M10.5 2.5h3v2.5l1.5 1.5V20a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1V6.5l1.5-1.5z\"/><path d=\"M12 11c-1.4 1.8-1.8 2.8-1.8 3.6a1.8 1.8 0 0 0 3.6 0c0-.8-.4-1.8-1.8-3.6z\"/>",
+ "bleach": "<path d=\"M9 2.5h4v2.5h2.5a1.5 1.5 0 0 1 1.5 1.5V20a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V8z\"/><path d=\"M10 13.5l1.5 1.5 3-3.5\"/>",
+ "toiletclean": "<path d=\"M9 2.5h5l2 3.5h-3v1.5h1.5a1.5 1.5 0 0 1 1.5 1.5V20a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V9a1.5 1.5 0 0 1 1.5-1.5H11V6z\"/><path d=\"M10 14.5c1.5 1 2.5 1 4 0\"/>",
+ "alcohol": "<path d=\"M10 2.5h4v3h-4z\"/><path d=\"M8 7.5h8v12a1.5 1.5 0 0 1-1.5 1.5h-5A1.5 1.5 0 0 1 8 19.5z\"/><path d=\"M12 11.5v5M9.5 14h5\"/>",
+ "conditioner": "<path d=\"M7.5 10h9v9.5a1.5 1.5 0 0 1-1.5 1.5H9a1.5 1.5 0 0 1-1.5-1.5z\"/><path d=\"M10 10V7.5h4V10M12 7.5V4\"/><path d=\"M10 14c1-1 3-1 4 0M10 17c1-1 3-1 4 0\"/>",
+ "handsoap": "<path d=\"M7.5 11h9v8.5a1.5 1.5 0 0 1-1.5 1.5H9a1.5 1.5 0 0 1-1.5-1.5z\"/><path d=\"M10.5 11V8h3v3M12 8V5.5h4\"/><circle cx=\"18.5\" cy=\"8\" r=\"1\"/>",
+ "mouthwash": "<path d=\"M9 2.5h6v3H9z\"/><path d=\"M8 5.5h8l1 3V20a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V8.5z\"/><path d=\"M7 13c2 1 3-1 5 0s3 1 5 0\"/>",
+ "toothpaste": "<path d=\"M5 8.5h10l4 3.5-4 3.5H5z\"/><path d=\"M19 12h1.5M8 8.5v7M5 8.5c-1 1-1 6 0 7\"/>",
+ "toothbrush": "<path d=\"M3.5 18.5l11-11\"/><path d=\"M14.5 7.5l2-2 3 3-2 2z\"/><path d=\"M15.5 4.5l1-1M18.5 4.5l1 1M19.5 7.5l1 1\"/>",
+ "menbou": "<path d=\"M6.5 17.5l11-11\"/><ellipse cx=\"18.3\" cy=\"5.7\" rx=\"1.6\" ry=\"2.4\" transform=\"rotate(45 18.3 5.7)\"/><ellipse cx=\"5.7\" cy=\"18.3\" rx=\"1.6\" ry=\"2.4\" transform=\"rotate(45 5.7 18.3)\"/>",
+ "napkin": "<path d=\"M8 4.5h8a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2z\"/><path d=\"M9.5 8c1.5-1 3.5-1 5 0v8c-1.5 1-3.5 1-5 0z\"/>",
+ "adultdiaper": "<path d=\"M3.5 7h17l-2 6.2c-1.1 3.8-4 5.8-6.5 5.8s-5.4-2-6.5-5.8z\"/><path d=\"M3.5 7l4.5 3.2M20.5 7L16 10.2\"/><path d=\"M10 13.5h4\"/>",
+ "wettissue": "<rect x=\"3.5\" y=\"7\" width=\"17\" height=\"11\" rx=\"3\"/><path d=\"M8.5 10h7v2.5h-7z\"/><path d=\"M12 3.5c-1 1.4-1.4 2-1.4 2.6a1.4 1.4 0 0 0 2.8 0c0-.6-.4-1.2-1.4-2.6z\"/>",
+ "trash70": "<path d=\"M5 9h14l-1.2 12H6.2z\"/><path d=\"M7.5 9c0-2.3 1.8-3.5 4.5-3.5s4.5 1.2 4.5 3.5\"/><path d=\"M10.5 5.5L9.5 3M13.5 5.5l1-2.5\"/><path d=\"M9 14h6\"/>",
+ "freezer": "<rect x=\"4.5\" y=\"5.5\" width=\"15\" height=\"14.5\" rx=\"1.5\"/><path d=\"M4.5 9h15\"/><path d=\"M12 12v5M9.8 13.2l4.4 2.6M14.2 13.2l-4.4 2.6\"/>",
+ "gloves": "<path d=\"M8 21v-5l-2.5-4.5a1.2 1.2 0 0 1 2-1.3L9 12V5a1.2 1.2 0 0 1 2.4 0v5V4a1.2 1.2 0 0 1 2.4 0v6V5a1.2 1.2 0 0 1 2.4 0v5.5V7a1.2 1.2 0 0 1 2.3 0v8l-1.5 6z\"/>",
+ "kairo": "<rect x=\"5\" y=\"4.5\" width=\"14\" height=\"16\" rx=\"2.5\"/><path d=\"M9.5 9.5c0 1.3 1 1.3 1 2.6s-1 1.3-1 2.6M13.5 9.5c0 1.3 1 1.3 1 2.6s-1 1.3-1 2.6\"/>",
+ "battery4": "<rect x=\"9\" y=\"5\" width=\"6\" height=\"15.5\" rx=\"1.2\"/><path d=\"M11 3h2v2h-2z\"/><path d=\"M12 10v4M10.5 12h3\"/>",
+ "catlitter": "<path d=\"M4 11h16l-1.5 9.5h-13z\"/><path d=\"M8 11l1-4.5 2 1.8h2l2-1.8 1 4.5\"/><path d=\"M8 15h.01M12 16.5h.01M15.5 14.5h.01\"/>",
+ "petsheet": "<rect x=\"4\" y=\"5\" width=\"16\" height=\"14\" rx=\"1.5\"/><circle cx=\"12\" cy=\"13.5\" r=\"2\"/><circle cx=\"9\" cy=\"10\" r=\"1\"/><circle cx=\"12\" cy=\"8.8\" r=\"1\"/><circle cx=\"15\" cy=\"10\" r=\"1\"/>",
+ "powdermilk": "<path d=\"M6 7.5h12v12a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 6 19.5z\"/><path d=\"M5.5 4h13v3.5h-13z\"/><path d=\"M10.5 11.5h3v1.5l1 1.5v3.5h-5v-3.5l1-1.5z\"/>",
+ "protein": "<path d=\"M7 8.5h10l-1 12H8z\"/><path d=\"M8 5h8v3.5H8z\"/><path d=\"M10 13h4M10 16h4\"/>"
 }
 ORDER = ["water", "soda", "rice", "tp", "tea", "coffee", "detergent", "softener", "shampoo", "bodysoap", "dish",
-         "tissue", "diaper", "wipes", "trash", "battery", "mask", "pasta", "beans", "greentea", "dogfood", "catfood"]
+         "tissue", "diaper", "wipes", "trash", "battery", "mask", "pasta", "beans", "greentea", "dogfood", "catfood", "protein", "mugicha", "sports", "cola", "vjuice", "soymilk", "noodle", "oatmeal", "nuts", "instcoffee", "sugar", "flour", "soy", "oil", "bleach", "toiletclean", "alcohol", "conditioner", "handsoap", "mouthwash", "toothpaste", "toothbrush", "menbou", "napkin", "adultdiaper", "wettissue", "trash70", "freezer", "gloves", "kairo", "battery4", "catlitter", "petsheet", "powdermilk"]
 
 CSS = """
 #okh{max-width:520px;margin:0 auto 10px;color:#1C1C1C}

@@ -663,12 +663,14 @@ def main():
         d = json.load(open(os.path.join(S, "okai-shin.json"), encoding="utf-8"))
         if len(d.get("cats", [])) >= 10:
             from okai_home import ICON
-            GROUPS = [("赤ちゃん", ["diaper", "wipes"]), ("紙・日用品", ["tp", "tissue", "trash", "mask", "battery"]),
-                      ("洗濯・お風呂", ["detergent", "softener", "shampoo", "bodysoap", "dish"]),
-                      ("飲み物・食べ物", ["water", "tea", "soda", "coffee", "beans", "rice", "pasta"]), ("ペット", ["dogfood", "catfood"])]
+            from okai_v4 import GROUPS  # 12/4 種類を増やした：分け方は okai_v4 の1か所（関西 tools/shin/kau.py も同じ）
             have = {c_["k"] for c_ in d["cats"]}
             d["ic"] = {k: v for k, v in ICON.items() if k in have}
             d["groups"] = [[g, [k for k in ks if k in have]] for g, ks in GROUPS]
+            _rest = sorted(have - {k for _, ks in GROUPS for k in ks})
+            if _rest:  # 分けていない種類も出す（足した物が隠れないように）
+                d["groups"].append(["ほか", _rest])
+            d["groups"] = [g for g in d["groups"] if g[1]]
             d["live"] = "/okai-shin.json"
             c = {"nav": [{"t": "品物", "ic": "find", "a": "find"}, {"t": "値下がり", "ic": "down", "a": "drop"}, {"t": "いつもの物", "ic": "star", "a": "my"}, {"t": "ふるさと納税", "ic": "gift", "href": "/furusato"}],
                  "menu": {"k": "Shopping", "items": [["日用品の値段くらべ", "/okaimono", 1], ["ふるさと納税", "/furusato"], ["本当に安い？", "/nesage"], ["今までのおかいものの画面", "/kyu/okaimono"]]},

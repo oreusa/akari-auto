@@ -1,0 +1,30 @@
+name: tanka-try
+on:
+  push:
+    branches: [claude/project-thread-bzimav]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      RAKUTEN_APP_ID: ${{ secrets.RAKUTEN_APP_ID }}
+      RAKUTEN_ACCESS_KEY: ${{ secrets.RAKUTEN_ACCESS_KEY }}
+      RAKUTEN_AFFILIATE_ID: ${{ secrets.RAKUTEN_AFFILIATE_ID }}
+      RAKUTEN_ORIGIN: ${{ vars.RAKUTEN_ORIGIN }}
+      YAHOO_APP_ID: ${{ secrets.YAHOO_APP_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cd scripts && python3 - <<'PY'
+          import tanka
+          old={"water","soda","rice","tp","tea","coffee","detergent","softener","shampoo","bodysoap","dish","tissue","diaper","wipes","trash","battery","mask","pasta","protein","beans","dogfood","greentea","catfood"}
+          for c in tanka.CATS:
+              if c[0] in old: continue
+              try:
+                  r,err=tanka.fetch(c)
+              except Exception as e:
+                  print("ERR",c[0],e);continue
+              print(f"=== {c[0]} seen={r['seen']} read={r['read']} ok={r['ok']} top={len(r['top'])} avg={r['avg']} err={err}")
+              for t in r["top"]:
+                  print("   ", t["per"], t["amt"], t["price"], t["rc"], t["bd"], t["name"][:50])
+          PY
