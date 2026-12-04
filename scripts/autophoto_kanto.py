@@ -79,8 +79,11 @@ try:
         if not q or q in VP or fresh(q) or n >= LIM + 12: continue
         n += 1; TR[q] = T
         try:
-            c = pick(q, B.theme_of(q))
-            if not c: print("写真なし", q); continue
+            # 12/4 通称だとウィキデータの名前と合わず8か所が写真なしだった→正式な名前でも探す
+            q2 = {"川崎大師": "平間寺", "西新井大師": "總持寺 (足立区)", "高幡不動尊": "高幡不動尊金剛寺", "佐野厄除け大師": "惣宗寺",
+                  "日光二荒山神社（山内）": "日光二荒山神社", "川越大師 喜多院": "喜多院", "靖國神社": "靖国神社", "川越氷川神社": "川越氷川神社"}.get(q, q)
+            c = pick(q2, B.theme_of(q2)) or (pick(re.sub(r"\s*\(.*?\)", "", q2), B.theme_of(q2)) if "(" in q2 else None)
+            if not c: print("写真なし", q, q2); continue
             f = save(c["thumb"], "venue:" + q)
             VP[q] = {"img": f, "cr": f'{(c.get("artist") or "撮影者")[:40]}（{c["license"]}・Wikimedia Commons）', "page": c["page"], "auto": 1, "d": T}
             got += 1; print("写真", q, "←", c["title"][:60])
