@@ -3466,7 +3466,7 @@
     {
       "title": "ちびっこ宝探し",
       "pref": "群馬",
-      "place": "水上高原ホテル200前 スノーパレット横",
+      "place": "水上高原ホテル200 群馬県利根郡みなかみ町",
       "when": "1/16〜3/27",
       "start": "2027-01-16",
       "ends": "2027-03-27T23:00",
@@ -4032,12 +4032,12 @@
     {
       "title": "水上高原スキーリゾート キッズパーク",
       "pref": "群馬",
-      "place": "スノーパレット、キンダーガーテン",
+      "place": "水上高原スキーリゾート 群馬県利根郡みなかみ町",
       "when": "12/18〜4/4",
       "start": "2026-12-18",
       "ends": "2027-04-04T23:00",
       "free": false,
-      "note": "スノーパレット、キンダーガーテン。9:00〜16:00、営業は雪況次第",
+      "note": "みなかみ町｜スノーパレット・キンダーガーテン。9:00〜16:00、営業は雪況次第",
       "url": "https://www.minakami-ski.jp/kids_family/",
       "checked": "2026-12-02"
     },
@@ -4306,6 +4306,66 @@
       "note": "水城公園（行田市水城公園2305）。雨天開催、荒天中止",
       "url": "https://www.gyoda-kankoukyoukai.jp/33606",
       "checked": "2026-12-03"
+    },
+    {
+      "title": "桜山まつり",
+      "pref": "群馬",
+      "place": "桜山公園 群馬県藤岡市三波川",
+      "when": "12/6",
+      "start": "2026-12-06",
+      "ends": "2026-12-06T14:00",
+      "free": true,
+      "note": "藤岡市｜冬桜の桜山公園で式典やステージ。とっちゃなげ汁の無料配布あり",
+      "url": "https://www.city.fujioka.gunma.jp/soshiki/onisisogoshisho/nigiwaikanko/1/sakurayamamaturi.html",
+      "checked": "2026-12-04"
+    },
+    {
+      "title": "わたらせ渓谷鐵道 各駅イルミネーション",
+      "pref": "群馬",
+      "place": "大間々駅 群馬県みどり市",
+      "when": "12/6〜2/28",
+      "start": "2026-12-06",
+      "ends": "2027-02-28T21:00",
+      "free": false,
+      "note": "みどり市｜第23回。16駅が夕方から光ります。乗るときは運賃が要ります",
+      "url": "https://www.watetsu.com/news/news_det.php?E=2004",
+      "checked": "2026-12-04"
+    },
+    {
+      "title": "ロマンチックしナイト2026",
+      "pref": "群馬",
+      "place": "Auto Mirai 華蔵寺遊園地",
+      "when": "12/12〜12/25",
+      "start": "2026-12-12",
+      "ends": "2026-12-25T21:00",
+      "free": false,
+      "note": "伊勢崎市｜大観覧車など5機種が21時まで動く夜の遊園地。火曜休園",
+      "url": "https://kezoujiyuenchi.com/event/%ef%bc%91%ef%bc%92%e6%9c%88%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-2/",
+      "checked": "2026-12-04"
+    },
+    {
+      "title": "キャンドル雷都とちぎ（冬至）",
+      "pref": "栃木",
+      "place": "オリオンスクエア 宇都宮市",
+      "when": "12/12",
+      "start": "2026-12-12",
+      "ends": "2026-12-12T19:00",
+      "free": true,
+      "note": "宇都宮市｜会場の灯りが全部キャンドル。11:00〜19:00",
+      "url": "https://www.utsunomiya-cvb.org/event/detail_30208.html",
+      "checked": "2026-12-04"
+    },
+    {
+      "title": "グッドサイクルフェス宇都宮2026",
+      "pref": "栃木",
+      "place": "マロニエプラザ 宇都宮市",
+      "when": "12/12〜12/13",
+      "start": "2026-12-12",
+      "ends": "2026-12-13T18:00",
+      "free": true,
+      "note": "宇都宮市｜入場無料。スタンプラリー・キッチンカー・食品の無料配布。10:00〜18:00",
+      "url": "https://anewinc.co.jp/goodcycle-fes/",
+      "checked": "2026-12-04"
     }
   ]
 }
