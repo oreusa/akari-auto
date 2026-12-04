@@ -468,7 +468,8 @@ def docs():
             p_ = os.path.join(od, f); d = Y.spot(p_)
             if not d: continue
             ti, de = Y.meta(p_)
-            write("o/" + f, "/o/" + f[:-5], ti, _cp.deepcopy(oc), d, "doc", de)
+            _cm = re.search(r'<link rel="canonical" href="https?://[^/\"]+(/o/[0-9a-f]+)"', open(p_, encoding="utf-8").read())  # 12/4 重複の2枚目は正のページの canonical を引き継ぐ
+            write("o/" + f, _cm.group(1) if _cm else "/o/" + f[:-5], ti, _cp.deepcopy(oc), d, "doc", de)
             Y.keep_head(p_, p_); n += 1
         print("o: 新しい形", n)
     except Exception as e:
