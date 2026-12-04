@@ -16,6 +16,18 @@ for base in (os.path.join(S, 'jikka'), os.path.join(S, 'shin', 'jikka')):
             if 'name="robots"' not in s: open(p, 'w', encoding='utf-8').write(s.replace('</head>', META + '</head>', 1))
         elif META in s:
             open(p, 'w', encoding='utf-8').write(s.replace(META, ''))
+# 12/4 開店・閉店の1店（/kaiten/<日付>-<id>）とおでかけ1件（/o/<id>）：作る係（kaiten.py・spot_pages.py）が noindex にしたページ
+# （開店から45日より前で中身が薄い店・終わった催し）は、どのサイトマップにも残さない
+K = 0
+for d in ('kaiten', 'o'):
+    base = os.path.join(S, d)
+    if not os.path.isdir(base): continue
+    for f in sorted(os.listdir(base)):
+        if not f.endswith('.html'): continue
+        h = open(os.path.join(base, f), encoding='utf-8').read(20000)
+        h = h[:h.find('<body')] if '<body' in h else h
+        if re.search(r'<meta name="robots" content="noindex', h):
+            T.append(d + '/' + f[:-5]); K += d == 'kaiten'
 T = sorted(set(T)); rm = 0
 for sm in ('sitemap.xml', 'sitemap-all.xml', 'sitemap-main.xml'):
     p = os.path.join(S, sm)
@@ -24,4 +36,4 @@ for sm in ('sitemap.xml', 'sitemap-all.xml', 'sitemap-main.xml'):
     for u in T:
         y = re.sub(r'<url>\s*<loc>https://[^<]*/' + re.escape(u) + r'(\.html)?</loc>.*?</url>\s*', '', y, flags=re.S)
     if y != x: rm += x.count('<url>') - y.count('<url>'); open(p, 'w', encoding='utf-8').write(y)
-print(f'関東 薄い実家ノート {len(T)}枚 noindex・サイトマップから {rm}行外した')
+print(f'関東 薄いページ {len(T)}枚（うち開店・閉店の1店 {K}枚）noindex・サイトマップから {rm}行外した')
