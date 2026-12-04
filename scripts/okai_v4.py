@@ -697,7 +697,7 @@ def main():
             '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
             '<title>日用品を送料込みの1個あたりでくらべる｜くらべたおかいものリスト｜LIFE NOTE</title>'
             + meta(r'<link rel="canonical"[^>]*>') +
-            '<meta name="description" content="ティッシュ・トイレットペーパー・おむつ・洗剤・水・お米など21種類を、楽天とYahoo!の送料込みの1個あたりでくらべて、最安と名の知れたメーカーのおすすめを毎日2回出しています。広告（PR）を含みます。">'
+            '<meta name="description" content="ティッシュ・トイレットペーパー・おむつ・洗剤・水・お米など毎日使う物を、楽天とYahoo!の送料込みの1個あたりでくらべて、最安と名の知れたメーカーのおすすめを毎日2回出しています。広告（PR）を含みます。">'
             + meta(r'<meta property="og:image"[^>]*>') + meta(r'<meta property="og:url"[^>]*>') +
             '<meta property="og:title" content="日用品を送料込みの1個あたりでくらべる｜くらべたおかいものリスト">'
             '<meta name="twitter:card" content="summary"><meta name="theme-color" content="#FFFFFF">'
