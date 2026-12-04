@@ -2,108 +2,192 @@
  "about": "投稿に付ける画像。投稿の中のHPのページ（/okaimono-tp 等）と同じ行の url を、1本目の画像に付ける。scripts/post_img.js が公開のたびに作る",
  "updated": "2026-12-04",
  "items": {
+  "/okaimono-adultdiaper": {
+   "url": "https://kanto.townnote.app/postimg/okaimono-adultdiaper.jpg?v=6213b8be07",
+   "label": "くらべたおかいものリスト"
+  },
+  "/okaimono-alcohol": {
+   "url": "https://kanto.townnote.app/postimg/okaimono-alcohol.jpg?v=37a4349dc0",
+   "label": "くらべたおかいものリスト"
+  },
   "/okaimono-battery": {
-   "url": "https://kanto.townnote.app/postimg/okaimono-battery.jpg?v=572ea05b1e",
+   "url": "https://kanto.townnote.app/postimg/okaimono-battery.jpg?v=53204f1757",
+   "label": "くらべたおかいものリスト"
+  },
+  "/okaimono-battery4": {
+   "url": "https://kanto.townnote.app/postimg/okaimono-battery4.jpg?v=b974d14be1",
    "label": "くらべたおかいものリスト"
   },
   "/okaimono-beans": {
-   "url": "https://kanto.townnote.app/postimg/okaimono-beans.jpg?v=e572cf5e86",
+   "url": "https://kanto.townnote.app/postimg/okaimono-beans.jpg?v=b538dfe303",
+   "label": "くらべたおかいものリスト"
+  },
+  "/okaimono-bleach": {
+   "url": "https://kanto.townnote.app/postimg/okaimono-bleach.jpg?v=6e731045aa",
    "label": "くらべたおかいものリスト"
   },
   "/okaimono-bodysoap": {
-   "url": "https://kanto.townnote.app/postimg/okaimono-bodysoap.jpg?v=862be6b358",
+   "url": "https://kanto.townnote.app/postimg/okaimono-bodysoap.jpg?v=931a395967",
    "label": "くらべたおかいものリスト"
   },
   "/okaimono-catfood": {
-   "url": "https://kanto.townnote.app/postimg/okaimono-catfood.jpg?v=81b48156e9",
+   "url": "https://kanto.townnote.app/postimg/okaimono-catfood.jpg?v=ae20d99aa4",
+   "label": "くらべたおかいものリスト"
+  },
+  "/okaimono-catlitter": {
+   "url": "https://kanto.townnote.app/postimg/okaimono-catlitter.jpg?v=31f8e6f08a",
    "label": "くらべたおかいものリスト"
   },
   "/okaimono-coffee": {
-   "url": "https://kanto.townnote.app/postimg/okaimono-coffee.jpg?v=fcdff02eb4",
+   "url": "https://kanto.townnote.app/postimg/okaimono-coffee.jpg?v=3aa6864911",
+   "label": "くらべたおかいものリスト"
+  },
+  "/okaimono-cola": {
+   "url": "https://kanto.townnote.app/postimg/okaimono-cola.jpg?v=d148e58ba3",
    "label": "くらべたおかいものリスト"
   },
   "/okaimono-detergent": {
-   "url": "https://kanto.townnote.app/postimg/okaimono-detergent.jpg?v=2931cdae8d",
+   "url": "https://kanto.townnote.app/postimg/okaimono-detergent.jpg?v=ee33958852",
    "label": "くらべたおかいものリスト"
   },
   "/okaimono-diaper": {
-   "url": "https://kanto.townnote.app/postimg/okaimono-diaper.jpg?v=5ac61f98d3",
+   "url": "https://kanto.townnote.app/postimg/okaimono-diaper.jpg?v=8228240324",
    "label": "くらべたおかいものリスト"
   },
   "/okaimono-dish": {
-   "url": "https://kanto.townnote.app/postimg/okaimono-dish.jpg?v=441b087733",
+   "url": "https://kanto.townnote.app/postimg/okaimono-dish.jpg?v=7c500b7eec",
    "label": "くらべたおかいものリスト"
   },
   "/okaimono-dogfood": {
-   "url": "https://kanto.townnote.app/postimg/okaimono-dogfood.jpg?v=d6f5327cad",
+   "url": "https://kanto.townnote.app/postimg/okaimono-dogfood.jpg?v=5bef95bc71",
+   "label": "くらべたおかいものリスト"
+  },
+  "/okaimono-gloves": {
+   "url": "https://kanto.townnote.app/postimg/okaimono-gloves.jpg?v=c7267a800c",
+   "label": "くらべたおかいものリスト"
+  },
+  "/okaimono-handsoap": {
+   "url": "https://kanto.townnote.app/postimg/okaimono-handsoap.jpg?v=cdc11f2f80",
+   "label": "くらべたおかいものリスト"
+  },
+  "/okaimono-instcoffee": {
+   "url": "https://kanto.townnote.app/postimg/okaimono-instcoffee.jpg?v=a5c97bb226",
    "label": "くらべたおかいものリスト"
   },
   "/okaimono-mask": {
-   "url": "https://kanto.townnote.app/postimg/okaimono-mask.jpg?v=6babc52da3",
+   "url": "https://kanto.townnote.app/postimg/okaimono-mask.jpg?v=6a65cf4f89",
+   "label": "くらべたおかいものリスト"
+  },
+  "/okaimono-mugicha": {
+   "url": "https://kanto.townnote.app/postimg/okaimono-mugicha.jpg?v=6cb15f7e84",
+   "label": "くらべたおかいものリスト"
+  },
+  "/okaimono-noodle": {
+   "url": "https://kanto.townnote.app/postimg/okaimono-noodle.jpg?v=071afa1a69",
+   "label": "くらべたおかいものリスト"
+  },
+  "/okaimono-nuts": {
+   "url": "https://kanto.townnote.app/postimg/okaimono-nuts.jpg?v=c9ba47c7d8",
+   "label": "くらべたおかいものリスト"
+  },
+  "/okaimono-oatmeal": {
+   "url": "https://kanto.townnote.app/postimg/okaimono-oatmeal.jpg?v=fa9df2fb69",
    "label": "くらべたおかいものリスト"
   },
   "/okaimono-pasta": {
-   "url": "https://kanto.townnote.app/postimg/okaimono-pasta.jpg?v=2cdbda0675",
+   "url": "https://kanto.townnote.app/postimg/okaimono-pasta.jpg?v=2ae226d246",
+   "label": "くらべたおかいものリスト"
+  },
+  "/okaimono-petsheet": {
+   "url": "https://kanto.townnote.app/postimg/okaimono-petsheet.jpg?v=f5c0674cc1",
+   "label": "くらべたおかいものリスト"
+  },
+  "/okaimono-powdermilk": {
+   "url": "https://kanto.townnote.app/postimg/okaimono-powdermilk.jpg?v=9ad4ba059e",
    "label": "くらべたおかいものリスト"
   },
   "/okaimono-rice": {
-   "url": "https://kanto.townnote.app/postimg/okaimono-rice.jpg?v=ec612cb415",
+   "url": "https://kanto.townnote.app/postimg/okaimono-rice.jpg?v=2c2f0ef205",
    "label": "くらべたおかいものリスト"
   },
   "/okaimono-shampoo": {
-   "url": "https://kanto.townnote.app/postimg/okaimono-shampoo.jpg?v=49b6423b80",
+   "url": "https://kanto.townnote.app/postimg/okaimono-shampoo.jpg?v=e4245ca8ba",
    "label": "くらべたおかいものリスト"
   },
   "/okaimono-soda": {
-   "url": "https://kanto.townnote.app/postimg/okaimono-soda.jpg?v=51a4608f1d",
+   "url": "https://kanto.townnote.app/postimg/okaimono-soda.jpg?v=d301f5fa9d",
    "label": "くらべたおかいものリスト"
   },
   "/okaimono-softener": {
-   "url": "https://kanto.townnote.app/postimg/okaimono-softener.jpg?v=80aac4bfab",
+   "url": "https://kanto.townnote.app/postimg/okaimono-softener.jpg?v=e03b8965f1",
+   "label": "くらべたおかいものリスト"
+  },
+  "/okaimono-soy": {
+   "url": "https://kanto.townnote.app/postimg/okaimono-soy.jpg?v=4c641e8575",
+   "label": "くらべたおかいものリスト"
+  },
+  "/okaimono-soymilk": {
+   "url": "https://kanto.townnote.app/postimg/okaimono-soymilk.jpg?v=b726ed7e0a",
+   "label": "くらべたおかいものリスト"
+  },
+  "/okaimono-sports": {
+   "url": "https://kanto.townnote.app/postimg/okaimono-sports.jpg?v=669639cbb9",
    "label": "くらべたおかいものリスト"
   },
   "/okaimono-tea": {
-   "url": "https://kanto.townnote.app/postimg/okaimono-tea.jpg?v=8359da18ee",
+   "url": "https://kanto.townnote.app/postimg/okaimono-tea.jpg?v=3afa63af4f",
    "label": "くらべたおかいものリスト"
   },
   "/okaimono-tissue": {
-   "url": "https://kanto.townnote.app/postimg/okaimono-tissue.jpg?v=6ea7bb2658",
+   "url": "https://kanto.townnote.app/postimg/okaimono-tissue.jpg?v=65c89f4471",
+   "label": "くらべたおかいものリスト"
+  },
+  "/okaimono-toothbrush": {
+   "url": "https://kanto.townnote.app/postimg/okaimono-toothbrush.jpg?v=c0c94024d9",
    "label": "くらべたおかいものリスト"
   },
   "/okaimono-tp": {
-   "url": "https://kanto.townnote.app/postimg/okaimono-tp.jpg?v=e987aa4d67",
+   "url": "https://kanto.townnote.app/postimg/okaimono-tp.jpg?v=572176a14f",
    "label": "くらべたおかいものリスト"
   },
   "/okaimono-trash": {
-   "url": "https://kanto.townnote.app/postimg/okaimono-trash.jpg?v=1f3cc5f1b9",
+   "url": "https://kanto.townnote.app/postimg/okaimono-trash.jpg?v=525209c542",
+   "label": "くらべたおかいものリスト"
+  },
+  "/okaimono-vjuice": {
+   "url": "https://kanto.townnote.app/postimg/okaimono-vjuice.jpg?v=8753a2bd4c",
    "label": "くらべたおかいものリスト"
   },
   "/okaimono-water": {
-   "url": "https://kanto.townnote.app/postimg/okaimono-water.jpg?v=4f6561892e",
+   "url": "https://kanto.townnote.app/postimg/okaimono-water.jpg?v=9bed2b1bbc",
+   "label": "くらべたおかいものリスト"
+  },
+  "/okaimono-wettissue": {
+   "url": "https://kanto.townnote.app/postimg/okaimono-wettissue.jpg?v=30bb487d38",
    "label": "くらべたおかいものリスト"
   },
   "/okaimono-wipes": {
-   "url": "https://kanto.townnote.app/postimg/okaimono-wipes.jpg?v=03be06a82f",
+   "url": "https://kanto.townnote.app/postimg/okaimono-wipes.jpg?v=c8f7613b3c",
    "label": "くらべたおかいものリスト"
   },
   "/okaimono": {
-   "url": "https://kanto.townnote.app/postimg/okaimono.jpg?v=89a43e0a06",
+   "url": "https://kanto.townnote.app/postimg/okaimono.jpg?v=ac79316a22",
    "label": "くらべたおかいものリスト"
   },
   "/furusato-rice": {
-   "url": "https://kanto.townnote.app/postimg/furusato-rice.jpg?v=0cae32693b",
+   "url": "https://kanto.townnote.app/postimg/furusato-rice.jpg?v=1ec47eaa7b",
    "label": "ふるさと納税を1万円あたりでくらべた"
   },
   "/furusato-tp": {
-   "url": "https://kanto.townnote.app/postimg/furusato-tp.jpg?v=fd3a99a88c",
+   "url": "https://kanto.townnote.app/postimg/furusato-tp.jpg?v=aa6f4d24f0",
    "label": "ふるさと納税を1万円あたりでくらべた"
   },
   "/furusato": {
-   "url": "https://kanto.townnote.app/postimg/furusato.jpg?v=5c4d3a1d21",
+   "url": "https://kanto.townnote.app/postimg/furusato.jpg?v=6c29f45a80",
    "label": "ふるさと納税を1万円あたりでくらべた"
   },
   "/nesage": {
-   "url": "https://kanto.townnote.app/postimg/nesage.jpg?v=fbdffa289c",
+   "url": "https://kanto.townnote.app/postimg/nesage.jpg?v=665757589c",
    "label": "本当に値下がりした物"
   },
   "/odekake-chiba": {
@@ -1672,6 +1756,42 @@
   },
   "/o/6226717b": {
    "url": "https://kanto.townnote.app/postimg/o-6226717b.jpg?v=9ffae6fa4b",
+   "label": "関東おでかけリスト"
+  },
+  "/o/62577659": {
+   "url": "https://kanto.townnote.app/postimg/o-62577659.jpg?v=b3706b652b",
+   "label": "関東おでかけリスト"
+  },
+  "/o/6430fc00": {
+   "url": "https://kanto.townnote.app/postimg/o-6430fc00.jpg?v=40485bc7bb",
+   "label": "関東おでかけリスト"
+  },
+  "/o/649bc6c4": {
+   "url": "https://kanto.townnote.app/postimg/o-649bc6c4.jpg?v=072cc3c40a",
+   "label": "関東おでかけリスト"
+  },
+  "/o/649f7915": {
+   "url": "https://kanto.townnote.app/postimg/o-649f7915.jpg?v=137fd6b437",
+   "label": "関東おでかけリスト"
+  },
+  "/o/65ce7e82": {
+   "url": "https://kanto.townnote.app/postimg/o-65ce7e82.jpg?v=633d5e4395",
+   "label": "関東おでかけリスト"
+  },
+  "/o/66a4dc09": {
+   "url": "https://kanto.townnote.app/postimg/o-66a4dc09.jpg?v=6fa64bf69c",
+   "label": "関東おでかけリスト"
+  },
+  "/o/66d01e0c": {
+   "url": "https://kanto.townnote.app/postimg/o-66d01e0c.jpg?v=7ce87bf978",
+   "label": "関東おでかけリスト"
+  },
+  "/o/67f7b506": {
+   "url": "https://kanto.townnote.app/postimg/o-67f7b506.jpg?v=e56fbb486a",
+   "label": "関東おでかけリスト"
+  },
+  "/o/685abd82": {
+   "url": "https://kanto.townnote.app/postimg/o-685abd82.jpg?v=2d4cd45f2c",
    "label": "関東おでかけリスト"
   }
  }
