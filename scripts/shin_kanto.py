@@ -666,6 +666,8 @@ def main():
             from okai_v4 import GROUPS  # 12/4 種類を増やした：分け方は okai_v4 の1か所（関西 tools/shin/kau.py も同じ）
             have = {c_["k"] for c_ in d["cats"]}
             d["ic"] = {k: v for k, v in ICON.items() if k in have}
+            for _k in have - set(d["ic"]):  # 絵の無い種類（夜が足した物）は買い物袋の絵
+                d["ic"][_k] = '<path d="M5 8h14l-1 12.5H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>'
             d["groups"] = [[g, [k for k in ks if k in have]] for g, ks in GROUPS]
             _rest = sorted(have - {k for _, ks in GROUPS for k in ks})
             if _rest:  # 分けていない種類も出す（足した物が隠れないように）
