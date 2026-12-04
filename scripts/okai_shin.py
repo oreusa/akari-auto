@@ -55,6 +55,19 @@ def main():
     now = datetime.now(JST)
     d = {"at": at, "made": now.strftime("%Y-%m-%d %H:%M"), "amz": okai_v4.AMZ, "cats": out, "bf": bf_rows(now),
          "bfEnd": bf_okaimono.END.strftime("%Y-%m-%d %H:%M")}
+    # 12/4 種類を足した時、関西・関東のページを作り直す前でも新しい分け方・絵で出す（kau.js が読む）
+    try:
+        from okai_home import ICON
+        have = {c["k"] for c in out}
+        d["groups"] = [[g, [k for k in ks if k in have]] for g, ks in okai_v4.GROUPS]
+        rest = sorted(have - {k for _, ks in okai_v4.GROUPS for k in ks})
+        if rest:
+            d["groups"].append(["ほか", rest])
+        d["groups"] = [g for g in d["groups"] if g[1]]
+        bag = '<path d="M5 8h14l-1 12.5H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>'
+        d["ic"] = {k: ICON.get(k, bag) for k in have}
+    except Exception as e:
+        print("okai_shin: 分け方を入れられなかった", repr(e))
     p = os.path.join(okai_v4.SITE, "okai-shin.json")
     json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     print("okai_shin:", len(out), "種類", sum(len(c["o"]) for c in out), "件・BF", len(d["bf"]), "件", os.path.getsize(p) // 1024, "KB")
