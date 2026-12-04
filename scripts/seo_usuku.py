@@ -1,0 +1,27 @@
+"""12/4 検索の表示が 11/22 から ほぼ0（Google 11月のコアアップデート：同じ型を何百枚も繰り返すページが落ちた）。関西 usagi tools/seo/usuku.py と同じ考え。
+関東の実家ノート /jikka/<街> のうち、その市だけの欄（空き家バンク BANK・市の補助 CITY）が無い物＝どの街も同じ文 → noindex,follow・サイトマップから外す。
+ページは残す（人は今まで通り開ける）。欄が入れば次の page.yml で自動で戻る。街の値段 /machi は検索に出ているので触らない。"""
+import os, re, sys
+S = sys.argv[1] if len(sys.argv) > 1 else 'site'
+META = '<meta name="robots" content="noindex,follow">'
+T = []
+for base in (os.path.join(S, 'jikka'), os.path.join(S, 'shin', 'jikka')):
+    if not os.path.isdir(base): continue
+    for f in sorted(os.listdir(base)):
+        if not re.match(r'^[a-z]+-\d+\.html$', f): continue
+        p = os.path.join(base, f); s = open(p, encoding='utf-8').read()
+        thin = 'mk3">BANK' not in s and 'mk3">CITY' not in s
+        if thin:
+            T.append('jikka/' + f[:-5])
+            if 'name="robots"' not in s: open(p, 'w', encoding='utf-8').write(s.replace('</head>', META + '</head>', 1))
+        elif META in s:
+            open(p, 'w', encoding='utf-8').write(s.replace(META, ''))
+T = sorted(set(T)); rm = 0
+for sm in ('sitemap.xml', 'sitemap-all.xml', 'sitemap-main.xml'):
+    p = os.path.join(S, sm)
+    if not os.path.exists(p): continue
+    x = open(p, encoding='utf-8').read(); y = x
+    for u in T:
+        y = re.sub(r'<url>\s*<loc>https://[^<]*/' + re.escape(u) + r'(\.html)?</loc>.*?</url>\s*', '', y, flags=re.S)
+    if y != x: rm += x.count('<url>') - y.count('<url>'); open(p, 'w', encoding='utf-8').write(y)
+print(f'関東 薄い実家ノート {len(T)}枚 noindex・サイトマップから {rm}行外した')
