@@ -823,31 +823,25 @@ def main():
         cached = None
     if cached and len(cached) >= 2:
         cats = [{"rmin": RMIN.get(c["key"], RMIN_NEW)} | c | {"yh": c.get("yahoo") or [], "amz": c.get("amazon") or []} for c in cached]
+        # 12/4 オーナー「お買い物21種類？少なすぎない？」→ 種類を足した時は、足した物だけすぐ楽天に聞く（10時間待たない）。
+        #   その回に取れなかった物は、次の取り直しまで聞き直さない（tried）
+        have = {c["key"] for c in cats} | set(d.get("tried") or [])
+        miss = [c for c in CATS if c[0] not in have]
+        if miss:
+            for c in miss:
+                r = one_cat(c, errs)
+                if r:
+                    cats.append(r)
+            print("足した種類だけ取った", [c[0] for c in miss], "→", [c["key"] for c in cats if c["key"] in {m[0] for m in miss}], errs)
+            save(cats, at, tried=sorted(set(d.get("tried") or []) | {c[0] for c in miss}))
         site = os.path.join(ROOT, "site")
         os.makedirs(site, exist_ok=True)
         open(os.path.join(site, f"{PAGE}.html"), "w", encoding="utf-8").write(render(cats, at))
         print(f"前の取り直し（{d['at']}）から10時間たっていないので、楽天を呼ばずに作った")
         return
     for c in CATS:
-        try:
-            r, err = fetch(c)
-        except Exception as e:  # 楽天につながらない時は、その物を出さない
-            r, err = None, str(e)[:80]
-        if err:
-            errs.append(f"{c[0]}: {err[:80]}")
-        if r and r["top"]:
-            try:
-                r["yh"] = yahoo_rows(c)
-                if r.get("avg"):  # 11/3 楽天の平均の3割より安いYahoo!は読みちがいとして外す
-                    for y in [y for y in r["yh"] if y["per"] < r["avg"] * 0.15 or (y["per"] < r["avg"] * 0.3 and "×" in str(y.get("amt") or ""))]:
-                        print("安すぎて外した（Yahoo!）", c[0], y["per"], y["amt"], y["name"][:40])
-                    r["yh"] = [y for y in r["yh"] if not (y["per"] < r["avg"] * 0.15 or (y["per"] < r["avg"] * 0.3 and "×" in str(y.get("amt") or "")))]
-            except Exception as e:  # Yahoo!が読めなくても楽天の比べは出す
-                errs.append(f"{c[0]} yahoo: {str(e)[:60]}")
-            try:
-                r["amz"] = amazon_rows(c[0], c[6])
-            except Exception as e:  # Amazonが読めなくても楽天の比べは出す
-                errs.append(f"{c[0]} amazon: {str(e)[:60]}")
+        r = one_cat(c, errs)
+        if r:
             cats.append(r)
     print(json.dumps({"tanka": [(c["key"], c["seen"], c["read"], c["ok"], len(c["top"])) for c in cats], "errs": errs},
                      ensure_ascii=False))
@@ -856,12 +850,44 @@ def main():
     site = os.path.join(ROOT, "site")
     os.makedirs(site, exist_ok=True)
     open(os.path.join(site, f"{PAGE}.html"), "w", encoding="utf-8").write(render(cats, now))
+    save(cats, now)
+
+
+def save(cats, at, tried=None):
     slim = [{k: c[k] for k in ("key", "title", "unit", "seen", "read", "ok", "avg")} | {"rmin": c.get("rmin", 1000)} |
             {"top": [{k: r.get(k, "") for k in ("name", "price", "per", "amt", "rc", "av", "shop", "plain", "bd", "url", "img", "ship")} for r in c["top"]],
              "amazon": [{k: r.get(k, "") for k in ("asin", "name", "price", "per", "amt", "rc", "av", "url")} for r in c.get("amz", [])],
              "yahoo": [{k: r.get(k, "") for k in ("name", "price", "per", "amt", "rc", "av", "shop", "bd", "url", "img")} for r in c.get("yh", [])]}
             for c in cats]
-    lib.save_json(os.path.join(ROOT, "data", "tanka.json"), {"at": now.strftime("%Y-%m-%d %H:%M"), "cats": slim})
+    o = {"at": at.strftime("%Y-%m-%d %H:%M"), "cats": slim}
+    if tried:
+        o["tried"] = tried
+    lib.save_json(os.path.join(ROOT, "data", "tanka.json"), o)
+
+
+def one_cat(c, errs):
+    """1つの物を楽天で調べ、Yahoo!・Amazon を足す。取れない時は None。"""
+    try:
+        r, err = fetch(c)
+    except Exception as e:  # 楽天につながらない時は、その物を出さない
+        r, err = None, str(e)[:80]
+    if err:
+        errs.append(f"{c[0]}: {err[:80]}")
+    if r and r["top"]:
+        try:
+            r["yh"] = yahoo_rows(c)
+            if r.get("avg"):  # 11/3 楽天の平均の3割より安いYahoo!は読みちがいとして外す
+                for y in [y for y in r["yh"] if y["per"] < r["avg"] * 0.15 or (y["per"] < r["avg"] * 0.3 and "×" in str(y.get("amt") or ""))]:
+                    print("安すぎて外した（Yahoo!）", c[0], y["per"], y["amt"], y["name"][:40])
+                r["yh"] = [y for y in r["yh"] if not (y["per"] < r["avg"] * 0.15 or (y["per"] < r["avg"] * 0.3 and "×" in str(y.get("amt") or "")))]
+        except Exception as e:  # Yahoo!が読めなくても楽天の比べは出す
+            errs.append(f"{c[0]} yahoo: {str(e)[:60]}")
+        try:
+            r["amz"] = amazon_rows(c[0], c[6])
+        except Exception as e:  # Amazonが読めなくても楽天の比べは出す
+            errs.append(f"{c[0]} amazon: {str(e)[:60]}")
+        return r
+    return None
 
 
 if __name__ == "__main__":
