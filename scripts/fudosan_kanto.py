@@ -728,7 +728,60 @@ def akiya_bank_h(n):
     return ""
 
 
-J_CSS = """.jn{display:grid;grid-template-columns:1fr 1fr;gap:10px}.jn>div{background:#F4F4F6;border-radius:12px;padding:12px 14px}
+# 12/4 解体の補助（data/kaitai_hojo_kanto.tsv：市の公式ページで確かめた行だけ。関西の実家ノートの CITY と同じ形）
+KH_SLUG = {"渋谷区": "shibuya", "横浜市": "yokohama", "川崎市": "kawasaki", "八王子市": "hachioji", "千葉市": "chiba", "町田市": "machida", "足立区": "adachi", "葛飾区": "katsushika",
+           "江戸川区": "edogawa", "相模原市": "sagamihara", "船橋市": "funabashi", "横須賀市": "yokosuka", "大田区": "ota", "江東区": "koto", "練馬区": "nerima", "板橋区": "itabashi", "川口市": "kawaguchi",
+           "さいたま市": "saitama", "杉並区": "suginami", "松戸市": "matsudo", "市川市": "ichikawa", "北区": "kita", "品川区": "shinagawa", "中野区": "nakano", "墨田区": "sumida", "荒川区": "arakawa",
+           "目黒区": "meguro", "文京区": "bunkyo", "台東区": "taito", "越谷市": "koshigaya", "新宿区": "shinjuku", "熊谷市": "kumagaya", "茅ヶ崎市": "chigasaki", "平塚市": "hiratsuka", "厚木市": "atsugi",
+           "西東京市": "nishitokyo", "調布市": "chofu", "立川市": "tachikawa", "佐倉市": "sakura", "浦安市": "urayasu", "日立市": "hitachi", "小山市": "oyama", "栃木市": "tochigi"}
+KH = {}
+try:
+    for _l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "kaitai_hojo_kanto.tsv"), encoding="utf-8"):
+        _r = _l.rstrip("\n").split("\t")
+        if _l.strip() and not _l.startswith("#") and len(_r) >= 5 and _r[1] and _r[3].startswith("https://"):
+            KH[_r[0]] = _r
+except Exception:
+    KH = {}
+
+
+def kaitai_city_h(n):
+    """東京23区は区の名前、政令市（横浜市 西区 など）は市の名前で当てる。行が無い街は何も出さない"""
+    ks = [c for c in KH if n == c or n.startswith(c)]
+    if not ks:
+        return ""
+    c = max(ks, key=len); _, tx, st, u, d = KH[c][:5]
+    h = (f'<p class="mk3">CITY</p><h2 class="jh">{E(c)}の解体の補助</h2>'
+         f'<div class="cy"><b>古い家・空き家の解体</b>' + (f'<em class="{"x" if st in ("受付停止", "受付終了") else ""}">{E(st)}</em>' if st else '') +
+         f'<p>{E(tx)}</p><a href="{E(u)}" target="_blank" rel="noopener" data-k="実家｜市の補助｜{E(c)}">{E(c)}の公式ページ →</a></div>'
+         f'<p class="src">{E(d)}に公式ページで確かめた内容です。もらえるかどうかと金額は役所の審査で決まり、受付・条件・上限は変わるので、申し込む前に必ず公式ページで確かめてください。</p>')
+    if c in KH_SLUG and os.path.exists(os.path.join(S, f"kaitai-{KH_SLUG[c]}.html")):
+        h += f'<a class="jl" href="/kaitai-{KH_SLUG[c]}" data-k="実家｜市の解体補助ページ｜{E(c)}">{E(c)}の解体の補助を、自分で払う目安つきで見る <i>→</i></a>'
+    return h
+
+
+def machi_nums_h(t):
+    """12/4 この街の数字：街のページ（/machi/<id>）の説明文にある数字（令和8年地価公示・人口）だけを、そのまま（scripts/kaiten.py の machi_nums と同じ言い方）"""
+    try:
+        h = open(os.path.join(S, "machi", t["id"] + ".html"), encoding="utf-8").read(6000)
+    except Exception:
+        return ""
+    dm = re.search(r'<meta name="description" content="([^"]*)"', h)
+    de = html.unescape(dm.group(1)) if dm else ""
+    k = t["n"]; s = []
+    m = re.search(r"住宅地の地価は、(令和\d+年地価公示（[^）]*）)で前の年から([+\-−±]?[\d.]+%)", de)
+    if m:
+        s.append(f"{k}の住宅地の地価は、{m.group(1)}で前の年から{m.group(2)}。")
+    m = re.search(r"人口([\d,]+人)（5年で([+\-−±]?[\d.]+%)）", de)
+    if m:
+        s.append(f"人口は{m.group(1)}（5年で{m.group(2)}）。")
+    if not s:
+        return ""
+    return (f'<p class="mk3">NUMBERS</p><h2 class="jh">この街の数字</h2><p class="jbk">{E("".join(s))}（国の地価公示などの公式の数字）</p>'
+            f'<a class="jl" href="/machi/{t["id"]}" data-k="実家｜この街の数字｜{E(k)}">{E(k)}の家と土地の相場も見る <i>→</i></a>')
+
+
+J_CSS = """.cy{background:#F4F4F6;border-radius:12px;padding:12px 14px;margin:0 0 8px}.cy b{font-size:14px}.cy em{font-style:normal;font-size:11px;margin-left:8px;padding:2px 8px;border-radius:99px;background:#E6F2E8;color:#2F6B3F;font-weight:700}.cy em.x{background:#EEE;color:#777}.cy p{font-size:13px;line-height:1.8;margin:6px 0}.cy a{font-size:12.5px;color:inherit}
+.jn{display:grid;grid-template-columns:1fr 1fr;gap:10px}.jn>div{background:#F4F4F6;border-radius:12px;padding:12px 14px}
 .jn b{display:block;font-family:Jost,"Zen Kaku Gothic New";font-weight:400;font-size:24px;color:#2B2622;line-height:1.3}.jn b small{font-size:12px}.jn span{display:block;font-size:11.5px;color:#7A6E66;margin-top:2px;line-height:1.6}
 .src{font-size:11px;color:#8C7B6E;line-height:1.7;margin:8px 0 0}.src a{color:#8C7B6E}
 .mk3{font-family:Jost,sans-serif;font-size:10.5px;letter-spacing:.3em;color:#9C8775;margin:30px 0 0}.jh{font-family:"Shippori Mincho",serif;font-weight:600;font-size:18px;letter-spacing:.1em;margin:4px 0 12px;padding:0;border:0}
@@ -789,10 +842,12 @@ def jikka_page(t):
 <p class="mk3">LAND PRICE 2026</p><h2 class="jh">この街の土地の値段</h2>
 <div class="jn"><div><b>{pct(t["r8"])}</b><span>住宅地 1年の動き</span></div>{pr}</div>
 <p class="src">出典：令和8年地価公示（2026年1月1日時点）。{E(pfull)}{t["of"]}市区町村で{t["rank"]}位。</p>
+{machi_nums_h(t)}
 <a href="/jikka/shindan/?machi={t["id"]}" data-k="実家｜3問診断へ" style="display:block;margin:22px 0 0;padding:14px 16px;border:1.5px solid #2F7D5B;border-radius:14px;text-decoration:none;color:#231E1B;font-weight:700;font-size:15px;text-align:left">うちの場合は？ 3問でわかる診断へ →<small style="display:block;font-weight:500;font-size:12px;color:#6B6058;margin-top:2px">約30秒・無料・お名前は要りません</small></a>
 <p class="mk3" id="steps">STEPS</p><h2 class="jh">迷ったら、この順で</h2>
 {steps}
 {tk_h}
+{kaitai_city_h(n)}
 {akiya_bank_h(n)}
 <p class="mk3">NEXT</p><h2 class="jh">次にできること</h2>
 {JB_SELL}
