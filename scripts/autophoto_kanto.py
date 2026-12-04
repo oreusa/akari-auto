@@ -82,7 +82,11 @@ try:
             # 12/4 通称だとウィキデータの名前と合わず8か所が写真なしだった→正式な名前でも探す
             q2 = {"川崎大師": "平間寺", "西新井大師": "總持寺 (足立区)", "高幡不動尊": "高幡不動尊金剛寺", "佐野厄除け大師": "惣宗寺",
                   "日光二荒山神社（山内）": "日光二荒山神社", "川越大師 喜多院": "喜多院", "靖國神社": "靖国神社", "川越氷川神社": "川越氷川神社"}.get(q, q)
-            c = pick(q2, B.theme_of(q2)) or (pick(re.sub(r"\s*\(.*?\)", "", q2), B.theme_of(q2)) if "(" in q2 else None)
+            c = None
+            for q3 in [q2] + {"高幡不動尊": ["金剛寺 (日野市)", "高幡不動"], "西新井大師": ["總持寺", "西新井大師總持寺"], "川越氷川神社": ["氷川神社 (川越市)", "氷川神社"],
+                              "靖國神社": ["靖國神社"]}.get(q, []):
+                c = pick(q3, B.theme_of(q3)) or (pick(re.sub(r"\s*\(.*?\)", "", q3), B.theme_of(q3)) if "(" in q3 else None)
+                if c: break
             if not c: print("写真なし", q, q2); continue
             f = save(c["thumb"], "venue:" + q)
             VP[q] = {"img": f, "cr": f'{(c.get("artist") or "撮影者")[:40]}（{c["license"]}・Wikimedia Commons）', "page": c["page"], "auto": 1, "d": T}
