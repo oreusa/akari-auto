@@ -686,6 +686,8 @@ def fetch(cat):
         m = (min(rmin, 10) if rmin < 1000 else 100) if r["bd"] else rmin
         return r["rc"] >= m and (r["av"] >= 4.0 or not m)
     ok = sorted([r for r in rows if passes(r)], key=lambda r: r["per"])
+    if not ok and key in NEW1204:  # 12/4 足した種類で1つも通らない時だけ：名の知れたメーカーの物はレビュー3件・★4.0から（0種類で出さないより、大手の物を出す）
+        ok = sorted([r for r in rows if r["bd"] and r["rc"] >= 3 and r["av"] >= 4.0], key=lambda r: r["per"])
     # 11/3 点検：読んだ全部の真ん中の値段より極端に安い物は、量の読みちがいの事が多い → 外してログに残す
     if len(rows) >= 8:
         med = sorted(r["per"] for r in rows)[len(rows) // 2]
@@ -954,7 +956,7 @@ def main():
         cats = [{"rmin": RMIN.get(c["key"], RMIN_NEW)} | c | {"yh": c.get("yahoo") or [], "amz": c.get("amazon") or []} for c in cached]
         # 12/4 オーナー「お買い物21種類？少なすぎない？」→ 種類を足した時は、足した物だけすぐ楽天に聞く（10時間待たない）。
         #   その回に取れなかった物は、次の取り直しまで聞き直さない（tried）
-        REDO, REDO_ID = {"powderdet", "jusou", "interdental", "floss"}, "1204d"  # 12/4 本番で見つけた混ざり（粉末洗剤にオキシクリーン・歯間ブラシにフロス）  # 12/4 読みまちがい・0件を直した種類：前の結果を捨ててすぐ聞き直す（REDO_ID ごとに1回だけ）
+        REDO, REDO_ID = {"flour", "oil", "menbou", "napkin", "ryorishu", "mayo", "curry", "foil", "cooksheet", "cottonpad", "chips"}, "1204e"  # 12/4 本番で見つけた混ざり（粉末洗剤にオキシクリーン・歯間ブラシにフロス）  # 12/4 読みまちがい・0件を直した種類：前の結果を捨ててすぐ聞き直す（REDO_ID ごとに1回だけ）
         if d.get("redo") != REDO_ID:
             cats = [c for c in cats if c["key"] not in REDO]
             d["tried"] = [k for k in (d.get("tried") or []) if k not in REDO]
