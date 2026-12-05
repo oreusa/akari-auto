@@ -85,8 +85,15 @@ import unicodedata as _ud
 try: _OGP = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data/odekake_ogp.json"), encoding="utf-8"))
 except Exception: _OGP = {}
 def _og_intro(d, nm):
-    d = re.sub(r"【[^】]{0,40}】|\[[^\]]{0,40}\]", "", _ud.normalize("NFKC", d or "")).strip()
+    d = re.sub(r"【[^】]{0,40}】|\[[^\]]{0,40}\]", "", _ud.normalize("NFKC", re.sub(r"<[^>]+>", "", html.unescape(d or "")))).strip()
+    # 12/5 見直し：サイト全体の決まり文句（「〜の情報サイト」「掲載しています」）・別の年の回・※の注意書きは使わない
+    _J = re.compile(r"サイト|ウェブ|WEB|Web|掲載|お知らせ|情報をお届け|情報を紹介|発信|クリック|☟|当園は|問合せ|問い合わせ|記者|\d{2,4}-\d{2,4}-\d{4}|ご覧ください|ご確認ください|ご注意ください|変更する場合|ご案内|ご紹介|ホームページ|満載|最新情報|お申し込み|一覧で|^\s*●")
+    d = "".join(z for z in re.split(r"(?<=[。！!])", d) if z.strip() and not z.lstrip().startswith("※") and not _J.search(z))
+    _yr = datetime.date.today().year
+    if any(int(y) not in (_yr - 1, _yr, _yr + 1) for y in re.findall(r"(20\d\d)年", d)): return ""
     d = re.sub(r"^.{0,80}?のプレスリリース[（(][^）)]{0,40}[）)]\s*", "", d)
+    d = re.sub(r"^.{0,40}?のプレスリリース[:：]\s*", "", d)
+    if len(re.findall(r"[A-Za-z]", d)) > len(d) * .3: return ""
     if len(d) < 30 or re.search(r"公式(サイト|ホームページ|ウェブサイト)です。?$|へようこそ|Official|オフィシャルサイト|ページが見つかりません|404|cookie|Cookie|JavaScript", d) and len(d) < 80: return ""
     out = ""
     for z in re.split(r"(?<=[。！!])", d):
@@ -411,7 +418,7 @@ for sp in spots:
     _oi = _og_intro(_o.get("desc", ""), nm)
     _have = lead + re.sub(r"<[^>]+>", "", xs)
     if _oi and (_oi[:18] in _have or len(set(_oi) & set(_have)) > len(set(_oi)) * .85 or not ng_ok(_oi)): _oi = ""
-    ih = (f'<h2>{e(nm)}は、どんな催し？</h2><p class="lead">公式ページでは「{e(_oi.rstrip("。"))}」と紹介されています。</p><p class="cap">出典：{e(_o.get("site") or "公式ページ")}（<a href="{e(sp["url"])}" target="_blank" rel="noopener">元のページ</a>）</p>') if _oi else ""
+    ih = (f'<h2>公式ページの紹介</h2><p class="lead">{e(_o.get("site") or "公式ページ")}では「{e(_oi.rstrip("。"))}」と紹介されています。</p><p class="cap">出典：{e(_o.get("site") or "公式ページ")}（<a href="{e(sp["url"])}" target="_blank" rel="noopener">元のページ</a>）</p>') if _oi else ""
     page = head(title, desc, canon, {"@context": "https://schema.org", "@graph": graph}, pc)
     page += f"""<div class="head"><img src="/logo-s.png" width="60" height="60" alt="LIFE NOTE のロゴ"><div class="en">{SLUG[p].upper()} ─ ODEKAKE</div>
 <h1>{e(nm)}<span>{"" if yr in nm else yr + " "}日程・場所</span></h1><p class="sub">{e(where)}</p><div class="upd">{UPD} 確認</div></div>
