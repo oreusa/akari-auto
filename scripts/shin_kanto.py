@@ -694,6 +694,19 @@ def main():
                                                          "K": {g: [g, GC[g]] for g in GC if any(x["k"] == g for x in kt)},
                                                          "dl": f"毎日更新・<b>{len(kt)}</b>件", "tabs": [["soon", f"これから {cn['soon']}", "w", "soon"], ["done", f"開いた {cn['done']}", "w", "done"], ["close", f"閉まる {cn['close']}", "w", "close"]]}},
                   "list", f"東京・神奈川・埼玉・千葉など関東の新しいお店・閉まるお店を、各社の公式の発表から毎日集めています。これから{cn['soon']}件・開いた{cn['done']}件・閉まる{cn['close']}件。")
+            # 12/5 今週オープンのお店（関西 lists.py と同じ・きょうから7日・3店より少ない週は作らない）
+            _t0 = datetime.date.today(); _t1 = _t0 + datetime.timedelta(days=6)
+            kw = [x for x in kt if x["w"] == "soon" and re.match(r"\d{8}", str(x.get("id", ""))) and _t0.strftime("%Y%m%d") <= str(x["id"])[:8] <= _t1.strftime("%Y%m%d")]
+            kw.sort(key=lambda x: str(x["id"])[:8])
+            if len(kw) >= 3:
+                _r = f"{_t0.month}/{_t0.day}〜{_t1.month}/{_t1.day}"
+                c = cfg("/kaiten-week")
+                c["nav"] = [{"t": "開店閉店", "ic": "now", "href": "/kaiten"}, {"t": "今週", "ic": "we", "href": "/kaiten-week", "cur": 1}]
+                c["menu"] = {"k": "New Shops", "items": [["関東の開店・閉店", "/kaiten"], ["今週オープンのお店", "/kaiten-week", 1]]}
+                write("kaiten-week.html", "/kaiten-week", f"今週オープンのお店（{_r}）｜関東の新しいお店{len(kw)}店｜LIFE NOTE", c,
+                      {"items": kw, "icons": ICONS, "page": {"h1": "今週オープンのお店", "sub": f"関東・{_r}・{len(kw)}店", "view": "list", "fav": 1, "id": "kaiten-week",
+                                                             "K": {g: [g, GC[g]] for g in GC if any(x["k"] == g for x in kw)}, "dl": "毎日更新", "also": [["関東の開店・閉店（すべて）", "/kaiten"]]}},
+                      "list", f"東京・神奈川・埼玉・千葉など関東で今週（{_r}）オープンするお店{len(kw)}店を、日付順に。各社の公式の発表から毎日集めています。")
     except Exception as e:
         print("shin_kanto: 開店・閉店は前のまま", repr(e))
 
