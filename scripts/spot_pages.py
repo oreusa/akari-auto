@@ -39,6 +39,11 @@ _TM = re.compile(r"\d{1,2}:\d\d|\d{1,2}時(?!間)|日没|終日|24時間")
 _YEN = re.compile(r"\d[\d,]*円")
 _PR = re.compile(r"\d[\d,]*円|無料")
 _NT = re.compile(r"休み|休館|休園|休室|予約|日時指定|先着|要ります|変わります|中止|整理券|駅から|歩いて|撮影|入れません")
+# 12/5 夜の行のメモには書き手向けの決まり（「〜と書かない」「断定しない」等）が混ざる→その文はお客さんに出さない
+_MEMO_NG = re.compile(r"(と|とは)書かない|断定しない|追記候補|個別URL|既報|と区別|記事への|要確認|固定ではない|公式には.{0,3}まで")
+def _memo_clean(s):
+    return "".join(t for t in re.split(r"(?<=。)", s or "") if t and not _MEMO_NG.search(t))
+
 def _chunks(t):
     out, cur, d = [], "", 0
     for ch in t:
@@ -310,6 +315,7 @@ for sp in spots:
     if mo.get("time"): lead += f"時間は{mo['time'].rstrip('。')}です。"
     if mo.get("price"): lead += f"料金は{mo['price'].rstrip('。')}です。"
     if mo.get("park"): lead += f"駐車場は{mo['park'].rstrip('。')}です。"
+    if mo.get("note"): mo["note"] = _memo_clean(mo["note"])
     if mo.get("note"): lead += mo["note"]
     title = f"{nm if yr in nm else nm + " " + yr}｜{'・'.join(has) + '・' if has else ''}日程・場所{'' if len(has) > 1 else ('・入場無料' if sp['free'] else '・アクセス')}（{fu}）｜LIFE NOTE"
     desc = f"{nm}（{where}）の{yr}年の日程は{when}。{'入場無料。' if sp['free'] else ''}{('時間は' + mo['time'] + '。') if mo.get('time') else ''}{('料金は' + mo['price'] + '。') if mo.get('price') else ''}公式ページ、地図、近くの宿をまとめました。{UPD}確認。"
