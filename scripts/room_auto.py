@@ -124,17 +124,26 @@ def rank_cands(today, used, posted):
     by = {}
     for u, c in out.items():
         by.setdefault(c["g"], []).append(u)
+    # 12/5 owner「ルームは任せる。本気でやれ」：12月の売上21,200円の8割は赤ちゃん用品2つ（9,290円・7,690円）、残りは犬のごはん4,220円。
+    # 報酬は値段の約5%（11月の500円前後の小物は報酬30〜47円）→ 同じジャンルの中では 3,000円以上の物を先に（その中は順位順）
+    pr = {u: next((x.get("price", 0) for x in rk.get("items", []) if x.get("url") == u), 0) for u in out}
+    for g in by:
+        by[g].sort(key=lambda u: (pr.get(u, 0) < 3000, out[u]["r"]))
     # 11/16 owner「まじでいまから稼ぐぞ。あとは学習」→ 売れたジャンル（data/room-sold.json。月が毎朝、汐の楽天の帳と ROOM の売上確認から足す）を先に・1回りで2件ずつ
     sold = [x.get("genre", "") for x in load(P("data", "room-sold.json"), {}).get("items", [])]
-    hot = [g for g in dict.fromkeys(sold) if g in by]
+    # 12/5 売れた帳のジャンル名（楽天の注文の名前「キッズ・ベビー・マタニティ」「ペット・ペットグッズ」）とランキングの名前（「キッズ・ベビー」「ペット」）が
+    # 合わず、売れたジャンルが先に来ていなかった（hot が空）→ 前の方が同じなら同じジャンルとみる
+    hot = list(dict.fromkeys(g for s0 in sold if s0 for g in by if s0 == g or s0.startswith(g + "・") or g.startswith(s0 + "・")))
     # 11/16 owner「売れる秘訣を探し求めるんだ」→ ROOM の料率（楽天公式 Mama's Life 2026/05：食品・ファッション・コスメ4%／キッチン・日用品・おもちゃ3%／家電・ゲーム2%）。
     # 4%のジャンルを1周に2件・2%は後ろへ。※ROOM はクリックした人が別の商品を買っても成果になる（同じ記事）＝人が来る物（ランキング上位）が先なのは同じ
     RATE = {"食品": 4, "水・ソフトドリンク": 4, "家電": 2}
     rest = sorted([g for g in by if g not in hot], key=lambda g: -RATE.get(g, 3))
     order = []
+    # 12/5 売れたジャンルは1周に3件・値段の高い物が多いジャンル（家電・寝具・アウトドア等）は2件・ほかは1件
+    BIG = {"家電", "インテリア・寝具・収納", "スポーツ・アウトドア", "花・ガーデン・DIY", "キッズ・ベビー", "ペット"}
     while any(by.values()):
         for g in hot + rest:
-            for _ in range(2 if g in hot or RATE.get(g, 3) == 4 else 1):
+            for _ in range(3 if g in hot else 2 if g in BIG or RATE.get(g, 3) == 4 else 1):
                 if by[g]:
                     order.append(by[g].pop(0))
     return {u: out[u] for u in order[:RANK]}, ""
