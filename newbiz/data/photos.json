@@ -616,7 +616,11 @@
   "HMVイトーヨーカドー宇都宮": "2026-12-05",
   "HMVイオンモール岡山": "2026-12-05",
   "山口井筒屋": "2026-12-05",
-  "アニメイト大阪日本橋店オンリーショップスペース": "2026-12-05"
+  "アニメイト大阪日本橋店オンリーショップスペース": "2026-12-05",
+  "東京駅一番街": "2026-12-05",
+  "阪急うめだ本": "2026-12-05",
+  "アニメイト秋葉原": "2026-12-05",
+  "アニメイト札幌": "2026-12-05"
  },
  "南禅寺": {
   "im": "b6159a86.webp",
@@ -1949,6 +1953,24 @@
   "im": "4c8e2620.webp",
   "cr": "伊部リコ（CC BY 3.0・Wikimedia Commons）",
   "cu": "https://commons.wikimedia.org/wiki/File:%E5%B1%B1%E5%8F%A3%E4%BA%95%E7%AD%92%E5%B1%8B%E5%AE%87%E9%83%A8%E5%BA%97_-_panoramio.jpg",
+  "d": "2026-12-05"
+ },
+ "東京駅一番街": {
+  "im": "5fe3609e.webp",
+  "cr": "Dr.yellow（CC BY-SA 4.0・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:Tokyo_station_%22Ichibangai%22_01.jpg",
+  "d": "2026-12-05"
+ },
+ "阪急うめだ本": {
+  "im": "3f1d9483.webp",
+  "cr": "MaedaAkihiko（CC BY-SA 4.0・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:Hankyu-Series1000-1110.jpg",
+  "d": "2026-12-05"
+ },
+ "アニメイト秋葉原": {
+  "im": "4f81ae56.webp",
+  "cr": "Hajime NAKANO from Tokyo, Japan（CC BY 2.0・Wikimedia Commons）",
+  "cu": "https://commons.wikimedia.org/wiki/File:%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%A4%E3%83%88%E7%A7%8B%E8%91%89%E5%8E%9F_%E4%BA%AC%E9%83%BD%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E6%94%AF%E6%8F%B4%E5%8B%9F%E9%87%91_(48333506016).jpg",
   "d": "2026-12-05"
  }
 }
