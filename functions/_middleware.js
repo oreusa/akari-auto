@@ -31,7 +31,8 @@ async function bump(env, key, ui) {
 const VIEW_MAX = 500;
 
 // 11/11 投稿から来た人（?f=x0715・t0715 など、予約係が付ける印）は、合計とは別に「日付|v|印」でも数える（どの枠の投稿がHPに人を連れて来たかを見るため）。
-const POST_SRC = /^[xt]\d{4}$/;
+// 12/5 本当に安い（th-nesage-1205）・リール（tr1030）・関西と同じ形（x-sokuhou-1205a 等）の印も数える。前は x0715・t0715 の形だけで、それ以外の印で来た人は0のままだった
+const POST_SRC = /^(?:[xt]r?\d{4}|(?:th|x|tr|ig|yt)-[a-z]+-[0-9a-z]+)$/;
 
 async function view(env, f) {
   if (!env.CLICKS) return;
@@ -80,7 +81,7 @@ export async function onRequest(ctx) {
   // 11/7 関東不動産リスト /fudosan-list も、2つのリストと同じく外から直に来た時だけ数える
   // 11/11 投稿からのリンクを、その催しのページ・都県のページへ直に付けるようにした → 投稿の印（?f=x0715 等）つきで外から来た時は、どのページでも数える
   const fq = url.searchParams.get("f") || "";
-  const isView = lp === "/" || ((lp === "/odekake" || lp === "/okaimono" || lp === "/fudosan-list") && !own) || (/^[xt]\d{4}$/.test(fq) && !own && !/\.[a-z0-9]+$/i.test(lp));
+  const isView = lp === "/" || ((lp === "/odekake" || lp === "/okaimono" || lp === "/fudosan-list") && !own) || (POST_SRC.test(fq) && !own && !/\.[a-z0-9]+$/i.test(lp));
   if (isView && request.method === "GET" && !BOT.test(ua) && !request.headers.get("purpose") && !request.headers.get("sec-purpose") && !request.headers.get("x-ima")) {
     ctx.waitUntil(view(env, url.searchParams.get("f") || "").catch(() => {}));
   }
