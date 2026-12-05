@@ -5813,7 +5813,7 @@
   },
   "叡山電車 もみじのトンネル ライトアップ": {
     "v": 2,
-    "t": "2026-11-28",
+    "t": "2026-12-05",
     "ll": [
       35.0486,
       135.77853
@@ -5841,14 +5841,14 @@
         "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1471",
         "km": 1.6,
         "r": 4.43,
-        "rc": 2313,
-        "min": 8880
+        "rc": 2317,
+        "min": 8633
       }
     ]
   },
   "北野天満宮 もみじ苑 ライトアップ": {
     "v": 2,
-    "t": "2026-11-28",
+    "t": "2026-12-05",
     "ll": [
       35.03124,
       135.73513
@@ -5867,8 +5867,8 @@
         "n": "西陣北はぎ・あじさい",
         "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163145",
         "km": 0.5,
-        "r": 4.86,
-        "rc": 68,
+        "r": 4.88,
+        "rc": 69,
         "min": 14060
       },
       {
@@ -5877,13 +5877,13 @@
         "km": 0.7,
         "r": 4.63,
         "rc": 30,
-        "min": 1486
+        "min": 1128
       }
     ]
   },
   "くろ谷 金戒光明寺 秋の夜の特別拝観": {
     "v": 2,
-    "t": "2026-11-28",
+    "t": "2026-12-05",
     "ll": [
       35.01949,
       135.78861
@@ -5891,20 +5891,12 @@
     "w": 1,
     "h": [
       {
-        "n": "ゲストハウス 和楽庵",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D79369",
-        "km": 0.9,
-        "r": 5.0,
-        "rc": 30,
-        "min": 3580
-      },
-      {
         "n": "南禅寺 八千代",
         "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D40344",
         "km": 0.9,
         "r": 5.0,
         "rc": 321,
-        "min": 60500
+        "min": 33000
       },
       {
         "n": "ふふ 京都",
@@ -5912,13 +5904,21 @@
         "km": 0.9,
         "r": 4.86,
         "rc": 112,
-        "min": 75900
+        "min": 47300
+      },
+      {
+        "n": "Guest House Aoi Nakamoto",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D162958",
+        "km": 0.5,
+        "r": 4.84,
+        "rc": 111,
+        "min": 2800
       }
     ]
   },
   "宝厳院 紅葉ライトアップ": {
     "v": 2,
-    "t": "2026-11-28",
+    "t": "2026-12-05",
     "ll": [
       35.01416,
       135.67401
@@ -5929,9 +5929,9 @@
         "n": "MUNI KYOTO",
         "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D179755",
         "km": 0.2,
-        "r": 5.0,
-        "rc": 31,
-        "min": 29638
+        "r": 4.89,
+        "rc": 32,
+        "min": 23950
       },
       {
         "n": "ホーム・ステイ・椛 嵐山 京都",
@@ -5939,7 +5939,7 @@
         "km": 0.9,
         "r": 4.8,
         "rc": 18,
-        "min": 6492
+        "min": 6167
       },
       {
         "n": "翠嵐ラグジュアリーコレクションホテル京都",
@@ -5947,13 +5947,13 @@
         "km": 0.1,
         "r": 4.71,
         "rc": 31,
-        "min": 60088
+        "min": 61985
       }
     ]
   },
   "知恩院 秋のライトアップ夜間特別拝観": {
     "v": 2,
-    "t": "2026-11-28",
+    "t": "2026-12-05",
     "ll": [
       35.00562,
       135.78354
@@ -5966,7 +5966,7 @@
         "km": 0.4,
         "r": 5.0,
         "rc": 16,
-        "min": 6852
+        "min": 6169
       },
       {
         "n": "ホテル長楽館",
@@ -5988,7 +5988,7 @@
   },
   "永観堂 秋の寺宝展 夜間拝観": {
     "v": 2,
-    "t": "2026-11-28",
+    "t": "2026-12-05",
     "ll": [
       35.01449,
       135.79428
@@ -6001,7 +6001,7 @@
         "km": 0.6,
         "r": 5.0,
         "rc": 321,
-        "min": 60500
+        "min": 33000
       },
       {
         "n": "HOTEL MATERIAL",
@@ -6017,13 +6017,13 @@
         "km": 0.8,
         "r": 4.86,
         "rc": 112,
-        "min": 75900
+        "min": 47300
       }
     ]
   },
   "醍醐寺 秋期夜間拝観": {
     "v": 2,
-    "t": "2026-11-28",
+    "t": "2026-12-05",
     "ll": [
       34.95117,
       135.82155
@@ -6036,14 +6036,14 @@
         "km": 7.3,
         "r": 5.0,
         "rc": 321,
-        "min": 60500
+        "min": 33000
       },
       {
         "n": "京都山科 ホテル山楽",
         "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167811",
         "km": 4.5,
-        "r": 4.5,
-        "rc": 803,
+        "r": 4.49,
+        "rc": 810,
         "min": 4500
       },
       {
@@ -6052,13 +6052,13 @@
         "km": 6.8,
         "r": 4.36,
         "rc": 97,
-        "min": 10500
+        "min": 9025
       }
     ]
   },
   "森林植物園 紅葉のライトアップ": {
     "v": 2,
-    "t": "2026-11-28",
+    "t": "2026-12-05",
     "ll": [
       34.7457,
       135.1686
@@ -6070,14 +6070,14 @@
         "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D187207",
         "km": 5.6,
         "r": 4.93,
-        "rc": 35,
+        "rc": 36,
         "min": 42000
       },
       {
         "n": "オーシャンテラス あじさい",
         "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D138041",
         "km": 5.1,
-        "r": 4.69,
+        "r": 4.71,
         "rc": 256,
         "min": 26000
       },
@@ -6085,15 +6085,15 @@
         "n": "ホテル神戸六甲迎賓館",
         "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D180057",
         "km": 5.1,
-        "r": 4.68,
-        "rc": 54,
+        "r": 4.71,
+        "rc": 57,
         "min": 17908
       }
     ]
   },
   "須磨離宮公園 もみじ観賞会": {
     "v": 2,
-    "t": "2026-11-28",
+    "t": "2026-12-05",
     "ll": [
       34.65585,
       135.11752
@@ -6105,7 +6105,7 @@
         "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D188973",
         "km": 1.7,
         "r": 4.78,
-        "rc": 868,
+        "rc": 888,
         "min": 14300
       },
       {
@@ -6113,22 +6113,22 @@
         "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D168741",
         "km": 2.6,
         "r": 4.33,
-        "rc": 1107,
+        "rc": 1116,
         "min": 2790
       },
       {
         "n": "ファミリーロッジ旅籠屋・神戸須磨店",
         "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D180668",
         "km": 2.3,
-        "r": 4.13,
-        "rc": 49,
+        "r": 4.17,
+        "rc": 50,
         "min": 4235
       }
     ]
   },
   "布引の紅葉 ライトアップ": {
     "v": 2,
-    "t": "2026-11-28",
+    "t": "2026-12-05",
     "ll": [
       34.7046,
       135.1911
@@ -6136,27 +6136,27 @@
     "w": 1,
     "h": [
       {
-        "n": "二宮旅館",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D106178",
-        "km": 0.9,
-        "r": 4.68,
-        "rc": 124,
-        "min": 3500
-      },
-      {
         "n": "神戸北野ホテル",
         "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D5506",
         "km": 0.9,
-        "r": 4.65,
-        "rc": 828,
+        "r": 4.64,
+        "rc": 832,
         "min": 22930
+      },
+      {
+        "n": "二宮旅館",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D106178",
+        "km": 0.9,
+        "r": 4.63,
+        "rc": 125,
+        "min": 3500
       },
       {
         "n": "ホテルピエナ神戸",
         "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D214",
         "km": 0.7,
-        "r": 4.58,
-        "rc": 5449,
+        "r": 4.57,
+        "rc": 5455,
         "min": 4350
       }
     ]
