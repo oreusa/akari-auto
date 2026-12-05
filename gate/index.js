@@ -103,6 +103,8 @@ async function up5(f, again) {
 export default {
   async fetch(req) {
     const u = new URL(req.url);
+    // 12/5 検索の総点検（usagi tools/seo/genin.py）：http:// で開くと https に飛ばず 200 で同じページが2つあった → 301 で https へ
+    if (u.protocol === 'http:' && (req.method === 'GET' || req.method === 'HEAD')) { u.protocol = 'https:'; return Response.redirect(u.toString(), 301); }
     // 11/15 Search Console の所有確認（HTMLファイル）。VERIFY に書いた名前だけ返す（どんな名前でも返すと Google が「ハッキングの恐れ」で確認を断る 11/15）
     const gv = u.pathname.match(/^\/(google[0-9a-f]{8,32}\.html)$/);
     if (gv && VERIFY.includes(gv[1])) return new Response('google-site-verification: ' + gv[1], { headers: { 'content-type': 'text/html; charset=utf-8' } });
