@@ -737,6 +737,9 @@ def store_page(x, shell, near, nb=None):
         faq.append((f"{x['n']}の営業時間は？", f"「{tmv}」と発表されています。変わることがあるので、出かける前に公式の発表をご確認ください。"))
     if x.get("end"):
         e_ = datetime.date.fromisoformat(x["end"]); faq.append((f"{x['n']}はいつまでですか？", f"{wdate(e_)}までの期間限定です。"))
+    # 12/5 行く前の質問（【夜 開店 詳しく】の駐車場・オープン記念。表に出している物だけ）
+    if _sh.get("park"): faq.append((f"{x['n']}に駐車場はありますか？", ("ありません" if re.match(r"なし|無", _sh["park"]) else "あります（" + _sh["park"] + ("" if re.search(r"[台し]", _sh["park"]) else "台") + "）") + "。公式の発表によります。"))
+    if _sh.get("perk"): faq.append((f"{x['n']}のオープン記念は？", _sh["perk"].rstrip("。") + "（公式の発表による。数や条件は公式でご確認ください）。"))
     faq = [(q_, a_) for q_, a_ in faq if ng_ok(q_ + a_)]
     if len(faq) >= 2:
         body += ('<section class="sp-sec"><h2>よくある質問</h2>' + "".join(f'<p class="sp-pt"><b>{E(q_)}</b><br>{E(a_)}</p>' for q_, a_ in faq) + "</section>")
