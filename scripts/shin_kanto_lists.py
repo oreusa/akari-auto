@@ -116,7 +116,7 @@ def build(write, cfg, IT, il, ky, ICONS, KINDS, R, S, TD, PREF, FULL, SLUG):
             for nm_, url_, ti_, de_, pg_, its_ in NM.present(os.path.join(R, "data", "present.json"), "関東", "LIFE NOTE"):
                 c = cfg("/okaimono"); c["menu"] = {"k": "Shopping", "items": [["クリスマスプレゼント", "/present", 1]]}
                 c["nav"] = [{"t": "おかいもの", "ic": "yen", "href": "/okaimono"}, {"t": "プレゼント", "ic": "gift", "href": "/present", "cur": 1}, {"t": "初売り", "ic": "now", "href": "/hatsuuri"}]
-                pg_.setdefault("also", [["クリスマスの催し", "/christmas"], ["初売り・福袋2027", "/hatsuuri"], ["日用品の値段くらべ", "/okaimono"]])
+                pg_.setdefault("also", [["クリスマスケーキ予約の締切", "/cake"], ["クリスマスの催し", "/christmas"], ["初売り・福袋2027", "/hatsuuri"], ["日用品の値段くらべ", "/okaimono"]])
                 write("present.html", url_, ti_, c, {"items": its_, "icons": ICONS, "page": pg_}, "list", de_)
                 made.add(url_)
         except Exception as _e:
@@ -138,9 +138,10 @@ def build(write, cfg, IT, il, ky, ICONS, KINDS, R, S, TD, PREF, FULL, SLUG):
                 write(nm_ + ".html", url_, ti_, c, {"items": its_, "icons": ICONS, "page": pg_}, "list", de_)
                 made.add(url_)
             else:
-                pg_.setdefault("also", {"christmas": [["関東のイルミネーション", "/illumination"], ["除夜の鐘・年越し", "/toshikoshi"], ["関東のおでかけ・イベント", "/odekake"]],
+                pg_.setdefault("also", {"christmas": [["クリスマスケーキ予約の締切", "/cake"], ["関東のイルミネーション", "/illumination"], ["除夜の鐘・年越し", "/toshikoshi"], ["関東のおでかけ・イベント", "/odekake"]],
                                         "toshikoshi": [["関東の初詣", "/hatsumode"], ["年末年始のごみ・役所", "/nenmatsu"], ["クリスマスの催し", "/christmas"]],
-                                    "kawaru": [["関東の初詣", "/hatsumode"], ["年末年始のごみ・役所", "/nenmatsu"], ["関東のおでかけ・イベント", "/odekake"]]}.get(nm_,
+                                    "kawaru": [["関東の初詣", "/hatsumode"], ["年末年始のごみ・役所", "/nenmatsu"], ["関東のおでかけ・イベント", "/odekake"]],
+                                    "cake": [["クリスマスの催し", "/christmas"], ["クリスマスプレゼント", "/present"], ["関東のイルミネーション", "/illumination"]]}.get(nm_,
                                        [["初売り・福袋2027", "/hatsuuri"], ["関東の初詣", "/hatsumode"], ["関東のおでかけ・イベント", "/odekake"]]))
                 ode(nm_ + ".html", url_, ti_, de_, pg_, its_, url_)
             if _dt:
