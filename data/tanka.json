@@ -6748,9 +6748,9 @@
       "title": "綿棒",
       "unit": "1本",
       "seen": 150,
-      "read": 9,
+      "read": 6,
       "ok": 1,
-      "avg": 1.6,
+      "avg": 1.4,
       "rmin": 20,
       "top": [
         {
@@ -6776,9 +6776,9 @@
       "title": "生理用ナプキン",
       "unit": "1枚",
       "seen": 146,
-      "read": 24,
+      "read": 23,
       "ok": 1,
-      "avg": 46.1,
+      "avg": 43.0,
       "rmin": 20,
       "top": [
         {
@@ -6804,9 +6804,9 @@
       "title": "マヨネーズ",
       "unit": "1kg",
       "seen": 60,
-      "read": 39,
+      "read": 41,
       "ok": 4,
-      "avg": 1359.4,
+      "avg": 1346.4,
       "rmin": 20,
       "top": [
         {
@@ -6879,6 +6879,34 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/umaimono-maruchou_mar-48"
         }
       ]
+    },
+    {
+      "key": "cooksheet",
+      "title": "クッキングシート",
+      "unit": "100m",
+      "seen": 106,
+      "read": 23,
+      "ok": 1,
+      "avg": 3576.8,
+      "rmin": 20,
+      "top": [
+        {
+          "name": "旭化成 サランラップ 22cm×50m 30本 221632 まとめ買い 箱買い 買いだめ…",
+          "price": 18617,
+          "per": 1241.1,
+          "amt": "50m×30",
+          "rc": 4,
+          "av": 5.0,
+          "shop": "ココデカウ",
+          "plain": "https://item.rakuten.co.jp/cocodecow/10023704/",
+          "bd": "旭化成",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qq8to.m2lhff7f.g00qq8to.m2lhg28f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcocodecow%2F774788%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcocodecow%2Fi%2F10023704%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/cocodecow/cabinet/104/654353.jpg?_ex=300x300",
+          "ship": ""
+        }
+      ],
+      "amazon": [],
+      "yahoo": []
     }
   ],
   "tried": [
