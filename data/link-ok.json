@@ -140,7 +140,7 @@
  "https://event.gardenplace.jp/special/2026baccarat/": {
   "at": "2026-12-05",
   "ok": false,
-  "sec": 15.4,
+  "sec": 15.1,
   "why": "<urlopen error timed out>"
  },
  "https://files.city.shibuya.tokyo.jp/assets/12995aba8b194961be709ba879857f70/9ffc92f6b95640acbc0d7c6d20554a46/20261201_special_web_mix.pdf": {
@@ -2498,13 +2498,13 @@
  "https://tokorozawa-sakuratown.com/event_all/christmasmarche2026.html": {
   "at": "2026-12-05",
   "ok": false,
-  "sec": 8.2,
+  "sec": 10.2,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-05",
   "ok": false,
-  "sec": 6.8,
+  "sec": 8.8,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
@@ -2846,7 +2846,7 @@
  "https://www.haramuseum.or.jp/jp/arc/exhibition/2275/": {
   "at": "2026-12-05",
   "ok": false,
-  "sec": 0.7,
+  "sec": 0.5,
   "why": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
  },
  "https://www.hkc.or.jp/takaosan/momiji_fes/": {
