@@ -115,6 +115,8 @@ jobs:
           # 11/19 新しい土台のおかいもの（TOWN NOTE /shin/kau）が読む値段の表 site/okai-shin.json
           python3 scripts/okai_shin.py || true
           # 11/4 オーナー「検索なんでも引っかかって欲しい」→ おでかけ1件ずつ（/o/）と都県ごと（/odekake-tokyo など）のページ
+          # 12/5 おでかけ1件ページの「どんな催し？」：公式ページの紹介文（前の回の odekake_urls.json・新しいURLだけ）
+          [ -f data/odekake_urls.json ] && (KAITEN_OGP=data/odekake_ogp.json timeout 400 python3 scripts/kaiten_ogp.py data/odekake_urls.json || true)
           python3 scripts/spot_pages.py || true
           # 11/18 見本（?mihon=1 の人だけ）：カードと1件ページに会場の写真（data/venue_photos.json）→ /assets/mihon.json。spot_pages.py の後
           python3 scripts/mihon.py || true
@@ -221,7 +223,7 @@ jobs:
           git add notes/seichou.md data/seichou.json notes/gakushu.md data/gakushu.json data/shirei.json data/manabi.json data/yatta.json 2>/dev/null || true
           git add notes/room-daihon.md data/room-log.json data/room-today.json 2>/dev/null || true
           git add data/postimg.json data/postimg-rule.json notes/postimg-sample.jpg 2>/dev/null || true
-          git add data/page-stats.json data/link-ok.json data/townnotes-geo.json data/townnotes-geo-checked.json data/kansai-yado.json data/kanto-yado.json data/venue_photos.json data/auto_tried.json site/assets/ph data/tanka.json data/kaiten.json data/kaiten_ogp.json data/kaiten-seen-kanto.json data/kaimawari.json data/furusato.json data/price-history.json data/nesage.json data/honto.json data/okaimono_img.json data/koe.json data/note-history.json 2>/dev/null || true
+          git add data/page-stats.json data/link-ok.json data/townnotes-geo.json data/townnotes-geo-checked.json data/kansai-yado.json data/kanto-yado.json data/venue_photos.json data/auto_tried.json site/assets/ph data/tanka.json data/kaiten.json data/kaiten_ogp.json data/odekake_ogp.json data/odekake_urls.json data/kaiten-seen-kanto.json data/kaimawari.json data/furusato.json data/price-history.json data/nesage.json data/honto.json data/okaimono_img.json data/koe.json data/note-history.json 2>/dev/null || true
           if git diff --cached --quiet; then echo "変更なし"; exit 0; fi
           git commit -m "ページの数とリンクの確かめを記録"
           # 公開用に書き換えた site/ のページ（ima.html など）は戻す（戻さないと pull できない）
