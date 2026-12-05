@@ -1,14 +1,14 @@
 {
-  "at": "2026-12-05 14:14",
+  "at": "2026-12-06 00:37",
   "cats": [
     {
       "key": "water",
       "title": "水（ミネラルウォーター）",
       "unit": "1L",
       "seen": 120,
-      "read": 45,
-      "ok": 17,
-      "avg": 155.5,
+      "read": 46,
+      "ok": 16,
+      "avg": 155.6,
       "rmin": 1000,
       "top": [
         {
@@ -58,7 +58,7 @@
           "price": 1080,
           "per": 60.0,
           "amt": "2000ml×9本",
-          "rc": 2160,
+          "rc": 2163,
           "av": 4.5,
           "shop": "アイリスオーヤマ公式 楽天市場店",
           "plain": "https://item.rakuten.co.jp/irisplaza-r/10151238/",
@@ -139,7 +139,7 @@
           "price": 3007,
           "per": 125.3,
           "amt": "500ml×48本",
-          "rc": 1045,
+          "rc": 1046,
           "av": 4.8,
           "shop": "リカーBOSS 楽天市場店",
           "plain": "https://item.rakuten.co.jp/liquor-boss/10004086/",
@@ -196,9 +196,9 @@
       "title": "お米",
       "unit": "1kg",
       "seen": 120,
-      "read": 13,
-      "ok": 9,
-      "avg": 547.4,
+      "read": 15,
+      "ok": 10,
+      "avg": 518.7,
       "rmin": 1000,
       "top": [
         {
@@ -244,6 +244,20 @@
           "ship": ""
         },
         {
+          "name": "お米 10kg 送料無料 オリジナルブレンド米 日本の味 10kg1袋 複数原料米",
+          "price": 3480,
+          "per": 348.0,
+          "amt": "10kg",
+          "rc": 2297,
+          "av": 4.58,
+          "shop": "お米・菓子の直売所あじわいの朝",
+          "plain": "https://item.rakuten.co.jp/ajiwainoasa/10000028/",
+          "bd": "",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00skdro.m2lhfb68.g00skdro.m2lhg2d0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fajiwainoasa%2Fblend_10_b%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fajiwainoasa%2Fi%2F10000028%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/ajiwainoasa/cabinet/item/brend_10-1.jpg?_ex=300x300",
+          "ship": ""
+        },
+        {
           "name": "生活応援米 エース 米 10kg 送料無料 ブレンド米 エース 激安米 米 10kg…",
           "price": 3630,
           "per": 363.0,
@@ -256,20 +270,6 @@
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00rw37o.m2lhf7e4.g00rw37o.m2lhg5fa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fajitukami%2Fe-su10%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fajitukami%2Fi%2F10000053%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
           "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/ajitukami/cabinet/e-su/e-su10.jpg?_ex=300x300",
           "ship": ""
-        },
-        {
-          "name": "令和8年産 80％以上使用 国産 ブレンド米 訳あり米 お米マイスター厳選米 低温極精米…",
-          "price": 3980,
-          "per": 398.0,
-          "amt": "10kg",
-          "rc": 1382,
-          "av": 4.42,
-          "shop": "ライスマイルねっとショップ",
-          "plain": "https://item.rakuten.co.jp/rice-smile/10000005/",
-          "bd": "",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00srvuo.m2lhf962.g00srvuo.m2lhgdac/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frice-smile%2Fsc-s2810%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frice-smile%2Fi%2F10000005%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/rice-smile/cabinet/kome_okome_1/2026_sc_ricecoupon.jpg?_ex=300x300",
-          "ship": "予約・取り寄せ（届く日はリンク先で）"
         }
       ],
       "amazon": [],
@@ -279,7 +279,7 @@
           "price": 3399,
           "per": 339.9,
           "amt": "10kg",
-          "rc": 5943,
+          "rc": 5947,
           "av": 4.25,
           "shop": "まんま屋",
           "bd": "",
@@ -579,9 +579,9 @@
       "title": "洗濯洗剤（詰め替え）",
       "unit": "1L・1kg",
       "seen": 119,
-      "read": 31,
-      "ok": 12,
-      "avg": 1276.8,
+      "read": 32,
+      "ok": 13,
+      "avg": 1362.5,
       "rmin": 20,
       "top": [
         {
@@ -718,7 +718,7 @@
       "seen": 90,
       "read": 26,
       "ok": 9,
-      "avg": 1121.4,
+      "avg": 1066.3,
       "rmin": 20,
       "top": [
         {
@@ -827,7 +827,7 @@
       "seen": 150,
       "read": 29,
       "ok": 5,
-      "avg": 2411.7,
+      "avg": 2686.6,
       "rmin": 100,
       "top": [
         {
@@ -1028,10 +1028,10 @@
       "key": "dish",
       "title": "食器用洗剤（詰め替え）",
       "unit": "1L・1kg",
-      "seen": 87,
-      "read": 28,
+      "seen": 88,
+      "read": 27,
       "ok": 12,
-      "avg": 832.7,
+      "avg": 848.1,
       "rmin": 20,
       "top": [
         {
@@ -1138,9 +1138,9 @@
       "title": "ティッシュ",
       "unit": "100組",
       "seen": 140,
-      "read": 17,
-      "ok": 13,
-      "avg": 91.5,
+      "read": 16,
+      "ok": 12,
+      "avg": 92.4,
       "rmin": 50,
       "top": [
         {
@@ -1162,7 +1162,7 @@
           "price": 2680,
           "per": 29.8,
           "amt": "150組×60箱",
-          "rc": 297,
+          "rc": 299,
           "av": 4.75,
           "shop": "坪野谷紙業",
           "plain": "https://item.rakuten.co.jp/tsubonoya/10000023/",
@@ -1247,9 +1247,9 @@
       "title": "おむつ",
       "unit": "1枚",
       "seen": 120,
-      "read": 41,
-      "ok": 41,
-      "avg": 59.6,
+      "read": 43,
+      "ok": 43,
+      "avg": 64.2,
       "rmin": 0,
       "top": [
         {
@@ -1268,8 +1268,8 @@
         },
         {
           "name": "P&G｜ピーアンドジー ＜テープ 新生児(5kgまで)＞ パンパース オムツ…",
-          "price": 5980,
-          "per": 27.7,
+          "price": 6430,
+          "per": 29.8,
           "amt": "216枚",
           "rc": 6,
           "av": 4.5,
@@ -1295,17 +1295,17 @@
           "ship": ""
         },
         {
-          "name": "ムーニーオムツ(4~8kg)140枚(70枚x2) 紙おむつ テープタイプ 新生児 ベビー…",
-          "price": 4680,
-          "per": 33.4,
-          "amt": "140枚",
+          "name": "ムーニー マシュマロ肌ごこち モレ安心 オムツ（4~8kg）280枚（70枚×4）…",
+          "price": 8762,
+          "per": 31.3,
+          "amt": "280枚",
           "rc": 0,
           "av": 0.0,
-          "shop": "南山商店",
-          "plain": "https://item.rakuten.co.jp/nanzan/10021520/",
+          "shop": "Ciel de neige",
+          "plain": "https://item.rakuten.co.jp/cieldeneige/10011999/",
           "bd": "ムーニー",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00u28wo.m2lhf8c6.g00u28wo.m2lhge1d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnanzan%2F1120-326811540d6%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnanzan%2Fi%2F10021520%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/nanzan/cabinet/1120-3/1120-326811540d6_1.jpg?_ex=300x300",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00uoo1o.m2lhf537.g00uoo1o.m2lhg030/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcieldeneige%2Fcl91611ab260%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcieldeneige%2Fi%2F10011999%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/cieldeneige/cabinet/onesell117/cl91611ab260.jpg?_ex=300x300",
           "ship": ""
         },
         {
@@ -1351,45 +1351,17 @@
           "ship": ""
         },
         {
-          "name": "パンツ ビッグサイズ マミーポコ パンツ オムツ（12~22kg）162枚（54枚×3）トミ…",
-          "price": 7300,
-          "per": 45.1,
+          "name": "マミーポコ ビッグ サンリオ マミーポコ サンリオ マミーポコ パンツ…",
+          "price": 7603,
+          "per": 46.9,
           "amt": "162枚",
-          "rc": 0,
-          "av": 0.0,
-          "shop": "nicobeststore",
-          "plain": "https://item.rakuten.co.jp/nicobest/10052804/",
+          "rc": 1,
+          "av": 5.0,
+          "shop": "花丸良品堂 楽天市場店",
+          "plain": "https://item.rakuten.co.jp/hanamaruryohin/10075183/",
           "bd": "マミーポコ",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00ut4po.m2lhf9ac.g00ut4po.m2lhgcdc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnicobest%2Fjs8d6846ebc4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnicobest%2Fi%2F10052804%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/nicobest/cabinet/onesell077/js8d6846ebc4_0.jpg?_ex=300x300",
-          "ship": ""
-        },
-        {
-          "name": "P&G パンパース XLサイズ ビッグ パンツ XL 156枚 52枚x3セット 紙おむつ…",
-          "price": 7478,
-          "per": 47.9,
-          "amt": "156枚",
-          "rc": 12,
-          "av": 4.92,
-          "shop": "TRYX3 2号店",
-          "plain": "https://item.rakuten.co.jp/try3-2/10009322/",
-          "bd": "パンパース",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00u65wo.m2lhf3c0.g00u65wo.m2lhgf2a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftry3-2%2F4987176155818%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftry3-2%2Fi%2F10009322%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/try3-2/cabinet/12383927/4987176386311.jpg?_ex=300x300",
-          "ship": ""
-        },
-        {
-          "name": "メリーズ エアスルー テープ Sサイズ 62枚入り×4個 赤ちゃん おむつ 紙おむつ 花王…",
-          "price": 9670,
-          "per": 39.0,
-          "amt": "248枚",
-          "rc": 0,
-          "av": 0.0,
-          "shop": "ダイユーエイト楽天市場店",
-          "plain": "https://item.rakuten.co.jp/daiyu8/10169391/",
-          "bd": "メリーズ",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tak5o.m2lhfddc.g00tak5o.m2lhg1ea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdaiyu8%2F4901301437709-4set%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdaiyu8%2Fi%2F10169391%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/daiyu8/cabinet/images258/4901301437709-4set_1.jpg?_ex=300x300",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tvu9o.m2lhfdfd.g00tvu9o.m2lhgc42/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhanamaruryohin%2F20260708145926_240%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhanamaruryohin%2Fi%2F10075183%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/hanamaruryohin/cabinet/r_2026070838/20260708145926_240_1.jpg?_ex=300x300",
           "ship": ""
         }
       ],
@@ -1426,9 +1398,9 @@
       "title": "おしりふき",
       "unit": "1枚",
       "seen": 135,
-      "read": 42,
-      "ok": 11,
-      "avg": 4.8,
+      "read": 39,
+      "ok": 10,
+      "avg": 4.9,
       "rmin": 50,
       "top": [
         {
@@ -1488,17 +1460,17 @@
           "ship": ""
         },
         {
-          "name": "おしり拭き 水99 おしりふき パラベンフリー 80枚×48個 合計3,840枚…",
-          "price": 4818,
-          "per": 1.3,
-          "amt": "3840枚",
-          "rc": 104,
-          "av": 4.33,
+          "name": "おしりふき まとめ買い おしり拭き 水99.9 ふんわり シート 80枚×20個 レック…",
+          "price": 2280,
+          "per": 1.4,
+          "amt": "1600枚",
+          "rc": 9367,
+          "av": 4.49,
           "shop": "レックダイレクト 楽天市場店",
-          "plain": "https://item.rakuten.co.jp/lecdirect/10002420/",
+          "plain": "https://item.rakuten.co.jp/lecdirect/10001749/",
           "bd": "",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00pv4jo.m2lhfdbd.g00pv4jo.m2lhgaa5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flecdirect%2F4903320482647%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flecdirect%2Fi%2F10002420%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/lecdirect/cabinet/img/e/e00872-48ld1.jpg?_ex=300x300",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00pv4jo.m2lhfdbd.g00pv4jo.m2lhgaa5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flecdirect%2Fe163_999fun20p%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flecdirect%2Fi%2F10001749%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/lecdirect/cabinet/img/e/e00974.jpg?_ex=300x300",
           "ship": ""
         }
       ],
@@ -1510,9 +1482,9 @@
       "title": "ゴミ袋",
       "unit": "1枚",
       "seen": 148,
-      "read": 84,
+      "read": 83,
       "ok": 5,
-      "avg": 18.7,
+      "avg": 18.4,
       "rmin": 50,
       "top": [
         {
@@ -1591,9 +1563,9 @@
       "title": "乾電池（単3）",
       "unit": "1本",
       "seen": 60,
-      "read": 21,
-      "ok": 21,
-      "avg": 49.1,
+      "read": 20,
+      "ok": 20,
+      "avg": 49.8,
       "rmin": 50,
       "top": [
         {
@@ -1653,17 +1625,17 @@
           "ship": ""
         },
         {
-          "name": "送料無料 アルカリ 単3 電池 単三 防災 備えに 乾電池 おすすめ ゆうパケット発送…",
-          "price": 1000,
-          "per": 33.3,
-          "amt": "30本",
-          "rc": 56,
-          "av": 4.68,
-          "shop": "モノポケット楽天市場店",
-          "plain": "https://item.rakuten.co.jp/mono-pocket/10000869/",
+          "name": "MITSUBISHI 三菱 アルカリ電池 単3電池x10本 LR6N/10S…",
+          "price": 1368,
+          "per": 34.2,
+          "amt": "40本",
+          "rc": 47,
+          "av": 4.89,
+          "shop": "Kenko Tokina カメラ用品専門店",
+          "plain": "https://item.rakuten.co.jp/kenko-tokina/10031419/",
           "bd": "三菱",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00u5e4o.m2lhfed6.g00u5e4o.m2lhgbb6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmono-pocket%2F4902901605185-3%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmono-pocket%2Fi%2F10000869%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/mono-pocket/cabinet/08705925/4902901605185-3.jpg?_ex=300x300",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tbz6o.m2lhfded.g00tbz6o.m2lhgac9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkenko-tokina%2F4902901605185-4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkenko-tokina%2Fi%2F10031419%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/kenko-tokina/cabinet/others/others2/mitu3x4.jpg?_ex=300x300",
           "ship": ""
         }
       ],
@@ -1699,10 +1671,10 @@
       "key": "mask",
       "title": "マスク",
       "unit": "1枚",
-      "seen": 129,
+      "seen": 128,
       "read": 53,
-      "ok": 43,
-      "avg": 39.7,
+      "ok": 44,
+      "avg": 40.0,
       "rmin": 100,
       "top": [
         {
@@ -1783,7 +1755,7 @@
           "price": 598,
           "per": 10.0,
           "amt": "60枚",
-          "rc": 4348,
+          "rc": 4349,
           "av": 4.46,
           "shop": "メガストア Yahoo!店",
           "bd": "アイリスオーヤマ",
@@ -1914,6 +1886,115 @@
       ]
     },
     {
+      "key": "protein",
+      "title": "プロテイン",
+      "unit": "1kg",
+      "seen": 120,
+      "read": 42,
+      "ok": 41,
+      "avg": 6053.4,
+      "rmin": 100,
+      "top": [
+        {
+          "name": "グロング ソイプロテイン 3kg 黒糖きなこ風味 チョコレート風味 バナナ風味 プロテイン…",
+          "price": 5780,
+          "per": 1926.7,
+          "amt": "3kg",
+          "rc": 237,
+          "av": 4.52,
+          "shop": "UL DIRECT STORE",
+          "plain": "https://item.rakuten.co.jp/grong/10000823/",
+          "bd": "グロング",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tokao.m2lhf85c.g00tokao.m2lhg08d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgrong%2Fgrong-771%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgrong%2Fi%2F10000823%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/grong/cabinet/07429343/cp_px5coupon/grong-771_261120.jpg?_ex=300x300",
+          "ship": ""
+        },
+        {
+          "name": "明治 ザバス SAVAS シェイプ&ビューティ 900g ミルクティー風味…",
+          "price": 3780,
+          "per": 4200.0,
+          "amt": "900g",
+          "rc": 139,
+          "av": 4.55,
+          "shop": "おしゃれcafe楽天市場店",
+          "plain": "https://item.rakuten.co.jp/osharecafe/10040623/",
+          "bd": "ザバス",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00quioo.m2lhfa5b.g00quioo.m2lhg093/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fosharecafe%2F10040623%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fosharecafe%2Fi%2F10040623%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/osharecafe/cabinet/marsn/marsn_01/6025017_n.jpg?_ex=300x300",
+          "ship": ""
+        },
+        {
+          "name": "◆ザバス ソイプロテイン ココア味 900g",
+          "price": 4078,
+          "per": 4531.1,
+          "amt": "900g",
+          "rc": 446,
+          "av": 4.66,
+          "shop": "サンドラッグe-shop",
+          "plain": "https://item.rakuten.co.jp/sundrug/10066700/",
+          "bd": "ザバス",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qvyfo.m2lhf1f7.g00qvyfo.m2lhg08d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsundrug%2F4902777308388%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsundrug%2Fi%2F10066700%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/sundrug/cabinet/202509_7/4902777308388.jpg?_ex=300x300",
+          "ship": ""
+        },
+        {
+          "name": "プロテイン WPC エクスプロージョン 3kg ミルクチョコレート味 ホエイプロテイン…",
+          "price": 13790,
+          "per": 4596.7,
+          "amt": "3kg",
+          "rc": 2464,
+          "av": 4.44,
+          "shop": "X-PLOSION 公式オンラインショップ",
+          "plain": "https://item.rakuten.co.jp/x-plosion/10000023/",
+          "bd": "エクスプロージョン",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00sxk4o.m2lhf666.g00sxk4o.m2lhg22a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fx-plosion%2F10000019%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fx-plosion%2Fi%2F10000023%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/x-plosion/cabinet/yec/11362306/241227_10000019.jpg?_ex=300x300",
+          "ship": ""
+        },
+        {
+          "name": "ザバス シェイプ＆ビューティ 900g(約42食分) プロテイン ソイプロテイン おすすめ…",
+          "price": 4536,
+          "per": 5040.0,
+          "amt": "900g",
+          "rc": 269,
+          "av": 4.79,
+          "shop": "アクトス楽天市場店",
+          "plain": "https://item.rakuten.co.jp/axtos/10000625/",
+          "bd": "ザバス",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00q3q9o.m2lhfa39.g00q3q9o.m2lhg8c0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faxtos%2F0808-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Faxtos%2Fi%2F10000625%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/axtos/cabinet/zavas/0808-2-2026.jpg?_ex=300x300",
+          "ship": ""
+        }
+      ],
+      "amazon": [],
+      "yahoo": [
+        {
+          "name": "エクスプロージョン WPC 3kg ミルクチョコレート味 100%ホエイプロテイン 大容量",
+          "price": 13790,
+          "per": 4596.7,
+          "amt": "3kg",
+          "rc": 3221,
+          "av": 4.65,
+          "shop": "X-PLOSION Yahoo!店",
+          "bd": "エクスプロージョン",
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3786665&pid=892753201&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-ch.html",
+          "img": "https://item-shopping.c.yimg.jp/i/g/x-plosion_wpcfl-ch"
+        },
+        {
+          "name": "ゴールドスタンダード 100% ホエイ プロテイン ダブルリッチチョコレート 5LB…",
+          "price": 14480,
+          "per": 6378.9,
+          "amt": "2.27kg",
+          "rc": 1849,
+          "av": 4.71,
+          "shop": "アメリカサプリ専門スピードボディ",
+          "bd": "ゴールドスタンダード",
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3786665&pid=892753201&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fspeedbody%2Fop-02866.html",
+          "img": "https://item-shopping.c.yimg.jp/i/g/speedbody_op-02866"
+        }
+      ]
+    },
+    {
       "key": "beans",
       "title": "コーヒー豆",
       "unit": "1kg",
@@ -2001,7 +2082,7 @@
           "price": 5290,
           "per": 2645.0,
           "amt": "500g×4",
-          "rc": 182,
+          "rc": 183,
           "av": 4.49,
           "shop": "情熱畑 Yahoo!店",
           "bd": "",
@@ -2029,7 +2110,7 @@
       "seen": 130,
       "read": 85,
       "ok": 61,
-      "avg": 1664.1,
+      "avg": 1679.2,
       "rmin": 100,
       "top": [
         {
@@ -2136,9 +2217,9 @@
       "title": "キャットフード",
       "unit": "1kg",
       "seen": 113,
-      "read": 62,
-      "ok": 48,
-      "avg": 1517.1,
+      "read": 61,
+      "ok": 47,
+      "avg": 1531.7,
       "rmin": 100,
       "top": [
         {
@@ -2184,17 +2265,17 @@
           "ship": ""
         },
         {
-          "name": "ロイヤルカナン センシブル 15kg / 食が細くやせ気味な成猫用…",
-          "price": 18649,
-          "per": 1243.3,
-          "amt": "15kg",
-          "rc": 759,
-          "av": 4.64,
+          "name": "ロイヤルカナン アロマ エクシジェント 10kg / アロマ・香りで食欲を刺激…",
+          "price": 12989,
+          "per": 1298.9,
+          "amt": "10kg",
+          "rc": 64,
+          "av": 4.66,
           "shop": "モコペットチャリティストア",
-          "plain": "https://item.rakuten.co.jp/1096dog/10013227/",
+          "plain": "https://item.rakuten.co.jp/1096dog/10013080/",
           "bd": "ロイヤルカナン",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qufso.m2lhf093.g00qufso.m2lhg519/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F1096dog%2Fw-105189-00-00%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F1096dog%2Fi%2F10013227%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/1096dog/cabinet/royalcanin_t/royalcanintrial/rinji/w-105189-00-00.jpg?_ex=300x300",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qufso.m2lhf093.g00qufso.m2lhg519/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F1096dog%2Fw-105042-00-00%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F1096dog%2Fi%2F10013080%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/1096dog/cabinet/royalcanin_t/royalcanintrial/tokuten/w-105042-00-00.jpg?_ex=300x300",
           "ship": ""
         },
         {
@@ -2247,7 +2328,7 @@
       "seen": 60,
       "read": 24,
       "ok": 24,
-      "avg": 217.3,
+      "avg": 206.5,
       "rmin": 20,
       "top": [
         {
@@ -2642,9 +2723,9 @@
       "title": "豆乳",
       "unit": "1L",
       "seen": 60,
-      "read": 49,
-      "ok": 49,
-      "avg": 336.5,
+      "read": 48,
+      "ok": 48,
+      "avg": 336.9,
       "rmin": 20,
       "top": [
         {
@@ -2737,8 +2818,8 @@
           "price": 3333,
           "per": 277.8,
           "amt": "1L×12",
-          "rc": 77,
-          "av": 4.84,
+          "rc": 78,
+          "av": 4.85,
           "shop": "FELICITY ヤフーショップ",
           "bd": "ふくれん",
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3786665&pid=892753201&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffelicity-02%2Ffuk0004-2.html",
@@ -2834,11 +2915,25 @@
       "title": "オートミール",
       "unit": "1kg",
       "seen": 130,
-      "read": 74,
-      "ok": 6,
-      "avg": 1649.2,
+      "read": 67,
+      "ok": 8,
+      "avg": 1526.9,
       "rmin": 20,
       "top": [
+        {
+          "name": "ケロッグ オートミール(800g*6袋セット)",
+          "price": 4860,
+          "per": 1012.5,
+          "amt": "800g×6",
+          "rc": 29,
+          "av": 4.62,
+          "shop": "楽天24",
+          "plain": "https://item.rakuten.co.jp/rakuten24/11110966/",
+          "bd": "ケロッグ",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.m2lhfd9e.g00r136o.m2lhge3b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F532377%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11110966%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/377/532377.jpg?_ex=300x300",
+          "ship": ""
+        },
         {
           "name": "クエーカー オールドファッション オートミール 1.2kg 2個 QUAKER オーツ麦…",
           "price": 3200,
@@ -2929,9 +3024,9 @@
       "title": "ミックスナッツ",
       "unit": "1kg",
       "seen": 125,
-      "read": 46,
+      "read": 48,
       "ok": 25,
-      "avg": 3333.2,
+      "avg": 3364.8,
       "rmin": 20,
       "top": [
         {
@@ -3012,7 +3107,7 @@
           "price": 1650,
           "per": 1941.2,
           "amt": "850g",
-          "rc": 22016,
+          "rc": 22028,
           "av": 4.51,
           "shop": "Daily Nuts&Fruits",
           "bd": "",
@@ -3105,9 +3200,9 @@
       "title": "砂糖",
       "unit": "1kg",
       "seen": 60,
-      "read": 53,
+      "read": 54,
       "ok": 5,
-      "avg": 644.8,
+      "avg": 655.7,
       "rmin": 20,
       "top": [
         {
@@ -3146,9 +3241,9 @@
       "title": "しょうゆ",
       "unit": "1L・1kg",
       "seen": 145,
-      "read": 45,
+      "read": 47,
       "ok": 9,
-      "avg": 1121.9,
+      "avg": 1108.4,
       "rmin": 20,
       "top": [
         {
@@ -3254,10 +3349,10 @@
       "key": "bleach",
       "title": "衣類の漂白剤（詰め替え）",
       "unit": "1L・1kg",
-      "seen": 125,
+      "seen": 126,
       "read": 68,
       "ok": 8,
-      "avg": 1056.8,
+      "avg": 1067.3,
       "rmin": 20,
       "top": [
         {
@@ -3351,80 +3446,80 @@
       "key": "toiletclean",
       "title": "トイレ用洗剤（詰め替え）",
       "unit": "1L・1kg",
-      "seen": 144,
-      "read": 36,
-      "ok": 8,
-      "avg": 1637.2,
+      "seen": 143,
+      "read": 42,
+      "ok": 13,
+      "avg": 1324.0,
       "rmin": 20,
       "top": [
         {
-          "name": "花王 トイレハイター 500ml×24本",
-          "price": 5350,
-          "per": 445.8,
+          "name": "猫砂 ライオン ニオイをとる砂 5L LION ライオンペット ベントナイト 消臭 抗菌…",
+          "price": 1260,
+          "per": 252.0,
+          "amt": "5L",
+          "rc": 31,
+          "av": 4.52,
+          "shop": "キャットランド",
+          "plain": "https://item.rakuten.co.jp/cat-land/10003214/",
+          "bd": "ライオン",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qr6oo.m2lhfac7.g00qr6oo.m2lhg872/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcat-land%2F9214029mmda%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcat-land%2Fi%2F10003214%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/cat-land/cabinet/tasya105/9214029.jpg?_ex=300x300",
+          "ship": ""
+        },
+        {
+          "name": "ニオイをとる砂 7歳以上 鉱物タイプ 5L猫砂 ニオイ 消臭 抗菌 鉱物 固める 7歳…",
+          "price": 1366,
+          "per": 273.2,
+          "amt": "5L",
+          "rc": 12,
+          "av": 5.0,
+          "shop": "快適ペットライフ",
+          "plain": "https://item.rakuten.co.jp/petworldone/10138072/",
+          "bd": "ライオン",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00r3t0o.m2lhfbf9.g00r3t0o.m2lhgf09/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpetworldone%2F7260211%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpetworldone%2Fi%2F10138072%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/petworldone/cabinet/tasya106/7260211-p.jpg?_ex=300x300",
+          "ship": ""
+        },
+        {
+          "name": "ライオン 業務用 トイレルック 4L×3本",
+          "price": 4030,
+          "per": 335.8,
+          "amt": "4L×3",
+          "rc": 12,
+          "av": 4.67,
+          "shop": "Re-light",
+          "plain": "https://item.rakuten.co.jp/k-relight/10003582/",
+          "bd": "ライオン",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tvoao.m2lhffa0.g00tvoao.m2lhg0e4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fk-relight%2F007-4903301172314cs1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fk-relight%2Fi%2F10003582%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/k-relight/cabinet/thum1/imgrc0085392038.jpg?_ex=300x300",
+          "ship": ""
+        },
+        {
+          "name": "ライオンハイジーン 業務用 トイレのルック 4L×3",
+          "price": 4688,
+          "per": 390.7,
+          "amt": "4L×3",
+          "rc": 11,
+          "av": 4.73,
+          "shop": "カウモール",
+          "plain": "https://item.rakuten.co.jp/kaumall/10084158/",
+          "bd": "トイレのルック",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qsfto.m2lhf1e1.g00qsfto.m2lhg687/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaumall%2F41368077%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkaumall%2Fi%2F10084158%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/kaumall/cabinet/500_189/a9070791sl.jpg?_ex=300x300",
+          "ship": ""
+        },
+        {
+          "name": "送料無料 花王 トイレ ハイター 500ml 24本入 業務用",
+          "price": 5390,
+          "per": 449.2,
           "amt": "500ml×24",
           "rc": 10,
-          "av": 5.0,
-          "shop": "Re-light",
-          "plain": "https://item.rakuten.co.jp/k-relight/10001694/",
+          "av": 4.8,
+          "shop": "クレアキッチンサポート",
+          "plain": "https://item.rakuten.co.jp/kurea/10000164/",
           "bd": "花王",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tvoao.m2lhffa0.g00tvoao.m2lhg0e4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fk-relight%2F003-4901301504319cs%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fk-relight%2Fi%2F10001694%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/k-relight/cabinet/kao/imgrc0099085136.jpg?_ex=300x300",
-          "ship": ""
-        },
-        {
-          "name": "ライオン ルック まめピカ トイレクリーナー つめかえ用 190ml トイレ用洗剤",
-          "price": 1150,
-          "per": 1513.2,
-          "amt": "190ml×4",
-          "rc": 12,
-          "av": 4.33,
-          "shop": "ツィーディアプラス",
-          "plain": "https://item.rakuten.co.jp/tweedia-2/10004003/",
-          "bd": "ライオン",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00ugw9o.m2lhf866.g00ugw9o.m2lhgf52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftweedia-2%2Ft1230-04%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftweedia-2%2Fi%2F10004003%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/tweedia-2/cabinet/tweedia2/t1230-04.jpg?_ex=300x300",
-          "ship": ""
-        },
-        {
-          "name": "掃除用 クエン酸 900g 青葉化成 掃除用品 清掃用品 洗剤 エコ 洗浄 掃除 台所…",
-          "price": 900,
-          "per": 1000.0,
-          "amt": "900g",
-          "rc": 20,
-          "av": 4.65,
-          "shop": "Hygiene Store 楽天市場店",
-          "plain": "https://item.rakuten.co.jp/hygiene-store/10000682/",
-          "bd": "",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qw68o.m2lhf122.g00qw68o.m2lhgc35/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhygiene-store%2Fs007-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhygiene-store%2Fi%2F10000682%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/hygiene-store/cabinet/10443518/s007-1.jpg?_ex=300x300",
-          "ship": ""
-        },
-        {
-          "name": "送料無料 SALE ナノソイ 高性能エコ洗剤 水まわり用 植物由来…",
-          "price": 3999,
-          "per": 1999.5,
-          "amt": "2L",
-          "rc": 34,
-          "av": 4.79,
-          "shop": "お掃除専門店KIS 楽天市場支店",
-          "plain": "https://item.rakuten.co.jp/osouji-kis/10000547/",
-          "bd": "",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00quomo.m2lhf344.g00quomo.m2lhg80a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fosouji-kis%2Fsoy-mizu2l%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fosouji-kis%2Fi%2F10000547%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/osouji-kis/cabinet/motogazou/nanosoy/imgrc0112581232.gif?_ex=300x300",
-          "ship": ""
-        },
-        {
-          "name": "カビ カビ取り カビ取り侍 液タイプ 5kg 強力タイプ 大容量…",
-          "price": 11800,
-          "per": 2360.0,
-          "amt": "5kg",
-          "rc": 22,
-          "av": 4.82,
-          "shop": "純閃堂楽天市場店",
-          "plain": "https://item.rakuten.co.jp/junsendo-shop/10000186/",
-          "bd": "",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00sk1fo.m2lhfd60.g00sk1fo.m2lhgd07/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjunsendo-shop%2Fkz-l5000p%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fjunsendo-shop%2Fi%2F10000186%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/junsendo-shop/cabinet/thum/imgrc0092072781.jpg?_ex=300x300",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00rr70o.m2lhf551.g00rr70o.m2lhg4ee/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurea%2F10000164%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurea%2Fi%2F10000164%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/kurea/cabinet/imgrc0084923594.jpg?_ex=300x300",
           "ship": ""
         }
       ],
@@ -3463,7 +3558,7 @@
       "seen": 138,
       "read": 73,
       "ok": 38,
-      "avg": 1472.2,
+      "avg": 1479.6,
       "rmin": 20,
       "top": [
         {
@@ -3571,10 +3666,24 @@
       "unit": "1L・1kg",
       "seen": 60,
       "read": 13,
-      "ok": 3,
-      "avg": 2250.5,
+      "ok": 4,
+      "avg": 2041.3,
       "rmin": 20,
       "top": [
+        {
+          "name": "パンテーン コンディショナー 詰め替え エクストラダメージリペア 超特大…",
+          "price": 4280,
+          "per": 1070.0,
+          "amt": "2kg×2",
+          "rc": 40,
+          "av": 4.73,
+          "shop": "ケーズストア 楽天市場店",
+          "plain": "https://item.rakuten.co.jp/kzstore/10000067/",
+          "bd": "パンテーン",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tynxo.m2lhff34.g00tynxo.m2lhg7bb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkzstore%2F2734-000216%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkzstore%2Fi%2F10000067%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/kzstore/cabinet/amayahoo/10812595/p216v45_2048.jpg?_ex=300x300",
+          "ship": ""
+        },
         {
           "name": "LUX ラックス スーパーリッチシャイン ダメージリペア シャンプー コンディショナー…",
           "price": 4580,
@@ -3587,20 +3696,6 @@
           "bd": "ラックス",
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00ub9fo.m2lhf232.g00ub9fo.m2lhg134/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshop-pal%2Fdamage-repair%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshop-pal%2Fi%2F10000671%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
           "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/shop-pal/cabinet/compass1759200308.jpg?_ex=300x300",
-          "ship": ""
-        },
-        {
-          "name": "パンテーン シャンプー ＆ コンディショナー 詰め替え エクストラダメージリペア 超特大…",
-          "price": 4280,
-          "per": 2140.0,
-          "amt": "2kg",
-          "rc": 98,
-          "av": 4.8,
-          "shop": "ケーズストア 楽天市場店",
-          "plain": "https://item.rakuten.co.jp/kzstore/10000069/",
-          "bd": "パンテーン",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tynxo.m2lhff34.g00tynxo.m2lhg7bb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkzstore%2F2734-000219%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkzstore%2Fi%2F10000069%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/kzstore/cabinet/amayahoo/10812595/p219v45_2048.jpg?_ex=300x300",
           "ship": ""
         },
         {
@@ -3653,7 +3748,7 @@
       "seen": 148,
       "read": 58,
       "ok": 16,
-      "avg": 1150.3,
+      "avg": 1108.8,
       "rmin": 20,
       "top": [
         {
@@ -3760,9 +3855,9 @@
       "title": "マウスウォッシュ",
       "unit": "1L・1kg",
       "seen": 60,
-      "read": 39,
+      "read": 45,
       "ok": 4,
-      "avg": 1199.9,
+      "avg": 1227.0,
       "rmin": 20,
       "top": [
         {
@@ -3829,7 +3924,7 @@
       "seen": 90,
       "read": 19,
       "ok": 2,
-      "avg": 5288.1,
+      "avg": 5048.1,
       "rmin": 20,
       "top": [
         {
@@ -3932,7 +4027,7 @@
           "price": 2640,
           "per": 66.0,
           "amt": "40本",
-          "rc": 333,
+          "rc": 334,
           "av": 4.66,
           "shop": "はぶらし専門店 ハイズ",
           "plain": "https://item.rakuten.co.jp/fukudaburasi/10000012/",
@@ -3971,18 +4066,74 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/d-fit_t24ig"
         },
         {
-          "name": "Shu Shu 歯ブラシ シュシュ 25本 α 大人用／3〜6歳用／6〜12歳用…",
-          "price": 1320,
-          "per": 52.8,
+          "name": "Shu&amp;Shu 歯ブラシ 25本（5色×5本）…",
+          "price": 1190,
+          "per": 47.6,
           "amt": "25本",
           "rc": 56,
-          "av": 4.75,
+          "av": 4.7,
           "shop": "歯科専売品のハニコ",
           "bd": "",
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3786665&pid=892753201&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhanico%2F4187696.html",
-          "img": "https://item-shopping.c.yimg.jp/i/g/hanico_4187696"
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3786665&pid=892753201&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhanico%2F4184073set.html",
+          "img": "https://item-shopping.c.yimg.jp/i/g/hanico_4184073set"
         }
       ]
+    },
+    {
+      "key": "menbou",
+      "title": "綿棒",
+      "unit": "1本",
+      "seen": 149,
+      "read": 8,
+      "ok": 1,
+      "avg": 1.4,
+      "rmin": 20,
+      "top": [
+        {
+          "name": "日本製 個包装 FC パック入綿棒 120本×10個セット 抗菌 国産",
+          "price": 2970,
+          "per": 2.5,
+          "amt": "1200本",
+          "rc": 9,
+          "av": 4.89,
+          "shop": "白十字 公式 オンラインショップ",
+          "plain": "https://item.rakuten.co.jp/hakujujiofficialshop/10000021/",
+          "bd": "白十字",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00ugoyo.m2lhfe51.g00ugoyo.m2lhgf56/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhakujujiofficialshop%2Ffc007%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhakujujiofficialshop%2Fi%2F10000021%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/hakujujiofficialshop/cabinet/image_fc/fc01/fc007_1500.jpg?_ex=300x300",
+          "ship": ""
+        }
+      ],
+      "amazon": [],
+      "yahoo": []
+    },
+    {
+      "key": "napkin",
+      "title": "生理用ナプキン",
+      "unit": "1枚",
+      "seen": 146,
+      "read": 22,
+      "ok": 1,
+      "avg": 45.5,
+      "rmin": 20,
+      "top": [
+        {
+          "name": "花王 ロリエ肌きれいガード昼用羽なし28個入×2 16個セット | ロリエ 肌きれいガード…",
+          "price": 5840,
+          "per": 13.0,
+          "amt": "448枚",
+          "rc": 4,
+          "av": 4.5,
+          "shop": "ベイシア楽天市場店",
+          "plain": "https://item.rakuten.co.jp/beisia/10146208/",
+          "bd": "ロリエ",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00s0vmo.m2lhf5d9.g00s0vmo.m2lhge2f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeisia%2F4901301392404-16%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbeisia%2Fi%2F10146208%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/beisia/cabinet/sugito/sugito1/4901301392404-16.jpg?_ex=300x300",
+          "ship": ""
+        }
+      ],
+      "amazon": [],
+      "yahoo": []
     },
     {
       "key": "adultdiaper",
@@ -3991,23 +4142,9 @@
       "seen": 60,
       "read": 26,
       "ok": 26,
-      "avg": 95.0,
+      "avg": 100.8,
       "rmin": 20,
       "top": [
-        {
-          "name": "《ケース》 白十字 サルバ やわ楽パンツ L-LL 男女共用 (30枚)×3個…",
-          "price": 5000,
-          "per": 55.6,
-          "amt": "90枚",
-          "rc": 208,
-          "av": 4.77,
-          "shop": "ツルハドラッグ",
-          "plain": "https://item.rakuten.co.jp/tsuruha/10084493/",
-          "bd": "サルバ",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00rbnvo.m2lhfcdf.g00rbnvo.m2lhg266/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsuruha%2F10149081%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftsuruha%2Fi%2F10084493%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/tsuruha/cabinet/shouhin65/10149081.jpg?_ex=300x300",
-          "ship": ""
-        },
         {
           "name": "大人用紙おむつ パンツ サルバ うす型やわ楽パンツ Sサイズ(腰周り：55〜75cm)…",
           "price": 6336,
@@ -4062,6 +4199,20 @@
           "bd": "",
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00u1sho.m2lhf9dd.g00u1sho.m2lhg5e7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdfree%2Ftwj-sp300m-003%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdfree%2Fi%2F10000010%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
           "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/dfree/cabinet/08419397/pants_m4_01.jpg?_ex=300x300",
+          "ship": ""
+        },
+        {
+          "name": "大人用紙おむつ リフレ はくパンツ ジュニア SSサイズ 20枚 おしっこ約4回分…",
+          "price": 2300,
+          "per": 115.0,
+          "amt": "20枚",
+          "rc": 38,
+          "av": 4.45,
+          "shop": "介護大人用 紙おむつ通販専門店",
+          "plain": "https://item.rakuten.co.jp/kamiomutushop/10000225/",
+          "bd": "",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tmh0o.m2lhf9d5.g00tmh0o.m2lhg39d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkamiomutushop%2F17439cp%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkamiomutushop%2Fi%2F10000225%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/kamiomutushop/cabinet/tepus/17439cp.jpg?_ex=300x300",
           "ship": ""
         }
       ],
@@ -4262,9 +4413,9 @@
       "title": "保存袋（フリーザーバッグ）",
       "unit": "1枚",
       "seen": 108,
-      "read": 31,
+      "read": 28,
       "ok": 5,
-      "avg": 32.8,
+      "avg": 31.2,
       "rmin": 20,
       "top": [
         {
@@ -4304,9 +4455,9 @@
       "title": "使い捨て手袋",
       "unit": "1枚",
       "seen": 149,
-      "read": 76,
+      "read": 67,
       "ok": 7,
-      "avg": 13.6,
+      "avg": 13.7,
       "rmin": 20,
       "top": [
         {
@@ -4399,9 +4550,9 @@
       "title": "使い捨てカイロ",
       "unit": "1個",
       "seen": 60,
-      "read": 17,
+      "read": 18,
       "ok": 1,
-      "avg": 51.1,
+      "avg": 47.6,
       "rmin": 20,
       "top": [
         {
@@ -4426,10 +4577,10 @@
       "key": "battery4",
       "title": "乾電池（単4）",
       "unit": "1本",
-      "seen": 131,
-      "read": 34,
-      "ok": 29,
-      "avg": 87.3,
+      "seen": 132,
+      "read": 35,
+      "ok": 27,
+      "avg": 95.4,
       "rmin": 20,
       "top": [
         {
@@ -4546,8 +4697,8 @@
           "price": 4655,
           "per": 95.0,
           "amt": "7L×7",
-          "rc": 94,
-          "av": 4.72,
+          "rc": 95,
+          "av": 4.73,
           "shop": "ベイシア楽天市場店",
           "plain": "https://item.rakuten.co.jp/beisia/10031448/",
           "bd": "ライオン",
@@ -4645,25 +4796,11 @@
       "title": "ペットシーツ",
       "unit": "1枚",
       "seen": 138,
-      "read": 23,
-      "ok": 9,
-      "avg": 20.5,
+      "read": 26,
+      "ok": 10,
+      "avg": 22.2,
       "rmin": 20,
       "top": [
-        {
-          "name": "ユニ・チャーム デオシート しっかり超吸収 無香消臭タイプ ジャンボパック…",
-          "price": 6512,
-          "per": 14.5,
-          "amt": "448枚",
-          "rc": 13,
-          "av": 5.0,
-          "shop": "ベイシア楽天市場店",
-          "plain": "https://item.rakuten.co.jp/beisia/10029225/",
-          "bd": "ユニ・チャーム",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00s0vmo.m2lhf5d9.g00s0vmo.m2lhge2f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeisia%2F4520699667989%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbeisia%2Fi%2F10029225%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/beisia/cabinet/japell/japell3/4520699667989-4_00.jpg?_ex=300x300",
-          "ship": ""
-        },
         {
           "name": "当選確率2分の1 1等最大100％ ペットシーツ デオシート しっかり超吸収無香消臭タイプ…",
           "price": 6768,
@@ -4693,6 +4830,34 @@
           "ship": ""
         },
         {
+          "name": "ユニ・チャーム デオシート しっかり超吸収 無香消臭タイプ ジャンボパック…",
+          "price": 7980,
+          "per": 17.8,
+          "amt": "448枚",
+          "rc": 13,
+          "av": 5.0,
+          "shop": "ベイシア楽天市場店",
+          "plain": "https://item.rakuten.co.jp/beisia/10029225/",
+          "bd": "ユニ・チャーム",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00s0vmo.m2lhf5d9.g00s0vmo.m2lhge2f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeisia%2F4520699667989%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbeisia%2Fi%2F10029225%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/beisia/cabinet/japell/japell3/4520699667989-4_00.jpg?_ex=300x300",
+          "ship": ""
+        },
+        {
+          "name": "ペットシーツ レギュラー 800枚 多頭飼い 大容量 ペットシーツ ペットシーツ…",
+          "price": 3680,
+          "per": 4.6,
+          "amt": "800枚",
+          "rc": 88,
+          "av": 4.32,
+          "shop": "ナイス物屋",
+          "plain": "https://item.rakuten.co.jp/lgcity/10001558/",
+          "bd": "",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00rdq2o.m2lhf41e.g00rdq2o.m2lhg90f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flgcity%2Fpetsheets-800%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flgcity%2Fi%2F10001558%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/lgcity/cabinet/10106758/10106762/800.jpg?_ex=300x300",
+          "ship": ""
+        },
+        {
           "name": "国産ペットシーツ レギュラー 薄型プラス(200枚入*4コセット)",
           "price": 6869,
           "per": 8.6,
@@ -4704,20 +4869,6 @@
           "bd": "",
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00q36go.m2lhfc34.g00q36go.m2lhgc2a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnyanzaq%2F12021%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnyanzaq%2Fi%2F10067979%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
           "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/nyanzaq/cabinet/021/12021.jpg?_ex=300x300",
-          "ship": ""
-        },
-        {
-          "name": "トムキャット 業務用ペットシーツ 厚型レギュラー 100枚 ×6袋入",
-          "price": 6524,
-          "per": 10.9,
-          "amt": "600枚",
-          "rc": 266,
-          "av": 4.67,
-          "shop": "トムキャット楽天市場店",
-          "plain": "https://item.rakuten.co.jp/tomcat/10000647/",
-          "bd": "",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00pxxxo.m2lhfe9c.g00pxxxo.m2lhg0f5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftomcat%2Fbb601011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftomcat%2Fi%2F10000647%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/tomcat/cabinet/sale/sale01/limited/bb601011.jpg?_ex=300x300",
           "ship": ""
         }
       ],
@@ -4754,9 +4905,9 @@
       "title": "粉ミルク",
       "unit": "1kg",
       "seen": 60,
-      "read": 43,
-      "ok": 41,
-      "avg": 7244.0,
+      "read": 44,
+      "ok": 42,
+      "avg": 7232.2,
       "rmin": 20,
       "top": [
         {
@@ -4837,7 +4988,7 @@
           "price": 10500,
           "per": 3281.2,
           "amt": "800g×4",
-          "rc": 927,
+          "rc": 924,
           "av": 4.94,
           "shop": "森永乳業公式ショップ ヤフーショッピング店",
           "bd": "森永",
@@ -4863,9 +5014,9 @@
       "title": "ごま油",
       "unit": "1L・1kg",
       "seen": 75,
-      "read": 33,
+      "read": 32,
       "ok": 7,
-      "avg": 1938.4,
+      "avg": 1938.7,
       "rmin": 20,
       "top": [
         {
@@ -4947,9 +5098,9 @@
       "title": "オリーブオイル",
       "unit": "1L・1kg",
       "seen": 125,
-      "read": 56,
+      "read": 58,
       "ok": 1,
-      "avg": 3087.2,
+      "avg": 3133.7,
       "rmin": 20,
       "top": [
         {
@@ -4999,26 +5150,12 @@
       "key": "vinegar",
       "title": "お酢",
       "unit": "1L・1kg",
-      "seen": 112,
-      "read": 52,
-      "ok": 2,
-      "avg": 872.6,
+      "seen": 114,
+      "read": 56,
+      "ok": 1,
+      "avg": 848.2,
       "rmin": 20,
       "top": [
-        {
-          "name": "タマノイ酢 ヘルシー穀物酢 1.8L PETボトル 6本入",
-          "price": 2450,
-          "per": 226.9,
-          "amt": "1.8L×6",
-          "rc": 15,
-          "av": 4.93,
-          "shop": "Re-light",
-          "plain": "https://item.rakuten.co.jp/k-relight/10005755/",
-          "bd": "タマノイ",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tvoao.m2lhffa0.g00tvoao.m2lhg0e4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fk-relight%2F20-4902087121028cs%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fk-relight%2Fi%2F10005755%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/k-relight/cabinet/tamanoisu/20-4902087121028cs.jpg?_ex=300x300",
-          "ship": ""
-        },
         {
           "name": "酢 美濃三年 500ml 飲みやすい 内堀 三年 粕 赤 江戸前赤 三年熟成 穀物 かす…",
           "price": 1000,
@@ -5041,12 +5178,26 @@
       "key": "mirin",
       "title": "みりん",
       "unit": "1L・1kg",
-      "seen": 133,
-      "read": 68,
-      "ok": 1,
-      "avg": 1164.0,
+      "seen": 130,
+      "read": 71,
+      "ok": 3,
+      "avg": 1159.5,
       "rmin": 20,
       "top": [
+        {
+          "name": "宝 みりん カジュアルボトル1800ml×6本 タカラ 本みりん ミリン 味醂 1.8L…",
+          "price": 5677,
+          "per": 525.6,
+          "amt": "1.8L×6",
+          "rc": 13,
+          "av": 4.54,
+          "shop": "お酒の専門店 リカマン楽天市場店",
+          "plain": "https://item.rakuten.co.jp/likaman/10003776/",
+          "bd": "タカラ",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qo2ro.m2lhf159.g00qo2ro.m2lhg269/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flikaman%2F200105-6%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flikaman%2Fi%2F10003776%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/likaman/cabinet/rakuten80/200105-6.jpg?_ex=300x300",
+          "ship": ""
+        },
         {
           "name": "白扇酒造 福来純 伝統製法 熟成本みりん 箱入(1.8L)",
           "price": 4324,
@@ -5079,13 +5230,94 @@
       ]
     },
     {
+      "key": "mayo",
+      "title": "マヨネーズ",
+      "unit": "1kg",
+      "seen": 60,
+      "read": 41,
+      "ok": 4,
+      "avg": 1352.7,
+      "rmin": 20,
+      "top": [
+        {
+          "name": "キューピー QP プロユースマヨネーズ210チューブ 1kg×10個",
+          "price": 7350,
+          "per": 735.0,
+          "amt": "1kg×10",
+          "rc": 6,
+          "av": 5.0,
+          "shop": "Re-light",
+          "plain": "https://item.rakuten.co.jp/k-relight/10009701/",
+          "bd": "キューピー",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tvoao.m2lhffa0.g00tvoao.m2lhg0e4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fk-relight%2F001004-4901577033995cs%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fk-relight%2Fi%2F10009701%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/k-relight/cabinet/kewpie/4901577033995cs.jpg?_ex=300x300",
+          "ship": ""
+        },
+        {
+          "name": "送料無料 キューピープロユースマヨネーズ210 1kg",
+          "price": 7646,
+          "per": 764.6,
+          "amt": "1kg×10",
+          "rc": 8,
+          "av": 4.63,
+          "shop": "ゴダイ 楽天市場店",
+          "plain": "https://item.rakuten.co.jp/e-godai/10174822/",
+          "bd": "キューピー",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00ruqao.m2lhf749.g00ruqao.m2lhgb86/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-godai%2F4901577033995-10%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-godai%2Fi%2F10174822%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-godai/cabinet/items/49015/770/4901577033995.jpg?_ex=300x300",
+          "ship": ""
+        },
+        {
+          "name": "味の素 業務用 マヨネーズ1kg ライトチューブx1本 R",
+          "price": 1612,
+          "per": 1612.0,
+          "amt": "1kg",
+          "rc": 3,
+          "av": 5.0,
+          "shop": "爆安問屋KANBI",
+          "plain": "https://item.rakuten.co.jp/auc-kanbi/10007184/",
+          "bd": "味の素",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qi81o.m2lhfebd.g00qi81o.m2lhgdb0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-kanbi%2F4901001103782%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-kanbi%2Fi%2F10007184%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-kanbi/cabinet/4901001103782.gif?_ex=300x300",
+          "ship": ""
+        }
+      ],
+      "amazon": [],
+      "yahoo": [
+        {
+          "name": "送料無料 キユーピー プロユース マヨネーズ マイルド 1kg×10個",
+          "price": 6500,
+          "per": 650.0,
+          "amt": "1kg×10",
+          "rc": 21,
+          "av": 4.52,
+          "shop": "御用蔵 大川",
+          "bd": "キユーピー",
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3786665&pid=892753201&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgoyougura-okawa%2F4901577053986-10.html",
+          "img": "https://item-shopping.c.yimg.jp/i/g/goyougura-okawa_4901577053986-10"
+        },
+        {
+          "name": "海鮮サラダ ホッキ入り海鮮サラダ 1kg 業務用 送料無料 冷凍 マヨネーズサラダ 海鮮惣菜",
+          "price": 3600,
+          "per": 3600.0,
+          "amt": "1kg",
+          "rc": 44,
+          "av": 4.48,
+          "shop": "うまいもの処 まるちょう",
+          "bd": "",
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3786665&pid=892753201&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fumaimono-maruchou%2Fmar-48.html",
+          "img": "https://item-shopping.c.yimg.jp/i/g/umaimono-maruchou_mar-48"
+        }
+      ]
+    },
+    {
       "key": "miso",
       "title": "みそ",
       "unit": "1kg",
       "seen": 150,
-      "read": 22,
+      "read": 25,
       "ok": 8,
-      "avg": 1266.9,
+      "avg": 1239.3,
       "rmin": 20,
       "top": [
         {
@@ -5192,9 +5424,9 @@
       "title": "食洗機用洗剤",
       "unit": "1L・1kg",
       "seen": 60,
-      "read": 42,
+      "read": 39,
       "ok": 1,
-      "avg": 1348.1,
+      "avg": 1366.6,
       "rmin": 20,
       "top": [
         {
@@ -5245,9 +5477,9 @@
       "title": "キッチン用漂白剤",
       "unit": "1L・1kg",
       "seen": 149,
-      "read": 79,
+      "read": 83,
       "ok": 4,
-      "avg": 476.1,
+      "avg": 504.4,
       "rmin": 20,
       "top": [
         {
@@ -5328,7 +5560,7 @@
       "seen": 120,
       "read": 44,
       "ok": 1,
-      "avg": 1450.4,
+      "avg": 1465.8,
       "rmin": 20,
       "top": [
         {
@@ -5354,9 +5586,9 @@
       "title": "紙コップ",
       "unit": "1個",
       "seen": 99,
-      "read": 49,
+      "read": 52,
       "ok": 8,
-      "avg": 10.7,
+      "avg": 13.1,
       "rmin": 20,
       "top": [
         {
@@ -5449,9 +5681,9 @@
       "title": "紙皿",
       "unit": "1枚",
       "seen": 150,
-      "read": 91,
+      "read": 95,
       "ok": 5,
-      "avg": 33.3,
+      "avg": 31.0,
       "rmin": 20,
       "top": [
         {
@@ -5491,9 +5723,9 @@
       "title": "粉末の洗濯洗剤",
       "unit": "1kg",
       "seen": 121,
-      "read": 43,
-      "ok": 2,
-      "avg": 921.0,
+      "read": 44,
+      "ok": 1,
+      "avg": 933.3,
       "rmin": 20,
       "top": [
         {
@@ -5543,32 +5775,18 @@
       "key": "gelball",
       "title": "洗剤ジェルボール",
       "unit": "1個",
-      "seen": 70,
-      "read": 27,
-      "ok": 5,
-      "avg": 42.1,
+      "seen": 73,
+      "read": 25,
+      "ok": 4,
+      "avg": 43.2,
       "rmin": 20,
       "top": [
-        {
-          "name": "P&G アリエールジェルボール4D微香 つめかえメガジャンボサイズ 83個×4個セット |…",
-          "price": 8200,
-          "per": 24.7,
-          "amt": "332個",
-          "rc": 27,
-          "av": 4.93,
-          "shop": "ベイシア楽天市場店",
-          "plain": "https://item.rakuten.co.jp/beisia/10158885/",
-          "bd": "アリエール",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00s0vmo.m2lhf5d9.g00s0vmo.m2lhge2f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeisia%2F4987176194398-4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbeisia%2Fi%2F10158885%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/beisia/cabinet/09468594/4987176194398-4_00.jpg?_ex=300x300",
-          "ship": ""
-        },
         {
           "name": "アリエール 洗濯洗剤 ジェルボール プロ 部屋干し＆スポーツ 詰め替え(89個入)",
           "price": 2997,
           "per": 33.7,
           "amt": "89個",
-          "rc": 94,
+          "rc": 96,
           "av": 4.83,
           "shop": "楽天24",
           "plain": "https://item.rakuten.co.jp/rakuten24/11319035/",
@@ -5609,18 +5827,6 @@
       "amazon": [],
       "yahoo": [
         {
-          "name": "P&amp;G アリエールジェルボール4D微香 つめかえメガジャンボサイズ…",
-          "price": 8200,
-          "per": 24.7,
-          "amt": "332個",
-          "rc": 36,
-          "av": 4.78,
-          "shop": "ベイシア ヤフーショップ",
-          "bd": "アリエール",
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3786665&pid=892753201&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4987176194398-4.html",
-          "img": "https://item-shopping.c.yimg.jp/i/g/beisia_4987176194398-4"
-        },
-        {
           "name": "ボールド ジェルボール 4D 4種アソートメントパック 110個 83638 洗濯洗剤…",
           "price": 4449,
           "per": 40.4,
@@ -5631,6 +5837,18 @@
           "bd": "ボールド",
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3786665&pid=892753201&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokimekiya777%2Fcos02249.html",
           "img": "https://item-shopping.c.yimg.jp/i/g/tokimekiya777_cos02249"
+        },
+        {
+          "name": "arFUM アフューム リリー ジェルマジックボール 衣料用洗濯洗剤 100個入り",
+          "price": 4550,
+          "per": 45.5,
+          "amt": "100個",
+          "rc": 21,
+          "av": 4.57,
+          "shop": "GYY",
+          "bd": "",
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3786665&pid=892753201&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgyy-shop%2F77129-arfum-lily-gel-magic-ball-100ct.html",
+          "img": "https://item-shopping.c.yimg.jp/i/g/gyy-shop_77129-arfum-lily-gel-magic-ball-100ct"
         }
       ]
     },
@@ -5639,9 +5857,9 @@
       "title": "お風呂用洗剤（詰め替え）",
       "unit": "1L・1kg",
       "seen": 60,
-      "read": 26,
+      "read": 30,
       "ok": 2,
-      "avg": 972.6,
+      "avg": 950.5,
       "rmin": 20,
       "top": [
         {
@@ -5693,10 +5911,10 @@
       "key": "fabreeze",
       "title": "布の消臭スプレー（詰め替え）",
       "unit": "1L・1kg",
-      "seen": 104,
-      "read": 42,
+      "seen": 103,
+      "read": 40,
       "ok": 2,
-      "avg": 1611.8,
+      "avg": 1772.8,
       "rmin": 20,
       "top": [
         {
@@ -5736,9 +5954,9 @@
       "title": "重曹",
       "unit": "1kg",
       "seen": 150,
-      "read": 30,
+      "read": 31,
       "ok": 2,
-      "avg": 748.3,
+      "avg": 731.4,
       "rmin": 20,
       "top": [
         {
@@ -5802,10 +6020,10 @@
       "key": "citric",
       "title": "クエン酸",
       "unit": "1kg",
-      "seen": 143,
+      "seen": 144,
       "read": 37,
       "ok": 10,
-      "avg": 2382.9,
+      "avg": 2369.6,
       "rmin": 20,
       "top": [
         {
@@ -5911,10 +6129,10 @@
       "key": "floorsheet",
       "title": "フローリングワイパーのシート",
       "unit": "1枚",
-      "seen": 90,
-      "read": 35,
+      "seen": 91,
+      "read": 33,
       "ok": 2,
-      "avg": 21.7,
+      "avg": 23.1,
       "rmin": 20,
       "top": [
         {
@@ -5966,7 +6184,7 @@
       "unit": "1枚",
       "seen": 60,
       "read": 50,
-      "ok": 30,
+      "ok": 29,
       "avg": 1.0,
       "rmin": 20,
       "top": [
@@ -6031,7 +6249,7 @@
           "price": 3979,
           "per": 0.8,
           "amt": "5000枚",
-          "rc": 4195,
+          "rc": 4197,
           "av": 4.75,
           "shop": "オフィストラスト",
           "plain": "https://item.rakuten.co.jp/officetrust/10000181/",
@@ -6074,9 +6292,9 @@
       "title": "デンタルフロス",
       "unit": "1本",
       "seen": 148,
-      "read": 49,
+      "read": 50,
       "ok": 12,
-      "avg": 23.4,
+      "avg": 23.6,
       "rmin": 20,
       "top": [
         {
@@ -6183,9 +6401,9 @@
       "title": "歯間ブラシ",
       "unit": "1本",
       "seen": 118,
-      "read": 45,
+      "read": 46,
       "ok": 12,
-      "avg": 57.4,
+      "avg": 60.9,
       "rmin": 20,
       "top": [
         {
@@ -6263,7 +6481,7 @@
           "price": 4490,
           "per": 1054.0,
           "amt": "355ml×12",
-          "rc": 3039,
+          "rc": 3040,
           "av": 4.81,
           "shop": "コンタクトクリーン館",
           "plain": "https://item.rakuten.co.jp/contact-clean/10000334/",
@@ -6432,9 +6650,9 @@
       "title": "甘酒",
       "unit": "1L",
       "seen": 99,
-      "read": 60,
-      "ok": 32,
-      "avg": 910.0,
+      "read": 59,
+      "ok": 31,
+      "avg": 914.2,
       "rmin": 20,
       "top": [
         {
@@ -6484,8 +6702,8 @@
           "price": 6349,
           "per": 529.1,
           "amt": "1L×12",
-          "rc": 27,
-          "av": 4.59,
+          "rc": 28,
+          "av": 4.61,
           "shop": "お酒の専門店 リカマン楽天市場店",
           "plain": "https://item.rakuten.co.jp/likaman/10045763/",
           "bd": "マルコメ",
@@ -6498,8 +6716,8 @@
           "price": 6349,
           "per": 529.1,
           "amt": "1L×12",
-          "rc": 15,
-          "av": 4.93,
+          "rc": 16,
+          "av": 4.94,
           "shop": "世界のビール専門店BEER THE WORLD",
           "plain": "https://item.rakuten.co.jp/beer-the-world/10008134/",
           "bd": "マルコメ",
@@ -6578,18 +6796,6 @@
       "amazon": [],
       "yahoo": [
         {
-          "name": "大人気 大盛り カップラーメン 12種12個 詰め合わせ…",
-          "price": 2740,
-          "per": 228.3,
-          "amt": "12個",
-          "rc": 49,
-          "av": 4.27,
-          "shop": "カップ麺の総合食品卸問屋housechoice",
-          "bd": "",
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3786665&pid=892753201&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhouse-choice%2Fb089qtl526.html",
-          "img": "https://item-shopping.c.yimg.jp/i/g/house-choice_b089qtl526"
-        },
-        {
           "name": "カップラーメン 定番 12種12個セット 詰め合わせ 仕送り 食べ比べ 有名ブランド…",
           "price": 3450,
           "per": 287.5,
@@ -6600,6 +6806,18 @@
           "bd": "",
           "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3786665&pid=892753201&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcupmenshop%2F10002701.html",
           "img": "https://item-shopping.c.yimg.jp/i/g/cupmenshop_10002701"
+        },
+        {
+          "name": "カップラーメン 詰め合わせ カップ麺 まとめ買い ヤマダイ ご当地グルメ 12種類 12個…",
+          "price": 3619,
+          "per": 301.6,
+          "amt": "12個",
+          "rc": 37,
+          "av": 4.32,
+          "shop": "SG Line ヤフー店",
+          "bd": "",
+          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3786665&pid=892753201&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsgline%2Fyamadai-regular-12shu.html",
+          "img": "https://item-shopping.c.yimg.jp/i/g/sgline_yamadai-regular-12shu"
         }
       ]
     },
@@ -6664,9 +6882,9 @@
       "title": "ちゅ〜る（猫のおやつ）",
       "unit": "1本",
       "seen": 90,
-      "read": 63,
+      "read": 66,
       "ok": 23,
-      "avg": 68.6,
+      "avg": 66.5,
       "rmin": 20,
       "top": [
         {
@@ -6674,7 +6892,7 @@
           "price": 2250,
           "per": 45.0,
           "amt": "50本",
-          "rc": 49,
+          "rc": 50,
           "av": 4.86,
           "shop": "楽天24 ペット館",
           "plain": "https://item.rakuten.co.jp/nyanzaq/10176322/",
@@ -6748,9 +6966,9 @@
       "title": "ゴミ袋 45L",
       "unit": "1枚",
       "seen": 60,
-      "read": 38,
+      "read": 41,
       "ok": 1,
-      "avg": 50.2,
+      "avg": 65.2,
       "rmin": 20,
       "top": [
         {
@@ -6770,171 +6988,6 @@
       ],
       "amazon": [],
       "yahoo": []
-    },
-    {
-      "key": "menbou",
-      "title": "綿棒",
-      "unit": "1本",
-      "seen": 149,
-      "read": 8,
-      "ok": 1,
-      "avg": 1.6,
-      "rmin": 20,
-      "top": [
-        {
-          "name": "日本製 個包装 FC パック入綿棒 120本×10個セット 抗菌 国産",
-          "price": 2970,
-          "per": 2.5,
-          "amt": "1200本",
-          "rc": 9,
-          "av": 4.89,
-          "shop": "白十字 公式 オンラインショップ",
-          "plain": "https://item.rakuten.co.jp/hakujujiofficialshop/10000021/",
-          "bd": "白十字",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00ugoyo.m2lhfe51.g00ugoyo.m2lhgf56/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhakujujiofficialshop%2Ffc007%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhakujujiofficialshop%2Fi%2F10000021%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/hakujujiofficialshop/cabinet/image_fc/fc01/fc007_1500.jpg?_ex=300x300",
-          "ship": ""
-        }
-      ],
-      "amazon": [],
-      "yahoo": []
-    },
-    {
-      "key": "napkin",
-      "title": "生理用ナプキン",
-      "unit": "1枚",
-      "seen": 146,
-      "read": 26,
-      "ok": 1,
-      "avg": 46.3,
-      "rmin": 20,
-      "top": [
-        {
-          "name": "花王 ロリエ肌きれいガード昼用羽なし28個入×2 16個セット | ロリエ 肌きれいガード…",
-          "price": 5840,
-          "per": 13.0,
-          "amt": "448枚",
-          "rc": 4,
-          "av": 4.5,
-          "shop": "ベイシア楽天市場店",
-          "plain": "https://item.rakuten.co.jp/beisia/10146208/",
-          "bd": "ロリエ",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00s0vmo.m2lhf5d9.g00s0vmo.m2lhge2f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeisia%2F4901301392404-16%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbeisia%2Fi%2F10146208%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/beisia/cabinet/sugito/sugito1/4901301392404-16.jpg?_ex=300x300",
-          "ship": ""
-        }
-      ],
-      "amazon": [],
-      "yahoo": []
-    },
-    {
-      "key": "mayo",
-      "title": "マヨネーズ",
-      "unit": "1kg",
-      "seen": 60,
-      "read": 38,
-      "ok": 4,
-      "avg": 1365.7,
-      "rmin": 20,
-      "top": [
-        {
-          "name": "キューピー QP プロユースマヨネーズ210チューブ 1kg×10個",
-          "price": 7350,
-          "per": 735.0,
-          "amt": "1kg×10",
-          "rc": 6,
-          "av": 5.0,
-          "shop": "Re-light",
-          "plain": "https://item.rakuten.co.jp/k-relight/10009701/",
-          "bd": "キューピー",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tvoao.m2lhffa0.g00tvoao.m2lhg0e4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fk-relight%2F001004-4901577033995cs%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fk-relight%2Fi%2F10009701%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/k-relight/cabinet/kewpie/4901577033995cs.jpg?_ex=300x300",
-          "ship": ""
-        },
-        {
-          "name": "送料無料 キューピープロユースマヨネーズ210 1kg",
-          "price": 7646,
-          "per": 764.6,
-          "amt": "1kg×10",
-          "rc": 8,
-          "av": 4.63,
-          "shop": "ゴダイ 楽天市場店",
-          "plain": "https://item.rakuten.co.jp/e-godai/10174822/",
-          "bd": "キューピー",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00ruqao.m2lhf749.g00ruqao.m2lhgb86/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-godai%2F4901577033995-10%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-godai%2Fi%2F10174822%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-godai/cabinet/items/49015/770/4901577033995.jpg?_ex=300x300",
-          "ship": ""
-        },
-        {
-          "name": "味の素 業務用 マヨネーズ1kg ライトチューブx1本 R",
-          "price": 1612,
-          "per": 1612.0,
-          "amt": "1kg",
-          "rc": 3,
-          "av": 5.0,
-          "shop": "爆安問屋KANBI",
-          "plain": "https://item.rakuten.co.jp/auc-kanbi/10007184/",
-          "bd": "味の素",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qi81o.m2lhfebd.g00qi81o.m2lhgdb0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-kanbi%2F4901001103782%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-kanbi%2Fi%2F10007184%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-kanbi/cabinet/4901001103782.gif?_ex=300x300",
-          "ship": ""
-        }
-      ],
-      "amazon": [],
-      "yahoo": [
-        {
-          "name": "送料無料 キユーピー プロユース マヨネーズ マイルド 1kg×10個",
-          "price": 6500,
-          "per": 650.0,
-          "amt": "1kg×10",
-          "rc": 21,
-          "av": 4.52,
-          "shop": "御用蔵 大川",
-          "bd": "キユーピー",
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3786665&pid=892753201&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgoyougura-okawa%2F4901577053986-10.html",
-          "img": "https://item-shopping.c.yimg.jp/i/g/goyougura-okawa_4901577053986-10"
-        },
-        {
-          "name": "海鮮サラダ ホッキ入り海鮮サラダ 1kg 業務用 送料無料 冷凍 マヨネーズサラダ 海鮮惣菜",
-          "price": 3600,
-          "per": 3600.0,
-          "amt": "1kg",
-          "rc": 44,
-          "av": 4.48,
-          "shop": "うまいもの処 まるちょう",
-          "bd": "",
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3786665&pid=892753201&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fumaimono-maruchou%2Fmar-48.html",
-          "img": "https://item-shopping.c.yimg.jp/i/g/umaimono-maruchou_mar-48"
-        }
-      ]
     }
-  ],
-  "tried": [
-    "chips",
-    "cooksheet",
-    "cottonpad",
-    "curry",
-    "flour",
-    "foil",
-    "greentea",
-    "mayo",
-    "menbou",
-    "napkin",
-    "oil",
-    "protein",
-    "ryorishu",
-    "x0e79f1",
-    "x172561",
-    "x1f1036",
-    "x295c2f",
-    "x35c699",
-    "x8425b0",
-    "x93859f",
-    "xaf190d",
-    "xb0a720",
-    "xc30480",
-    "xd846e2",
-    "xdc1b9d"
-  ],
-  "redo": 1
+  ]
 }
