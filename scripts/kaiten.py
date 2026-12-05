@@ -501,7 +501,8 @@ def ogp_desc(x):
             _OGP = json.load(open(os.path.join(ROOT, "data", "kaiten_ogp.json"), encoding="utf-8"))
         except Exception:
             _OGP = {}
-    return (_OGP.get(x["u"]) or {}).get("desc") or ""
+    d = (_OGP.get(x["u"]) or {}).get("desc") or ""
+    return "" if re.search(r'(?i)not found|404|ページが見つかりません|お探しのページ|ページは存在しません|エラーが発生|javascript|cookie|アクセスが集中|ログインしてください|ブラウザ', d) else d  # 12/5 「Not found.」等の読み取り失敗を引用しない
 
 
 def ng_ok(s):
