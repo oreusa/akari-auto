@@ -710,6 +710,9 @@ def store_page(x, shell, near, nb=None):
                  f'<p class="sp-chk">駅と建物は、{E(srcname)}の発表に書かれた物です。</p>'
                  f'<p class="sp-more"><a href="https://www.google.com/maps/dir/?api=1&amp;destination={dq}" target="_blank" rel="noopener" data-k="1店｜行き方">いる場所からの道順を地図アプリで見る →</a></p></section>')
     sb, sc = nb or ([], [])
+    # 12/5 同じ店の2件目（店名の書き方違い・同じ日）は「同じ時期に開くお店」に出さない（関西と同じ）
+    _dup = lambda y: y.get("d") == x.get("d") and re.sub(r"\s", "", y.get("n", ""))[:3] == re.sub(r"\s", "", x["n"])[:3]
+    sb = [y for y in sb if not (isinstance(y, dict) and _dup(y))]; sc = [y for y in sc if not (isinstance(y, dict) and _dup(y))]
     rng = f"{x['n']}の{'閉店' if x['k'] == 'close' else 'オープン'}の日（{fz or f'{d.month}月{d.day}日'}）の前後{NEAR_DAYS}日に"
     if sb:
         body += (f'<section class="sp-sec"><h2>同じ建物（{E(bld)}）で同じ時期に開くお店</h2><p class="sp-chk">{E(rng)}、同じ建物で開く・閉まるお店です。</p>'
