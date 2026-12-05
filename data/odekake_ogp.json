@@ -155,6 +155,10 @@
 "err": "The read operation timed out",
 "tried": "2026-12-05"
 },
+"https://l-tike.com/ntvzero/event/tvconanten-30th_yokohama.html": {
+"err": "The read operation timed out",
+"tried": "2026-12-05"
+},
 "https://macg.roppongihills.com/jp/exhibitions/haikyu-challengers/": {
 "desc": "展望台に隣接するアートスペース。世界の著名美術館のコレクションから漫画・アニメ、映画、ファッションまで、幅広く多彩なテーマで質の高い展覧会を開催します。",
 "img": "",
@@ -768,6 +772,10 @@
 "desc": "横浜の中心、中区の閑静なエリアの高台にあり、自然の丘陵を活かした広大な芝生広場が最大の魅力です。 横浜有数の桜の名所で、春には桜山の美しい光景に圧倒されます。また園内の梅林には、70種280本のウメがあり、早春の散策を楽しむことができます。 他にもカエデやケヤキ、イチョウなど多様な樹木がもたらす緑豊かな樹林地など見どころがたくさんあります。 体いっぱいに自然を感じることができる、横浜を代表する公園のひとつです。",
 "img": "https://www.hama-midorinokyokai.or.jp/park/negishi/ogp.png",
 "site": "hama-midorinokyokai.or.jp",
+"tried": "2026-12-05"
+},
+"https://www.haramuseum.or.jp/jp/arc/exhibition/2275/": {
+"err": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
 "tried": "2026-12-05"
 },
 "https://www.heirinji.or.jp/": {
