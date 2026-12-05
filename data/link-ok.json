@@ -2498,13 +2498,13 @@
  "https://tokorozawa-sakuratown.com/event_all/christmasmarche2026.html": {
   "at": "2026-12-05",
   "ok": false,
-  "sec": 6.8,
+  "sec": 8.2,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-05",
   "ok": false,
-  "sec": 8.0,
+  "sec": 6.8,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
