@@ -449,6 +449,13 @@ def docs():
     try:  # お得まとめ（関西と同じ入口）
         c = Y.kau_cfg("/otoku", "", "商品・宿へのリンクは広告（PR）です。"); c.pop("desc", None)
         write("otoku.html", "/otoku", "お得まとめ｜セール・値下がり・ふるさと納税・宿の入口｜LIFE NOTE", c, Y.otoku(), "doc", "セール・値下がりした物・ふるさと納税・宿。お得の入口をひとつにまとめました。")
+        # 12/5 朝：/otoku が作られているのに sitemap に無く、ryouhou が「関東に無い」と × を出していた（関西は入っている）
+        sm = os.path.join(S, "sitemap.xml")
+        if os.path.exists(sm):
+            x = open(sm, encoding="utf-8").read()
+            if "/otoku<" not in x:
+                h = re.search(r"<loc>(https?://[^/<]+)", x); h = h.group(1) if h else SITE
+                open(sm, "w", encoding="utf-8").write(x.replace("</urlset>", f"<url><loc>{h}/otoku</loc></url></urlset>", 1))
     except Exception as e:
         print("shin_kanto: お得まとめは前のまま", repr(e))
     for f in ("moushikomi.html", "koe.html"):
