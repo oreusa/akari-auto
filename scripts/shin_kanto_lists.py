@@ -111,6 +111,16 @@ def build(write, cfg, IT, il, ky, ICONS, KINDS, R, S, TD, PREF, FULL, SLUG):
     # ---------- 11/27 年末年始の2枚：/hatsuuri（おかいもの）・/nenmatsu（おでかけ）。中身は scripts/shin_nenmatsu.py（関西 tools/shin/nenmatsu.py と同じ） ----------
     try:
         import shin_nenmatsu as NM
+        # 12/5 owner「10も」：クリスマスプレゼントを年齢で（/present・data/present.json）
+        try:
+            for nm_, url_, ti_, de_, pg_, its_ in NM.present(os.path.join(R, "data", "present.json"), "関東", "LIFE NOTE"):
+                c = cfg("/okaimono"); c["menu"] = {"k": "Shopping", "items": [["クリスマスプレゼント", "/present", 1]]}
+                c["nav"] = [{"t": "おかいもの", "ic": "yen", "href": "/okaimono"}, {"t": "プレゼント", "ic": "gift", "href": "/present", "cur": 1}, {"t": "初売り", "ic": "now", "href": "/hatsuuri"}]
+                pg_.setdefault("also", [["クリスマスの催し", "/christmas"], ["初売り・福袋2027", "/hatsuuri"], ["日用品の値段くらべ", "/okaimono"]])
+                write("present.html", url_, ti_, c, {"items": its_, "icons": ICONS, "page": pg_}, "list", de_)
+                made.add(url_)
+        except Exception as _e:
+            print("present: 作らない", repr(_e))
         try: VP2 = json.load(open(os.path.join(R, "data", "venue_photos.json"), encoding="utf-8"))
         except Exception: VP2 = {}
         for nm_, url_, ti_, de_, pg_, its_ in NM.pages("関東", "LIFE NOTE", os.path.join(R, "data", "nenmatsu", "hatsuuri.tsv"), os.path.join(R, "data", "nenmatsu", "gomi.tsv")) + \
