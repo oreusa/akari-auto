@@ -140,7 +140,7 @@
  "https://event.gardenplace.jp/special/2026baccarat/": {
   "at": "2026-12-05",
   "ok": false,
-  "sec": 15.2,
+  "sec": 15.3,
   "why": "<urlopen error timed out>"
  },
  "https://files.city.shibuya.tokyo.jp/assets/12995aba8b194961be709ba879857f70/9ffc92f6b95640acbc0d7c6d20554a46/20261201_special_web_mix.pdf": {
@@ -2217,6 +2217,12 @@
   "sec": 1.1,
   "why": ""
  },
+ "https://makuhari-xmas.com/": {
+  "at": "2026-12-05",
+  "ok": true,
+  "sec": 1.8,
+  "why": ""
+ },
  "https://maple-festa.com/": {
   "at": "2026-11-22",
   "ok": true,
@@ -2453,6 +2459,12 @@
   "sec": 0.9,
   "why": ""
  },
+ "https://tamaari-xmas.com/": {
+  "at": "2026-12-05",
+  "ok": true,
+  "sec": 0.8,
+  "why": ""
+ },
  "https://tamaillumi.myportfolio.com/": {
   "at": "2026-12-04",
   "ok": true,
@@ -2480,13 +2492,13 @@
  "https://tokorozawa-sakuratown.com/event_all/christmasmarche2026.html": {
   "at": "2026-12-05",
   "ok": false,
-  "sec": 8.5,
+  "sec": 5.6,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-05",
   "ok": false,
-  "sec": 8.9,
+  "sec": 10.4,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
@@ -2753,10 +2765,22 @@
   "sec": 1.8,
   "why": ""
  },
+ "https://www.enosui.com/evententry.php?eid=02700": {
+  "at": "2026-12-05",
+  "ok": true,
+  "sec": 1.0,
+  "why": ""
+ },
  "https://www.expocenter.or.jp/planetarium/program/detail/id=5049": {
   "at": "2026-12-04",
   "ok": true,
   "sec": 0.9,
+  "why": ""
+ },
+ "https://www.f-keibaevent.com/events/601/": {
+  "at": "2026-12-05",
+  "ok": true,
+  "sec": 1.1,
   "why": ""
  },
  "https://www.flower-park.jp/harmony-of-light/": {
@@ -2816,7 +2840,7 @@
  "https://www.haramuseum.or.jp/jp/arc/exhibition/2275/": {
   "at": "2026-12-05",
   "ok": false,
-  "sec": 0.7,
+  "sec": 0.9,
   "why": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
  },
  "https://www.hkc.or.jp/takaosan/momiji_fes/": {
@@ -3039,6 +3063,12 @@
   "at": "2026-12-02",
   "ok": true,
   "sec": 0.9,
+  "why": ""
+ },
+ "https://www.pref.chiba.lg.jp/shousupo/press/2026/sskesports2026.html": {
+  "at": "2026-12-05",
+  "ok": true,
+  "sec": 1.0,
   "why": ""
  },
  "https://www.pref.saitama.lg.jp/b0112/kanko-tiiki-info/enjoy-winter.html": {
@@ -3267,6 +3297,12 @@
   "at": "2026-12-02",
   "ok": true,
   "sec": 1.3,
+  "why": ""
+ },
+ "https://www.tomioka-silk.jp/_event/detail/id=2314": {
+  "at": "2026-12-05",
+  "ok": true,
+  "sec": 0.6,
   "why": ""
  },
  "https://www.tougei.museum.ibk.ed.jp/viewer/info.html?id=603&g=138": {
