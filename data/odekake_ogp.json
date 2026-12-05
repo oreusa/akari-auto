@@ -1199,6 +1199,10 @@
 "site": "tochigi-kankou.or.jp",
 "tried": "2026-12-05"
 },
+"https://www.tochigiji.or.jp/event/e15352/": {
+"err": "HTTP Error 401: Unauthorized",
+"tried": "2026-12-05"
+},
 "https://www.tokyo-dome.co.jp/": {
 "desc": "東京ドームやラクーア、ホテルなど、「観て」「遊んで」「くつろげる」施設に加え、バラエティに富んだ飲食店も備えた都市型エンターテインメントゾーンの「東京ドームシティ」。",
 "img": "",
