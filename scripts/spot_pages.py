@@ -79,6 +79,22 @@ except Exception as _x:
     print("page-spots の note を読めなかった", _x)
 
 
+# 12/5 owner「対策できることは全てやれ」：検索に載らない（薄い）→ 公式ページの紹介文を短く引用して「どんな催し？」に（出典つき・関西と同じ）。
+# 集めるのは scripts/kaiten_ogp.py（KAITEN_OGP=data/odekake_ogp.json）。ここは前の回に集めた物を使い、次の回の URL の表を書く。
+import unicodedata as _ud
+try: _OGP = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data/odekake_ogp.json"), encoding="utf-8"))
+except Exception: _OGP = {}
+def _og_intro(d, nm):
+    d = re.sub(r"【[^】]{0,40}】|\[[^\]]{0,40}\]", "", _ud.normalize("NFKC", d or "")).strip()
+    d = re.sub(r"^.{0,80}?のプレスリリース[（(][^）)]{0,40}[）)]\s*", "", d)
+    if len(d) < 30 or re.search(r"公式(サイト|ホームページ|ウェブサイト)です。?$|へようこそ|Official|オフィシャルサイト|ページが見つかりません|404|cookie|Cookie|JavaScript", d) and len(d) < 80: return ""
+    out = ""
+    for z in re.split(r"(?<=[。！!])", d):
+        if len(out) + len(z) > 120: break
+        out += z
+    out = (out or d[:110].rstrip("、 ") + "…").strip()
+    return out.replace("「", "『").replace("」", "』")
+
 def e(x): return html.escape(x, quote=True)
 def txt(x): return html.unescape(re.sub("<[^>]+>", "", x)).strip()
 def jd(d):
@@ -179,6 +195,7 @@ try:
 except FileNotFoundError: pass
 except Exception as _x: print("odekake_more.json を読めなかった", _x)
 os.makedirs(os.path.join(S, "o"), exist_ok=True)
+json.dump([{"u": sp["url"]} for sp in spots if (sp.get("url") or "").startswith("http")], open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data/odekake_urls.json"), "w", encoding="utf-8"), ensure_ascii=False)
 # 11/25 夜（関西と同じ）：終わった催しの1件ページを消すと、保存や検索から来た人が説明なしに一覧へ飛ばされていた
 # → 終わった物は「終わりました」の札を付けて90日残す（検索には出さない noindex）。開催中の物はこのあと作り直す
 _live = {sp["id"] for sp in spots}
@@ -390,10 +407,15 @@ for sp in spots:
     if len(faq) >= 2: xs2 += '<h2>よくある質問</h2>' + "".join(f'<p class="lead"><b>{e(q_)}</b><br>{e(a_)}</p>' for q_, a_ in faq)
     near = [o for o in spots if o is not sp and o["pref"] == p and o["id"] not in _sid][:6]
     graph = [ev, bc] + ([{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q_, "acceptedAnswer": {"@type": "Answer", "text": a_}} for q_, a_ in faq]}] if len(faq) >= 2 else [])
+    _o = _OGP.get(sp["url"]) or {}
+    _oi = _og_intro(_o.get("desc", ""), nm)
+    _have = lead + re.sub(r"<[^>]+>", "", xs)
+    if _oi and (_oi[:18] in _have or len(set(_oi) & set(_have)) > len(set(_oi)) * .85 or not ng_ok(_oi)): _oi = ""
+    ih = (f'<h2>{e(nm)}は、どんな催し？</h2><p class="lead">公式ページでは「{e(_oi.rstrip("。"))}」と紹介されています。</p><p class="cap">出典：{e(_o.get("site") or "公式ページ")}（<a href="{e(sp["url"])}" target="_blank" rel="noopener">元のページ</a>）</p>') if _oi else ""
     page = head(title, desc, canon, {"@context": "https://schema.org", "@graph": graph}, pc)
     page += f"""<div class="head"><img src="/logo-s.png" width="60" height="60" alt="LIFE NOTE のロゴ"><div class="en">{SLUG[p].upper()} ─ ODEKAKE</div>
 <h1>{e(nm)}<span>{"" if yr in nm else yr + " "}日程・場所</span></h1><p class="sub">{e(where)}</p><div class="upd">{UPD} 確認</div></div>
-<div class="big">{big}</div>{mapd}<p class="lead">{e(lead)}</p><div class="act">{act}</div>{xs}{yh}{xs2}
+<div class="big">{big}</div>{mapd}<p class="lead">{e(lead)}</p><div class="act">{act}</div>{ih}{xs}{yh}{xs2}
 <h2>{e(p)}のほかのおでかけ</h2>{"".join(card(o) for o in near)}{prefnav(p)}
 <a class="back" href="/odekake-{SLUG[p]}">{e(p)}おでかけリストへ</a><a class="back" href="/odekake" style="margin-top:14px">関東おでかけリストへ</a>
 <div class="note">日程や料金は変わることがあります。出かける前に、必ず公式ページで確かめてください。{"<br>「近くの宿」のリンクは広告です。" if ads else ""}</div>
