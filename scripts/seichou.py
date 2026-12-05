@@ -11,7 +11,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 # 11/30 機械は UTC で動く。7:30（日本）の回は UTC では前の日なので、きのうの数が1日ずれていた → 日本の日付で数える
 today = date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else datetime.now(timezone(timedelta(hours=9))).date()
 days = json.load(open(os.path.join(ROOT, "data", "page-stats.json"), encoding="utf-8")).get("days", {})
-POST = re.compile(r"^[xt]\d{4}$")
+POST = re.compile(r"^(?:[xt]r?\d{4}|(?:th|x|tr|ig|yt)-[a-z]+-[0-9a-z]+)$")  # 12/5 middleware の POST_SRC と同じ
 ASK = ("申し込み", "査定", "売りたい", "相談")
 SKIP_SRC = ("okaimono", "menu", "x")  # 操作と試しの分
 
