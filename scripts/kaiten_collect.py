@@ -437,8 +437,13 @@ def main():
             print("ERR", nm, str(e)[:120])
             a = []
         # 同じ店（店名と日付）が別の元から2回入らないように
-        keys = {(x["n"], x["d"]) for x in items}
-        a = [x for x in a if (x["n"], x["d"]) not in keys]
+        # 12/6 全角・空白・最後の「店」の違いで同じ店が毎回入り直していた → 名前の芯でくらべる（kanri の kaiten_dedupe.py と同じ考え）
+        def _core(s):
+            s = unicodedata.normalize("NFKC", s).lower()
+            s = re.sub(r"[（(][^）)]*[）)]", "", s)
+            return re.sub(r"店$", "", re.sub(r"[\s・　&＆]", "", s))
+        keys = {(_core(x["n"]), x["d"]) for x in items}
+        a = [x for x in a if (_core(x["n"]), x["d"]) not in keys]
         items += a
         got[nm] = len(a)
     data["items"] = items
