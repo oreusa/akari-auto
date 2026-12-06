@@ -275,6 +275,32 @@
    "amt": "100枚",
    "urls": [],
    "on": true
+  },
+  {
+   "k": "xd226d6",
+   "t": "防水シーツ",
+   "nm": "防水シーツ",
+   "q": "防水シーツ 枚 まとめ買い",
+   "u": "1枚",
+   "kind": "pcs",
+   "must": [
+    "防水シーツ"
+   ],
+   "ng": [
+    "ふるさと",
+    "定期",
+    "お試し",
+    "サンプル"
+   ],
+   "day": "2026-12-06 12:00",
+   "from": "関東",
+   "amt": "1枚",
+   "urls": [
+    "https://item.rakuten.co.jp/kcshop000/kc52/",
+    "https://item.rakuten.co.jp/7esthe-pro/23545-set/",
+    "https://item.rakuten.co.jp/yamabikoya/senior_2/"
+   ],
+   "on": true
   }
  ]
 }
