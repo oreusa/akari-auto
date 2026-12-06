@@ -707,6 +707,13 @@ def main():
                       {"items": kw, "icons": ICONS, "page": {"h1": "今週オープンのお店", "sub": f"関東・{_r}・{len(kw)}店", "view": "list", "fav": 1, "id": "kaiten-week",
                                                              "K": {g: [g, GC[g]] for g in GC if any(x["k"] == g for x in kw)}, "dl": "毎日更新", "also": [["関東の開店・閉店（すべて）", "/kaiten"]]}},
                       "list", f"東京・神奈川・埼玉・千葉など関東で今週（{_r}）オープンするお店{len(kw)}店を、日付順に。各社の公式の発表から毎日集めています。")
+                # 12/6 /kaiten-week がサイトマップにもトップにも無かった
+                sm = os.path.join(S, "sitemap.xml")
+                if os.path.exists(sm):
+                    x = open(sm, encoding="utf-8").read()
+                    if "/kaiten-week<" not in x:
+                        h = re.search(r"<loc>(https?://[^/<]+)", x); h = h.group(1) if h else SITE
+                        open(sm, "w", encoding="utf-8").write(x.replace("</urlset>", f"<url><loc>{h}/kaiten-week</loc></url></urlset>", 1))
     except Exception as e:
         print("shin_kanto: 開店・閉店は前のまま", repr(e))
 
@@ -810,7 +817,7 @@ def main():
            "kai": {"n": sum(1 for x in ktl if x["w"] == "soon"), "x": ka, "l": [{k: x[k] for k in ("t", "d", "im", "sp", "p", "big") if k in x} for x in reversed(ktl) if x["w"] == "soon" and x.get("im") and x.get("sp") and (not ka or x.get("sp") != ka.get("sp"))][:6]}, "ko": ko,  # 12/4 表紙に「もうすぐ開くお店」の写真6つ
            "ft": [["おでかけ", [["関東のおでかけ", "/odekake"], ["イルミネーション", "/illumination"], ["紅葉", "/koyo"], ["いまから行ける", "/ima"], ["泊まりで行く", "/tomari"], ["初詣", "/hatsumode"]]],
                   ["家と土地", [["家と土地の相場", "/fudosan-list"], ["地価ランキング", "/chika-kanto"], ["まちランキング", "/ranking"], ["家を売る前に", "/uru"], ["いくらで売れる？", "/ikura"], ["家を買いたい", "/sagasu"], ["実家・空き家ノート", "/jikka/"], ["3問でわかる実家の診断", "/jikka/shindan/"], ["解体・片付けの費用", "/kaitai"], ["解体の補助金", "/kaitai-ranking"], ["空き家が多い街", "/akiya-ranking"]]],
-                  ["おかいもの", [["日用品の値段くらべ", "/okaimono"], ["値下がりした物", "/nesage"], ["ふるさと納税", "/furusato"], ["開店・閉店ニュース", "/kaiten"]]],
+                  ["おかいもの", [["日用品の値段くらべ", "/okaimono"], ["値下がりした物", "/nesage"], ["ふるさと納税", "/furusato"], ["開店・閉店ニュース", "/kaiten"], ["今週オープンのお店", "/kaiten-week"]]],
                   ["このサイト", [["相談・申し込み", "/moushikomi"], ["リクエスト・感想", "/koe"], ["プライバシーポリシー", "/privacy"], ["運営者情報", "/about"], ["お問い合わせ", "/contact"]]]],
            "sns": [["Instagram", "https://www.instagram.com/usagichan_ai_si/"], ["Threads", "https://www.threads.com/@usagichan_ai_si"], ["X", "https://x.com/ai_usagichan"]], "wk": _wk},
           "cover2", "関東のくらしで見つけたことを、ノートにまとめています。開催中のおでかけ・イベント、街の家と土地の値段、日用品の値段くらべ、開店・閉店を、公式の発表と数字で。")
