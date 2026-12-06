@@ -824,6 +824,13 @@ def main():
                   ["このサイト", [["相談・申し込み", "/moushikomi"], ["リクエスト・感想", "/koe"], ["プライバシーポリシー", "/privacy"], ["運営者情報", "/about"], ["お問い合わせ", "/contact"]]]],
            "sns": [["Instagram", "https://www.instagram.com/usagichan_ai_si/"], ["Threads", "https://www.threads.com/@usagichan_ai_si"], ["X", "https://x.com/ai_usagichan"]], "wk": _wk},
           "cover2", f"関東（東京・神奈川・埼玉・千葉・茨城・栃木・群馬）の開催中のおでかけ・イベント{len(now)}件、もうすぐ開く新しいお店、街の地価と家の値段、日用品のいちばん安い値段を、公式の発表と数字で毎日更新。")
+    # 12/6 わたしの街（関西 tools/shin/mine.py の写し＝shin_mine.py）
+    try:
+        import shin_mine
+        _ie = json.loads(html.unescape(re.search(r'id="d" type="application/json">(.*?)</script>', open(os.path.join(S, "fudosan-list.html"), encoding="utf-8").read(), re.S).group(1)).replace("<\\/", "</"))
+        print("mine", shin_mine.build(IT, ktl, _ie["towns"], TD, os.path.join(S, "shin", "mine.json")))
+    except Exception as _e:
+        print("mine", _e)
 
 
 def ie_kanto():
