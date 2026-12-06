@@ -7,7 +7,7 @@ SITE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
 SKIN = "\x00 (関東は functions が入れる)"
 SKIP = {"shin", "kyu", "assets", "card", "promo", "townnotes", "gate"}
 KYUMARK = 'data-kyu'
-KYUV = "4"
+KYUV = "5"
 import re as _re
 _FN = _re.compile(r"\.(on|open|show|active|sel|cur|hide|hidden|is-[\w-]+)\b|\[open\]|:checked|\[hidden\]|\[aria-[\w-]+")
 
