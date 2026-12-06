@@ -1,66 +1,4 @@
 {
-  "千葉まちアンソロジー": {
-    "v": 2,
-    "t": "2026-12-05",
-    "ll": [
-      35.60704,
-      140.10606
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ベッセルイン千葉駅前|サウナ付大浴場(千葉・京成千葉・幕張)",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D168546",
-        "km": 1.2,
-        "r": 4.58,
-        "rc": 2138,
-        "min": 2600
-      },
-      {
-        "n": "ダイワロイネットホテル千葉中央",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D166219",
-        "km": 1.2,
-        "r": 4.53,
-        "rc": 1753,
-        "min": 4550
-      },
-      {
-        "n": "ダイワロイネットホテル千葉駅前",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D148926",
-        "km": 1.1,
-        "r": 4.44,
-        "rc": 1582,
-        "min": 4500
-      }
-    ]
-  },
-  "辻村寿三郎人形曼陀羅REVIVAL": {
-    "v": 2,
-    "t": "2026-12-05",
-    "ll": [
-      35.94972,
-      139.69417
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ビジネスホテルミウラ(料亭鮒又 併設)",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D38603",
-        "km": 0.3,
-        "r": 4.56,
-        "rc": 182,
-        "min": 5000
-      },
-      {
-        "n": "東横INNさいたま岩槻駅前",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D158666",
-        "km": 0.2,
-        "r": 4.19,
-        "rc": 319,
-        "min": 4980
-      }
-    ]
-  },
   "SLパレオエクスプレス2026": {
     "v": 2,
     "t": "2026-12-05",
@@ -966,41 +904,6 @@
         "r": 4.45,
         "rc": 96,
         "min": 8400
-      }
-    ]
-  },
-  "透明標本の世界―ガラスの中の骨格―": {
-    "v": 2,
-    "t": "2026-11-30",
-    "ll": [
-      36.33332,
-      140.59387
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "里海邸 -金波楼本邸-",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D136101",
-        "km": 2.1,
-        "r": 4.88,
-        "rc": 51,
-        "min": 27610
-      },
-      {
-        "n": "大洗ホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D5950",
-        "km": 2.3,
-        "r": 4.57,
-        "rc": 2982,
-        "min": 22000
-      },
-      {
-        "n": "シーサイド原屋",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D151222",
-        "km": 2.7,
-        "r": 4.55,
-        "rc": 188,
-        "min": 5940
       }
     ]
   },
@@ -2214,41 +2117,6 @@
       }
     ]
   },
-  "西塩子の回り舞台": {
-    "v": 2,
-    "t": "2026-12-06",
-    "ll": [
-      36.08539,
-      140.1933
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "【JR土浦駅直結】 BEB5土浦 by 星野リゾート",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178358",
-        "km": 1.4,
-        "r": 4.5,
-        "rc": 431,
-        "min": 4510
-      },
-      {
-        "n": "湖北ホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D31538",
-        "km": 1.7,
-        "r": 4.37,
-        "rc": 1063,
-        "min": 2842
-      },
-      {
-        "n": "ホテルフィット",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D106074",
-        "km": 1.7,
-        "r": 4.33,
-        "rc": 2101,
-        "min": 4850
-      }
-    ]
-  },
   "『牧場物語』×那須高原りんどう湖ファミリー牧場": {
     "v": 2,
     "t": "2026-12-06",
@@ -2993,41 +2861,6 @@
       }
     ]
   },
-  "企画展「創立100周年上毛電気鉄道のあゆみ」": {
-    "v": 2,
-    "t": "2026-12-05",
-    "ll": [
-      36.46743,
-      139.26445
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "サウナの森水沼ヴィレッジ",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D192753",
-        "km": 3.5,
-        "r": 4.85,
-        "rc": 285,
-        "min": 17510
-      },
-      {
-        "n": "赤城高原温泉 山屋蒼月",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D29836",
-        "km": 6.4,
-        "r": 4.43,
-        "rc": 180,
-        "min": 22880
-      },
-      {
-        "n": "梨木温泉 梨木館",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D12550",
-        "km": 4.4,
-        "r": 4.01,
-        "rc": 296,
-        "min": 22850
-      }
-    ]
-  },
   "栃木県立美術館松本哲男展": {
     "v": 2,
     "t": "2026-12-05",
@@ -3152,25 +2985,6 @@
       }
     ]
   },
-  "あけぼの山公園日本庭園の紅葉": {
-    "v": 2,
-    "t": "2026-12-03",
-    "ll": [
-      35.89783,
-      140.00761
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ホテルマークワンアビコ",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D80473",
-        "km": 4.0,
-        "r": 4.26,
-        "rc": 1260,
-        "min": 3740
-      }
-    ]
-  },
   "狭山スキー場2026-27シーズン": {
     "v": 2,
     "t": "2026-12-03",
@@ -3230,95 +3044,6 @@
         "r": 4.08,
         "rc": 138,
         "min": 6175
-      }
-    ]
-  },
-  "北の丸大妖怪展百鬼騒乱": {
-    "v": 2,
-    "t": "2026-12-05",
-    "ll": [
-      35.6916,
-      139.75311
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "アスコット丸の内東京",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D161216",
-        "km": 1.1,
-        "r": 5.0,
-        "rc": 50,
-        "min": 47746
-      },
-      {
-        "n": "パレスホテル東京",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184685",
-        "km": 1.1,
-        "r": 4.73,
-        "rc": 120,
-        "min": 62723
-      },
-      {
-        "n": "庭のホテル 東京",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D78211",
-        "km": 1.0,
-        "r": 4.63,
-        "rc": 2311,
-        "min": 13264
-      }
-    ]
-  },
-  "ちょこっとTARO太郎のかわいい": {
-    "v": 2,
-    "t": "2026-12-05",
-    "ll": [
-      35.60791,
-      139.55748
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ビジネスイン ホープフル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D180778",
-        "km": 1.5,
-        "r": 4.26,
-        "rc": 77,
-        "min": 6300
-      }
-    ]
-  },
-  "都立9庭園紅葉めぐりスタンプラリー2026": {
-    "v": 2,
-    "t": "2026-12-05",
-    "ll": [
-      35.66018,
-      139.76382
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "メズム東京、オートグラフ コレクション",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184035",
-        "km": 0.5,
-        "r": 4.83,
-        "rc": 32,
-        "min": 38172
-      },
-      {
-        "n": "パークホテル東京",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D18239",
-        "km": 0.5,
-        "r": 4.8,
-        "rc": 1559,
-        "min": 18705
-      },
-      {
-        "n": "島嶼会館",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178889",
-        "km": 0.6,
-        "r": 4.63,
-        "rc": 237,
-        "min": 9800
       }
     ]
   },
@@ -11242,33 +10967,6 @@
       }
     ]
   },
-  "わらだくみまつり": {
-    "v": 2,
-    "t": "2026-12-05",
-    "ll": [
-      36.67868,
-      138.99907
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "やませみ荘",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D38949",
-        "km": 6.2,
-        "r": 4.63,
-        "rc": 96,
-        "min": 4500
-      },
-      {
-        "n": "上牧温泉 人気の貸切風呂と炭火山里料理の宿 辰巳館",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D10715",
-        "km": 6.9,
-        "r": 4.63,
-        "rc": 1765,
-        "min": 10000
-      }
-    ]
-  },
   "小田原コロナワールドリフレッシュオープン": {
     "v": 2,
     "t": "2026-12-05",
@@ -12896,6 +12594,25 @@
         "r": 3.68,
         "rc": 1153,
         "min": 5750
+      }
+    ]
+  },
+  "スターライトイルミネーション": {
+    "v": 2,
+    "t": "2026-12-06",
+    "ll": [
+      36.09137,
+      139.36838
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "四季の湯温泉 ホテルヘリテイジ(森林公園・熊谷)",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D67407",
+        "km": 2.5,
+        "r": 4.03,
+        "rc": 1107,
+        "min": 4500
       }
     ]
   }
