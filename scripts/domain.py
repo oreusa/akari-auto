@@ -6,6 +6,7 @@ if not T: sys.exit('鍵がない')
 ZONE = 'townnote.app'
 MAP = [('kansai.townnote.app', 'townnote'), ('kanto.townnote.app', 'lifenote-kanto')]
 DO = os.environ.get('DO', 'status')
+HOST = os.environ.get('HOST', '').strip()  # 12/7 move/back は1つのアドレスだけ（例 kansai.townnote.app）
 
 
 def api(path, method='GET', body=None):
@@ -32,6 +33,38 @@ print('ゾーン', ZONE, '見える' if zid else '見えない（鍵にゾーン
 if DO == 'perm':
     for path in ['/user/tokens/verify', f'/accounts/{A}/workers/scripts', f'/accounts/{A}/workers/domains', f'/zones/{zid}/workers/routes', f'/zones/{zid}/settings/ssl']:
         j = api(path); print('権限', path.replace(A, 'A').replace(zid or 'x', 'Z'), 'OK' if j.get('success') else err(j))
+
+# 12/7 関西の切替（owner 12/6 10:13 OK）：gate Worker の入口を外し、Pages に直接つなぐ（move）／戻す（back）。HOST の1つだけ。
+if DO in ('move', 'back'):
+    import time
+    if not HOST or HOST not in dict(MAP): sys.exit('HOST が無い／違う')
+    proj = dict(MAP)[HOST]
+    wd = [x for x in (api(f'/accounts/{A}/workers/domains').get('result') or []) if x.get('hostname') == HOST]
+    if DO == 'move':
+        for x in wd:
+            r = api(f'/accounts/{A}/workers/domains/{x["id"]}', 'DELETE'); print('Worker の入口を外す', HOST, 'OK' if r.get('success') else err(r))
+        time.sleep(15)
+        for x in (api(f'/zones/{zid}/dns_records?name={HOST}').get('result') or []):
+            if x['type'] in ('AAAA', 'A') and x['content'] in ('100::', '192.0.2.1'):
+                r = api(f'/zones/{zid}/dns_records/{x["id"]}', 'DELETE'); print('古い DNS を消す', x['type'], x['content'], 'OK' if r.get('success') else err(r))
+        r = api(f'/accounts/{A}/pages/projects/{proj}/domains', 'POST', {'name': HOST}); print('Pages に足す', HOST, 'OK' if r.get('success') else err(r))
+        have = [x for x in (api(f'/zones/{zid}/dns_records?name={HOST}').get('result') or [])]
+        if not any(x['type'] == 'CNAME' for x in have):
+            c = api(f'/zones/{zid}/dns_records', 'POST', {'type': 'CNAME', 'name': HOST, 'content': proj + '.pages.dev', 'proxied': True, 'ttl': 1}); print('DNS CNAME', 'OK' if c.get('success') else err(c))
+    else:
+        r = api(f'/accounts/{A}/pages/projects/{proj}/domains/{HOST}', 'DELETE'); print('Pages から外す', HOST, 'OK' if r.get('success') else err(r))
+        for x in (api(f'/zones/{zid}/dns_records?name={HOST}').get('result') or []):
+            if x['type'] == 'CNAME':
+                r = api(f'/zones/{zid}/dns_records/{x["id"]}', 'DELETE'); print('CNAME を消す', 'OK' if r.get('success') else err(r))
+        time.sleep(5)
+        r = api(f'/accounts/{A}/workers/domains', 'PUT', {'environment': 'production', 'hostname': HOST, 'service': 'townnote-gate', 'zone_id': zid}); print('Worker の入口を戻す', HOST, 'OK' if r.get('success') else err(r))
+    time.sleep(20)
+    for x in (api(f'/accounts/{A}/pages/projects/{proj}/domains').get('result') or []):
+        print('  Pages ドメイン', x.get('name'), x.get('status'))
+    print('  DNS', [(x['type'], x['content'], x.get('proxied')) for x in (api(f'/zones/{zid}/dns_records?name={HOST}').get('result') or [])])
+    print('  Worker の入口', [x.get('hostname') for x in (api(f'/accounts/{A}/workers/domains').get('result') or [])])
+    sys.exit(0)
+
 for host, proj in MAP:
     p = api(f'/accounts/{A}/pages/projects/{proj}')
     print('Pages', proj, 'ある' if p.get('success') else 'ない：' + err(p))

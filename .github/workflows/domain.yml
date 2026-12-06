@@ -4,8 +4,11 @@ on:
   workflow_dispatch:
     inputs:
       do:
-        description: status / perm / gate / check
+        description: status / perm / gate / check / move / back
         default: status
+      host:
+        description: move/back のアドレス（例 kansai.townnote.app）
+        default: ''
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -15,6 +18,7 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           DO: ${{ github.event.inputs.do }}
+          HOST: ${{ github.event.inputs.host }}
       - name: Worker の入口を出す（kansai./kanto./townnote.app）
         if: ${{ github.event.inputs.do == 'gate' }}
         working-directory: gate
