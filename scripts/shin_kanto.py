@@ -829,6 +829,11 @@ def main():
         import shin_mine
         _ie = json.loads(html.unescape(re.search(r'id="d" type="application/json">(.*?)</script>', open(os.path.join(S, "fudosan-list.html"), encoding="utf-8").read(), re.S).group(1)).replace("<\\/", "</"))
         print("mine", shin_mine.build(IT, ktl, _ie["towns"], TD, os.path.join(S, "shin", "mine.json")))
+        try:
+            _gm = json.loads(html.unescape(re.search(r'id="d" type="application/json">(.*?)</script>', open(os.path.join(S, "nenmatsu.html"), encoding="utf-8").read(), re.S).group(1)).replace("<\\/", "</"))["items"]
+        except Exception:
+            _gm = []
+        print("q", shin_mine.build_q(IT, ktl, _ie["towns"], _gm, TD, os.path.join(S, "shin", "q.json")))
     except Exception as _e:
         print("mine", _e)
 
