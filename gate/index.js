@@ -64,6 +64,9 @@ a.c:hover::after,a.c.on::after{opacity:1}a.c:active{transform:scale(.985)}
 .tg{position:fixed;z-index:2;top:max(16px,env(safe-area-inset-top));right:16px;display:flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--card);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:var(--sub);font:inherit;font-size:12px;letter-spacing:.1em;border-radius:999px;padding:7px 12px;cursor:pointer}
 .tg svg{width:14px;height:14px}
 .ft{margin-top:34px;text-align:center;font-size:11px;letter-spacing:.2em;color:var(--sub);font-weight:300}
+.wk2{margin:34px 0 0;text-align:left;font-size:14px;line-height:1.75}.wk2 h2{font-size:17px;font-weight:600;margin:26px 0 6px;letter-spacing:.04em}.wk2 .ab{color:var(--sub);margin:0 0 6px}
+.wk2 summary{cursor:pointer;font-weight:600;padding:10px 0;border-top:1px solid var(--line)}.wk2 h3{font-size:15px;margin:16px 0 2px}.wk2 p{margin:0 0 6px;color:var(--sub);font-size:13px}
+.wk2 ul{margin:0;padding:0 0 0 1.1em}.wk2 li{margin:0 0 6px}.wk2 li a{color:var(--ink);font-weight:600}.wk2 li span{display:block;color:var(--sub);font-size:12.5px}
 </style></head><body>
 <div class="au" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div id="sky" aria-hidden="true"><canvas></canvas></div>
 <button class="tg" type="button" aria-label="昼と夜を切り替える"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M13 9.5A5.5 5.5 0 0 1 6.5 3a5.5 5.5 0 1 0 6.5 6.5z"/></svg><span>夜</span></button>
@@ -74,6 +77,7 @@ a.c:hover::after,a.c.on::after{opacity:1}a.c:active{transform:scale(.985)}
 <a class="c" href="https://kansai.townnote.app/"><div class="t"><small><i style="background:#F2A65A"></i>KANSAI</small><b>関西 TOWN NOTE</b><span>大阪・京都・兵庫・奈良・滋賀・和歌山</span></div><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 9h10M10 5l4 4-4 4"/></svg></a>
 <a class="c" href="https://kanto.townnote.app/"><div class="t"><small><i style="background:#7FA7F0"></i>KANTO</small><b>関東 LIFE NOTE</b><span>東京・神奈川・埼玉・千葉・北関東</span></div><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 9h10M10 5l4 4-4 4"/></svg></a>
 <p class="ft">EVENTS ・ HOMES ・ NEW SHOPS</p>
+<!--WK-->
 </div></main>
 <script>
 (function(){var H=document.documentElement,b=document.querySelector(".tg"),sky=document.getElementById("sky"),cv=sky.querySelector("canvas"),tw=[];
@@ -100,6 +104,27 @@ async function up5(f, again) {
   }
   return r || new Response('Temporary error', { status: 503, headers: { 'retry-after': '60' } });
 }
+
+// 12/6 AdSense の審査は townnote.app（この入口）で受けている。入口がリンク2つだけ（字が少ない）だと「中身が少ない」と見られやすい
+// → 関西・関東のトップの「今週のまとめ」（HTML の字・毎日更新）を取り込んで入口にも出す。1時間ためておく（Pages への取りに行きは1時間に2回まで）
+async function weekly() {
+  const ck = new Request('https://townnote.app/__wk_v1');
+  try { const hit = await caches.default.match(ck); if (hit) return await hit.text(); } catch (e) {}
+  const part = async (host, up, name) => {
+    try {
+      const r = await fetch('https://' + up + '/', { headers: { 'x-tn-host': host } });
+      if (!r.ok) return '';
+      const t = await r.text();
+      const m = t.match(/<section class="ix wk"[\s\S]*?<\/section>/);
+      if (!m) return '';
+      return '<h2>' + name + '</h2>' + m[0].replace(/href="\//g, 'href="https://' + host + '/').replace('<section class="ix wk"', '<section class="wk"');
+    } catch (e) { return ''; }
+  };
+  const [a, b] = await Promise.all([part('kansai.townnote.app', MAP['kansai.townnote.app'], '関西 TOWN NOTE'), part('kanto.townnote.app', MAP['kanto.townnote.app'], '関東 LIFE NOTE')]);
+  const html = (a || b) ? '<div class="wk2"><p class="ab">TOWN NOTE は、関西と関東の街を調べて、開催中のおでかけ・イベント、もうすぐ開くお店、街の地価と家の値段、日用品の値段を、公式の発表と数字でまとめているサイトです。毎日更新しています。</p>' + a + b + '</div>' : '';
+  if (html) { try { await caches.default.put(ck, new Response(html, { headers: { 'cache-control': 'public, max-age=3600' } })); } catch (e) {} }
+  return html;
+}
 export default {
   async fetch(req) {
     const u = new URL(req.url);
@@ -123,7 +148,7 @@ export default {
     }
     const up = MAP[u.hostname];
     if (!up) {
-      if (u.pathname === '/' || u.pathname === '/index.html') return new Response((u.searchParams.get('mihon') === '0' ? TOP : TOP2).replace('</head>', ADS_HEAD + '</head>'), { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': u.searchParams.get('mihon') === '0' ? 'no-store' : 'public, max-age=600' } });
+      if (u.pathname === '/' || u.pathname === '/index.html') return new Response((u.searchParams.get('mihon') === '0' ? TOP : TOP2.replace('<!--WK-->', req.method === 'GET' ? await weekly() : '')).replace('</head>', ADS_HEAD + '</head>'), { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': u.searchParams.get('mihon') === '0' ? 'no-store' : 'public, max-age=600' } });
       if (u.pathname === '/robots.txt') return new Response('User-agent: *\nAllow: /\n', { headers: { 'content-type': 'text/plain' } });
       // 11/23 夜の見回り：古い深いURL（townnote.app/odekake など）で来た人が入口に戻されていた → 同じページのある地域へ送る。
       // 関東の印（都県の名前・kanto）があれば関東、なければ関西に有るか確かめ、無くて関東に有れば関東。どちらにも無い時だけ入口。
