@@ -106,13 +106,19 @@ async function onRequest0(ctx) {
 // site/shin/skin.css・skin.js は月の repo（usagi-fudosan-media links/shin）の写し。中身のページは何も変えていない。戻す時は skin() を通さず ctx.next() を返す。
 const SKIN = '<script>document.documentElement.classList.add("sk");try{if(localStorage.getItem("usagi_theme")==="night")document.documentElement.classList.add("nt")}catch(e){}</script><link rel="stylesheet" href="/shin/skin.css"><script src="/shin/skin.js" defer></script>';
 // 11/23 関西と同じ新しい土台のページ（泊まり・初詣・まちランキング・紅葉の都県）も足す。前はここに無くて、頭が2つ・夜に題が読めなかった
-const NOSKIN = /^(|\/odekake|\/koyo|\/ima|\/kaiten|\/okaimono|\/fudosan-list|\/uru|\/ikura|\/furusato|\/nesage|\/tomari|\/hatsumode|\/hatsuuri|\/nenmatsu|\/christmas|\/toshikoshi|\/kawaru|\/cake|\/ranking|\/chika-(kanto|tokyo)|\/sagasu|\/jikka(\/[a-z]+-\d+|\/shindan)?|\/kaitai(-[a-z]+)?|\/akiya-ranking|\/moushikomi|\/koe|\/otoku|\/kaimawari|\/o\/[0-9a-f]+|\/(hatsumode|hatsuuri|nenmatsu|christmas|toshikoshi|kawaru)\/[0-9a-f]+|\/kaiten\/\d{8}-[0-9a-f]+|\/(odekake|illumination|koyo)-(tokyo|kanagawa|saitama|chiba|ibaraki|tochigi|gunma)|\/illumination(-muryo)?)$/;
+const NOSKIN = /^(|\/odekake|\/koyo|\/ima|\/kaiten|\/okaimono|\/fudosan-list|\/uru|\/ikura|\/furusato|\/nesage|\/tomari|\/hatsumode|\/hatsuuri|\/nenmatsu|\/christmas|\/toshikoshi|\/kawaru|\/cake|\/ranking|\/chika-(kanto|tokyo)|\/sagasu|\/jikka(\/[a-z]+-\d+|\/shindan)?|\/kaitai(-[a-z]+)?|\/akiya-ranking|\/moushikomi|\/koe|\/otoku|\/kaimawari|\/o\/[0-9a-f]+|\/(hatsumode|hatsuuri|nenmatsu|christmas|toshikoshi|kawaru)\/[0-9a-f]+|\/kaiten\/\d{8}-[0-9a-f]+|\/(odekake|illumination|koyo)-(tokyo|kanagawa|saitama|chiba|ibaraki|tochigi|gunma)|\/illumination(-muryo)?|\/present|\/kaiten-week)$/;
 function skin(request, res) {
   if (request.method !== "GET" || !(res.headers.get("content-type") || "").includes("text/html")) return res;
   // 11/19 表紙・おでかけ・都県のおでかけは新しい土台そのもの（scripts/shin_kanto.py）なので、かぶせない
   const p = new URL(request.url).pathname.replace(/\.html$/, "").replace(/\/$/, "");
   if (NOSKIN.test(p)) return res;
-  return new HTMLRewriter().on("head", { element(e) { e.append(SKIN, { html: true }); } }).transform(res);
+  // 12/6 全部押す点検：/present・/kaiten-week が上の一覧に無く、新しい土台の上に前の頭とバーがかぶさり、下のバーが2本・夜切替でエラーになっていた
+  // → 一覧に足すのに加え、ページが新しい土台（/shin/shin.css）を読んでいればかぶせない（新しい項目を足しても一覧の書き忘れで壊れない）
+  let isShin = false;
+  return new HTMLRewriter()
+    .on('link[href*="/shin/shin.css"]', { element() { isShin = true; } })
+    .on("head", { element(e) { e.onEndTag((end) => { if (!isShin) end.before(SKIN, { html: true }); }); } })
+    .transform(res);
 }
 
 // 12/6 owner OK「月が問題ないと思うならやって」：アドレスを入口（akari gate Worker）なしで直接この Pages につなぐ準備。
