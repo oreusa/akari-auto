@@ -49,7 +49,7 @@ async function view(env, f) {
   }
 }
 
-export async function onRequest(ctx) {
+async function onRequest0(ctx) {
   const { request, env } = ctx;
   const url = new URL(request.url);
   const ua = request.headers.get("user-agent") || "";
@@ -113,4 +113,27 @@ function skin(request, res) {
   const p = new URL(request.url).pathname.replace(/\.html$/, "").replace(/\/$/, "");
   if (NOSKIN.test(p)) return res;
   return new HTMLRewriter().on("head", { element(e) { e.append(SKIN, { html: true }); } }).transform(res);
+}
+
+// 12/6 owner OK「月が問題ないと思うならやって」：アドレスを入口（akari gate Worker）なしで直接この Pages につなぐ準備。
+// 入口がしていた4つ（http→https・ads.txt・Search Console の確認ファイル・AdSense の head）を、入口を通らずに来た時だけここでする。
+// 入口から来た分（x-tn-host あり）は入口がするので、ここでは何もしない（2重にしない）。
+const ADS_PUB = "pub-7967681108376417";
+const ADS_TXT = "google.com, " + ADS_PUB + ", DIRECT, f08c47fec0942fa0\n";
+const ADS_HEAD = '<meta name="google-adsense-account" content="ca-' + ADS_PUB + '"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-' + ADS_PUB + '" crossorigin="anonymous"></script>';
+const GVERIFY = ["google89ea47473ae57497.html"];
+export async function onRequest(ctx) {
+  const { request } = ctx;
+  if (request.headers.get("x-tn-host")) return onRequest0(ctx);
+  const url = new URL(request.url);
+  const gh = request.method === "GET" || request.method === "HEAD";
+  if (gh && url.protocol === "http:") { url.protocol = "https:"; return Response.redirect(url.toString(), 301); }
+  if (url.pathname === "/ads.txt") return new Response(ADS_TXT, { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=3600" } });
+  const gv = url.pathname.match(/^\/(google[0-9a-f]{8,32}\.html)$/);
+  if (gv) return GVERIFY.includes(gv[1]) ? new Response("google-site-verification: " + gv[1], { headers: { "content-type": "text/html; charset=utf-8" } }) : new Response("Not Found", { status: 404 });
+  const res = await onRequest0(ctx);
+  if (request.method === "GET" && (res.headers.get("content-type") || "").includes("text/html")) {
+    return new HTMLRewriter().on("head", { element(e) { e.append(ADS_HEAD, { html: true }); } }).transform(res);
+  }
+  return res;
 }
