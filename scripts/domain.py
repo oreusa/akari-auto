@@ -14,7 +14,8 @@ def api(path, method='GET', body=None):
                                data=json.dumps(body).encode() if body is not None else None,
                                headers={'Authorization': 'Bearer ' + T, 'Content-Type': 'application/json'})
     try:
-        return json.loads(urllib.request.urlopen(r, timeout=60).read())
+        b = urllib.request.urlopen(r, timeout=60).read()
+        return json.loads(b) if b.strip() else {'success': True}
     except urllib.error.HTTPError as e:
         try: return json.loads(e.read())
         except Exception: return {'success': False, 'errors': [{'message': f'HTTP {e.code}'}]}
