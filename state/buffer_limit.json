@@ -1,16 +1,15 @@
 {
- "at": "2026-12-05T23:58:01+00:00",
+ "at": "2026-12-06T02:16:00+00:00",
  "headers": {
   "buffer-ratelimit-upgrade": "\"15m\", \"24h\", \"30d\"",
   "buffer-ratelimit-upgrade-link": "https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade",
-  "ratelimit": "\"30d\"; r=2600; t=1340616",
+  "ratelimit": "\"30d\"; r=2598; t=1332336",
   "ratelimit-policy": "\"30d\"; q=3000; w=2592000; pk=:YTZlODA2NDQ5YjZj:",
   "x-ratelimit-limit": "3000",
-  "x-ratelimit-remaining": "2600",
+  "x-ratelimit-remaining": "2598",
   "x-ratelimit-reset": "1797855697"
  },
  "calls": {
-  "2026-11-01": 55,
   "2026-11-02": 41,
   "2026-11-03": 43,
   "2026-11-04": 43,
@@ -44,6 +43,7 @@
   "2026-12-02": 52,
   "2026-12-03": 27,
   "2026-12-04": 31,
-  "2026-12-05": 30
+  "2026-12-05": 30,
+  "2026-12-06": 2
  }
 }
