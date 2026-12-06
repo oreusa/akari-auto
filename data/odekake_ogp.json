@@ -269,6 +269,12 @@
 "err": "HTTP Error 403: Forbidden",
 "tried": "2026-12-05"
 },
+"https://parks.or.jp/suizokukan/event/009/009401.html": {
+"desc": "12月12日、13日にさいたま水族館にて「冬のイルミネーション」を開催いたします。",
+"img": "",
+"site": "parks.or.jp",
+"tried": "2026-12-06"
+},
 "https://prtimes.jp/a/?c=2198&f=d2198-714-ef9182cea0fd67e94854092597cde5bb.pdf&r=714": {
 "desc": "",
 "img": "",
@@ -850,6 +856,12 @@
 "site": "科学技術館",
 "tried": "2026-12-05"
 },
+"https://www.kamakura-arts.or.jp/kaburaki/exhibition/r08_kikaku3.html": {
+"desc": "鏑木清方記念美術館は近代日本画の巨匠 鏑木清方（かぶらき きよかた）の画業と創作の場を後世に伝えるために鎌倉の旧居跡に建てられた記念美術館です。",
+"img": "",
+"site": "kamakura-arts.or.jp",
+"tried": "2026-12-06"
+},
 "https://www.kanagawa-kankou.or.jp/features/koyo-kanagawa": {
 "desc": "黄金色と深紅に染まる木々が、神奈川の秋を包み込みます。海や山、街並みを背景に、季節の移ろいを感じる黄葉・紅葉の名所をご紹介します。",
 "img": "https://www.kanagawa-kankou.or.jp/storage/feature_picture/20261028114655_紅葉 (2000 x 1000 px) (1).jpg",
@@ -1044,6 +1056,12 @@
 "img": "https://www.rindo.co.jp/img/event/img_134_77807249-300c-4e57-8c21-2f459d44b5a7.51c3fd6b72.webp",
 "site": "那須高原りんどう湖ファミリー牧場",
 "tried": "2026-12-05"
+},
+"https://www.riviera.co.jp/area/zushi/event/christmas-restaurant/": {
+"desc": "リビエラ逗子マリーナの中でも限られた機会にのみ公開する、水平線が広がる海辺の特設会場を1日限定のレストランとしてオープン。ランチは煌めく冬の海を望みながら。ディナーは移ろう空を眺めながら、ご家族やご友人とのひとときを。",
+"img": "https://www.riviera.co.jp/wp/wp-content/uploads/2026/10/seaside-hristmas-Restaurant2026_960x540.jpg",
+"site": "リビエラ",
+"tried": "2026-12-06"
 },
 "https://www.roppongihills.com/": {
 "desc": "六本木ヒルズは、参加する街です。住む人も、働く人も、集う人も、その全員が六本木ヒルズに参加します。ここでは、たくさんの人々が対話を交わします。新しい美術やクリエイティブな食事から、現代社会の抱える困難な課題まで、六本木ヒルズで、人は様々な人の、様々な考え方に触れ、様々な体験を楽しみます。そこに参加することで一人ひとりが考え、変化し、そしてそこから、未来をつくっていくようなアイディアが生まれるのです。ここ、六本木ヒルズが日本、そしてアジア地域をリードし、世界と開かれた対話を起こし、そしてここから未来へのビジョンが生まれる…そんな街を、つくっていきます。",
