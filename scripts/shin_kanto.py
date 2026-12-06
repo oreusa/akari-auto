@@ -812,7 +812,7 @@ def main():
         print("wk", _e); _wk = None
     c["nav"] = [{"t": "おでかけ", "ic": "now", "href": "/odekake"}, {"t": "家と土地", "ic": "find", "href": "/fudosan-list"}, {"t": "おかいもの", "ic": "yen", "href": "/okaimono"}, {"t": "開店閉店", "ic": "buy", "href": "/kaiten"}]
     c["menu"] = {"k": "Life Note", "items": [["トップ", "/", 1], ["おでかけ", "/odekake"], ["家と土地", "/fudosan-list"], ["おかいもの", "/okaimono"], ["開店・閉店", "/kaiten"]]}
-    write("index.html", "/", "LIFE NOTE（ライフノート）｜関東のおでかけと、家と土地の値段", c,
+    write("index.html", "/", "LIFE NOTE（ライフノート）｜関東の今週末のおでかけ・新しいお店・家と土地の値段", c,
           {"od": {"n": len(now), "ph": hero}, "ie": {"n": towns, "tw": tw}, "kau": {"n": nkau, "ks": ks},
            "kai": {"n": sum(1 for x in ktl if x["w"] == "soon"), "x": ka, "l": [{k: x[k] for k in ("t", "d", "im", "sp", "p", "big") if k in x} for x in reversed(ktl) if x["w"] == "soon" and x.get("im") and x.get("sp") and (not ka or x.get("sp") != ka.get("sp"))][:6]}, "ko": ko,  # 12/4 表紙に「もうすぐ開くお店」の写真6つ
            "ft": [["おでかけ", [["関東のおでかけ", "/odekake"], ["イルミネーション", "/illumination"], ["紅葉", "/koyo"], ["いまから行ける", "/ima"], ["泊まりで行く", "/tomari"], ["初詣", "/hatsumode"]]],
@@ -820,7 +820,7 @@ def main():
                   ["おかいもの", [["日用品の値段くらべ", "/okaimono"], ["値下がりした物", "/nesage"], ["ふるさと納税", "/furusato"], ["開店・閉店ニュース", "/kaiten"], ["今週オープンのお店", "/kaiten-week"]]],
                   ["このサイト", [["相談・申し込み", "/moushikomi"], ["リクエスト・感想", "/koe"], ["プライバシーポリシー", "/privacy"], ["運営者情報", "/about"], ["お問い合わせ", "/contact"]]]],
            "sns": [["Instagram", "https://www.instagram.com/usagichan_ai_si/"], ["Threads", "https://www.threads.com/@usagichan_ai_si"], ["X", "https://x.com/ai_usagichan"]], "wk": _wk},
-          "cover2", "関東のくらしで見つけたことを、ノートにまとめています。開催中のおでかけ・イベント、街の家と土地の値段、日用品の値段くらべ、開店・閉店を、公式の発表と数字で。")
+          "cover2", f"関東（東京・神奈川・埼玉・千葉・茨城・栃木・群馬）の開催中のおでかけ・イベント{len(now)}件、もうすぐ開く新しいお店、街の地価と家の値段、日用品のいちばん安い値段を、公式の発表と数字で毎日更新。")
 
 
 def ie_kanto():
