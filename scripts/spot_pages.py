@@ -216,7 +216,7 @@ def nx1(*names):
     if not tw: return ""
     t, pf = e(tw), e(_MINE[tw])
     return (f'<section class="nx1"><h2>次の一歩</h2><p>{t}を「わたしの街」にすると、トップに{t}の新しいお店・閉まるお店・おでかけが毎日出ます。</p>'
-            f'<button type="button" data-n="{t}" data-p="{pf}" onclick="try{{localStorage.setItem(\'tn_mine\',JSON.stringify([this.dataset.n,this.dataset.p]))}}catch(x){{}};location.href=\'/?f=nx1\'">{t}を「わたしの街」にする</button></section>')
+            f'<button type="button" data-n="{t}" data-p="{pf}" onclick="try{{localStorage.setItem(\'tn_mine\',JSON.stringify([this.dataset.n,this.dataset.p]));navigator.sendBeacon(\'/c\',JSON.stringify({{k:\'次の一歩：わたしの街\'}}))}}catch(x){{}};location.href=\'/?f=nx1\'">{t}を「わたしの街」にする</button></section>')
 os.makedirs(os.path.join(S, "o"), exist_ok=True)
 # 12/5 同じ紹介文（県の観光サイトのまとめページ等）が何枚にも出ると同じ文の量産になる→2か所以上で同じ文は使わない
 from collections import Counter as _Cn
