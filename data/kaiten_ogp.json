@@ -7,7 +7,7 @@
 },
 "https://bono-sagamiono.jp/floorguide/detail/?scd=000236": {
 "err": "HTTP Error 403: Forbidden",
-"tried": "2026-12-04"
+"tried": "2026-12-07"
 },
 "https://corp.ankerjapan.com/news/661": {
 "desc": "",
@@ -43,7 +43,7 @@
 "desc": "",
 "img": "",
 "site": "mes.premiumoutlets.co.jp",
-"tried": "2026-12-04"
+"tried": "2026-12-07"
 },
 "https://mitsui-shopping-park.com/lalaport/ebina/openrenewal/3634444.html": {
 "desc": "",
@@ -264,49 +264,49 @@
 "desc": "",
 "img": "",
 "site": "ppih.co.jp",
-"tried": "2026-12-04"
+"tried": "2026-12-07"
 },
 "https://ppih.co.jp/news/pdf/261113_news_takaido.pdf": {
 "desc": "",
 "img": "",
 "site": "ppih.co.jp",
-"tried": "2026-12-04"
+"tried": "2026-12-07"
 },
 "https://ppih.co.jp/news/pdf/news261116_rhkitashinjyuku.pdf": {
 "desc": "",
 "img": "",
 "site": "ppih.co.jp",
-"tried": "2026-12-04"
+"tried": "2026-12-07"
 },
 "https://ppih.co.jp/news/pdf/news261124_yokodai.pdf": {
 "desc": "",
 "img": "",
 "site": "ppih.co.jp",
-"tried": "2026-12-04"
+"tried": "2026-12-07"
 },
 "https://prtimes.jp/a/?c=13326&f=d13326-343-0b8d223100507099c6ca989c3d7dc446.pdf&r=343": {
 "desc": "",
 "img": "",
 "site": "PR TIMES",
-"tried": "2026-12-04"
+"tried": "2026-12-07"
 },
 "https://prtimes.jp/a/?c=147432&f=d147432-50-ba61709005e88087925e59de448c682a.pdf&r=50": {
 "desc": "",
 "img": "",
 "site": "PR TIMES",
-"tried": "2026-12-04"
+"tried": "2026-12-07"
 },
 "https://prtimes.jp/a/?c=189841&f=d189841-10-1d3c145968a5c603936fe3c64147425b.pdf&r=10": {
 "desc": "",
 "img": "",
 "site": "PR TIMES",
-"tried": "2026-12-04"
+"tried": "2026-12-07"
 },
 "https://prtimes.jp/a/?c=38980&f=d38980-442-038c1c62e26b5c992f3920d3ac53574c.pdf&r=442": {
 "desc": "",
 "img": "",
 "site": "PR TIMES",
-"tried": "2026-12-04"
+"tried": "2026-12-07"
 },
 "https://prtimes.jp/main/html/rd/p/000000001.000193679.html": {
 "desc": "COZENE BASE合同会社のプレスリリース（2026年11月16日 10時28分）冷涼産地のワインとフレンチ出身シェフのビストロ料理 祐天寺「COZENE BASE（コジーンベース）」11月17日プレオープン、12月1日グランドオープン！",
@@ -751,6 +751,12 @@
 "img": "https://prcdn.freetls.fastly.net/release_image/163333/21/163333-21-0c81a66b69aa3b58ea29f970bebf480f-1280x859.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
 "site": "PR TIMES",
 "tried": "2026-12-04"
+},
+"https://prtimes.jp/main/html/rd/p/000000023.000137837.html": {
+"desc": "株式会社ユーツーテックのプレスリリース（2026年12月7日 09時00分）ユーツーテック、オープンなデータ規格とボイスコミックサービス「coemic」を発表",
+"img": "https://prcdn.freetls.fastly.net/release_image/137837/23/137837-23-d6ca32e45b11a6c13b39ef78a9ea2676-1200x630.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+"site": "PR TIMES",
+"tried": "2026-12-07"
 },
 "https://prtimes.jp/main/html/rd/p/000000023.000167249.html": {
 "desc": "Ninevation株式会社のプレスリリース（2026年12月4日 10時00分）オープン3日で来店100人超・SNS累計62万再生、テレビでも話題の“持ち歩ける大判写真”スタジオ「XL PHOTO STUDIO」が代官山から渋谷・道玄坂へ移転。12月19日オープン",
@@ -1916,6 +1922,12 @@
 "site": "PR TIMES",
 "tried": "2026-12-04"
 },
+"https://prtimes.jp/main/html/rd/p/000000818.000031747.html": {
+"desc": "株式会社ホットランドホールディングスのプレスリリース（2026年12月7日 08時00分）【昼限定 “うどん屋” 開店！】「おでん屋たけし」が『うどん屋たけし』に！12/7（月）より、日暮里店限定でランチ営業開始！",
+"img": "https://prcdn.freetls.fastly.net/release_image/31747/818/31747-818-d39a0edb8ddeea177d245b61dddf45a4-1280x720.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+"site": "PR TIMES",
+"tried": "2026-12-07"
+},
 "https://prtimes.jp/main/html/rd/p/000000891.000059072.html": {
 "desc": "中外鉱業株式会社のプレスリリース（2026年11月5日 12時00分）「Chugai Grace Cafe 渋谷店」がグランド東京渋谷ビルにて2026年12月3日(木)より移転リニューアルオープン",
 "img": "https://prcdn.freetls.fastly.net/release_image/59072/891/59072-891-9ea8d36b0006e898014a495b5984a168-1706x960.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
@@ -2283,16 +2295,18 @@
 "tried": "2026-12-04"
 },
 "https://store.hands.net/atre-nakano/": {
-"err": "HTTP Error 504: Gateway Time-out",
-"tried": "2026-12-04"
+"desc": "東京都中野区。JR 中央線・総武線、地下鉄東西線「中野駅」。手でソウゾウしよう、手でワクワクしよう。原点である「手」をモチーフにした新たなロゴへリニューアルしたハンズは、過去を継承しながら次の未来へ、これからもお客様の生活文化の創造をお手伝いいたします。",
+"img": "https://info.hands.net/corporate_common/img/ogp.png",
+"site": "ハンズアトレ中野店",
+"tried": "2026-12-07"
 },
 "https://store.united-arrows.co.jp/brand/glr/stores/gnk.html": {
 "err": "HTTP Error 403: Forbidden",
-"tried": "2026-12-04"
+"tried": "2026-12-07"
 },
 "https://store.united-arrows.co.jp/ua_columns/news/by/23505": {
 "err": "HTTP Error 403: Forbidden",
-"tried": "2026-12-04"
+"tried": "2026-12-07"
 },
 "https://stores.marugame.com/113251": {
 "desc": "丸亀製麺イオン三ツ境 | 神奈川県横浜市瀬谷区三ツ境7-1 | 丸亀製麺公式 - 讃岐釜揚げうどん,店舗,讃岐うどん,丸亀,うどん,Marugame,udon",
@@ -2415,11 +2429,11 @@
 },
 "https://www.atre.co.jp/campaign/newopen/nakano/": {
 "err": "<urlopen error timed out>",
-"tried": "2026-12-04"
+"tried": "2026-12-07"
 },
 "https://www.atre.co.jp/kichijoji/news/7862/": {
 "err": "<urlopen error timed out>",
-"tried": "2026-12-04"
+"tried": "2026-12-07"
 },
 "https://www.b-monster.jp/2026/07/16/news166/": {
 "desc": "お得な無料体験を実施中。ハードなプログラムも、エキサイティングに、スタイリッシュに。唯一無二のフィットネスを体験しよう！1回で最大1000kcal消費。",
@@ -2455,11 +2469,11 @@
 "desc": "",
 "img": "",
 "site": "hellowork.mhlw.go.jp",
-"tried": "2026-12-04"
+"tried": "2026-12-07"
 },
 "https://www.jrccd.co.jp/nonowa/news/kunitachi/23886/": {
 "err": "<urlopen error timed out>",
-"tried": "2026-12-04"
+"tried": "2026-12-07"
 },
 "https://www.kushi-tanaka.com/news/entry/3397": {
 "desc": "串カツ田中 横須賀中央東口店が2026年11月30日(月)16：00～オープンいたします！【店舗情報】https://restaurant.kushi-tanaka.com/detail/0254/オープンを記念し、横須賀中央東口店では以下のキャンペーンを開催い",
@@ -2481,7 +2495,7 @@
 },
 "https://www.perie.co.jp/files/upload/1794515031035649300.pdf": {
 "err": "<urlopen error timed out>",
-"tried": "2026-12-04"
+"tried": "2026-12-07"
 },
 "https://www.stepgolf.co.jp/news/2610161300": {
 "desc": "今年12月に、『ステップゴルフプラス川越駅前店』をグランドオープン予定です。 オープンに先駆けて、先行入会をスタートいたしました。",
