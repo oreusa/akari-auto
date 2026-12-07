@@ -4428,6 +4428,138 @@
       "note": "リビエラ逗子マリーナ オーシャンスイート",
       "url": "https://www.riviera.co.jp/area/zushi/event/christmas-restaurant/",
       "checked": "2026-12-06"
+    },
+    {
+      "title": "宇宙の不思議2026 コスモイルミネーション",
+      "pref": "埼玉",
+      "place": "東松山ぼたん園",
+      "when": "12/5〜12/27",
+      "start": "2026-12-05",
+      "ends": "2026-12-27T20:00",
+      "free": false,
+      "note": "東松山市｜17:00〜20:00（最終入園19:30）。臨時バス往復と入園のセット券あり",
+      "url": "https://higashimatsuyama-kanko.com/events/2026cosmo-illumination/",
+      "checked": "2026-12-07"
+    },
+    {
+      "title": "ふなばしアンデルセン公園 クリスマスマーケット",
+      "pref": "千葉",
+      "place": "ふなばしアンデルセン公園",
+      "when": "12/5〜12/25（土日と24・25日）",
+      "start": "2026-12-05",
+      "ends": "2026-12-25T16:00",
+      "free": false,
+      "note": "船橋市｜メルヘンの丘ゾーン イベント広場。12/5・6・12・13・19・20・24・25の8日間",
+      "url": "https://www.park-funabashi.or.jp/and/aevents/event_christmas_market.html",
+      "checked": "2026-12-07"
+    },
+    {
+      "title": "TokyoBay Light Wish",
+      "pref": "東京",
+      "place": "お台場シンボルプロムナード公園",
+      "when": "12/10〜12/31",
+      "start": "2026-12-10",
+      "ends": "2026-12-31T22:00",
+      "free": true,
+      "note": "江東区｜17:00〜22:00、入場無料。12/18から全エリアオープン",
+      "url": "https://tokyobay-light-wish.metro.tokyo.lg.jp/",
+      "checked": "2026-12-07"
+    },
+    {
+      "title": "世田谷ボロ市（12月）",
+      "pref": "東京",
+      "place": "ボロ市通り 世田谷区",
+      "when": "12/15〜12/16",
+      "start": "2026-12-15",
+      "ends": "2026-12-16T20:00",
+      "free": true,
+      "note": "世田谷区｜9:00〜20:00。世田谷線 上町駅すぐ。1月は15・16日",
+      "url": "https://www.city.setagaya.lg.jp/kuhou/oshirase20261125/p01.html",
+      "checked": "2026-12-07"
+    },
+    {
+      "title": "浅草寺 歳の市（羽子板市）",
+      "pref": "東京",
+      "place": "浅草寺",
+      "when": "12/17〜12/19",
+      "start": "2026-12-17",
+      "ends": "2026-12-19T19:00",
+      "free": true,
+      "note": "台東区｜9:00〜19:30（最終日19:00まで）。羽子板の露店が並ぶ年末の市",
+      "url": "https://www.gotokyo.org/jp/kanko/taito/event/hagoita.html",
+      "checked": "2026-12-07"
+    },
+    {
+      "title": "有明ガーデンクリスマス2026",
+      "pref": "東京",
+      "place": "有明ガーデン",
+      "when": "12/19〜12/25",
+      "start": "2026-12-19",
+      "ends": "2026-12-25T21:00",
+      "free": true,
+      "note": "江東区｜サンタとじゃんけん大会 12/25 17:30〜（小学生以下・先着100名・無料）、うたとおはなし会 12/21・25",
+      "url": "https://ariake.shopping-sumitomo-rd.com/event/5080/",
+      "checked": "2026-12-07"
+    },
+    {
+      "title": "みんなで子育てフェアさいわい",
+      "pref": "神奈川",
+      "place": "幸区役所",
+      "when": "12/20",
+      "start": "2026-12-20",
+      "ends": "2026-12-20T15:00",
+      "free": true,
+      "note": "川崎市幸区｜10:00〜15:00。パトカー・消防車の展示、工作、シール集め",
+      "url": "https://www.city.kawasaki.jp/saiwai/cmsfiles/contents/0000182/182270/R8chirashi.pdf",
+      "checked": "2026-12-07"
+    },
+    {
+      "title": "大子ラクダマーケット",
+      "pref": "茨城",
+      "place": "道の駅 奥久慈だいごWest",
+      "when": "12/13",
+      "start": "2026-12-13",
+      "ends": "2026-12-13T15:00",
+      "free": false,
+      "note": "大子町｜10:00〜15:00。2Fテラスと芝生広場の朝市",
+      "url": "https://daigo-rakuda-market.com/",
+      "checked": "2026-12-07"
+    },
+    {
+      "title": "だいこんの収穫体験2026",
+      "pref": "茨城",
+      "place": "こもれび森のイバライド",
+      "when": "12/19",
+      "start": "2026-12-19",
+      "ends": "2026-12-19T15:00",
+      "free": false,
+      "note": "稲敷市｜受付14:00〜15:00、3本500円（入園料別）、先着100組",
+      "url": "https://www.ibaraido.co.jp/wp/25458/",
+      "checked": "2026-12-07"
+    },
+    {
+      "title": "皆川城址イルミネーション",
+      "pref": "栃木",
+      "place": "皆川城址",
+      "when": "12/10〜1/11",
+      "start": "2026-12-10",
+      "ends": "2027-01-11T21:00",
+      "free": true,
+      "note": "栃木市｜城山から冬の夜景。車は皆川公民館駐車場へ",
+      "url": "https://www.tochigi-kankou.or.jp/news/20740",
+      "checked": "2026-12-07"
+    },
+    {
+      "title": "心踊るオリオン通りクリスマスパーティー2026",
+      "pref": "栃木",
+      "place": "オリオンスクエア",
+      "when": "12/20",
+      "start": "2026-12-20",
+      "ends": "2026-12-20T17:40",
+      "free": true,
+      "note": "宇都宮市｜11:00〜17:40、無料。サンタ姿のダンスパレード 14:15・17:00",
+      "url": "https://www.utsunomiya-cvb.org/event/detail_30218.html",
+      "checked": "2026-12-07"
     }
   ]
 }
