@@ -1136,6 +1136,12 @@
 "site": "PR TIMES",
 "tried": "2026-12-04"
 },
+"https://prtimes.jp/main/html/rd/p/000000103.000053452.html": {
+"desc": "株式会社フィットクルーのプレスリリース（2026年12月7日 09時30分）女性専用パーソナルジム「UNDEUX SUPERBODY（アンドゥスーパーボディ）」、2027年1月29日(金)に東京・目白および神奈川・湘南台の2店舗を同時オープン",
+"img": "https://prcdn.freetls.fastly.net/release_image/53452/103/53452-103-1f30e901bdaf6a3d5c0600b7555a16e5-1980x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+"site": "PR TIMES",
+"tried": "2026-12-07"
+},
 "https://prtimes.jp/main/html/rd/p/000000108.000054560.html": {
 "desc": "株式会社スタンドケイのプレスリリース（2026年11月18日 07時00分）水戸駅直結、冬のお祭り酒場がやってくる！「出張牡蠣小屋 かき太鼓」11月20日（金）期間限定オープン！",
 "img": "https://prcdn.freetls.fastly.net/release_image/54560/108/54560-108-9941162b554668f59e5314c6157d0c62-1240x1753.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
@@ -2428,11 +2434,15 @@
 "tried": "2026-12-04"
 },
 "https://www.atre.co.jp/campaign/newopen/nakano/": {
-"err": "<urlopen error timed out>",
+"desc": "中野駅新改札直結！食物販、アパレル、雑貨、書籍など日常を豊かにするショップが揃うアトレ中野の最新情報。",
+"img": "https://www.atre.co.jp/campaign/newopen/nakano/assets/img/ogp.jpg",
+"site": "2026年12月9日アトレ中野 NEW OPEN！｜アトレ中",
 "tried": "2026-12-07"
 },
 "https://www.atre.co.jp/kichijoji/news/7862/": {
-"err": "<urlopen error timed out>",
+"desc": "アトレ吉祥寺「ニュース詳細」のページです。",
+"img": "https://www.atre.co.jp//storage/img/news/tni1261105162434.jpg",
+"site": "アトレ -atre-",
 "tried": "2026-12-07"
 },
 "https://www.b-monster.jp/2026/07/16/news166/": {
@@ -2472,7 +2482,9 @@
 "tried": "2026-12-07"
 },
 "https://www.jrccd.co.jp/nonowa/news/kunitachi/23886/": {
-"err": "<urlopen error timed out>",
+"desc": "nonowa（ノノワ）公式サイト、nonowa 国立のご案内です。「緑×人×街 つながる」 中央線からはじまる、新しいライフスタイルを提案します。",
+"img": "https://www.jrccd.co.jp/storage/img/news/tni1261026171811.png",
+"site": "jrccd.co.jp",
 "tried": "2026-12-07"
 },
 "https://www.kushi-tanaka.com/news/entry/3397": {
@@ -2494,7 +2506,9 @@
 "tried": "2026-12-04"
 },
 "https://www.perie.co.jp/files/upload/1794515031035649300.pdf": {
-"err": "<urlopen error timed out>",
+"desc": "",
+"img": "",
+"site": "perie.co.jp",
 "tried": "2026-12-07"
 },
 "https://www.stepgolf.co.jp/news/2610161300": {

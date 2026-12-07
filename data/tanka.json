@@ -1,14 +1,14 @@
 {
-  "at": "2026-12-07 09:30",
+  "at": "2026-12-07 10:04",
   "cats": [
     {
       "key": "water",
       "title": "水（ミネラルウォーター）",
       "unit": "1L",
       "seen": 120,
-      "read": 45,
+      "read": 44,
       "ok": 16,
-      "avg": 162.1,
+      "avg": 162.8,
       "rmin": 1000,
       "top": [
         {
@@ -304,7 +304,7 @@
       "key": "tp",
       "title": "トイレットペーパー",
       "unit": "100m",
-      "seen": 215,
+      "seen": 216,
       "read": 24,
       "ok": 3,
       "avg": 103.4,
@@ -825,9 +825,9 @@
       "title": "シャンプー（詰め替え）",
       "unit": "1L・1kg",
       "seen": 150,
-      "read": 30,
+      "read": 28,
       "ok": 5,
-      "avg": 2579.9,
+      "avg": 2466.1,
       "rmin": 100,
       "top": [
         {
@@ -1247,9 +1247,9 @@
       "title": "おむつ",
       "unit": "1枚",
       "seen": 120,
-      "read": 46,
-      "ok": 46,
-      "avg": 62.4,
+      "read": 45,
+      "ok": 45,
+      "avg": 58.2,
       "rmin": 0,
       "top": [
         {
@@ -1309,31 +1309,17 @@
           "ship": ""
         },
         {
-          "name": "ムーニー マシュマロ肌ごこち モレ安心 オムツ（4~8kg）280枚（70枚×4）…",
-          "price": 8762,
-          "per": 31.3,
-          "amt": "280枚",
+          "name": "グ〜ンゆるうんちモレ0へ S 62枚×4袋入り 21001889 大王製紙 │ グーン…",
+          "price": 8278,
+          "per": 33.4,
+          "amt": "248枚",
           "rc": 0,
           "av": 0.0,
-          "shop": "Ciel de neige",
-          "plain": "https://item.rakuten.co.jp/cieldeneige/10011999/",
-          "bd": "ムーニー",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00uoo1o.m2lhf537.g00uoo1o.m2lhg030/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcieldeneige%2Fcl91611ab260%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcieldeneige%2Fi%2F10011999%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/cieldeneige/cabinet/onesell117/cl91611ab260.jpg?_ex=300x300",
-          "ship": ""
-        },
-        {
-          "name": "コストコ メリーズ 素肌さらさらエアスルー パンツ Lサイズ 54枚×3パック…",
-          "price": 6300,
-          "per": 38.9,
-          "amt": "162枚",
-          "rc": 1,
-          "av": 5.0,
-          "shop": "YSマーケット",
-          "plain": "https://item.rakuten.co.jp/ysmarket/10000165/",
-          "bd": "メリーズ",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00uxaco.m2lhfb95.g00uxaco.m2lhgb74/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fysmarket%2Fys166%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fysmarket%2Fi%2F10000165%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/ysmarket/cabinet/bd01/ys166-261002-b1.jpg?_ex=300x300",
+          "shop": "Pandora+",
+          "plain": "https://item.rakuten.co.jp/pandoraplus/10009861/",
+          "bd": "グーン",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00uopxo.m2lhf1b3.g00uopxo.m2lhgd66/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpandoraplus%2F545187%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpandoraplus%2Fi%2F10009861%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/pandoraplus/cabinet/0003/545187.jpg?_ex=300x300",
           "ship": ""
         },
         {
@@ -1348,20 +1334,6 @@
           "bd": "ムーニー",
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00u8wjo.m2lhf18c.g00u8wjo.m2lhgf20/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fup-shop%2Fomutu-185%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fup-shop%2Fi%2F10001464%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
           "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/up-shop/cabinet/imgrc0189227409.jpg?_ex=300x300",
-          "ship": ""
-        },
-        {
-          "name": "マミーポコ ビッグ サンリオ マミーポコ サンリオ マミーポコ パンツ…",
-          "price": 7393,
-          "per": 45.6,
-          "amt": "162枚",
-          "rc": 1,
-          "av": 5.0,
-          "shop": "花丸良品堂 楽天市場店",
-          "plain": "https://item.rakuten.co.jp/hanamaruryohin/10075183/",
-          "bd": "マミーポコ",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tvu9o.m2lhfdfd.g00tvu9o.m2lhgc42/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhanamaruryohin%2F20260708145926_240%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhanamaruryohin%2Fi%2F10075183%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/hanamaruryohin/cabinet/r_2026070838/20260708145926_240_1.jpg?_ex=300x300",
           "ship": ""
         },
         {
@@ -1426,9 +1398,9 @@
       "title": "おしりふき",
       "unit": "1枚",
       "seen": 136,
-      "read": 38,
+      "read": 37,
       "ok": 10,
-      "avg": 4.4,
+      "avg": 4.3,
       "rmin": 50,
       "top": [
         {
@@ -1510,9 +1482,9 @@
       "title": "ゴミ袋",
       "unit": "1枚",
       "seen": 148,
-      "read": 86,
+      "read": 80,
       "ok": 5,
-      "avg": 18.6,
+      "avg": 18.9,
       "rmin": 50,
       "top": [
         {
@@ -1699,10 +1671,10 @@
       "key": "mask",
       "title": "マスク",
       "unit": "1枚",
-      "seen": 128,
-      "read": 53,
-      "ok": 44,
-      "avg": 40.0,
+      "seen": 127,
+      "read": 52,
+      "ok": 45,
+      "avg": 40.6,
       "rmin": 100,
       "top": [
         {
@@ -2138,7 +2110,7 @@
       "seen": 60,
       "read": 26,
       "ok": 26,
-      "avg": 2299.7,
+      "avg": 2340.2,
       "rmin": 100,
       "top": [
         {
@@ -2170,20 +2142,6 @@
           "ship": ""
         },
         {
-          "name": "ロイヤルカナン ラブラドールレトリバー 成犬〜高齢犬用 12kg /…",
-          "price": 13615,
-          "per": 1134.6,
-          "amt": "12kg",
-          "rc": 175,
-          "av": 4.66,
-          "shop": "モコペットチャリティストア",
-          "plain": "https://item.rakuten.co.jp/1096dog/10003634/",
-          "bd": "ロイヤルカナン",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qufso.m2lhf093.g00qufso.m2lhg519/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F1096dog%2F50690%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F1096dog%2Fi%2F10003634%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/1096dog/cabinet/royalcanin_t/royalcanintrial/tokuten/50690.jpg?_ex=300x300",
-          "ship": ""
-        },
-        {
           "name": "サイエンスダイエット アダルトライト 小型犬用 1歳以上 チキン 成犬 肥満(5kg)…",
           "price": 6160,
           "per": 1232.0,
@@ -2195,6 +2153,20 @@
           "bd": "ヒルズ",
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00tbzmo.m2lhf6a0.g00tbzmo.m2lhg9e7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhills-pet%2F52742030777%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhills-pet%2Fi%2F10000299%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
           "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/hills-pet/cabinet/77/52742030777.jpg?_ex=300x300",
+          "ship": ""
+        },
+        {
+          "name": "ロイヤルカナン フレンチブルドッグ 成犬〜高齢犬用 3kg /…",
+          "price": 4774,
+          "per": 1591.3,
+          "amt": "3kg",
+          "rc": 110,
+          "av": 4.5,
+          "shop": "モコペットチャリティストア",
+          "plain": "https://item.rakuten.co.jp/1096dog/10007533/",
+          "bd": "ロイヤルカナン",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qufso.m2lhf093.g00qufso.m2lhg519/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F1096dog%2Fw-091017-01-00%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F1096dog%2Fi%2F10007533%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/1096dog/cabinet/royalcanin_t/royalcanintrial/tokuten/w-091017-01-00.jpg?_ex=300x300",
           "ship": ""
         },
         {
@@ -2412,7 +2384,7 @@
           "plain": "https://item.rakuten.co.jp/likaman/10042264/",
           "bd": "サントリー",
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00qo2ro.m2lhf159.g00qo2ro.m2lhg269/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flikaman%2F918734-48%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flikaman%2Fi%2F10042264%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/likaman/cabinet/lika-c261218/918734-48.jpg?_ex=300x300",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/likaman/cabinet/rakuten52/918734-48.jpg?_ex=300x300",
           "ship": ""
         },
         {
@@ -2751,9 +2723,9 @@
       "title": "豆乳",
       "unit": "1L",
       "seen": 60,
-      "read": 48,
-      "ok": 48,
-      "avg": 336.9,
+      "read": 49,
+      "ok": 49,
+      "avg": 340.6,
       "rmin": 20,
       "top": [
         {
@@ -2942,10 +2914,10 @@
       "key": "oatmeal",
       "title": "オートミール",
       "unit": "1kg",
-      "seen": 130,
-      "read": 72,
+      "seen": 129,
+      "read": 69,
       "ok": 7,
-      "avg": 1510.9,
+      "avg": 1500.0,
       "rmin": 20,
       "top": [
         {
@@ -3052,9 +3024,9 @@
       "title": "ミックスナッツ",
       "unit": "1kg",
       "seen": 125,
-      "read": 48,
+      "read": 47,
       "ok": 25,
-      "avg": 3364.8,
+      "avg": 3350.7,
       "rmin": 20,
       "top": [
         {
@@ -3380,7 +3352,7 @@
       "seen": 124,
       "read": 70,
       "ok": 10,
-      "avg": 1036.3,
+      "avg": 1045.3,
       "rmin": 20,
       "top": [
         {
@@ -3584,9 +3556,9 @@
       "title": "除菌アルコール（詰め替え）",
       "unit": "1L・1kg",
       "seen": 138,
-      "read": 71,
+      "read": 74,
       "ok": 38,
-      "avg": 1428.6,
+      "avg": 1496.3,
       "rmin": 20,
       "top": [
         {
@@ -3643,7 +3615,7 @@
           "bd": "ドーバー",
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00qwgyo.m2lhf249.g00qwgyo.m2lhgcd7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Farakinstore%2Fpasteuriser77-15%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Farakinstore%2Fi%2F10000444%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
           "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/arakinstore/cabinet/meiole67/imgrc0077634022.jpg?_ex=300x300",
-          "ship": "12月7日出荷"
+          "ship": "12月8日出荷"
         },
         {
           "name": "ドーバー パストリーゼ 77 詰替え用 注ぎ口付き 5L 5000ml ×…",
@@ -3774,9 +3746,9 @@
       "title": "ハンドソープ（詰め替え）",
       "unit": "1L・1kg",
       "seen": 128,
-      "read": 57,
+      "read": 56,
       "ok": 16,
-      "avg": 1106.3,
+      "avg": 1105.0,
       "rmin": 20,
       "top": [
         {
@@ -3883,9 +3855,9 @@
       "title": "マウスウォッシュ",
       "unit": "1L・1kg",
       "seen": 60,
-      "read": 48,
+      "read": 46,
       "ok": 4,
-      "avg": 1266.2,
+      "avg": 1292.8,
       "rmin": 20,
       "top": [
         {
@@ -3950,9 +3922,9 @@
       "title": "歯みがき粉",
       "unit": "1kg",
       "seen": 90,
-      "read": 22,
+      "read": 17,
       "ok": 2,
-      "avg": 4601.6,
+      "avg": 4386.1,
       "rmin": 20,
       "top": [
         {
@@ -4111,10 +4083,10 @@
       "key": "menbou",
       "title": "綿棒",
       "unit": "1本",
-      "seen": 146,
+      "seen": 145,
       "read": 9,
       "ok": 1,
-      "avg": 1.9,
+      "avg": 1.5,
       "rmin": 20,
       "top": [
         {
@@ -4140,9 +4112,9 @@
       "title": "生理用ナプキン",
       "unit": "1枚",
       "seen": 146,
-      "read": 26,
+      "read": 25,
       "ok": 1,
-      "avg": 39.7,
+      "avg": 40.6,
       "rmin": 20,
       "top": [
         {
@@ -4440,10 +4412,10 @@
       "key": "freezer",
       "title": "保存袋（フリーザーバッグ）",
       "unit": "1枚",
-      "seen": 109,
-      "read": 31,
+      "seen": 108,
+      "read": 34,
       "ok": 5,
-      "avg": 31.8,
+      "avg": 33.0,
       "rmin": 20,
       "top": [
         {
@@ -4483,9 +4455,9 @@
       "title": "使い捨て手袋",
       "unit": "1枚",
       "seen": 149,
-      "read": 76,
+      "read": 73,
       "ok": 7,
-      "avg": 12.8,
+      "avg": 13.0,
       "rmin": 20,
       "top": [
         {
@@ -4578,9 +4550,9 @@
       "title": "使い捨てカイロ",
       "unit": "1個",
       "seen": 60,
-      "read": 27,
+      "read": 23,
       "ok": 1,
-      "avg": 49.0,
+      "avg": 50.8,
       "rmin": 20,
       "top": [
         {
@@ -4606,9 +4578,9 @@
       "title": "乾電池（単4）",
       "unit": "1本",
       "seen": 132,
-      "read": 32,
-      "ok": 26,
-      "avg": 88.1,
+      "read": 33,
+      "ok": 27,
+      "avg": 86.5,
       "rmin": 20,
       "top": [
         {
@@ -4623,6 +4595,20 @@
           "bd": "東芝",
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.m2lhfd9e.g00r136o.m2lhge3b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2Fe361122h%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F10322660%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
           "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/072/4904530026072.jpg?_ex=300x300",
+          "ship": ""
+        },
+        {
+          "name": "TOSHIBA アルカリ乾電池 単四10本入り×3個（30本） （送料無料）（ポストB）…",
+          "price": 1077,
+          "per": 35.9,
+          "amt": "30本",
+          "rc": 72,
+          "av": 4.68,
+          "shop": "紀州和歌山てんこもり",
+          "plain": "https://item.rakuten.co.jp/segp-shop/10059537/",
+          "bd": "東芝",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00rjk6o.m2lhf6c0.g00rjk6o.m2lhg9c5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsegp-shop%2F4904530026447%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsegp-shop%2Fi%2F10059537%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/segp-shop/cabinet/nichiyouhinzakka/4904530026447.jpg?_ex=300x300",
           "ship": ""
         },
         {
@@ -4665,20 +4651,6 @@
           "bd": "パナソニック",
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00tr3yo.m2lhf674.g00tr3yo.m2lhg63f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpayoff%2Fpk06657%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpayoff%2Fi%2F10013553%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
           "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/payoff/cabinet/sale3_muryou_06/b06657.jpg?_ex=300x300",
-          "ship": ""
-        },
-        {
-          "name": "エボルタネオ 単4形 LR03NJ／8SW(8本入)",
-          "price": 880,
-          "per": 110.0,
-          "amt": "8本",
-          "rc": 26,
-          "av": 4.73,
-          "shop": "チャーミ",
-          "plain": "https://item.rakuten.co.jp/charmying/10000543/",
-          "bd": "パナソニック",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qk5ko.m2lhf08b.g00qk5ko.m2lhgf93/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcharmying%2Fpana-tan4-8%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcharmying%2Fi%2F10000543%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/charmying/cabinet/bat/imgrc0100466832.jpg?_ex=300x300",
           "ship": ""
         }
       ],
@@ -4824,9 +4796,9 @@
       "title": "ペットシーツ",
       "unit": "1枚",
       "seen": 138,
-      "read": 23,
+      "read": 24,
       "ok": 10,
-      "avg": 23.6,
+      "avg": 22.5,
       "rmin": 20,
       "top": [
         {
@@ -5126,9 +5098,9 @@
       "title": "オリーブオイル",
       "unit": "1L・1kg",
       "seen": 124,
-      "read": 60,
+      "read": 59,
       "ok": 1,
-      "avg": 3115.2,
+      "avg": 3086.4,
       "rmin": 20,
       "top": [
         {
@@ -5178,10 +5150,10 @@
       "key": "vinegar",
       "title": "お酢",
       "unit": "1L・1kg",
-      "seen": 112,
-      "read": 49,
+      "seen": 111,
+      "read": 52,
       "ok": 2,
-      "avg": 863.5,
+      "avg": 816.1,
       "rmin": 20,
       "top": [
         {
@@ -5220,10 +5192,10 @@
       "key": "mirin",
       "title": "みりん",
       "unit": "1L・1kg",
-      "seen": 60,
-      "read": 32,
+      "seen": 132,
+      "read": 71,
       "ok": 3,
-      "avg": 1355.3,
+      "avg": 1151.1,
       "rmin": 20,
       "top": [
         {
@@ -5276,9 +5248,9 @@
       "title": "マヨネーズ",
       "unit": "1kg",
       "seen": 60,
-      "read": 40,
+      "read": 36,
       "ok": 4,
-      "avg": 1330.5,
+      "avg": 1523.2,
       "rmin": 20,
       "top": [
         {
@@ -5357,9 +5329,9 @@
       "title": "みそ",
       "unit": "1kg",
       "seen": 150,
-      "read": 25,
+      "read": 24,
       "ok": 8,
-      "avg": 1229.2,
+      "avg": 1277.3,
       "rmin": 20,
       "top": [
         {
@@ -5466,9 +5438,9 @@
       "title": "食洗機用洗剤",
       "unit": "1L・1kg",
       "seen": 60,
-      "read": 35,
+      "read": 40,
       "ok": 1,
-      "avg": 1390.4,
+      "avg": 1367.1,
       "rmin": 20,
       "top": [
         {
@@ -5507,9 +5479,9 @@
       "title": "キッチン用漂白剤",
       "unit": "1L・1kg",
       "seen": 149,
-      "read": 87,
+      "read": 83,
       "ok": 4,
-      "avg": 502.5,
+      "avg": 476.6,
       "rmin": 20,
       "top": [
         {
@@ -5588,9 +5560,9 @@
       "title": "食品用ラップ",
       "unit": "100m",
       "seen": 120,
-      "read": 42,
+      "read": 47,
       "ok": 1,
-      "avg": 1532.4,
+      "avg": 1490.7,
       "rmin": 20,
       "top": [
         {
@@ -5612,13 +5584,41 @@
       "yahoo": []
     },
     {
+      "key": "cooksheet",
+      "title": "クッキングシート",
+      "unit": "100m",
+      "seen": 108,
+      "read": 23,
+      "ok": 1,
+      "avg": 3577.2,
+      "rmin": 20,
+      "top": [
+        {
+          "name": "旭化成 サランラップ 22cm×50m 30本 221632 まとめ買い 箱買い 買いだめ…",
+          "price": 18617,
+          "per": 1241.1,
+          "amt": "50m×30",
+          "rc": 4,
+          "av": 5.0,
+          "shop": "ココデカウ",
+          "plain": "https://item.rakuten.co.jp/cocodecow/10023704/",
+          "bd": "旭化成",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qq8to.m2lhff7f.g00qq8to.m2lhg28f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcocodecow%2F774788%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcocodecow%2Fi%2F10023704%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/cocodecow/cabinet/104/654353.jpg?_ex=300x300",
+          "ship": ""
+        }
+      ],
+      "amazon": [],
+      "yahoo": []
+    },
+    {
       "key": "papercup",
       "title": "紙コップ",
       "unit": "1個",
       "seen": 99,
-      "read": 52,
+      "read": 48,
       "ok": 8,
-      "avg": 12.0,
+      "avg": 10.9,
       "rmin": 20,
       "top": [
         {
@@ -5711,9 +5711,9 @@
       "title": "紙皿",
       "unit": "1枚",
       "seen": 150,
-      "read": 88,
+      "read": 94,
       "ok": 5,
-      "avg": 33.8,
+      "avg": 35.0,
       "rmin": 20,
       "top": [
         {
@@ -5753,9 +5753,9 @@
       "title": "粉末の洗濯洗剤",
       "unit": "1kg",
       "seen": 121,
-      "read": 42,
+      "read": 44,
       "ok": 1,
-      "avg": 961.8,
+      "avg": 933.8,
       "rmin": 20,
       "top": [
         {
@@ -5887,9 +5887,9 @@
       "title": "お風呂用洗剤（詰め替え）",
       "unit": "1L・1kg",
       "seen": 60,
-      "read": 32,
+      "read": 31,
       "ok": 2,
-      "avg": 815.9,
+      "avg": 893.8,
       "rmin": 20,
       "top": [
         {
@@ -5942,9 +5942,9 @@
       "title": "布の消臭スプレー（詰め替え）",
       "unit": "1L・1kg",
       "seen": 103,
-      "read": 44,
+      "read": 45,
       "ok": 2,
-      "avg": 1662.3,
+      "avg": 1535.3,
       "rmin": 20,
       "top": [
         {
@@ -5984,9 +5984,9 @@
       "title": "重曹",
       "unit": "1kg",
       "seen": 150,
-      "read": 35,
+      "read": 31,
       "ok": 2,
-      "avg": 689.2,
+      "avg": 655.9,
       "rmin": 20,
       "top": [
         {
@@ -6050,10 +6050,10 @@
       "key": "citric",
       "title": "クエン酸",
       "unit": "1kg",
-      "seen": 145,
-      "read": 33,
+      "seen": 144,
+      "read": 36,
       "ok": 10,
-      "avg": 2376.3,
+      "avg": 2441.8,
       "rmin": 20,
       "top": [
         {
@@ -6159,10 +6159,10 @@
       "key": "floorsheet",
       "title": "フローリングワイパーのシート",
       "unit": "1枚",
-      "seen": 90,
-      "read": 36,
+      "seen": 91,
+      "read": 38,
       "ok": 2,
-      "avg": 22.6,
+      "avg": 22.3,
       "rmin": 20,
       "top": [
         {
@@ -6322,9 +6322,9 @@
       "title": "デンタルフロス",
       "unit": "1本",
       "seen": 148,
-      "read": 50,
+      "read": 51,
       "ok": 12,
-      "avg": 23.2,
+      "avg": 23.0,
       "rmin": 20,
       "top": [
         {
@@ -6430,10 +6430,10 @@
       "key": "interdental",
       "title": "歯間ブラシ",
       "unit": "1本",
-      "seen": 117,
-      "read": 45,
+      "seen": 118,
+      "read": 44,
       "ok": 12,
-      "avg": 58.2,
+      "avg": 57.5,
       "rmin": 20,
       "top": [
         {
@@ -6884,9 +6884,9 @@
       "title": "ちゅ〜る（猫のおやつ）",
       "unit": "1本",
       "seen": 90,
-      "read": 66,
+      "read": 68,
       "ok": 23,
-      "avg": 66.7,
+      "avg": 66.3,
       "rmin": 20,
       "top": [
         {
@@ -6967,10 +6967,10 @@
       "key": "x35c699",
       "title": "ゴミ袋 45L",
       "unit": "1枚",
-      "seen": 60,
-      "read": 41,
+      "seen": 59,
+      "read": 40,
       "ok": 1,
-      "avg": 51.1,
+      "avg": 51.2,
       "rmin": 20,
       "top": [
         {
