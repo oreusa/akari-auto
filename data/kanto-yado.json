@@ -2950,41 +2950,6 @@
       }
     ]
   },
-  "MAPPAEXPO15thAnniversary": {
-    "v": 2,
-    "t": "2026-12-05",
-    "ll": [
-      35.67448,
-      139.76054
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ホテルザセレスティン銀座",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D160990",
-        "km": 0.6,
-        "r": 5.0,
-        "rc": 143,
-        "min": 25520
-      },
-      {
-        "n": "ザ・ペニンシュラ東京",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184598",
-        "km": 0.0,
-        "r": 4.82,
-        "rc": 22,
-        "min": 61142
-      },
-      {
-        "n": "帝国ホテル東京",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D28576",
-        "km": 0.3,
-        "r": 4.71,
-        "rc": 2916,
-        "min": 32230
-      }
-    ]
-  },
   "原作出版80周年きかんしゃトーマスの世界展": {
     "v": 2,
     "t": "2026-12-05",
@@ -12535,6 +12500,41 @@
         "r": 4.55,
         "rc": 2506,
         "min": 7373
+      }
+    ]
+  },
+  "恵比寿ガーデンプレイスバカラシャンデリア": {
+    "v": 2,
+    "t": "2026-12-07",
+    "ll": [
+      35.64204,
+      139.71356
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "フレックステイイン白金",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D27747",
+        "km": 1.0,
+        "r": 4.28,
+        "rc": 509,
+        "min": 3450
+      },
+      {
+        "n": "東急ステイ渋谷 恵比寿",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D197838",
+        "km": 0.7,
+        "r": 4.25,
+        "rc": 32,
+        "min": 14440
+      },
+      {
+        "n": "ウェスティンホテル東京",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D7536",
+        "km": 0.2,
+        "r": 4.19,
+        "rc": 982,
+        "min": 32890
       }
     ]
   }
