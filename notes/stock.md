@@ -1,6 +1,6 @@
-# HPの在庫（12/08 08:11 機械が数えた）
+# HPの在庫（12/08 13:38 機械が数えた）
 
-判定：× 東京のこれからがあと2件、神奈川のこれからがあと1件、茨城のこれからがあと1件、新しい施設（もうすぐ・できた）が関東であと16件、開けないリンク21件
+判定：× 東京のこれからがあと2件、神奈川のこれからがあと1件、茨城のこれからがあと1件、新しい施設（もうすぐ・できた）が関東であと16件、開けないリンク19件
 
 集め係・夜の回は、×の欄から埋める。数は投稿した物とHPだけの物を合わせた、今HPに並んでいる数。
 
@@ -36,6 +36,7 @@
 ## 開けないリンク（直すか消す）
 
 - 戦国の関宿 無双之名地：https://maruchiba.jp/event/detail_13095.html（404）
+- SLパレオエクスプレス2026：https://www.chichibu-railway.co.jp/blog/news/sl2026/（TimeoutError）
 - 蜷川実花展 はじまりの光：https://www.city.kawaguchi.lg.jp/material/files/group/184/0803Release.pdf（404）
 - 秩父deワインフェア：https://www.seibu-leisure.co.jp/matsuri/info/chichibudewinefair/index.html（404）
 - Fly to the Moon: 月をめぐる5つの物語：https://www.haramuseum.or.jp/jp/arc/exhibition/2275/（URLError）
@@ -44,17 +45,14 @@
 - 偕楽園 もみじ谷ライトアップ：https://ibaraki-kairakuen.jp/news/detail?id=5899（404）
 - Crystal Garden 2026-2027（アイガーデンエア）：https://edmont.metropolitan.jp/topics/Crystalgarden2026-2027.html（URLError）
 - さのあかり まちなか寺社の光：https://www.city.sano.lg.jp/miryokuhasshin/event/29076.html（404）
-- 志木駅東口駅前イルミネーション：https://kanko-shiki.com/archives/5214（TimeoutError）
 - 第29回やまがた宿芋煮会：https://www.city.hitachiomiya.lg.jp/kankou_guide/news/page012282.html（404）
 - たちかわ楽市2026：https://www.tachikawa-chiikibunka.or.jp/b10-20261114/（URLError）
 - 放送30周年記念TVアニメ「名探偵コナン」展 横浜会場：https://l-tike.com/ntvzero/event/tvconanten-30th_yokohama.html（TimeoutError）
 - 2026にゃん、少し犬フェス：https://www.city.funabashi.lg.jp/shisetsu/toshokankominkan/0002/0003/0003/p149667.html（404）
 - 第49回 八街市産業まつり：https://www.city.yachimata.lg.jp/soshiki/19/44995.html（404）
 - 港町バル in クリスマスマーケット：https://www.choshikanko.com/event/0414/（404）
-- 玉原高原スノーシューハイク：https://event.montbell.jp/plan/disp_access.php?event_no=S10S02（URLError）
 - Let It Glow -A Winter Gift-：https://tokorozawa-sakuratown.com/event_all/lightup26.html（ConnectionResetError）
 - おひなさまと浮世絵の源氏絵：https://www.seikado.or.jp/exhibition/schedule/（URLError）
-- 三十槌の氷柱2027：https://icicles.woodroof.jp/guide/（URLError）
 - ところざわサクラタウン「クリスマスマルシェ」：https://tokorozawa-sakuratown.com/event_all/christmasmarche2026.html（ConnectionResetError）
 
 ## 同じ物が2つ（1つ消す）
@@ -63,4 +61,4 @@
 
 ## 今朝、終わったので消した物
 
-- 旧古河庭園 秋のバラフェスティバル
+- なし
