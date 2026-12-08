@@ -43,9 +43,10 @@ def hatsuuri(path, region):
     its = []
     for _, pf, n, ganjitsu, hatsu, fuku, close, urls in (r[:8] for r in _rows(path, region)):
         us = urls.split()
-        it = {"t": n, "p": _pf(pf), "a": pf, "k": "uri", "u": us[0] if us else "", "ub": "公式の案内を見る", "id": hashlib.sha1(n.encode()).hexdigest()[:6],
+        nm = re.sub(r"（[^（）]*(追補|未確認|確認中)[^（）]*）", "", n).strip()  # 12/9 夜の書き手メモを店名に出さない（id は前のまま＝URL を変えない）
+        it = {"t": nm, "p": _pf(pf), "a": pf, "k": "uri", "u": us[0] if us else "", "ub": "公式の案内を見る", "id": hashlib.sha1(n.encode()).hexdigest()[:6],
               "rows": [["元日・1/2", clean(ganjitsu)], ["初売り", clean(hatsu)], ["福袋", clean(fuku)], ["閉店時刻", clean(close)]],
-              "d": "元日〜初売り", "mq": f"{n} {pf}"}
+              "d": "元日〜初売り", "mq": f"{nm} {pf}"}
         if clean(fuku).startswith("あり"): it["bg"] = "福袋あり"
         # 12/1 owner「初売り福袋も見やすいページに」：一覧の1行目は「初売りはいつ・何時から」を先に短く、元日・1/2 は「休み」か「営業」だけ。
         # 下の小さな行の「元日〜初売り」（全部同じ）は出さず、福袋が分かる店だけ「福袋 …」。分からない店は一番下へまとめる。
