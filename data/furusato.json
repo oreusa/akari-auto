@@ -1,14 +1,14 @@
 {
-  "at": "2026-12-08 09:17",
+  "at": "2026-12-08 12:16",
   "cats": [
     {
       "key": "rice",
       "title": "お米",
       "unit": "kg",
       "seen": 180,
-      "read": 10,
-      "ok": 9,
-      "avg": 6.2,
+      "read": 9,
+      "ok": 8,
+      "avg": 6.0,
       "page": true,
       "top": [
         {
@@ -22,18 +22,6 @@
           "plain": "https://item.rakuten.co.jp/f434442-kosa/10000561/",
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00tg8do.m2lhfd67.g00tg8do.m2lhg685/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff434442-kosa%2Faa20220000018%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff434442-kosa%2Fi%2F10000561%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
           "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/f434442-kosa/cabinet/11050416/imgrc0331216269.jpg?_ex=300x300"
-        },
-        {
-          "name": "令和8年産 新米 工藤さんの特別栽培米 はえぬき 無洗米 10kg（5kg×2袋） | 2026年産…",
-          "price": 14000,
-          "per": 7.1,
-          "amt": "5kg×2",
-          "rc": 32,
-          "av": 4.59,
-          "shop": "山形県鶴岡市",
-          "plain": "https://item.rakuten.co.jp/f062031-tsuruoka/10001814/",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00sv04o.m2lhf046.g00sv04o.m2lhge05/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff062031-tsuruoka%2F10001814%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff062031-tsuruoka%2Fi%2F10001814%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/f062031-tsuruoka/cabinet/champion02/2310773006412.jpg?_ex=300x300"
         },
         {
           "name": "令和8年産茨城県産コシヒカリ・あきたこまち 精米 お米詰合せ 合計10kg (5kg×2袋)…",
@@ -185,7 +173,7 @@
       "key": "water",
       "title": "水",
       "unit": "L",
-      "seen": 180,
+      "seen": 179,
       "read": 30,
       "ok": 1,
       "avg": 14.6,
