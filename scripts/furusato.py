@@ -146,7 +146,7 @@ def render(cats, now, one=None, allc=None):
         title = f"ふるさと納税の{c0['title']}、寄付1万円で何{c0['unit']}？多い順（{now.month}月{now.day}日更新）｜くらべたおかいものリスト"
     more = "".join(f'<a href="/{PAGE}-{c["key"]}">ふるさと納税の{esc(c["title"])}</a>　' for c in allc if len(c["top"]) >= 3 and (not one or c["key"] != cats[0]["key"]))
     more += "".join(f'<a href="/okaimono-{c["key"]}">ふつうに買う時の{esc(c["title"])}の最安</a>　' for c in cats) if one else ""
-    desc = f"楽天のふるさと納税の返礼品{seen}件を、寄付1万円あたりの量（kg・m・L）に直して比べました。レビュー{MIN_RC}件以上・評価{MIN_AV:.1f}以上の中で多い順。毎日更新。"
+    desc = f"楽天のふるさと納税の{names}{seen}件を、寄付1万円あたりの量（kg・m・L）に直して比べました。レビュー{MIN_RC}件以上・評価{MIN_AV:.1f}以上の中で多い順。毎日更新。"
     css = open(os.path.join(ROOT, "scripts", "kaimawari.py"), encoding="utf-8").read()
     css = css[css.index("<style>") + 7:css.index("</style>")].replace("{{", "{").replace("}}", "}")
     left = (datetime(now.year, 12, 31, tzinfo=JST).date() - now.date()).days
