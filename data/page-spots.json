@@ -634,19 +634,6 @@
       "opennote": "火曜休み（祝日は開館）"
     },
     {
-      "title": "こども＋おとな＋秋の美術館",
-      "days": "sat",
-      "pref": "群馬",
-      "place": "群馬県立近代美術館",
-      "when": "土曜〜11/7",
-      "start": "2026-09-19",
-      "ends": "2026-11-07T16:00",
-      "free": true,
-      "note": "高崎市｜土曜10:00〜16:00に無料の造形あそび",
-      "url": "https://mmag.pref.gunma.jp/event/event-7263",
-      "checked": "2026-10-28"
-    },
-    {
       "title": "イルミライ★INZAI",
       "pref": "千葉",
       "place": "千葉ニュータウン中央駅",
@@ -1102,18 +1089,6 @@
       "free": true,
       "note": "高崎市｜駅西口から高崎城址まで。17:00〜23:00（12月は16:00〜24:00）",
       "url": "https://www.takasaki.fm/hikari/",
-      "checked": "2026-11-01"
-    },
-    {
-      "title": "塩原高原大根 大根大鍋ふるまい",
-      "pref": "栃木",
-      "place": "塩原温泉ビジターセンター",
-      "when": "11/1・11/3・11/7",
-      "start": "2026-11-01T10:00",
-      "ends": "2026-11-07T20:00",
-      "free": false,
-      "note": "那須塩原市｜11/3は七ツ岩園地、11/7は門前地区。旅館や道の駅で大根料理も",
-      "url": "https://www.siobara.or.jp/information/20260909/1193/",
       "checked": "2026-11-01"
     },
     {
@@ -1577,18 +1552,6 @@
       "opennote": "月曜休館（祝日は開館）"
     },
     {
-      "title": "第95回 土浦全国花火競技大会",
-      "pref": "茨城",
-      "place": "桜川畔（学園大橋付近） 土浦市",
-      "when": "11/7",
-      "start": "2026-11-07",
-      "ends": "2026-11-07T20:30",
-      "free": false,
-      "note": "約2万発の全国花火競技大会。有料観覧席の有無は公式で確認",
-      "url": "https://www.ibarakiguide.jp/special/hanabi.html",
-      "checked": "2026-11-02"
-    },
-    {
       "title": "霞ヶ浦観光帆引き船",
       "days": "sun",
       "pref": "茨城",
@@ -1635,18 +1598,6 @@
       "free": false,
       "note": "飲食テント・体験コーナー・ステージなど。8:00〜14:00。入場料の記載なし",
       "url": "https://www.city.narita.chiba.jp/business/page156700.html",
-      "checked": "2026-11-02"
-    },
-    {
-      "title": "NARITA花火大会 in 印旛沼",
-      "pref": "千葉",
-      "place": "ニュータウンスポーツ広場 成田市",
-      "when": "11/7",
-      "start": "2026-11-07",
-      "ends": "2026-11-07T20:00",
-      "free": false,
-      "note": "18:00開始、荒天中止。会場周辺に駐車場なし。観覧席の料金は公式で確認",
-      "url": "https://www.nrtk.jp/enjoy/shikisaisai/narita-fireworks.html",
       "checked": "2026-11-02"
     },
     {
@@ -1759,18 +1710,6 @@
       "free": false,
       "note": "水戸市｜日没〜21:00。色づきで期間が変わることがあります",
       "url": "https://ibaraki-kairakuen.jp/news/detail?id=5899",
-      "checked": "2026-11-03"
-    },
-    {
-      "title": "きつれ川花火大会2026",
-      "pref": "栃木",
-      "place": "道の駅きつれがわ",
-      "when": "11/7",
-      "start": "2026-11-07",
-      "ends": "2026-11-07T19:10",
-      "free": true,
-      "note": "さくら市｜18:00〜19:10、約5,000発。荒天は11/8",
-      "url": "https://sakura-navi.net/event/kitsuregawa-hanabi-festival/",
       "checked": "2026-11-03"
     },
     {

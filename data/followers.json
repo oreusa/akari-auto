@@ -128,11 +128,14 @@
     },
     "2026-12-08": {
       "note": "Bufferからは取れない（欄なし）"
+    },
+    "2026-12-09": {
+      "note": "Bufferからは取れない（欄なし）"
     }
   },
   "fields": [],
   "schema": {
-    "types": 423,
+    "types": 422,
     "roots": [
       "account",
       "assets",
