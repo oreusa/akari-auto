@@ -43,9 +43,9 @@
  },
  "https://akarenga-artrink.yafjp.org/archive/2026/": {
   "at": "2026-12-10",
-  "ok": false,
-  "sec": 15.5,
-  "why": "<urlopen error timed out>"
+  "ok": true,
+  "sec": 0.9,
+  "why": ""
  },
  "https://akebonoyama-nougyoukouen.jp/views/highlight/": {
   "at": "2026-12-05",
@@ -104,7 +104,7 @@
  "https://chiba-porttower.com/article.php?id=102": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 1.1,
+  "sec": 1.0,
   "why": ""
  },
  "https://christmasmarket.jp/202611-cocooncity/": {
@@ -147,7 +147,7 @@
  "https://files.city.shibuya.tokyo.jp/assets/12995aba8b194961be709ba879857f70/9ffc92f6b95640acbc0d7c6d20554a46/20261201_special_web_mix.pdf": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 1.3,
+  "sec": 1.2,
   "why": ""
  },
  "https://floria-tokyo.jp/": {
@@ -2095,7 +2095,7 @@
  "https://hibiya.co.jp/news/post20261126-2/": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 1.7,
+  "sec": 1.8,
   "why": ""
  },
  "https://higashimatsuyama-kanko.com/events/2026cosmo-illumination/": {
@@ -2259,9 +2259,9 @@
  },
  "https://megurogajoen.co.jp/exhibition2026": {
   "at": "2026-12-10",
-  "ok": false,
-  "sec": 15.3,
-  "why": "<urlopen error timed out>"
+  "ok": true,
+  "sec": 1.4,
+  "why": ""
  },
  "https://metsa-hanno.com/event/46431/": {
   "at": "2026-12-08",
@@ -2277,9 +2277,9 @@
  },
  "https://midori.city.sagamihara.kanagawa.jp/2026/11/30/sagamiko-yamanami-illumination-20261201-20270110/": {
   "at": "2026-12-10",
-  "ok": false,
-  "sec": 15.2,
-  "why": "<urlopen error timed out>"
+  "ok": true,
+  "sec": 1.2,
+  "why": ""
  },
  "https://mitsui-shopping-park.com/lalaport/kashiwa/cp/20thanniversary/": {
   "at": "2026-11-26",
@@ -2320,7 +2320,7 @@
  "https://parks.or.jp/suizokukan/event/009/009401.html": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 1.2,
+  "sec": 1.1,
   "why": ""
  },
  "https://play2020.jp/article/kogumachan/": {
@@ -2338,13 +2338,13 @@
  "https://prtimes.jp/a/?c=2198&f=d2198-714-ef9182cea0fd67e94854092597cde5bb.pdf&r=714": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 7.5,
+  "sec": 0.3,
   "why": ""
  },
  "https://prtimes.jp/main/html/rd/p/000000954.000032901.html": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 2.1,
+  "sec": 0.5,
   "why": ""
  },
  "https://rekishikan-ibk.jp": {
@@ -2356,7 +2356,7 @@
  "https://resemom.jp/release/prtimes/20261027/223401.html": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 1.3,
+  "sec": 1.4,
   "why": ""
  },
  "https://sayamaski.jp/": {
@@ -2373,9 +2373,9 @@
  },
  "https://shin-hanabi.com/": {
   "at": "2026-12-10",
-  "ok": false,
-  "sec": 15.2,
-  "why": "<urlopen error timed out>"
+  "ok": true,
+  "sec": 0.9,
+  "why": ""
  },
  "https://shinagawa-kanko.or.jp/event/shinasuillc2026/": {
   "at": "2026-12-08",
@@ -2451,20 +2451,20 @@
  },
  "https://tenkukairou.com/events/99/": {
   "at": "2026-12-10",
-  "ok": false,
-  "sec": 15.3,
-  "why": "<urlopen error timed out>"
+  "ok": true,
+  "sec": 1.0,
+  "why": ""
  },
  "https://tokorozawa-sakuratown.com/event_all/christmasmarche2026.html": {
   "at": "2026-12-10",
   "ok": false,
-  "sec": 8.2,
+  "sec": 8.0,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-10",
   "ok": false,
-  "sec": 7.4,
+  "sec": 5.7,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
@@ -2512,7 +2512,7 @@
  "https://visitsaitamacity.jp/events/33": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 1.5,
+  "sec": 1.3,
   "why": ""
  },
  "https://wahhhp.com/gaudi": {
@@ -2602,7 +2602,7 @@
  "https://www.city.abiko.chiba.jp/event/event_moyooshi/tegalantern.html": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 1.6,
+  "sec": 1.9,
   "why": ""
  },
  "https://www.city.adachi.tokyo.jp/k-iji/event/seibutsuen_huyuhotaru.html": {
@@ -2614,7 +2614,7 @@
  "https://www.city.asaka.lg.jp/soshiki/52/asakairumitentou-2026.html": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 0.2,
+  "sec": 0.9,
   "why": ""
  },
  "https://www.city.chiba.jp/keizainosei/keizai/kanko/makuharinazotokimeikyu.html": {
@@ -2716,7 +2716,7 @@
  "https://www.city.tsuchiura.lg.jp/kanko-bunka-sports/sangyobunkajigyodan/event-info/suigosakura-illumination/page021941.html": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 2.9,
+  "sec": 2.6,
   "why": ""
  },
  "https://www.city.yachimata.lg.jp/soshiki/19/44995.html": {
@@ -2746,7 +2746,7 @@
  "https://www.edo-tokyo-museum.or.jp/s-exhibition/okyo.html": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 1.7,
+  "sec": 1.3,
   "why": ""
  },
  "https://www.enosui.com/evententry.php?eid=02700": {
@@ -2812,13 +2812,13 @@
  "https://www.hama-midorinokyokai.or.jp/park/negishi/": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 1.0,
+  "sec": 0.8,
   "why": ""
  },
  "https://www.haramuseum.or.jp/jp/arc/exhibition/2275/": {
   "at": "2026-12-10",
   "ok": false,
-  "sec": 0.8,
+  "sec": 0.7,
   "why": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
  },
  "https://www.hkc.or.jp/takaosan/momiji_fes/": {
@@ -2866,7 +2866,7 @@
  "https://www.ikiiki-zaidan.or.jp/kodaihasu/event/premium_26.html": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 0.7,
+  "sec": 0.9,
   "why": ""
  },
  "https://www.ikimono-sei.jp/": {
@@ -2884,13 +2884,13 @@
  "https://www.kamakura-arts.or.jp/kaburaki/exhibition/r08_kikaku3.html": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 1.4,
+  "sec": 1.3,
   "why": ""
  },
  "https://www.kanagawa-park.or.jp/tujidou/eventschedule.pdf": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 1.8,
+  "sec": 1.7,
   "why": ""
  },
  "https://www.kanko-hitachiota.com/page/page002141.html": {
@@ -2914,7 +2914,7 @@
  "https://www.library.city.sakura.lg.jp/viewer/info.html?g=4&id=983": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 1.2,
+  "sec": 1.3,
   "why": ""
  },
  "https://www.mappa.co.jp/15th/": {
@@ -2926,7 +2926,7 @@
  "https://www.marunouchi.com/lp/brightholiday2026/illumination/marunouchi_illumination_2026.pdf": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 0.7,
+  "sec": 1.1,
   "why": ""
  },
  "https://www.metro.tokyo.lg.jp/information/press/2026/04/2026041007": {
@@ -2943,9 +2943,9 @@
  },
  "https://www.motherfarm.co.jp/info/2026-winter-event/": {
   "at": "2026-12-10",
-  "ok": false,
-  "sec": 15.4,
-  "why": "<urlopen error timed out>"
+  "ok": true,
+  "sec": 1.0,
+  "why": ""
  },
  "https://www.motherfarm.co.jp/information/illumination2026/": {
   "at": "2026-12-08",
@@ -2992,7 +2992,7 @@
  "https://www.omotesandohills.com/press_release/pdf/press_release261125.pdf": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 1.3,
+  "sec": 1.2,
   "why": ""
  },
  "https://www.pacifico.co.jp/": {
@@ -3004,7 +3004,7 @@
  "https://www.pandorobou-ten.com/outline": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 1.2,
+  "sec": 0.9,
   "why": ""
  },
  "https://www.park-funabashi.or.jp/and/aevents/event_christmas_market.html": {
@@ -3040,7 +3040,7 @@
  "https://www.premiumoutlets.co.jp/ami/sp/godzilla/": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 1.2,
+  "sec": 0.6,
   "why": ""
  },
  "https://www.rindo.co.jp/event/134": {
@@ -3076,7 +3076,7 @@
  "https://www.saitama-arena.co.jp/event/illumination2026/outline/": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 0.9,
+  "sec": 0.8,
   "why": ""
  },
  "https://www.sankeien.or.jp/event/10880/": {
@@ -3087,9 +3087,9 @@
  },
  "https://www.sayamaski.jp/": {
   "at": "2026-12-10",
-  "ok": false,
-  "sec": 15.3,
-  "why": "<urlopen error timed out>"
+  "ok": true,
+  "sec": 1.0,
+  "why": ""
  },
  "https://www.seibu-la.co.jp/makuhari/facility.html": {
   "at": "2026-12-05",
@@ -3130,7 +3130,7 @@
  "https://www.showakinen-koen.jp/event/77726/": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 1.3,
+  "sec": 1.2,
   "why": ""
  },
  "https://www.skipcity.jp/event/vm/thomas/": {
@@ -3178,7 +3178,7 @@
  "https://www.tobu.co.jp/file.jsp?id=128577": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 1.1,
+  "sec": 1.2,
   "why": ""
  },
  "https://www.tobuws.co.jp/storage/pdfs/6aaa33343de05.pdf": {
@@ -3214,7 +3214,7 @@
  "https://www.tochigiji.or.jp/event/e15352/": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 1.1,
+  "sec": 0.9,
   "why": "401"
  },
  "https://www.tokyo-dome.co.jp/en/illumination/plan": {
@@ -3262,7 +3262,7 @@
  "https://www.tokyotower.co.jp/event/citylightfantasia2026winter/": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 2.9,
+  "sec": 3.0,
   "why": ""
  },
  "https://www.tomioka-silk.jp/_event/detail/id=2314": {
@@ -3352,7 +3352,7 @@
  "https://www.utsunomiya-cvb.org/feature/detail_135.html": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 1.4,
+  "sec": 1.2,
   "why": ""
  },
  "https://www.waterras.com/event/archives/event/35570/": {
@@ -3436,7 +3436,7 @@
  "https://yorunoyo.yokohama/news/yorunoyo2026-shosai/": {
   "at": "2026-12-10",
   "ok": true,
-  "sec": 1.3,
+  "sec": 0.9,
   "why": ""
  },
  "https://zen.vie.style/kenchoji2026/": {
