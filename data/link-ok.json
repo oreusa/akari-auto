@@ -2323,6 +2323,12 @@
   "sec": 0.8,
   "why": ""
  },
+ "https://play2020.jp/article/kogumachan/": {
+  "at": "2026-12-09",
+  "ok": true,
+  "sec": 1.2,
+  "why": ""
+ },
  "https://pref.spec.ed.jp/momas/2026momas02": {
   "at": "2026-11-26",
   "ok": true,
@@ -2452,13 +2458,13 @@
  "https://tokorozawa-sakuratown.com/event_all/christmasmarche2026.html": {
   "at": "2026-12-09",
   "ok": false,
-  "sec": 6.4,
+  "sec": 5.6,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-09",
   "ok": false,
-  "sec": 6.1,
+  "sec": 7.9,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
@@ -2621,6 +2627,12 @@
   "at": "2026-11-28",
   "ok": true,
   "sec": 0.5,
+  "why": ""
+ },
+ "https://www.city.fuchu.tokyo.jp/art/tenrankai/kikakuten/2026_Postal-Art.html": {
+  "at": "2026-12-09",
+  "ok": true,
+  "sec": 1.6,
   "why": ""
  },
  "https://www.city.fujioka.gunma.jp/soshiki/onisisogoshisho/nigiwaikanko/1/sakurayamamaturi.html": {
@@ -3282,6 +3294,12 @@
   "at": "2026-12-08",
   "ok": true,
   "sec": 1.2,
+  "why": ""
+ },
+ "https://www.town.yorii.saitama.jp/site/rekishikan/r8aki-kikaku.html": {
+  "at": "2026-12-09",
+  "ok": true,
+  "sec": 0.3,
   "why": ""
  },
  "https://www.ueno-mori.org/exhibitions/article.cgi?id=12651051": {
