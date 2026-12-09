@@ -4491,7 +4491,7 @@
     {
       "title": "レーヴ・デ・リュミエール Van Gogh ゴッホの傑作たち",
       "pref": "東京",
-      "place": "東京ドリームパーク 東京都江東区有明3-3-8",
+      "place": "東京ドリームパーク 東京都江東区",
       "when": "〜1/31",
       "start": "2026-06-12",
       "ends": "2027-01-31T19:00",
@@ -4571,6 +4571,54 @@
       "note": "町屋町5-1、金沢八景駅徒歩10分。23:45〜、先着108名・各1回",
       "url": "https://yokohama-kanazawakanko.com/2026/12/01/20261201event302/",
       "checked": "2026-12-08"
+    },
+    {
+      "title": "「こぐまちゃん と しろくまちゃん」展",
+      "pref": "東京",
+      "place": "PLAY! MUSEUM 立川",
+      "when": "12/23〜2/23",
+      "start": "2026-12-23",
+      "ends": "2027-02-23T17:00",
+      "free": false,
+      "note": "立川市｜絵本の展覧会。小・中学生600円・未就学児無料、10:00〜17:00（土日祝18:00）",
+      "url": "https://play2020.jp/article/kogumachan/",
+      "checked": "2026-12-09"
+    },
+    {
+      "title": "郵便と／の美術",
+      "pref": "東京",
+      "place": "府中市美術館",
+      "when": "12/12〜2/21",
+      "start": "2026-12-12",
+      "ends": "2027-02-21T17:00",
+      "free": false,
+      "note": "府中市｜一般800円・小中学生200円・未就学児無料。10:00〜17:00、月曜休館",
+      "url": "https://www.city.fuchu.tokyo.jp/art/tenrankai/kikakuten/2026_Postal-Art.html",
+      "checked": "2026-12-09"
+    },
+    {
+      "title": "鴨川シーワールド 冬のナイトアドベンチャー",
+      "pref": "千葉",
+      "place": "鴨川シーワールド",
+      "when": "12/26〜1/4",
+      "start": "2026-12-26",
+      "ends": "2027-01-04T21:20",
+      "free": false,
+      "note": "鴨川市｜閉館後の水族館を飼育員と探検。大人1,800円・小中学生1,100円、電話予約・各日100名",
+      "url": "https://www.kamogawa-seaworld.jp/event/event_info/16472/",
+      "checked": "2026-12-09"
+    },
+    {
+      "title": "企画展「埼玉の古代窯業」",
+      "pref": "埼玉",
+      "place": "鉢形城歴史館",
+      "when": "〜12/20",
+      "start": "2026-11-07",
+      "ends": "2026-12-20T16:30",
+      "free": false,
+      "note": "寄居町｜立正大学博物館と共催。一般200円・中学生以下無料、9:30〜16:30",
+      "url": "https://www.town.yorii.saitama.jp/site/rekishikan/r8aki-kikaku.html",
+      "checked": "2026-12-09"
     }
   ]
 }
