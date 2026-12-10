@@ -131,11 +131,14 @@
     },
     "2026-12-09": {
       "note": "Bufferからは取れない（欄なし）"
+    },
+    "2026-12-10": {
+      "note": "Bufferからは取れない（欄なし）"
     }
   },
   "fields": [],
   "schema": {
-    "types": 422,
+    "types": 431,
     "roots": [
       "account",
       "assets",
@@ -159,6 +162,9 @@
       "instagramAudioCatalog",
       "searchInstagramAudioCatalog",
       "configuration",
+      "postTemplateCatalog",
+      "postTemplateCatalogEntry",
+      "postTemplateTaxonomy",
       "postTemplate",
       "postTemplates",
       "ideaGroups",
