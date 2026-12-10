@@ -1,7 +1,7 @@
 """関東の 泊まり・初詣・まちランキング・紅葉の都県ページ（関西 usagi tools/shin/lists.py と build.py と同じ形・同じ list.js / odekake.js）。
 11/23 owner「関東と関西どっちも完璧にしろよ」「またhp関東だけ違うとかあったら」→ 関西にあって関東に無かった新しい形のページを、関東の数字で作る。
 scripts/shin_kanto.py の main() から呼ばれる（イルミ・紅葉を作ったあと）。"""
-import copy, datetime, hashlib, json, math, os, re
+import copy, datetime, hashlib, json, math, os, re, runpy
 
 try:
     from yari import sell_cfg  # 関西 tools/shin/yari.py
@@ -72,6 +72,7 @@ def build(write, cfg, IT, il, ky, ICONS, KINDS, R, S, TD, PREF, FULL, SLUG):
         rows = [l.rstrip("\n").split("\t") for l in open(hp, encoding="utf-8") if l.strip() and not l.startswith("#")]
         rows = [r for r in rows if len(r) == 7]
         hm = []
+        HC = runpy.run_path(os.path.join(R, "scripts", "hatsu_chips.py"))["chips"]
         try: VP = json.load(open(os.path.join(R, "data", "venue_photos.json"), encoding="utf-8"))
         except Exception: VP = {}
         for p, n, city, tm, tr, yr, url in rows:
@@ -79,6 +80,11 @@ def build(write, cfg, IT, il, ky, ICONS, KINDS, R, S, TD, PREF, FULL, SLUG):
                   "bg": "2027年の案内" if yr == "2027年" else ("昨年の案内" if yr == "昨年" else "例年の案内"), "bgc": "" if yr == "2027年" else "off",
                   "rows": [["時間", tm]] + ([["車・混雑", tr]] if tr not in ("", "—") else []) + [["案内", "2027年の案内" if yr == "2027年" else f"{yr}の案内（2027年の案内が出たら書き換えます）"]],
                   "d": "大晦日〜三が日", "mq": f"{n} {city}"}
+            # 12/10 owner「分かりやすく・触りやすく」：公式の文から短い札と「条件でしぼる」（hatsu_chips.py・関西と同じ）
+            _cx = HC(tm, tr); _cs = [c[0] for c in _cx]
+            _ks = list(dict.fromkeys(k for k, kk in (("yo", "yo"), ("car", "pk"), ("den", "np"), ("den", "kk"), ("den", "dn")) if kk in _cs))
+            it["k"] = _ks[0] if _ks else "hatsu"; it["ks"] = _ks
+            it["bgs"] = [[v, c] for c, v in _cx if c != {"yo": "yo", "car": "pk", "den": "dn"}.get(it["k"])][:1]
             v = VP.get(n) or VP.get(re.sub(r"\s+", "", n)) or {}
             if v.get("img"): it.update({"im": v["img"], "cr": v.get("cr", ""), "cu": v.get("page", "")})
             hm.append(it)
@@ -105,7 +111,7 @@ def build(write, cfg, IT, il, ky, ICONS, KINDS, R, S, TD, PREF, FULL, SLUG):
             ode("hatsumode.html", "/hatsumode", f"関東の初詣2027｜大晦日・三が日の時間と交通規制（{len(hm)}か所）｜LIFE NOTE",
                 f"関東7都県の初詣{len(hm)}か所の、大晦日と三が日の参拝時間・交通規制・駐車場を、各寺社の公式ページからまとめました。",
                 {"h1": "関東の初詣", "sub": f"2027年・大晦日と三が日・{len(hm)}か所", "dl": f"2027年の案内が出た所 <b>{n27}</b>か所",
-                 "K": {"hatsu": ["初詣", "#A23B3B"]}, "cnt": "か所", "unit": "初詣",
+                 "K": {"yo": ["夜通し参れる", "#4B4FC4"], "car": ["車で行ける", "#1D7A46"], "den": ["電車・バスで", "#1B5E8C"], "hatsu": ["初詣", "#A23B3B", 1]}, "cnt": "か所", "unit": "初詣",
                  "note": "時間と交通規制は、各寺社の公式ページの案内です。2027年の案内がまだの所は、昨年・例年の案内を載せ、出たら書き換えます。出かける前に公式で確かめてください。"}, hm, "/hatsumode")
 
     # ---------- 11/27 年末年始の2枚：/hatsuuri（おかいもの）・/nenmatsu（おでかけ）。中身は scripts/shin_nenmatsu.py（関西 tools/shin/nenmatsu.py と同じ） ----------
