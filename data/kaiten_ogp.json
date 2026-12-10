@@ -7,7 +7,7 @@
 },
 "https://bono-sagamiono.jp/floorguide/detail/?scd=000236": {
 "err": "HTTP Error 403: Forbidden",
-"tried": "2026-12-07"
+"tried": "2026-12-10"
 },
 "https://corp.ankerjapan.com/news/661": {
 "desc": "",
@@ -43,7 +43,7 @@
 "desc": "",
 "img": "",
 "site": "mes.premiumoutlets.co.jp",
-"tried": "2026-12-07"
+"tried": "2026-12-10"
 },
 "https://mitsui-shopping-park.com/lalaport/ebina/openrenewal/3634444.html": {
 "desc": "",
@@ -264,49 +264,49 @@
 "desc": "",
 "img": "",
 "site": "ppih.co.jp",
-"tried": "2026-12-07"
+"tried": "2026-12-10"
 },
 "https://ppih.co.jp/news/pdf/261113_news_takaido.pdf": {
 "desc": "",
 "img": "",
 "site": "ppih.co.jp",
-"tried": "2026-12-07"
+"tried": "2026-12-10"
 },
 "https://ppih.co.jp/news/pdf/news261116_rhkitashinjyuku.pdf": {
 "desc": "",
 "img": "",
 "site": "ppih.co.jp",
-"tried": "2026-12-07"
+"tried": "2026-12-10"
 },
 "https://ppih.co.jp/news/pdf/news261124_yokodai.pdf": {
 "desc": "",
 "img": "",
 "site": "ppih.co.jp",
-"tried": "2026-12-07"
+"tried": "2026-12-10"
 },
 "https://prtimes.jp/a/?c=13326&f=d13326-343-0b8d223100507099c6ca989c3d7dc446.pdf&r=343": {
 "desc": "",
 "img": "",
 "site": "PR TIMES",
-"tried": "2026-12-07"
+"tried": "2026-12-10"
 },
 "https://prtimes.jp/a/?c=147432&f=d147432-50-ba61709005e88087925e59de448c682a.pdf&r=50": {
 "desc": "",
 "img": "",
 "site": "PR TIMES",
-"tried": "2026-12-07"
+"tried": "2026-12-10"
 },
 "https://prtimes.jp/a/?c=189841&f=d189841-10-1d3c145968a5c603936fe3c64147425b.pdf&r=10": {
 "desc": "",
 "img": "",
 "site": "PR TIMES",
-"tried": "2026-12-07"
+"tried": "2026-12-10"
 },
 "https://prtimes.jp/a/?c=38980&f=d38980-442-038c1c62e26b5c992f3920d3ac53574c.pdf&r=442": {
 "desc": "",
 "img": "",
 "site": "PR TIMES",
-"tried": "2026-12-07"
+"tried": "2026-12-10"
 },
 "https://prtimes.jp/main/html/rd/p/000000001.000193679.html": {
 "desc": "COZENE BASE合同会社のプレスリリース（2026年11月16日 10時28分）冷涼産地のワインとフレンチ出身シェフのビストロ料理 祐天寺「COZENE BASE（コジーンベース）」11月17日プレオープン、12月1日グランドオープン！",
@@ -2252,6 +2252,12 @@
 "site": "PR TIMES",
 "tried": "2026-12-04"
 },
+"https://prtimes.jp/main/html/rd/p/000001081.000122416.html": {
+"desc": "SRSホールディングス株式会社のプレスリリース（2026年12月10日 08時00分）【鶏笑】からあげ専門店「鶏笑（とりしょう）南桜井店」を12月10日（木）オープン！お得なキャンペーンも同時開催！",
+"img": "https://prcdn.freetls.fastly.net/release_image/122416/1081/122416-1081-ff6d0432f5541222dc360657cd9d9d43-1536x1024.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+"site": "PR TIMES",
+"tried": "2026-12-10"
+},
 "https://prtimes.jp/main/html/rd/p/000001082.000001256.html": {
 "desc": "株式会社アイリックコーポレーションのプレスリリース（2026年11月20日 10時00分）『保険クリニック®』イオン西台店11月27日（金）オープン！",
 "img": "https://prcdn.freetls.fastly.net/release_image/1256/1082/1256-1082-f6f341fce0dad461d344242d32cc5fe7-1200x630.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
@@ -2614,11 +2620,11 @@
 },
 "https://store.united-arrows.co.jp/brand/glr/stores/gnk.html": {
 "err": "HTTP Error 403: Forbidden",
-"tried": "2026-12-07"
+"tried": "2026-12-10"
 },
 "https://store.united-arrows.co.jp/ua_columns/news/by/23505": {
 "err": "HTTP Error 403: Forbidden",
-"tried": "2026-12-07"
+"tried": "2026-12-10"
 },
 "https://stores.marugame.com/113251": {
 "desc": "丸亀製麺イオン三ツ境 | 神奈川県横浜市瀬谷区三ツ境7-1 | 丸亀製麺公式 - 讃岐釜揚げうどん,店舗,讃岐うどん,丸亀,うどん,Marugame,udon",
@@ -2785,7 +2791,7 @@
 "desc": "",
 "img": "",
 "site": "hellowork.mhlw.go.jp",
-"tried": "2026-12-07"
+"tried": "2026-12-10"
 },
 "https://www.jrccd.co.jp/nonowa/news/kunitachi/23886/": {
 "desc": "nonowa（ノノワ）公式サイト、nonowa 国立のご案内です。「緑×人×街 つながる」 中央線からはじまる、新しいライフスタイルを提案します。",
@@ -2812,10 +2818,8 @@
 "tried": "2026-12-04"
 },
 "https://www.perie.co.jp/files/upload/1794515031035649300.pdf": {
-"desc": "",
-"img": "",
-"site": "perie.co.jp",
-"tried": "2026-12-07"
+"err": "<urlopen error timed out>",
+"tried": "2026-12-10"
 },
 "https://www.stepgolf.co.jp/news/2610161300": {
 "desc": "今年12月に、『ステップゴルフプラス川越駅前店』をグランドオープン予定です。 オープンに先駆けて、先行入会をスタートいたしました。",
