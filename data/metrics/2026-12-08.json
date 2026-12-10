@@ -1,6 +1,6 @@
 {
   "day": "2026-12-08",
-  "fetchedAt": "2026-12-09T10:27+09:00",
+  "fetchedAt": "2026-12-10T11:51+09:00",
   "posts": [
     {
       "service": "threads",
@@ -28,9 +28,9 @@
       "metrics": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 5.88,
+        "engagementRate": 5.26,
         "reposts": 0,
-        "impressions": 17,
+        "impressions": 38,
         "clicks": 0
       }
     },
@@ -76,9 +76,9 @@
       "metrics": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 9.09,
+        "engagementRate": 4,
         "reposts": 0,
-        "impressions": 11,
+        "impressions": 25,
         "clicks": 0
       }
     },
@@ -90,10 +90,10 @@
       "url": "https://www.threads.com/@usagichan_ai_si/post/DgqvzskoEp2",
       "img": 1,
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 1,
-        "engagementRate": 2.86,
-        "views": 35,
+        "engagementRate": 1.18,
+        "views": 169,
         "quotes": 0,
         "reposts": 0
       }
@@ -108,8 +108,8 @@
       "metrics": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 5.88,
-        "views": 17,
+        "engagementRate": 5.56,
+        "views": 18,
         "quotes": 0,
         "reposts": 0
       }
@@ -124,9 +124,9 @@
       "metrics": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 3.85,
+        "engagementRate": 3.45,
         "reposts": 0,
-        "impressions": 26,
+        "impressions": 58,
         "clicks": 0
       }
     },
@@ -140,8 +140,8 @@
       "metrics": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 3.7,
-        "views": 27,
+        "engagementRate": 3.03,
+        "views": 33,
         "quotes": 0,
         "reposts": 0
       }
@@ -156,8 +156,8 @@
       "metrics": {
         "reactions": 0,
         "comments": 3,
-        "engagementRate": 42.86,
-        "views": 7,
+        "engagementRate": 33.33,
+        "views": 9,
         "quotes": 0,
         "reposts": 0
       }
@@ -172,8 +172,8 @@
       "metrics": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 3.13,
-        "views": 32,
+        "engagementRate": 2.86,
+        "views": 35,
         "quotes": 0,
         "reposts": 0
       }
@@ -188,9 +188,9 @@
       "metrics": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 14.29,
+        "engagementRate": 4.76,
         "reposts": 0,
-        "impressions": 7,
+        "impressions": 21,
         "clicks": 0
       }
     },
@@ -204,8 +204,8 @@
       "metrics": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 8.33,
-        "views": 12,
+        "engagementRate": 5.88,
+        "views": 17,
         "quotes": 0,
         "reposts": 0
       }
@@ -219,10 +219,10 @@
       "img": 1,
       "metrics": {
         "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
+        "comments": 1,
+        "engagementRate": 3.85,
         "reposts": 0,
-        "impressions": 0,
+        "impressions": 52,
         "clicks": 0
       }
     },
@@ -251,10 +251,10 @@
       "img": 1,
       "metrics": {
         "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
+        "comments": 1,
+        "engagementRate": 6.45,
         "reposts": 0,
-        "impressions": 0,
+        "impressions": 31,
         "clicks": 0
       }
     },
@@ -287,8 +287,8 @@
       "metrics": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 2.13,
-        "views": 47,
+        "engagementRate": 2.08,
+        "views": 48,
         "quotes": 0,
         "reposts": 0
       }
@@ -305,7 +305,7 @@
         "comments": 0,
         "engagementRate": 0,
         "reposts": 0,
-        "impressions": 46,
+        "impressions": 83,
         "clicks": 0
       }
     }
