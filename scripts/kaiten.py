@@ -388,6 +388,10 @@ SCSS = ("<style>"
         ".sp-btn{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0 0}"
         ".sp-btn a,.sp-btn button{display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;border-radius:12px;font:700 13.5px 'Zen Kaku Gothic New',sans-serif;text-decoration:none;cursor:pointer;letter-spacing:.04em}"
         ".sp-btn .p{grid-column:1/-1;background:#2B2622;color:#fff;border:0}.sp-btn .s{background:#fff;color:#2B2622;border:1px solid #2B2622}"
+        ".sp-nx{margin:18px 0 0;border:1px solid #E6E0D9;border-radius:14px;padding:12px 14px 6px}.sp-nx h2{font:700 13.5px/1.5 'Zen Kaku Gothic New',sans-serif;margin:0 0 4px;color:#231E1B;letter-spacing:.04em}"
+        ".sp-nx ul{list-style:none;margin:0;padding:0}.sp-nx li a{display:flex;gap:10px;align-items:baseline;padding:10px 0;border-top:1px solid #EFEAE4;color:#2B2622;text-decoration:none;font-size:14px;line-height:1.5}"
+        ".sp-nx li:first-child a{border-top:0}.sp-nx li b{flex:0 0 auto;font:500 13px Jost,'Zen Kaku Gothic New',sans-serif;color:#7A5230;min-width:5.6em}.sp-nx li a:after{content:'›';margin-left:auto;color:#B9AEA4}"
+        ".sp-nx .al{display:block;text-align:center;padding:11px 0 8px;font-weight:700;font-size:13.5px;color:#7A5230;text-decoration:none;border-top:1px solid #EFEAE4}"
         ".sp-map{margin:16px 0 0;border-radius:14px;overflow:hidden;border:1px solid #E6E0D9;aspect-ratio:16/10;background:#F1EEEA}.sp-map iframe{width:100%;height:100%;border:0;display:block}"
         ".sp-sec{margin:28px 0 0}.sp-sec h2{font:600 15px/1.5 'Shippori Mincho',serif;letter-spacing:.1em;color:#231E1B;margin:0 0 4px;padding-bottom:6px;border-bottom:1px solid #2B2622}"
         ".sp-sec .it{grid-template-columns:72px 1fr}"
@@ -573,6 +577,24 @@ def where_parts(x):
 
 def _bkey(b):
     return re.sub(r"(本館|新館|館)$", "", _nz(b))
+
+
+# 12/10 関西と同じ：公式ボタンのすぐ下に「近くで新しく開くお店」3つ＋府県の一覧へ1本（1店ページから次へ進む人が少ない）
+def quick_next(x, sb, sc, nb, pages, items):
+    pick = [y for y in (sb + sc) if slug(y) in pages][:3]
+    hd = "近くで新しく開くお店" if pick else f'{x["p"]}で新しく開くお店'
+    for y in nb:
+        if len(pick) >= 3: break
+        if slug(y) in pages and y not in pick: pick.append(y)
+    if not pick: return ""
+    li = ""
+    for y in pick:
+        dy = datetime.date.fromisoformat(y["d"])
+        li += (f'<li><a href="/kaiten/{slug(y)}" data-k="1店｜すぐ下 近くの新しいお店"><b>{dy.month}/{dy.day} {"閉店" if y["k"] == "close" else "開店"}</b>'
+               f'<span>{E(y["n"])}</span></a></li>')
+    n = sum(1 for y in items if y["p"] == x["p"] and slug(y) in pages)
+    return (f'<section class="sp-nx"><h2>{E(hd)}</h2><ul>{li}</ul>'
+            f'<a class="al" href="/kaiten#p={E(x["p"])}" data-k="1店｜すぐ下 府県の一覧">{E(x["p"])}の新しいお店をぜんぶ見る（{n}件） →</a></section>')
 
 
 def neighbors(x, items, pages):
@@ -870,7 +892,7 @@ def build():
         shown = {slug(y) for y in sb + sc}
         nb = [y for y in live if y is not x and y["p"] == x["p"] and not is_chain(y) and bucket(y) in ("soon", "done") and slug(y) not in shown and slug(y) != slug(x)]
         nb.sort(key=lambda y: (bucket(y) != "soon", abs((datetime.date.fromisoformat(y["d"]) - datetime.date.fromisoformat(x["d"])).days)))
-        open(os.path.join(SPD, slug(x) + ".html"), "w", encoding="utf-8").write(store_page(x, s, [card(y) for y in nb[:5]], (sb, sc)))
+        open(os.path.join(SPD, slug(x) + ".html"), "w", encoding="utf-8").write(store_page(x, s, [card(y) for y in nb[:5]], (sb, sc)).replace('<div class="sp-map">', quick_next(x, sb, sc, nb, pages, items) + '<div class="sp-map">', 1))
         if slug(x) not in NOIDX:
             made.append(slug(x))
     for smn in ("sitemap.xml", "sitemap-all.xml", "sitemap-main.xml"):
