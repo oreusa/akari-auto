@@ -580,6 +580,24 @@ def _bkey(b):
 
 
 # 12/10 関西と同じ：公式ボタンのすぐ下に「近くで新しく開くお店」3つ＋府県の一覧へ1本（1店ページから次へ進む人が少ない）
+# 12/10 23:50 owner「足りない所を洗い出し改善」：開店1店ページが外から来る人の半分（7日110）。開く前に来た人が当日に戻る手が無い
+# → 「カレンダーに入れる」1つ（Google カレンダー）。半分の人だけに出す（tn_ab2）。7日で 押された÷表示 が2%未満なら消す。
+def cal_btn(x):
+    import datetime as _dt, urllib.parse as _up
+    try:
+        d = _dt.date.fromisoformat(x["d"])
+    except Exception:
+        return ""
+    if x.get("k") not in ("open", "pop") or x.get("fuzzy") or d < _dt.date.today():
+        return ""
+    q = _up.urlencode({"action": "TEMPLATE", "text": x["n"] + " オープン", "dates": d.strftime("%Y%m%d") + "/" + (d + _dt.timedelta(days=1)).strftime("%Y%m%d"),
+                       "details": "公式の発表：" + x["u"], "location": (x.get("pl") or "").strip("・ ")})
+    return ('<p class="sp-cal" hidden style="margin:14px 0 0;text-align:center"><a href="https://calendar.google.com/calendar/render?' + html.escape(q)
+            + '" target="_blank" rel="noopener" data-k="1店｜カレンダーに入れる" style="display:inline-block;padding:11px 18px;border-radius:999px;border:1px solid #CDBFB2;color:#7A5230;text-decoration:none;font-weight:700;font-size:14px">'
+            + d.strftime("%-m月%-d日") + 'をカレンダーに入れる</a></p><script>try{var _a=localStorage.getItem("tn_ab2");if(_a!=="0"&&_a!=="1"){_a=Math.random()<.5?"1":"0";localStorage.setItem("tn_ab2",_a)}'
+            + 'if(_a==="1"){document.currentScript.previousElementSibling.hidden=false;if(!navigator.webdriver)addEventListener("load",function(){setTimeout(function(){window.SHIN_COUNT&&SHIN_COUNT("クリック：カレ比べB｜表示")},1200)})}}catch(e){}</script>')
+
+
 def quick_next(x, sb, sc, nb, pages, items):
     pick = [y for y in (sb + sc) if slug(y) in pages][:3]
     hd = "近くで新しく開くお店" if pick else f'{x["p"]}で新しく開くお店'
@@ -895,7 +913,7 @@ def build():
         shown = {slug(y) for y in sb + sc}
         nb = [y for y in live if y is not x and y["p"] == x["p"] and not is_chain(y) and bucket(y) in ("soon", "done") and slug(y) not in shown and slug(y) != slug(x)]
         nb.sort(key=lambda y: (bucket(y) != "soon", abs((datetime.date.fromisoformat(y["d"]) - datetime.date.fromisoformat(x["d"])).days)))
-        open(os.path.join(SPD, slug(x) + ".html"), "w", encoding="utf-8").write(store_page(x, s, [card(y) for y in nb[:5]], (sb, sc)).replace('<div class="sp-map">', quick_next(x, sb, sc, nb, pages, items) + '<div class="sp-map">', 1))
+        open(os.path.join(SPD, slug(x) + ".html"), "w", encoding="utf-8").write(store_page(x, s, [card(y) for y in nb[:5]], (sb, sc)).replace('<div class="sp-map">', cal_btn(x) + quick_next(x, sb, sc, nb, pages, items) + '<div class="sp-map">', 1))
         if slug(x) not in NOIDX:
             made.append(slug(x))
     for smn in ("sitemap.xml", "sitemap-all.xml", "sitemap-main.xml"):
