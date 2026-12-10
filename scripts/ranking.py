@@ -49,7 +49,10 @@ def call(url, params):
                  headers={"Origin": origin, "Referer": origin + "/"})
     if not r or r[0] != 200:
         return None, f"{r[0] if r else 0}: {(r[1] if r else '')[:120]}"
-    items = json.loads(r[1]).get("Items") or []
+    try:  # 12/10 楽天が200で空の返事を返すと止まっていた→その回はとばす
+        items = json.loads(r[1]).get("Items") or []
+    except ValueError:
+        return None, f"200 だが JSON でない: {r[1][:80]!r}"
     return [it.get("Item", it) for it in items], ""
 
 
