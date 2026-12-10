@@ -594,7 +594,9 @@ def quick_next(x, sb, sc, nb, pages, items):
                f'<span>{E(y["n"])}</span></a></li>')
     n = sum(1 for y in items if y["p"] == x["p"] and slug(y) in pages)
     return (f'<section class="sp-nx"><h2>{E(hd)}</h2><ul>{li}</ul>'
-            f'<a class="al" href="/kaiten#p={E(x["p"])}" data-k="1店｜すぐ下 府県の一覧">{E(x["p"])}の新しいお店をぜんぶ見る（{n}件） →</a></section>')
+            f'<a class="al" href="/kaiten#p={E(x["p"])}" data-k="1店｜すぐ下 府県の一覧">{E(x["p"])}の新しいお店をぜんぶ見る（{n}件） →</a>'
+            + ('<a class="al" href="/hatsuuri" data-k="1店｜すぐ下 初売り">年末年始：関東の初売り・福袋2027 →</a>' if TODAY <= datetime.date(2027, 1, 10) else "")
+            + '</section>')
 
 
 def neighbors(x, items, pages):
