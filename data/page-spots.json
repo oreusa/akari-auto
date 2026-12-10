@@ -4372,7 +4372,7 @@
     {
       "title": "「こぐまちゃん と しろくまちゃん」展",
       "pref": "東京",
-      "place": "PLAY! MUSEUM 立川",
+      "place": "東京都立川市",
       "when": "12/23〜2/23",
       "start": "2026-12-23",
       "ends": "2027-02-23T17:00",
@@ -4454,6 +4454,54 @@
       "url": "https://dai-toukiichi.com/event/2027omiya",
       "checked": "2026-12-10",
       "opennote": "2027/2/5〜2/19 9:30〜17:00、最終日16:00まで"
+    },
+    {
+      "title": "小江戸蔵里ライトアップ2026「KURA PLANET」",
+      "pref": "埼玉",
+      "place": "川越市産業観光館 小江戸蔵里",
+      "when": "11/28〜2/28",
+      "start": "2026-11-28",
+      "ends": "2027-02-28T21:00",
+      "free": false,
+      "note": "川越市｜蔵里の広場を日没〜21:00ごろに照らします",
+      "url": "https://www.machikawa.co.jp/2026/11/05/10968/",
+      "checked": "2026-12-10"
+    },
+    {
+      "title": "いたくらイルミナイトマーケット2026",
+      "pref": "群馬",
+      "place": "板倉町B&G海洋センター",
+      "when": "12/12",
+      "start": "2026-12-12",
+      "ends": "2026-12-12T19:30",
+      "free": true,
+      "note": "板倉町｜入場無料、15:00〜19:30。ランタン打ち上げは17時ごろ",
+      "url": "https://livepocket.jp/e/1l5af",
+      "checked": "2026-12-10"
+    },
+    {
+      "title": "冬の四万湖カヌー体験",
+      "pref": "群馬",
+      "place": "四万湖",
+      "when": "12/11〜3/10",
+      "start": "2026-12-11",
+      "ends": "2027-03-10T11:00",
+      "free": false,
+      "note": "中之条町｜小学1年生から。大人7,700円・小学生6,600円、9:00〜（12/31〜1/2休み）",
+      "url": "https://outdoor-earth.com/ikaho_haruna_shima.html",
+      "checked": "2026-12-10"
+    },
+    {
+      "title": "山あげ会館イルミネーション2026",
+      "pref": "栃木",
+      "place": "山あげ会館",
+      "when": "12/12〜1/16",
+      "start": "2026-12-12",
+      "ends": "2027-01-16T22:00",
+      "free": true,
+      "note": "那須烏山市｜無料、17:00〜22:00",
+      "url": "https://www.tochinavi.net/event/home/?id=7275",
+      "checked": "2026-12-10"
     }
   ]
 }
