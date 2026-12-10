@@ -668,7 +668,7 @@ def store_page(x, shell, near, nb=None):
     if x["k"] != "close" and d <= TODAY:
         title = f"{x['n']}（{_mall or area}）｜{dl}オープン・場所・営業時間{'・期間限定' if x['k'] == 'pop' else ''}"[:70]
     desc = (f"{x['n']}は{when}。{x['pt']} 場所は{x['p']}{('・' + pl2) if pl2 else ''}。"
-            f"{('営業時間は' + x['tm'] + '。') if x.get('tm') else ''}公式の発表と地図へすぐ行けます。")[:150]
+            f"{('営業時間は' + x['tm'].rstrip('。.') + '。') if x.get('tm') else ''}公式の発表と地図へすぐ行けます。")[:150]
     rows = [("いつ", E(when)), ("場所", E(x["p"] + ("・" + pl2 if pl2 else "")))]
     if stn:
         rows.append(("駅から", E(stn)))
