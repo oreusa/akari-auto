@@ -1,14 +1,14 @@
 {
-  "at": "2026-12-10 10:15",
+  "at": "2026-12-10 12:10",
   "cats": [
     {
       "key": "rice",
       "title": "お米",
       "unit": "kg",
       "seen": 180,
-      "read": 9,
-      "ok": 8,
-      "avg": 6.5,
+      "read": 10,
+      "ok": 9,
+      "avg": 6.2,
       "page": true,
       "top": [
         {
@@ -89,7 +89,7 @@
       "key": "tp",
       "title": "トイレットペーパー",
       "unit": "m",
-      "seen": 180,
+      "seen": 179,
       "read": 17,
       "ok": 11,
       "avg": 1969.8,
@@ -185,10 +185,10 @@
       "key": "water",
       "title": "水",
       "unit": "L",
-      "seen": 177,
+      "seen": 180,
       "read": 29,
       "ok": 1,
-      "avg": 14.3,
+      "avg": 14.6,
       "page": false,
       "top": [
         {
