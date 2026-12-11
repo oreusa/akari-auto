@@ -70,7 +70,8 @@ for host, proj in MAP:
     p = api(f'/accounts/{A}/pages/projects/{proj}')
     print('Pages', proj, 'ある' if p.get('success') else 'ない：' + err(p))
     if not p.get('success'): continue
-    if DO == 'gate':  # Pages に足したドメインは DNS が書けず止まるので外す（Worker の入口に替える）
+    # 12/11 gate の出し直しで、Pages に直接つないだ関西（12/7 move）まで外れて約8分止まった → 入口（gate/wrangler.toml の routes）に書いてあるアドレスだけ外す
+    if DO == 'gate' and ('"' + host + '"') in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'gate', 'wrangler.toml')).read():  # Pages に足したドメインは DNS が書けず止まるので外す（Worker の入口に替える）
         for x in (api(f'/accounts/{A}/pages/projects/{proj}/domains').get('result') or []):
             if x.get('name') == host:
                 r = api(f'/accounts/{A}/pages/projects/{proj}/domains/{host}', 'DELETE'); print('  Pages から外す', host, 'OK' if r.get('success') else err(r))
