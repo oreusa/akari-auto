@@ -12188,5 +12188,67 @@
         "min": 4440
       }
     ]
+  },
+  "湯ったり日帰り埼玉": {
+    "v": 2,
+    "t": "2026-12-11",
+    "ll": [
+      35.97542,
+      139.41601
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "坂戸ホテル",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D108948",
+        "km": 3.1,
+        "r": 4.1,
+        "rc": 595,
+        "min": 6400
+      },
+      {
+        "n": "ホテルサンロード",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D171948",
+        "km": 2.8,
+        "r": 3.65,
+        "rc": 126,
+        "min": 6500
+      }
+    ]
+  },
+  "INAWANChristmasin稲泊サンセット": {
+    "v": 2,
+    "t": "2026-12-11",
+    "ll": [
+      35.62137,
+      140.05948
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ホテル ザ・マンハッタン",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D928",
+        "km": 3.1,
+        "r": 4.66,
+        "rc": 3941,
+        "min": 6100
+      },
+      {
+        "n": "ホテルシュランザMAKUHARI BAY",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184705",
+        "km": 3.3,
+        "r": 4.47,
+        "rc": 1218,
+        "min": 4000
+      },
+      {
+        "n": "ホテルニューオータニ幕張",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1609",
+        "km": 3.3,
+        "r": 4.41,
+        "rc": 4458,
+        "min": 4000
+      }
+    ]
   }
 }
