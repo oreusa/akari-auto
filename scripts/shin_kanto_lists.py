@@ -71,6 +71,11 @@ def build(write, cfg, IT, il, ky, ICONS, KINDS, R, S, TD, PREF, FULL, SLUG):
     if os.path.exists(hp):
         rows = [l.rstrip("\n").split("\t") for l in open(hp, encoding="utf-8") if l.strip() and not l.startswith("#")]
         rows = [r for r in rows if len(r) == 7]
+        try:   # 12/12 関東の公開の回の穴さがしが見つけた：初詣の「駐車場は不明」が説明文に出ていた（関西 lists.py の _mcl と同じ）
+            _ks = open(os.path.join(R, "scripts", "kaiten.py"), encoding="utf-8").read(); _ns = {"re": re}
+            exec(_ks[_ks.find("_MEMO = "):_ks.find("def mclean_all")], _ns)
+            rows = [[_ns["mclean"](c) if i not in (1, 6) else c for i, c in enumerate(r)] for r in rows]
+        except Exception as e: print("mclean 読めず", e)
         hm = []
         HC = runpy.run_path(os.path.join(R, "scripts", "hatsu_chips.py"))["chips"]
         try: VP = json.load(open(os.path.join(R, "data", "venue_photos.json"), encoding="utf-8"))
