@@ -125,6 +125,26 @@ def is_chain(x):
 
 # 11/19 関西（usagi tools/kaiten/build.py）と同じ：お店の入る建物・場所の写真（data/venue_photos.json・目で選んだ物）。
 # 合う物だけ付ける（チェーン・場所の分からない店は付けない＝違う写真を出さない）。足す時は data/kaiten_venue_match.json に1行［正規表現・写真の名前・札］。
+# 12/11 夜（owner「また穴あったのか・全て無くせ」）：夜や集める機械の中のメモ（不明・未確認・要確認…）がお客さんのページに約300か所出ていた → 読み込んだ所で必ず落とす
+_MEMO = re.compile(r"未確認|要確認|未照合|不明|確認中|発表なし|ではなく|と区別|同時予定|通常案内")
+def mclean(v):
+    if not isinstance(v, str) or not (_MEMO.search(v) or "未定" in v or "・・" in v or v.endswith("・")) or re.search(r"所有者不明|行方不明", v): return v
+    v = re.sub(r"[、・]?\s*(?:枝番|番地)未定", "", v)
+    def _par(m):
+        segs = [s for s in re.split(r"[・、]", m.group(2)) if s.strip() and not _MEMO.search(s)]
+        return (m.group(1) + "・".join(segs) + m.group(3)) if segs else ""
+    v = re.sub(r"([（(])([^（）()]*)([）)])", _par, v)
+    out = []
+    for sent in re.split(r"(?<=。)", v):
+        if not _MEMO.search(sent): out.append(sent); continue
+        sep = "、" if "、" in sent else "・"
+        keep = [s for s in re.split(r"[、・／]", sent.rstrip("。")) if s.strip() and not _MEMO.search(s)]
+        if keep: out.append(sep.join(keep) + ("。" if sent.endswith("。") else ""))
+    return re.sub(r"・{2,}", "・", "".join(out)).strip(" ・、")
+def mclean_all(o):
+    if isinstance(o, dict): return {k: (mclean_all(x) if k not in ("u", "n", "id", "img", "src") else x) for k, x in o.items()}
+    if isinstance(o, list): return [mclean_all(x) for x in o]
+    return mclean(o)
 VPH = json.load(open(os.path.join(ROOT, "data", "venue_photos.json"), encoding="utf-8"))
 VMATCH = [(re.compile(a), b, c) for a, b, c in json.load(open(os.path.join(ROOT, "data", "kaiten_venue_match.json"), encoding="utf-8"))]
 
@@ -631,7 +651,7 @@ def shosai(n, d=""):
     import unicodedata
     if _SHOSAI is None:
         try:
-            _SHOSAI = json.load(open(os.path.join(ROOT, "data", "kaiten_shosai.json"), encoding="utf-8"))["items"]
+            _SHOSAI = mclean_all(json.load(open(os.path.join(ROOT, "data", "kaiten_shosai.json"), encoding="utf-8"))["items"])
         except Exception:
             _SHOSAI = {}
     k = re.sub(r"[\s・　]", "", unicodedata.normalize("NFKC", n)).lower()
@@ -839,7 +859,7 @@ def store_page(x, shell, near, nb=None):
 
 
 def build():
-    items = json.load(open(DATA, encoding="utf-8"))["items"]
+    items = mclean_all(json.load(open(DATA, encoding="utf-8"))["items"])
     for _x in items:  # 12/11 集めた時に80字で切れた題（「…」で終わる）は、切れた最後の句を落として出す（途中で切れた文を見せない）
         _p = _x.get("pt") or ""
         if _p.endswith("…"):
