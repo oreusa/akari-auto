@@ -1,9 +1,9 @@
 name = "townnote-gate"
+# 12/11 関東も入口を通さず Pages に直接つないだ（domain.yml do=move host=kanto.townnote.app）。入口の回数が1日10万回の無料の上限に当たり 11/18・11/19・12/5 に止まっていたため。戻す時は do=back と、この routes に kanto を足す。
 main = "index.js"
 compatibility_date = "2024-09-23"
 workers_dev = false
 routes = [
-  { pattern = "kanto.townnote.app", custom_domain = true },
   { pattern = "townnote.app", custom_domain = true },
   { pattern = "oshi.townnote.app", custom_domain = true },
   { pattern = "japan.townnote.app", custom_domain = true },
