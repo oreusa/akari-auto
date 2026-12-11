@@ -4562,6 +4562,81 @@
       "note": "みぬま見聞館〜芝川沿い。無料",
       "url": "https://www.city.saitama.lg.jp/001/009/001/p056837.html",
       "checked": "2026-12-11"
+    },
+    {
+      "title": "音をさがせ！ぶるぶるサイエンスショー",
+      "pref": "東京",
+      "place": "港区立みなと科学館",
+      "when": "1/23",
+      "start": "2027-01-23",
+      "ends": "2027-01-23T23:00",
+      "free": false,
+      "note": "港区立みなと科学館。無料、事前予約不要",
+      "url": "https://minato-kagaku.tokyo/wp-content/uploads/2026/12/eventinfo.pdf#page=2",
+      "checked": "2026-12-11",
+      "opennote": "2027/1/23 10:00・11:30・14:30・16:00各20分、各回40名、当日整理券は30分前"
+    },
+    {
+      "title": "ナベヅルものがたり",
+      "pref": "神奈川",
+      "place": "神奈川県立生命の星・地球博物館2階ライブラリー入口",
+      "when": "12/5〜1/11",
+      "start": "2026-12-05",
+      "ends": "2027-01-11T23:00",
+      "free": false,
+      "note": "神奈川県立生命の星・地球博物館2階ライブラリー入口。企画無料、常設展示は観覧券別",
+      "url": "https://nh.kanagawa-museum.jp/exhibition/temporary/",
+      "checked": "2026-12-11",
+      "opennote": "2026/12/5〜2027/1/11 9:00〜16:30、入館16:00まで、休館日は公式案内参照"
+    },
+    {
+      "title": "自転車の紙芝居（くらし展関連）",
+      "pref": "埼玉",
+      "place": "さいたま市立博物館",
+      "when": "1/9〜2/21",
+      "start": "2027-01-09",
+      "ends": "2027-02-21T23:00",
+      "free": false,
+      "note": "さいたま市立博物館。無料、事前申込不要",
+      "url": "https://www.city.saitama.lg.jp/004/005/004/005/008/004/p134367.html",
+      "checked": "2026-12-11",
+      "opennote": "2027/1/9〜2/21の土日、土13:30・14:30、日10:00・11:00・13:30・14:30"
+    },
+    {
+      "title": "アートなお正月展2027",
+      "pref": "埼玉",
+      "place": "川口市立アートギャラリー・アトリア",
+      "when": "1/7〜1/12",
+      "start": "2027-01-07",
+      "ends": "2027-01-12T23:00",
+      "free": false,
+      "note": "川口市立アートギャラリー・アトリア。観覧無料",
+      "url": "https://atlia.jp/exhibition/8745/",
+      "checked": "2026-12-11"
+    },
+    {
+      "title": "焼かない陶芸粘土でハニワづくり",
+      "pref": "茨城",
+      "place": "茨城県立歴史館 講堂",
+      "when": "1/17〜1/31",
+      "start": "2027-01-17",
+      "ends": "2027-01-31T23:00",
+      "free": false,
+      "note": "茨城県立歴史館 講堂。要入館券、高校生以下は無料",
+      "url": "https://rekishikan-ibk.jp/event/exhibition-related/post-16370/",
+      "checked": "2026-12-11"
+    },
+    {
+      "title": "みんなの理科フェスティバル",
+      "pref": "神奈川",
+      "place": "横須賀市自然・人文博物館 本館・文化会館",
+      "when": "1/23",
+      "start": "2027-01-23",
+      "ends": "2027-01-23T23:00",
+      "free": false,
+      "note": "横須賀市自然・人文博物館 本館・文化会館。入場無料",
+      "url": "https://www.museum.yokosuka.kanagawa.jp/archives/event/106836",
+      "checked": "2026-12-11"
     }
   ]
 }
