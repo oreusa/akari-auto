@@ -659,7 +659,7 @@ def main():
                 out += z
             return (out or d[:100].rstrip("、 ") + "…").strip()
         kt = []
-        for x in sorted([x for x in rd("data", "kaiten.json")["items"] if K.bucket(x)], key=lambda x: x["d"]):
+        for x in sorted([x for x in K.mclean_all(rd("data", "kaiten.json")["items"]) if K.bucket(x)], key=lambda x: x["d"]):
             b = K.bucket(x); g, _ = K.genre(x); h = K.hatsu(x); v = K.vphoto(x); d = datetime.date.fromisoformat(x["d"])
             lab = {"open": "開店", "pop": "期間限定", "close": "閉店"}[x["k"]]
             wd = "月火水木金土日"[d.weekday()]
