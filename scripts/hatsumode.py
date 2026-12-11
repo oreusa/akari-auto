@@ -3,6 +3,28 @@
 データは data/hatsumode.tsv（各寺社の公式ページで確かめた事だけ。2027年の案内が出たら書き換えて「2027年」にする）。
 使い方: python3 scripts/hatsumode.py   （page.yml で koyo.py のあとに動かす。失敗してもHPは出す）"""
 import html, json, os, re, sys, urllib.parse
+
+# 12/11 夜（owner「また穴あったのか・全て無くせ」）：夜や集める機械の中のメモ（不明・未確認・要確認…）がお客さんのページに約300か所出ていた → 読み込んだ所で必ず落とす
+_MEMO = re.compile(r"未確認|要確認|未照合|不明|確認中|発表なし|ではなく|と区別|同時予定|通常案内")
+def mclean(v):
+    if not isinstance(v, str) or not (_MEMO.search(v) or "未定" in v or "・・" in v or v.endswith("・")) or re.search(r"所有者不明|行方不明", v): return v
+    v = re.sub(r"[、・]?\s*(?:枝番|番地)未定", "", v)
+    def _par(m):
+        segs = [s for s in re.split(r"[・、]", m.group(2)) if s.strip() and not _MEMO.search(s)]
+        return (m.group(1) + "・".join(segs) + m.group(3)) if segs else ""
+    v = re.sub(r"([（(])([^（）()]*)([）)])", _par, v)
+    out = []
+    for sent in re.split(r"(?<=。)", v):
+        if not _MEMO.search(sent): out.append(sent); continue
+        sep = "、" if "、" in sent else "・"
+        keep = [s for s in re.split(r"[、・／]", sent.rstrip("。")) if s.strip() and not _MEMO.search(s)]
+        if keep: out.append(sep.join(keep) + ("。" if sent.endswith("。") else ""))
+    return re.sub(r"・{2,}", "・", "".join(out)).strip(" ・、")
+def mclean_all(o):
+    if isinstance(o, dict): return {k: (mclean_all(x) if k not in ("u", "n", "id", "img", "src") else x) for k, x in o.items()}
+    if isinstance(o, list): return [mclean_all(x) for x in o]
+    return mclean(o)
+
 from datetime import datetime, timezone, timedelta
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
@@ -18,7 +40,7 @@ def main():
     s = open(os.path.join(SITE, "koyo.html"), encoding="utf-8").read()
     if not os.path.exists(os.path.join(ROOT, "data", "hatsumode.tsv")):
         print("hatsumode: data/hatsumode.tsv がまだ無いので作らない"); return
-    rows = [l.rstrip("\n").split("\t") for l in open(os.path.join(ROOT, "data", "hatsumode.tsv"), encoding="utf-8") if l.strip() and not l.startswith("#")]
+    rows = [[mclean(c) for c in l.rstrip("\n").split("\t")] for l in open(os.path.join(ROOT, "data", "hatsumode.tsv"), encoding="utf-8") if l.strip() and not l.startswith("#")]
     rows = [r for r in rows if len(r) == 7]
     secs = ""; places = []
     for p in PREFS:
