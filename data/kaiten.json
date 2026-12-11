@@ -7439,6 +7439,19 @@
    "auto": 1
   },
   {
+   "d": "2026-12-20",
+   "k": "open",
+   "p": "埼玉",
+   "n": "スペシャルティコーヒー検定",
+   "pt": "「スペシャルティコーヒー検定」12月20日オープン。約12万字・AIバリスタ搭載、第1章を無料公開",
+   "pl": "さいたま市",
+   "tm": "",
+   "u": "https://prtimes.jp/main/html/rd/p/000000005.000134208.html",
+   "added": "2026-12-11",
+   "src": "prtimes",
+   "auto": 1
+  },
+  {
    "d": "2026-12-11",
    "k": "open",
    "p": "千葉",
@@ -7452,6 +7465,45 @@
    "auto": 1,
    "g": "100円ショップ",
    "sub": "リニューアル"
+  },
+  {
+   "d": "2026-12-18",
+   "k": "pop",
+   "p": "東京",
+   "n": "TANUKI STUDIO",
+   "pt": "ららぽーと立川立飛に、期間限定で出るお店。",
+   "pl": "立川市泉町935-1（ららぽーと立川立飛）",
+   "tm": "",
+   "u": "https://mitsui-shopping-park.com/lalaport/tachikawa/openrenewal/3715299.html",
+   "added": "2026-12-11",
+   "src": "lalaport",
+   "auto": 1
+  },
+  {
+   "d": "2027-01-11",
+   "k": "close",
+   "p": "神奈川",
+   "n": "織部",
+   "pt": "ららぽーと海老名のお店。この日で営業を終えます。",
+   "pl": "海老名市扇町13-1（ららぽーと海老名）",
+   "tm": "",
+   "u": "https://mitsui-shopping-park.com/lalaport/ebina/openrenewal/3700480.html",
+   "added": "2026-12-11",
+   "src": "lalaport",
+   "auto": 1
+  },
+  {
+   "d": "2027-01-31",
+   "k": "close",
+   "p": "神奈川",
+   "n": "Color box",
+   "pt": "ららぽーと海老名のお店。この日で営業を終えます。",
+   "pl": "海老名市扇町13-1（ららぽーと海老名）",
+   "tm": "",
+   "u": "https://mitsui-shopping-park.com/lalaport/ebina/openrenewal/3681241.html",
+   "added": "2026-12-11",
+   "src": "lalaport",
+   "auto": 1
   }
  ]
 }
