@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       do:
-        description: status / perm / gate / check / move / back
+        description: status / perm / gate / check / move / back / usage
         default: status
       host:
         description: move/back のアドレス（例 kansai.townnote.app）
