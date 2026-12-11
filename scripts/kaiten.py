@@ -740,23 +740,27 @@ def store_page(x, shell, near, nb=None):
                  f'<p class="sp-chk">駅と建物は、{E(srcname)}の発表に書かれた物です。</p>'
                  f'<p class="sp-more"><a href="https://www.google.com/maps/dir/?api=1&amp;destination={dq}" target="_blank" rel="noopener" data-k="1店｜行き方">いる場所からの道順を地図アプリで見る →</a></p></section>')
     sb, sc = nb or ([], [])
+    def _ls(ys):  # 12/11 ほかの店は全文のカードではなく、日と名前だけの短いリンク（そのページだけの字の割合を上げる）
+        o = ""
+        for y in [y for y in ys if isinstance(y, dict)][:5]:
+            dy = datetime.date.fromisoformat(y["d"])
+            o += f'<li><a href="/kaiten/{slug(y)}" data-k="1店｜同じ建物・近く">{dy.month}/{dy.day} {E(y["n"])}</a></li>'
+        return '<ul class="sp-ls" style="list-style:none;margin:6px 0 0;padding:0;line-height:2.4">' + o + "</ul>"
     # 12/5 同じ店の2件目（店名の書き方違い・同じ日）は「同じ時期に開くお店」に出さない（関西と同じ）
     _dup = lambda y: y.get("d") == x.get("d") and re.sub(r"\s", "", y.get("n", ""))[:3] == re.sub(r"\s", "", x["n"])[:3]
     sb = [y for y in sb if not (isinstance(y, dict) and _dup(y))]; sc = [y for y in sc if not (isinstance(y, dict) and _dup(y))]
     rng = f"{x['n']}の{'閉店' if x['k'] == 'close' else 'オープン'}の日（{fz or f'{d.month}月{d.day}日'}）の前後{NEAR_DAYS}日に"
     if sb:
         body += (f'<section class="sp-sec"><h2>同じ建物（{E(bld)}）で同じ時期に開くお店</h2><p class="sp-chk">{E(rng)}、同じ建物で開く・閉まるお店です。</p>'
-                 + "".join(card(y) for y in sb) + "</section>")
+                 + _ls(sb) + "</section>")
     if sc:
         body += (f'<section class="sp-sec"><h2>{E(city2)}で同じ時期に開くお店</h2><p class="sp-chk">{E(rng)}、同じ{E(city2)}で開く・閉まるお店です。</p>'
-                 + "".join(card(y) for y in sc) + "</section>")
+                 + _ls(sc) + "</section>")
     mk, mu, mn = machi_nums(pl2)
     if mn:  # 12/4 この街の数字（街のページの数字をそのまま・1〜2行。関西と同じ）
         body += (f'<section class="sp-sec"><h2>この街の数字</h2><p class="sp-chk">{E(mn)}（国の地価公示などの公式の数字）</p>'
                  f'<p class="sp-more"><a href="{mu}" data-k="1店｜この街の数字">{E(mk)}の家と土地の相場も見る →</a></p></section>')
-    body += shop_links(x)
-    if near:
-        body += (f'<section class="sp-sec"><h2>{E(x["p"])}のほかの新しいお店</h2>' + "".join(near) + "</section>")
+    # 12/11 関西と同じ：店名で楽天・Yahoo を検索する広告リンク（shop_links）と、府県のほかの店のカードをやめた＝同じ文・広告だけのページの山に見える元
     pk = {"東京": "tokyo", "神奈川": "kanagawa", "埼玉": "saitama", "千葉": "chiba", "茨城": "ibaraki", "栃木": "tochigi", "群馬": "gunma"}.get(x["p"])
     if pk:  # 下の「あわせて見る」は一覧と同じ物がそのまま付くので、ここは府県のおでかけへの1本だけ
         body += f'<p class="sp-more"><a href="/odekake-{pk}" data-k="1店｜府県のおでかけ">{E(x["p"])}のおでかけ先も見る →</a></p>'
