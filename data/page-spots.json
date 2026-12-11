@@ -4526,6 +4526,42 @@
       "note": "上野東照宮ぼたん苑。中学生以上1,000円、小学生以下無料",
       "url": "https://www.culture.city.taito.lg.jp/ja/news/43676",
       "checked": "2026-12-10"
+    },
+    {
+      "title": "おさかなの足湯",
+      "pref": "埼玉",
+      "place": "さいたま水族館敷地内",
+      "when": "12/12〜1/9",
+      "start": "2026-12-12",
+      "ends": "2027-01-09T23:00",
+      "free": false,
+      "note": "さいたま水族館敷地内。1人500円／5分、入館料別",
+      "url": "https://www.parks.or.jp/suizokukan/event/009/009421.html",
+      "checked": "2026-12-11"
+    },
+    {
+      "title": "体験型防災フェスタ",
+      "pref": "東京",
+      "place": "神代植物公園 植物会館1階展示室・会館前",
+      "when": "1/16",
+      "start": "2027-01-16",
+      "ends": "2027-01-16T23:00",
+      "free": false,
+      "note": "神代植物公園 植物会館1階展示室・会館前。参加無料・入園料別途",
+      "url": "https://www.tokyo-park.or.jp/park/jindai/news/2026/1_16_1_17.html",
+      "checked": "2026-12-11"
+    },
+    {
+      "title": "大人のための野鳥観察会",
+      "pref": "埼玉",
+      "place": "みぬま見聞館〜芝川沿い",
+      "when": "1/5〜1/15",
+      "start": "2027-01-05",
+      "ends": "2027-01-15T23:00",
+      "free": false,
+      "note": "みぬま見聞館〜芝川沿い。無料",
+      "url": "https://www.city.saitama.lg.jp/001/009/001/p056837.html",
+      "checked": "2026-12-11"
     }
   ]
 }
