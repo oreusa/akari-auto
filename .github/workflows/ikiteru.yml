@@ -1,0 +1,20 @@
+name: ikiteru
+# 12/11 月のミスで関西のHPが約8分止まった → 10分ごとに3つのアドレスが開くかを見る。2回続けて開かなければ × にする（毎時の見張り mihari が拾う）
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          ng=""
+          for u in https://kansai.townnote.app/ https://kansai.townnote.app/kaiten https://kanto.townnote.app/ https://kanto.townnote.app/kaiten https://townnote.app/; do
+            c=$(curl -s -o /dev/null -m 20 -w '%{http_code}' "$u" || true)
+            if [ "$c" != "200" ]; then sleep 40; c=$(curl -s -o /dev/null -m 20 -w '%{http_code}' "$u" || true); fi
+            echo "$u $c"
+            [ "$c" = "200" ] || ng="$ng $u($c)"
+          done
+          if [ -n "$ng" ]; then echo "!! HP が開かない:$ng"; exit 1; fi
