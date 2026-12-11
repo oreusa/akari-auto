@@ -168,7 +168,16 @@ def kawaru(path, region, today=None):
               "rows": [["いつ", clean(when)], ["どう変わる", clean(how)], ["使う人へ", clean(tip)]],
               "d": when, "s": min(ds).isoformat(), "e": (max(ds) + datetime.timedelta(days=14)).isoformat(), "mq": f"{pf}{city} {n}", "hk": clean(when)}
         its.append(it); seen[_k] = it
-    its.sort(key=lambda x: x["s"])
+    # 12/11 一覧の札が「あと4日」（＝ページを下げる日まで）で、もう変わった物なのに「これから」に見えた → 札は変わる日から数える。
+    # 行の1行目は日付の繰り返しではなく「どう変わる」。並びは これから（近い順）→ もう変わった物（新しい順）
+    jt = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)).date()
+    for it in its:
+        n = (datetime.date.fromisoformat(it["s"]) - jt).days
+        it["bg"] = f"あと{n}日" if n > 0 else "きょうから" if n == 0 else f"{-n}日前から"
+        how = it["rows"][1][1]
+        if how and "公式で確認" not in how: it["hk"] = how if len(how) <= 60 else re.split(r"[、。]", how)[0][:60]
+        it["_o"] = (0, n) if n >= 0 else (1, -n)
+    its.sort(key=lambda x: x.pop("_o"))
     return its
 
 
@@ -302,6 +311,10 @@ def details(name, items, region, site, machi=None, today=None):
             title = f"{n}の初売り2027はいつ？元日の営業・福袋・閉店時刻｜{pf}｜{site}"
             sub = f"{pf}・初売り2027"
             desc = f"{n}の2027年の初売り。元日・1/2：{rv.get('元日・1/2', '公式で確認')}。初売り：{rv.get('初売り', '公式で確認')}。福袋：{rv.get('福袋', '公式で確認')}。"
+            # 12/11 初売りの日がまだ出ていない店（8割）は、分かっている「年始の営業時間」を題と説明の頭に（「店名 元日 営業」で探す人に合わせる）
+            if not re.search(r"\d", rv.get('初売り', '')) and re.search(r"\d", rv.get('元日・1/2', '')):
+                title = f"{n}の年始の営業時間2027｜元日・1/2・1/3は開いてる？初売り・福袋｜{pf}｜{site}"
+                desc = f"{n}の2027年の年始の営業。元日・1/2：{rv['元日・1/2']}。" + (f"大晦日の閉店：{rv['閉店時刻']}。" if re.search(r"\d", rv.get('閉店時刻', '')) else "") + "公式の案内で確かめた時間です。"
         elif name == "nenmatsu":
             title = f"{n}の年末年始のごみ収集2026-2027｜最終日・年始の開始・粗大ごみ・役所の休み｜{site}"
             sub = f"{pf}・年末年始のごみと役所"

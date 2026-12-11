@@ -31,6 +31,32 @@ A = acc['result'][0]['id']
 z = api('/zones?name=' + ZONE)
 zid = z['result'][0]['id'] if z.get('success') and z.get('result') else ''
 print('ゾーン', ZONE, '見える' if zid else '見えない（鍵にゾーンの権限がない）', (z['result'][0].get('status') if zid else err(z)))
+# 12/11 無料の上限（Worker＋Pages Functions 合わせて1日10万回）に当たっていないかを日ごとに数える。読むだけ。
+if DO == 'usage':
+    import datetime
+    t = datetime.datetime.utcnow(); s0 = (t - datetime.timedelta(days=29)).strftime('%Y-%m-%dT00:00:00Z'); e0 = t.strftime('%Y-%m-%dT%H:%M:%SZ')
+    def gql(q):
+        r = urllib.request.Request('https://api.cloudflare.com/client/v4/graphql', data=json.dumps({'query': q}).encode(), headers={'Authorization': 'Bearer ' + T, 'Content-Type': 'application/json'})
+        try: return json.loads(urllib.request.urlopen(r, timeout=60).read())
+        except urllib.error.HTTPError as e: return {'errors': [{'message': f'HTTP {e.code} ' + e.read().decode()[:200]}]}
+    tot = {}
+    for nm, ds, dim in (('Worker', 'workersInvocationsAdaptive', 'scriptName'), ('Pages', 'pagesFunctionsInvocationsAdaptiveGroups', 'scriptName')):
+        q = '{viewer{accounts(filter:{accountTag:"%s"}){%s(limit:5000,filter:{datetime_geq:"%s",datetime_leq:"%s"},orderBy:[date_ASC]){sum{requests errors} dimensions{date %s status}}}}}' % (A, ds, s0, e0, dim)
+        j = gql(q)
+        if j.get('errors'): print(nm, '読めない', str(j['errors'])[:300]); continue
+        rows = j['data']['viewer']['accounts'][0][ds]
+        for x in rows:
+            d = x['dimensions']; k = d['date']
+            tot.setdefault(k, {}); tot[k][nm + ':' + d[dim]] = tot[k].get(nm + ':' + d[dim], 0) + x['sum']['requests']
+            if d.get('status') not in ('success', None): tot[k]['x:' + nm + ':' + str(d.get('status'))] = tot[k].get('x:' + nm + ':' + str(d.get('status')), 0) + x['sum']['requests']
+    for k in sorted(tot):
+        v = tot[k]; al = sum(n for kk, n in v.items() if not kk.startswith('x:'))
+        print(k, '合計', al, '!! 上限' if al >= 95000 else '', ' '.join(f'{kk}={n}' for kk, n in sorted(v.items(), key=lambda z: -z[1])[:8]))
+    # 毎時の見張り（jougen.yml）：きょうの分が8万回を超えたら × にする（10万回で HP が止まる）
+    kyo = t.strftime('%Y-%m-%d'); n = sum(v for kk, v in tot.get(kyo, {}).items() if not kk.startswith('x:'))
+    print('きょう', kyo, n, '回／上限 100000')
+    if os.environ.get('ALARM') and n >= 80000: sys.exit(f'!! 無料の上限まで残り {100000 - n} 回（きょう {n} 回）')
+    sys.exit(0)
 if DO == 'perm':
     for path in ['/user/tokens/verify', f'/accounts/{A}/workers/scripts', f'/accounts/{A}/workers/domains', f'/zones/{zid}/workers/routes', f'/zones/{zid}/settings/ssl']:
         j = api(path); print('権限', path.replace(A, 'A').replace(zid or 'x', 'Z'), 'OK' if j.get('success') else err(j))
@@ -70,7 +96,8 @@ for host, proj in MAP:
     p = api(f'/accounts/{A}/pages/projects/{proj}')
     print('Pages', proj, 'ある' if p.get('success') else 'ない：' + err(p))
     if not p.get('success'): continue
-    if DO == 'gate':  # Pages に足したドメインは DNS が書けず止まるので外す（Worker の入口に替える）
+    # 12/11 gate の出し直しで、Pages に直接つないだ関西（12/7 move）まで外れて約8分止まった → 入口（gate/wrangler.toml の routes）に書いてあるアドレスだけ外す
+    if DO == 'gate' and ('"' + host + '"') in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'gate', 'wrangler.toml')).read():  # Pages に足したドメインは DNS が書けず止まるので外す（Worker の入口に替える）
         for x in (api(f'/accounts/{A}/pages/projects/{proj}/domains').get('result') or []):
             if x.get('name') == host:
                 r = api(f'/accounts/{A}/pages/projects/{proj}/domains/{host}', 'DELETE'); print('  Pages から外す', host, 'OK' if r.get('success') else err(r))

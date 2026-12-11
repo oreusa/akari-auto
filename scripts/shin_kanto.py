@@ -4,6 +4,9 @@
 写真：site/assets/mihon.json・phh.json。地図の場所：data/townnotes-geo.json。種類：site/assets/cardmark.js。
 出す所：site/index.html・site/odekake.html・site/odekake-<都県>.html を新しい形に書き替える（前の物は site/kyu/ に残す）。
 page.yml の最後の方（投稿の画像を撮った後・skin_bake の前）で動かす。python3 scripts/shin_kanto.py"""
+# 12/11 月：ページの分野の表（kbn.json）を sora.js・shin.js・skin.js の頭の1行へ（5か所の写しをやめた）
+import subprocess as _kbn_sp, sys as _kbn_sys, os as _kbn_os
+_kbn_sp.run([_kbn_sys.executable, _kbn_os.path.join(_kbn_os.path.dirname(_kbn_os.path.abspath(__file__)), "kbn.py")], check=False)
 import os, re, sys, json, html, hashlib, datetime, shutil
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -817,7 +820,7 @@ def main():
     c["menu"] = {"k": "Life Note", "items": [["トップ", "/", 1], ["おでかけ", "/odekake"], ["家と土地", "/fudosan-list"], ["おかいもの", "/okaimono"], ["開店・閉店", "/kaiten"]]}
     write("index.html", "/", "LIFE NOTE（ライフノート）｜関東の今週末のおでかけ・新しいお店・家と土地の値段", c,
           {"od": {"n": len(now), "ph": hero}, "ie": {"n": towns, "tw": tw}, "kau": {"n": nkau, "ks": ks},
-           "kai": {"n": sum(1 for x in ktl if x["w"] == "soon"), "x": ka, "l": [{k: x[k] for k in ("t", "d", "im", "sp", "p", "big") if k in x} for x in reversed(ktl) if x["w"] == "soon" and x.get("im") and x.get("sp") and (not ka or x.get("sp") != ka.get("sp"))][:6]}, "ko": ko,  # 12/4 表紙に「もうすぐ開くお店」の写真6つ
+           "kai": {"n": sum(1 for x in ktl if x["w"] == "soon"), "x": ka, "l": (lambda L, S=set(): [y for y in L if not (y["im"] in S or S.add(y["im"]))][:6])([{k: x[k] for k in ("t", "d", "im", "sp", "p", "big") if k in x} for x in reversed(ktl) if x["w"] == "soon" and x.get("im") and x.get("sp") and (not ka or x.get("sp") != ka.get("sp"))])}, "ko": ko,  # 12/4 表紙に「もうすぐ開くお店」の写真6つ
            "ft": [["おでかけ", [["関東のおでかけ", "/odekake"], ["イルミネーション", "/illumination"], ["紅葉", "/koyo"], ["いまから行ける", "/ima"], ["泊まりで行く", "/tomari"], ["初詣", "/hatsumode"]]],
                   ["家と土地", [["家と土地の相場", "/fudosan-list"], ["地価ランキング", "/chika-kanto"], ["まちランキング", "/ranking"], ["家を売る前に", "/uru"], ["いくらで売れる？", "/ikura"], ["家を買いたい", "/sagasu"], ["実家・空き家ノート", "/jikka/"], ["3問でわかる実家の診断", "/jikka/shindan/"], ["解体・片付けの費用", "/kaitai"], ["解体の補助金", "/kaitai-ranking"], ["空き家が多い街", "/akiya-ranking"]]],
                   ["おかいもの", [["日用品の値段くらべ", "/okaimono"], ["値下がりした物", "/nesage"], ["ふるさと納税", "/furusato"], ["開店・閉店ニュース", "/kaiten"], ["今週オープンのお店", "/kaiten-week"]]],

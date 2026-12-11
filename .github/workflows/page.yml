@@ -161,10 +161,22 @@ jobs:
           print("新しいアドレスにしたファイル", n)
           PY
           fi
+      - name: 前の回の投稿の画像を持ってくる（12/11 月：手で流した回を速く）
+        uses: actions/cache@v4
+        with:
+          path: /tmp/postimg-cache
+          key: postimg-${{ github.run_id }}
+          restore-keys: postimg-
       - name: 投稿に付ける画像（公開する site/ をスマホ幅で撮って site/postimg/ に。11/12 オーナー「PR投稿はおかいもののHPの写真がある」。一覧は data/postimg.json。失敗してもHPは出す）
         run: |
-          (mkdir -p /tmp/pw && cd /tmp/pw && npm init -y -q >/dev/null && npm i -q playwright@1.47.2 && npx playwright install chromium >/dev/null) || true
-          NODE_PATH=/tmp/pw/node_modules timeout 720 node scripts/post_img.js || true
+          # 12/11 月：手で流した回（毎時の取り込み）は前の回の画像をそのまま使う（撮り直しに9分かかり、直しが本番に出るのが遅かった）。朝夕の決まった回だけ撮り直す
+          if [ "${{ github.event_name }}" != "schedule" ] && [ "$(ls /tmp/postimg-cache 2>/dev/null | wc -l)" -gt 20 ]; then
+            mkdir -p site/postimg && cp -r /tmp/postimg-cache/. site/postimg/ && echo "前の回の画像 $(ls site/postimg | wc -l) 枚を使う"
+          else
+            (mkdir -p /tmp/pw && cd /tmp/pw && npm init -y -q >/dev/null && npm i -q playwright@1.47.2 && npx playwright install chromium >/dev/null) || true
+            NODE_PATH=/tmp/pw/node_modules timeout 720 node scripts/post_img.js || true
+            mkdir -p /tmp/postimg-cache && cp -r site/postimg/. /tmp/postimg-cache/ 2>/dev/null || true
+          fi
           # 見本（月が見た目を確かめる用）。無い時だけ置く
           [ -f notes/postimg-sample.jpg ] || cp site/postimg/okaimono-tp.jpg notes/postimg-sample.jpg 2>/dev/null || true
       - name: 新しい土台の頭・下のバー・夜空をページに書き込む（11/19 上限で functions が止まっても古い形に戻らないように）

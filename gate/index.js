@@ -5,7 +5,7 @@
 const ADS_PUB = 'pub-7967681108376417';
 const ADS_TXT = 'google.com, ' + ADS_PUB + ', DIRECT, f08c47fec0942fa0\n';
 const ADS_HEAD = '<meta name="google-adsense-account" content="ca-' + ADS_PUB + '"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-' + ADS_PUB + '" crossorigin="anonymous"></script>';
-const VERIFY = ['google89ea47473ae57497.html']; // 汐が報告した確認ファイルの名前（関西・関東とも同じ名前）
+const VERIFY = ['google89ea47473ae57497.html', 'googleb251a60e7b6fcfa1.html']; // 汐が報告した確認ファイルの名前（関西・関東とも同じ名前）
 // 11/30 新しい事業のHP（20事業のA）。1つの Pages「townnote-new」の中のフォルダへ取り次ぐ（newbiz/build.py）
 const NEW = { 'oshi.townnote.app': '/oshi', 'japan.townnote.app': '/japan' };
 const NEWUP = 'townnote-new.pages.dev';
