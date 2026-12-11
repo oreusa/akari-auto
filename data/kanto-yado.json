@@ -12153,5 +12153,40 @@
         "min": 5400
       }
     ]
+  },
+  "ナベヅルものがたり": {
+    "v": 2,
+    "t": "2026-12-11",
+    "ll": [
+      35.44774,
+      139.64253
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ハイアットリージェンシー横浜",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178689",
+        "km": 0.3,
+        "r": 4.58,
+        "rc": 1233,
+        "min": 11770
+      },
+      {
+        "n": "シタディーンハーバーフロント横浜",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D187080",
+        "km": 0.2,
+        "r": 4.56,
+        "rc": 328,
+        "min": 6534
+      },
+      {
+        "n": "ダイワロイネットホテル横浜公園",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D80777",
+        "km": 0.5,
+        "r": 4.49,
+        "rc": 5228,
+        "min": 4440
+      }
+    ]
   }
 }
