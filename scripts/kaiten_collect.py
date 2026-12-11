@@ -219,6 +219,8 @@ def from_release(u, t, pub, h):
     if re.search(r"リニューアル", t):
         x["sub"] = "リニューアル"
     # 11/30 外の発表の題に中の言葉（オーナー など）があると ngcheck で関東HP全体の公開が止まる → その1件だけ載せない
+    # 12/11 お店ではない「オープン」（検定・サイト・オンラインの店）が開店として載り、速報の列にも入った → 載せない
+    if re.search(r"検定|オンライン(?:ストア|ショップ)|ECサイト|(?:公式|特設|Web|WEB|ウェブ)サイト(?:を|が)?(?:オープン|公開|開設)|無料公開|ベータ版|β版", x["n"] + " " + x["pt"]): print("お店ではない", x["n"]); return None
     _t = x["n"] + " " + x["pt"]
     for a in _ALLOW: _t = _t.replace(a, "")
     if _NGIN and _NGIN.search(_t):
