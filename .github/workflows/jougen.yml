@@ -1,0 +1,17 @@
+name: jougen
+# 12/11 Cloudflare の無料の上限（Worker＋Pages Functions で1日10万回）に 11/18・11/19・12/5 に当たり HP が止まっていた。毎時きょうの回数を数え、8万回を超えたら × にする（毎時の見張り mihari が拾う）
+on:
+  schedule:
+    - cron: '50 * * * *'
+  workflow_dispatch:
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: set -o pipefail; python3 scripts/domain.py | tail -4
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          DO: usage
+          ALARM: '1'

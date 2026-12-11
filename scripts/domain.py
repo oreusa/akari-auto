@@ -52,6 +52,10 @@ if DO == 'usage':
     for k in sorted(tot):
         v = tot[k]; al = sum(n for kk, n in v.items() if not kk.startswith('x:'))
         print(k, '合計', al, '!! 上限' if al >= 95000 else '', ' '.join(f'{kk}={n}' for kk, n in sorted(v.items(), key=lambda z: -z[1])[:8]))
+    # 毎時の見張り（jougen.yml）：きょうの分が8万回を超えたら × にする（10万回で HP が止まる）
+    kyo = t.strftime('%Y-%m-%d'); n = sum(v for kk, v in tot.get(kyo, {}).items() if not kk.startswith('x:'))
+    print('きょう', kyo, n, '回／上限 100000')
+    if os.environ.get('ALARM') and n >= 80000: sys.exit(f'!! 無料の上限まで残り {100000 - n} 回（きょう {n} 回）')
     sys.exit(0)
 if DO == 'perm':
     for path in ['/user/tokens/verify', f'/accounts/{A}/workers/scripts', f'/accounts/{A}/workers/domains', f'/zones/{zid}/workers/routes', f'/zones/{zid}/settings/ssl']:
