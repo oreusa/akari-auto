@@ -588,6 +588,8 @@ def quick_next(x, sb, sc, nb, pages, items):
         if len(pick) >= 3: break
         if slug(y) in pages and y not in pick: pick.append(y)
     if not pick: return ""
+    if any(y.get("k") == "close" for y in pick):   # 12/11 夜：閉店の店が並ぶのに見出しが「新しく開くお店」だった
+        hd = "近くのお店の開店・閉店" if hd.startswith("近く") else f'{x["p"]}のお店の開店・閉店'
     li = ""
     for y in pick:
         dy = datetime.date.fromisoformat(y["d"])

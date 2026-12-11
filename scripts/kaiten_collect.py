@@ -212,6 +212,11 @@ def from_release(u, t, pub, h):
     # 11/20 「【所在地】〒…」の書き方で「】」が先頭に残っていた → 先頭の記号を落とす（末尾の「）」は残す）
     pl = pl.lstrip(" 】」）]：:・、").rstrip(" ：:・、"); tm = tm.lstrip(" 】」）]：:・、").rstrip(" ：:・、")
     if not re.search(r"\d{1,2}\s*[:：時]", tm) or re.match(r"[はがをのにで、。]", tm): tm = ""  # 11/20「営業時間は、お仕事終わりにも…」のような文を時間と取り違えて「営業時間はは」になっていた
+    # 12/11 夜：題が「埼玉県八潮市に…」なのに、本文から会社の本社の住所（東京・調布）を拾って違う街に出していた → 題の府県と住所の府県が違う時は題を信じ、住所は題の市だけにする
+    _tp = [f for f in SHORT if f in t]
+    if len(_tp) == 1 and _tp[0] != p:
+        _mc = re.search(re.escape(_tp[0]) + r"([^\s、。「」『』（）()]{1,6}?[市区町村])", t)
+        p = _tp[0]; pl = _mc.group(1) if _mc else ""; st = ""
     x = {"d": ds[0].isoformat(), "k": k, "p": SHORT[p], "n": n, "pt": pt, "pl": (pl + ("・" + st if st and st not in pl else ""))[:70],
          "tm": tm, "u": u, "added": TODAY.isoformat(), "src": "prtimes", "auto": 1}
     if k == "pop" and len(ds) > 1 and ds[1] > ds[0]:
