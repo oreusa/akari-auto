@@ -10460,60 +10460,6 @@
       }
     ]
   },
-  "HawaiianChristmasMarket2026inHikarigaoka": {
-    "v": 2,
-    "t": "2026-12-10",
-    "ll": [
-      35.75511,
-      139.62168
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ホテルカデンツァ東京",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D10988",
-        "km": 0.1,
-        "r": 4.19,
-        "rc": 2072,
-        "min": 6350
-      },
-      {
-        "n": "ホテル ヒルトップ",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D20610",
-        "km": 2.6,
-        "r": 3.87,
-        "rc": 458,
-        "min": 4700
-      }
-    ]
-  },
-  "行田くりすます・まーけっと": {
-    "v": 2,
-    "t": "2026-12-10",
-    "ll": [
-      36.13473,
-      139.45818
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "行田天然温泉 ハナホテル行田",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167186",
-        "km": 0.3,
-        "r": 4.49,
-        "rc": 1748,
-        "min": 3570
-      },
-      {
-        "n": "湯本天然温泉ホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D187466",
-        "km": 1.5,
-        "r": 4.47,
-        "rc": 137,
-        "min": 4500
-      }
-    ]
-  },
   "ノルンみなかみスキー場冬季営業": {
     "v": 2,
     "t": "2026-12-10",
@@ -10921,25 +10867,6 @@
       }
     ]
   },
-  "スターライトイルミネーション": {
-    "v": 2,
-    "t": "2026-12-06",
-    "ll": [
-      36.09137,
-      139.36838
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "四季の湯温泉 ホテルヘリテイジ(森林公園・熊谷)",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D67407",
-        "km": 2.5,
-        "r": 4.03,
-        "rc": 1107,
-        "min": 4500
-      }
-    ]
-  },
   "冬景色―押絵羽子板とともに": {
     "v": 2,
     "t": "2026-12-06",
@@ -10977,36 +10904,28 @@
   },
   "さいたま水族館冬のイルミネーション": {
     "v": 2,
-    "t": "2026-12-06",
+    "t": "2026-12-12",
     "ll": [
-      35.80147,
-      139.48549
+      36.17263,
+      139.54848
     ],
     "w": 1,
     "h": [
       {
-        "n": "IN THE LIBRARY hotel and books TOKOROZAWA",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D196616",
-        "km": 2.0,
-        "r": 4.72,
-        "rc": 163,
-        "min": 4490
+        "n": "羽生天然温泉ルートイングランティア羽生SPA RESORT",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D18683",
+        "km": 1.7,
+        "r": 4.22,
+        "rc": 1493,
+        "min": 6950
       },
       {
-        "n": "所沢パークホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D8297",
-        "km": 2.3,
-        "r": 4.37,
-        "rc": 1626,
-        "min": 6775
-      },
-      {
-        "n": "東横INN所沢駅西口",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D197779",
-        "km": 2.1,
-        "r": 4.19,
-        "rc": 344,
-        "min": 5370
+        "n": "ビジネスホテル おぐら",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D19252",
+        "km": 1.3,
+        "r": 3.77,
+        "rc": 107,
+        "min": 5300
       }
     ]
   },
