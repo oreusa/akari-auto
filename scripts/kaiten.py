@@ -857,7 +857,7 @@ def store_page(x, shell, near, nb=None):
     t = t.replace("</head>", SCSS + "".join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False)}</script>' for j in ldj) + "</head>", 1)
     a = t.index('<header class="head">'); b = t.index('<p class="note">'); b = t.index('</p>', b) + len('</p>')
     t = t[:a] + body + t[b:]
-    t = t.replace('<a class="back" href="/odekake">関東おでかけリストを見る</a>', '<a class="back" href="/kaiten">関東の開店・閉店ニュースへ戻る</a>', 1)
+    t = t.replace('<a class="back" href="/odekake">関東おでかけリストを見る</a>', '<a class="back" href="/kaiten" onclick="try{var r=new URL(document.referrer);if(r.origin===location.origin&amp;&amp;r.pathname===&quot;/kaiten&quot;&amp;&amp;history.length&gt;1){history.back();return false}}catch(e){}">関東の開店・閉店ニュースへ戻る</a>', 1)
     j0 = t.index('<script>(function(){var O'); j1 = t.index("</script>", j0) + len("</script>")
     SJS = ('<script>(function(){var O=false;try{O=localStorage.getItem("usagi_owner")==="1";}catch(e){}'
            'function c(k){if(O)return;try{var b=JSON.stringify({k:k});if(!(navigator.sendBeacon&&navigator.sendBeacon("/c",b)))fetch("/c",{method:"POST",body:b,keepalive:true});}catch(e){}}'
