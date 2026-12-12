@@ -892,7 +892,10 @@ def build():
     gcount = {}
     for x in live:
         gcount[genre(x)[0]] = gcount.get(genre(x)[0], 0) + 1
-    body = "".join(card(x) for x in sorted(live, key=lambda x: (x["d"], x["k"] != "close", x["n"])))  # 見出し（きょう・今週…）は JS が入れる
+    def _ord(x):  # 12/12 夜（Astra）の提案：JS の前の本文でも きょう→これから→閉店→開いた店（新しい順）
+        b = bucket(x); o = (datetime.date.fromisoformat(x["d"]) - TODAY).days
+        return ({"soon": 0, "close": 1, "done": 2}.get(b, 3), -o if b == "done" else o, x["k"] != "close", x["n"])
+    body = "".join(card(x) for x in sorted(live, key=_ord))  # 見出し（きょう・今週…）は JS が入れる
     N = len(live)
     k = open(os.path.join(SITE, "koyo.html"), encoding="utf-8").read()
     head = k[:k.index("</head>")]
@@ -910,7 +913,7 @@ def build():
     head = re.sub(r'(<link rel="canonical" href="[^"]*?/)koyo"', r'\1kaiten"', head, count=1)
     head = re.sub(r'(<meta property="og:url" content="[^"]*?/)koyo"', r'\1kaiten"', head, count=1)
     ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": "関東の開店・閉店ニュース",
-           "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": x["n"], "url": x["u"]} for i, x in enumerate(sorted(live, key=lambda x: x["d"]))]},
+           "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": x["n"], "url": x["u"]} for i, x in enumerate(sorted(live, key=_ord))]},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
               {"@type": "ListItem", "position": 1, "name": "関東おでかけリスト", "item": BASE + "odekake"},
               {"@type": "ListItem", "position": 2, "name": "関東の開店・閉店ニュース", "item": BASE + "kaiten"}]}]
