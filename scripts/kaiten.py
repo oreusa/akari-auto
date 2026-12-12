@@ -542,6 +542,9 @@ def ogp_desc(x):
         except Exception:
             _OGP = {}
     d = (_OGP.get(x["u"]) or {}).get("desc") or ""
+    # 12/12 Gemini の目：1つの発表に別の都県の店も入っている時は、その紹介文を使わない
+    _pf = set(re.findall(r"(北海道|青森|岩手|宮城|秋田|山形|福島|茨城|栃木|群馬|埼玉|千葉|東京|神奈川|新潟|富山|石川|福井|山梨|長野|岐阜|静岡|愛知|三重|滋賀|京都|大阪|兵庫|奈良|和歌山|鳥取|島根|岡山|広島|山口|徳島|香川|愛媛|高知|福岡|佐賀|長崎|熊本|大分|宮崎|鹿児島|沖縄)(?:都|道|府|県)", d))
+    if _pf and x.get("p") not in _pf: return ""
     return "" if re.search(r'(?i)not found|404|ページが見つかりません|お探しのページ|ページは存在しません|エラーが発生|javascript|cookie|アクセスが集中|ログインしてください|ブラウザ', d) else d  # 12/5 「Not found.」等の読み取り失敗を引用しない
 
 
@@ -876,6 +879,21 @@ def store_page(x, shell, near, nb=None):
 
 def build():
     items = mclean_all(json.load(open(DATA, encoding="utf-8"))["items"])
+    # 12/12 Gemini の目（関西と同じ）：同じ日に手の行の店名が自動の行の題に入っていれば自動の行を落とす・リニューアルだけの発表は落とす・「総合店」だけの名前は題の「」から拾い直す
+    _GENN = r"(総合|新|旗艦|本|直営)?店舗?|総合店|ショップ|ストア"
+    _man = {}
+    for _x in items:
+        if _x.get("src") != "prtimes": _man.setdefault(_x.get("d"), []).append(re.sub(r"\s", "", _x.get("n", "")))
+    def _autobad(x):
+        if x.get("src") != "prtimes": return False
+        pt = re.sub(r"\s", "", x.get("pt", ""))
+        if any(m and len(m) >= 4 and m in pt for m in _man.get(x.get("d"), [])): return True
+        return "リニューアル" in pt and not re.search(r"オープン|開店|出店|開業|OPEN", pt)
+    items = [x for x in items if not _autobad(x)]
+    for _x in items:
+        if _x.get("src") == "prtimes" and re.fullmatch(_GENN, _x.get("n", "").strip()):
+            _c = [c for c in re.findall(r"「([^」]{3,40})」", _x.get("pt", "")) if re.search(r"店|館|ストア|STORE|SHOP", c) and not re.fullmatch(_GENN, c)]
+            if _c: _x["n"] = _c[0]
     for _x in items:  # 12/11 集めた時に80字で切れた題（「…」で終わる）は、切れた最後の句を落として出す（途中で切れた文を見せない）
         _p = _x.get("pt") or ""
         if _p.endswith("…"):
