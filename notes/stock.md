@@ -1,4 +1,4 @@
-# HPの在庫（12/12 00:45 機械が数えた）
+# HPの在庫（12/12 16:52 機械が数えた）
 
 判定：× 東京のこれからがあと3件、神奈川のこれからがあと2件、埼玉のこれからがあと5件、茨城のこれからがあと2件、栃木のこれからがあと3件、群馬のこれからがあと1件
 
@@ -8,7 +8,7 @@
 
 | 都県 | 開催中 | これから | 最低限（上限なし） |
 |---|---|---|---|
-| 東京 | 51 ○ | 7 × | 開催中25以上・これから10以上 |
+| 東京 | 53 ○ | 7 × | 開催中25以上・これから10以上 |
 | 神奈川 | 24 ○ | 3 × | 開催中12以上・これから5以上 |
 | 埼玉 | 28 ○ | 0 × | 開催中12以上・これから5以上 |
 | 千葉 | 17 ○ | 6 ○ | 開催中12以上・これから5以上 |
@@ -39,12 +39,13 @@
 - THE HEADLINERS 2026 キュン発力の時代
 - いたくらイルミナイトマーケット2026
 - さいたま水族館 冬のイルミネーション
+- すみだあったかグルメフェス 2026 WINTER
 - ところざわサクラタウン「クリスマスマルシェ」
-- わたしの森のクリスマス
 - キャンドル雷都とちぎ（冬至）
 - グッドサイクルフェス宇都宮2026
 - ジオパーク巡回展 地球時間の旅
 - スターライトイルミネーション
+- ヒタチエでおひめさまごっこ
 - ルーヴル美術館展 ルネサンス
 - 三溪園の紅葉 紅葉の遊歩道開放
 - 十二日まち
@@ -65,18 +66,15 @@
 - Fly to the Moon: 月をめぐる5つの物語：https://www.haramuseum.or.jp/jp/arc/exhibition/2275/（URLError）
 - さがみはら星空探査隊：https://www.city.sagamihara.kanagawa.jp/kankou/1026674/hayabusa2/1035623.html（404）
 - 偕楽園 もみじ谷ライトアップ：https://ibaraki-kairakuen.jp/news/detail?id=5899（404）
-- Ezy Roller（軽井沢おもちゃ王国）：https://www.omochaoukoku.com/karuizawa/event/ezy_roller/（URLError）
 - Crystal Garden 2026-2027（アイガーデンエア）：https://edmont.metropolitan.jp/topics/Crystalgarden2026-2027.html（URLError）
 - さのあかり まちなか寺社の光：https://www.city.sano.lg.jp/miryokuhasshin/event/29076.html（404）
+- 志木駅東口駅前イルミネーション：https://kanko-shiki.com/archives/5214（TimeoutError）
 - 第29回やまがた宿芋煮会：https://www.city.hitachiomiya.lg.jp/kankou_guide/news/page012282.html（404）
 - 放送30周年記念TVアニメ「名探偵コナン」展 横浜会場：https://l-tike.com/ntvzero/event/tvconanten-30th_yokohama.html（TimeoutError）
 - 2026にゃん、少し犬フェス：https://www.city.funabashi.lg.jp/shisetsu/toshokankominkan/0002/0003/0003/p149667.html（404）
 - 第49回 八街市産業まつり：https://www.city.yachimata.lg.jp/soshiki/19/44995.html（404）
 - 港町バル in クリスマスマーケット：https://www.choshikanko.com/event/0414/（404）
-- 代々木公園 クリスマスリースづくりとどんぐり工作：https://www.tokyo-park.or.jp/park/yoyogi/news/2026/12_6_pm.html（TimeoutError）
-- 玉原高原スノーシューハイク：https://event.montbell.jp/plan/disp_access.php?event_no=S10S02（URLError）
 - Let It Glow -A Winter Gift-：https://tokorozawa-sakuratown.com/event_all/lightup26.html（ConnectionResetError）
-- ホテルグリーンプラザ軽井沢 あそぼっ!ランド：https://www.omochaoukoku.com/karuizawa/（URLError）
 - おひなさまと浮世絵の源氏絵：https://www.seikado.or.jp/exhibition/schedule/（URLError）
 - 都筑民家園 ひな祭りお茶会：https://tminkaen.org/events/event_6728?mc_id=4280（404）
 - チョット昔のお正月遊び：https://tminkaen.org/events/event_6722?cid=mc_mini_widget-2&dy=&mc_id=4276&month=9&yr=2026（404）
