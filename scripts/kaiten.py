@@ -105,7 +105,7 @@ def svg(ic, c="gi"):
     return f'<svg class="{c}" viewBox="0 0 24 24" aria-hidden="true">{ICON[ic]}</svg>'
 
 
-HATSU = re.compile(r"(関東|首都圏|東日本|日本|国内|東京|都内|神奈川|横浜|埼玉|千葉|茨城|栃木|群馬|渋谷|新宿|銀座|池袋|リンクス|AOYAMA|青山|SHIBUYA|IKEBUKURO|[^\s「」、。・]{1,4}[府県市])初(?:出店|上陸|進出)?|初出店|初上陸|1号店|一号店")
+HATSU = re.compile(r"(関東|首都圏|東日本|日本|国内|東京|都内|神奈川|横浜|埼玉|千葉|茨城|栃木|群馬|渋谷|新宿|銀座|池袋|リンクス|AOYAMA|青山|SHIBUYA|IKEBUKURO|[^\s「」、。・≪≫《》【】（）()！!？?｜|＜＞<>]{1,4}[府県市])初(?:出店|上陸|進出)?|初出店|初上陸|1号店|一号店")
 
 
 def hatsu(x):
@@ -125,6 +125,42 @@ def is_chain(x):
 
 # 11/19 関西（usagi tools/kaiten/build.py）と同じ：お店の入る建物・場所の写真（data/venue_photos.json・目で選んだ物）。
 # 合う物だけ付ける（チェーン・場所の分からない店は付けない＝違う写真を出さない）。足す時は data/kaiten_venue_match.json に1行［正規表現・写真の名前・札］。
+# 12/11 夜（owner「また穴あったのか・全て無くせ」）：夜や集める機械の中のメモ（不明・未確認・要確認…）がお客さんのページに約300か所出ていた → 読み込んだ所で必ず落とす
+_MEMO = re.compile(r"未確認|要確認|未照合|不明|確認中|発表なし|ではなく|と区別|同時予定|通常案内")
+def mclean(v):
+    if isinstance(v, str) and not v.startswith("http"): v = re.sub(r"[\U0001F000-\U0001FAFF\ufe0f\x00-\x08\x0b\x0c\x0e-\x1f]", "", v)   # 12/12 絵文字（📢）は落とす
+    if isinstance(v, str) and len(v) < 140 and not v.startswith("http"):   # 12/12 変さがし：絵文字を落とす・閉じるかっこだけ余った物（「…1-7-1、総支配人:○○)のレストラン…」）は その区切りの前まで
+        _d = 0
+        for _i, _c in enumerate(v):
+            if _c in "（(": _d += 1
+            elif _c in "）)":
+                _d -= 1
+                if _d < 0: v = v[:_i]; v = v.rsplit("、", 1)[0] if "、" in v else v; break
+    if isinstance(v, str) and len(v) < 90 and "徒歩" in v:   # 12/12 変さがし：場所に「(駅 徒歩3分)・同じ住所の切れはし」が付いた物は かっこの前まで
+        v = re.sub(r"\s*[(（][^()（）]*徒歩[^()（）]*[)）]\s*・.*$", "", v)
+    if isinstance(v, str) and len(v) < 140 and v.endswith(("、", "・")): v = v.rstrip("、・")   # 12/12 本番読み：文の終わりに「、」だけ残る
+    _m = re.match(r"^[^(（]{2,40}[(（]((?:東京都|北海道|(?:京都|大阪)府|[^\s()（）]{2,3}県)[^()（）]{4,})$", v) if isinstance(v, str) else None
+    if _m: v = _m.group(1).rsplit(" ", 1)[0] if " " in _m.group(1) else _m.group(1)   # 12/12 本番読み：「店名(神奈川県相模原市… コーナン相模原小山モー」＝場所に店名＋切れた住所 → 住所だけ
+    if isinstance(v, str) and not v.startswith("http") and v.count("（") + v.count("(") > v.count("）") + v.count(")"):   # 12/12 変さがし：途中で切れたかっこ（「定休日月曜日(」）は かっこの前で止める
+        v = v[:max(v.rfind("（"), v.rfind("("))].rstrip(" ・、/／")
+    if not isinstance(v, str) or not (_MEMO.search(v) or "未定" in v or "・・" in v or v.endswith("・")) or re.search(r"所有者不明|行方不明", v): return v
+    v = re.sub(r"[、・]?\s*(?:枝番|番地)未定", "", v)
+    def _par(m):
+        segs = [s for s in re.split(r"[・、]", m.group(2)) if s.strip() and not _MEMO.search(s)]
+        return (m.group(1) + "・".join(segs) + m.group(3)) if segs else ""
+    v = re.sub(r"([（(])([^（）()]*)([）)])", _par, v)
+    out = []
+    for sent in re.split(r"(?<=。)", v):
+        if not _MEMO.search(sent): out.append(sent); continue
+        sep = "、" if "、" in sent else "・"
+        _cl = [c for c in re.split(r"、", sent.rstrip("。")) if not re.search(r"[はがも]\s*(?:不明|未確認|要確認|未照合|確認中)\s*$", c)]   # 12/12「混雑の時間帯・駐車場は不明」は 丸ごと落とす（前は「混雑の時間帯」だけ残った）
+        keep = [s for c in _cl for s in re.split(r"[・／]", c) if s.strip() and not _MEMO.search(s)]
+        if keep: out.append(sep.join(keep) + ("。" if sent.endswith("。") else ""))
+    return re.sub(r"・{2,}", "・", "".join(out)).strip(" ・、")
+def mclean_all(o):
+    if isinstance(o, dict): return {k: (mclean_all(x) if k not in ("u", "n", "id", "img", "src") else x) for k, x in o.items()}
+    if isinstance(o, list): return [mclean_all(x) for x in o]
+    return mclean(o)
 VPH = json.load(open(os.path.join(ROOT, "data", "venue_photos.json"), encoding="utf-8"))
 VMATCH = [(re.compile(a), b, c) for a, b, c in json.load(open(os.path.join(ROOT, "data", "kaiten_venue_match.json"), encoding="utf-8"))]
 
@@ -588,6 +624,8 @@ def quick_next(x, sb, sc, nb, pages, items):
         if len(pick) >= 3: break
         if slug(y) in pages and y not in pick: pick.append(y)
     if not pick: return ""
+    if any(y.get("k") == "close" for y in pick):   # 12/11 夜：閉店の店が並ぶのに見出しが「新しく開くお店」だった
+        hd = "近くのお店の開店・閉店" if hd.startswith("近く") else f'{x["p"]}のお店の開店・閉店'
     li = ""
     for y in pick:
         dy = datetime.date.fromisoformat(y["d"])
@@ -629,7 +667,7 @@ def shosai(n, d=""):
     import unicodedata
     if _SHOSAI is None:
         try:
-            _SHOSAI = json.load(open(os.path.join(ROOT, "data", "kaiten_shosai.json"), encoding="utf-8"))["items"]
+            _SHOSAI = mclean_all(json.load(open(os.path.join(ROOT, "data", "kaiten_shosai.json"), encoding="utf-8"))["items"])
         except Exception:
             _SHOSAI = {}
     k = re.sub(r"[\s・　]", "", unicodedata.normalize("NFKC", n)).lower()
@@ -677,11 +715,14 @@ def store_page(x, shell, near, nb=None):
         rows.append(("営業時間", E(x["tm"])))
     if x.get("end"):
         e = datetime.date.fromisoformat(x["end"]); rows.append(("いつまで", E(wdate(e))))
-    rows.append(("ジャンル", E(g)))
+    if g and g != "その他":   # 12/11「その他」だけの行は何も伝えない
+        rows.append(("ジャンル", E(g)))
     # 12/5 【夜 開店 詳しく】（kanri/yoru/kaiten_shosai.py）：オープン記念・駐車場・チラシ・営業時間を名前で付ける
     _sh = shosai(x["n"], x.get("d", ""))
     if _sh.get("tm") and not x.get("tm"):
         rows.insert(-1, ("営業時間", E(_sh["tm"])))
+    if _sh.get("what"):  # 12/11 【夜 開店 詳しく】7つ目：その店だけの事（公式の発表から夜が調べた1〜2文）
+        rows.insert(0, ("どんな店", E(_sh["what"])))
     if _sh.get("perk"):
         rows.append(("オープン記念", E(_sh["perk"])))
     if _sh.get("park"):
@@ -738,23 +779,27 @@ def store_page(x, shell, near, nb=None):
                  f'<p class="sp-chk">駅と建物は、{E(srcname)}の発表に書かれた物です。</p>'
                  f'<p class="sp-more"><a href="https://www.google.com/maps/dir/?api=1&amp;destination={dq}" target="_blank" rel="noopener" data-k="1店｜行き方">いる場所からの道順を地図アプリで見る →</a></p></section>')
     sb, sc = nb or ([], [])
+    def _ls(ys):  # 12/11 ほかの店は全文のカードではなく、日と名前だけの短いリンク（そのページだけの字の割合を上げる）
+        o = ""
+        for y in [y for y in ys if isinstance(y, dict)][:5]:
+            dy = datetime.date.fromisoformat(y["d"])
+            o += f'<li><a href="/kaiten/{slug(y)}" data-k="1店｜同じ建物・近く">{dy.month}/{dy.day} {E(y["n"])}</a></li>'
+        return '<ul class="sp-ls" style="list-style:none;margin:6px 0 0;padding:0;line-height:2.4">' + o + "</ul>"
     # 12/5 同じ店の2件目（店名の書き方違い・同じ日）は「同じ時期に開くお店」に出さない（関西と同じ）
     _dup = lambda y: y.get("d") == x.get("d") and re.sub(r"\s", "", y.get("n", ""))[:3] == re.sub(r"\s", "", x["n"])[:3]
     sb = [y for y in sb if not (isinstance(y, dict) and _dup(y))]; sc = [y for y in sc if not (isinstance(y, dict) and _dup(y))]
     rng = f"{x['n']}の{'閉店' if x['k'] == 'close' else 'オープン'}の日（{fz or f'{d.month}月{d.day}日'}）の前後{NEAR_DAYS}日に"
     if sb:
         body += (f'<section class="sp-sec"><h2>同じ建物（{E(bld)}）で同じ時期に開くお店</h2><p class="sp-chk">{E(rng)}、同じ建物で開く・閉まるお店です。</p>'
-                 + "".join(card(y) for y in sb) + "</section>")
+                 + _ls(sb) + "</section>")
     if sc:
         body += (f'<section class="sp-sec"><h2>{E(city2)}で同じ時期に開くお店</h2><p class="sp-chk">{E(rng)}、同じ{E(city2)}で開く・閉まるお店です。</p>'
-                 + "".join(card(y) for y in sc) + "</section>")
+                 + _ls(sc) + "</section>")
     mk, mu, mn = machi_nums(pl2)
     if mn:  # 12/4 この街の数字（街のページの数字をそのまま・1〜2行。関西と同じ）
         body += (f'<section class="sp-sec"><h2>この街の数字</h2><p class="sp-chk">{E(mn)}（国の地価公示などの公式の数字）</p>'
                  f'<p class="sp-more"><a href="{mu}" data-k="1店｜この街の数字">{E(mk)}の家と土地の相場も見る →</a></p></section>')
-    body += shop_links(x)
-    if near:
-        body += (f'<section class="sp-sec"><h2>{E(x["p"])}のほかの新しいお店</h2>' + "".join(near) + "</section>")
+    # 12/11 関西と同じ：店名で楽天・Yahoo を検索する広告リンク（shop_links）と、府県のほかの店のカードをやめた＝同じ文・広告だけのページの山に見える元
     pk = {"東京": "tokyo", "神奈川": "kanagawa", "埼玉": "saitama", "千葉": "chiba", "茨城": "ibaraki", "栃木": "tochigi", "群馬": "gunma"}.get(x["p"])
     if pk:  # 下の「あわせて見る」は一覧と同じ物がそのまま付くので、ここは府県のおでかけへの1本だけ
         body += f'<p class="sp-more"><a href="/odekake-{pk}" data-k="1店｜府県のおでかけ">{E(x["p"])}のおでかけ先も見る →</a></p>'
@@ -830,7 +875,7 @@ def store_page(x, shell, near, nb=None):
 
 
 def build():
-    items = json.load(open(DATA, encoding="utf-8"))["items"]
+    items = mclean_all(json.load(open(DATA, encoding="utf-8"))["items"])
     for _x in items:  # 12/11 集めた時に80字で切れた題（「…」で終わる）は、切れた最後の句を落として出す（途中で切れた文を見せない）
         _p = _x.get("pt") or ""
         if _p.endswith("…"):

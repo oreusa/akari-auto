@@ -321,6 +321,11 @@
    "day": "2026-12-09",
    "item": "hp",
    "what": "検索の入口 /christmas の説明に、催しの名前を3つ入れた（scripts/shin_nenmatsu.py）"
+  },
+  {
+   "day": "2026-12-11",
+   "item": "toukou",
+   "what": "12/12 のくらべた話を Threads 13:45（中央値9）→ 07:45 へ移した（台帳の指令・本数は同じ）"
   }
  ]
 }

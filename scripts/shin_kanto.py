@@ -291,10 +291,18 @@ def write(fname, url, title, cfg, data, js, desc):
     head = (f'<meta name="description" content="{html.escape(desc)}">' +
             f'<link rel="canonical" href="{SITE}{url}"><meta property="og:title" content="{html.escape(title.split("｜")[0])}">'
             f'<meta property="og:image" content="{SITE}/og-v10.png"><meta property="og:url" content="{SITE}{url}">')
+    if url == "/":  # 12/11 表紙に「このサイトは何か」を機械に伝える印（関西 tools/shin/build.py と同じ）
+        head += '<script type="application/ld+json">' + json.dumps([
+            {"@context": "https://schema.org", "@type": "WebSite", "name": "LIFE NOTE", "alternateName": ["ライフノート", "LIFE NOTE 関東"], "url": SITE + "/", "inLanguage": "ja", "description": desc},
+            {"@context": "https://schema.org", "@type": "Organization", "name": "LIFE NOTE 編集部", "url": SITE + "/",
+             "sameAs": [x[1] for x in ((data.get("sns") if isinstance(data, dict) else None) or cfg.get("sns") or [])]}], ensure_ascii=False) + '</script>'
     page = (TPL.replace("__TITLE__", html.escape(title)).replace("__HEAD__", head).replace("__CFG__", J(cfg)).replace("__DATA__", J(data))
             .replace("__CV__", ver("shin.css")).replace("__JV__", ver("shin.js")).replace("__PAGE__", js).replace("__PV__", ver(js + ".js")))
     # 11/20 検索の機械にも中身とリンクが見えるように、ページの下の「一覧」を HTML のまま（scripts/shin/ix.py・関西と同じ）
-    page = page.replace('<div id="app"></div>', '<div id="app">' + PRE(data) + '</div>' + IX(fname[:-5], data, S), 1)
+    # 12/11 MENU は JS が描く＝HTML に a が無い → 全部の一覧への a を HTML のまま置く（関西 tools/shin/build.py と同じ）
+    _nv = '<section class="ix nv" aria-label="ページの一覧"><details><summary>LIFE NOTE のページ一覧</summary><ul>' + ''.join(
+        f'<li><a href="{u}">{html.escape(t)}</a></li>' for t, u in [['トップ', '/']] + [x[:2] for k in MENUS for x in MENUS[k]]) + '</ul></details></section>'
+    page = page.replace('<div id="app"></div>', '<div id="app">' + PRE(data) + '</div>' + IX(fname[:-5], data, S) + _nv, 1)
     dst = os.path.join(S, fname)
     if os.path.exists(dst):
         old = open(dst, encoding="utf-8").read()
@@ -651,7 +659,7 @@ def main():
                 out += z
             return (out or d[:100].rstrip("、 ") + "…").strip()
         kt = []
-        for x in sorted([x for x in rd("data", "kaiten.json")["items"] if K.bucket(x)], key=lambda x: x["d"]):
+        for x in sorted([x for x in K.mclean_all(rd("data", "kaiten.json")["items"]) if K.bucket(x)], key=lambda x: x["d"]):
             b = K.bucket(x); g, _ = K.genre(x); h = K.hatsu(x); v = K.vphoto(x); d = datetime.date.fromisoformat(x["d"])
             lab = {"open": "開店", "pop": "期間限定", "close": "閉店"}[x["k"]]
             wd = "月火水木金土日"[d.weekday()]

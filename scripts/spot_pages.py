@@ -200,11 +200,15 @@ for _x in _ms:
                       q=_q, place=_q, id=hashlib.md5(_k.encode()).hexdigest()[:8], pc="#C0532B"))
     _mo = {k: v for k, v in (("price", _x.get("fee")), ("note", (_x.get("note") or "").rstrip("。") + "。" if _x.get("note") else "")) if v}
     if _mo and _k not in MORE: MORE[_k] = _mo
+_MMEMO = re.compile(r"未確認|要確認|未照合|不明|確認中|発表なし|未発表|情報なし|案内なし|記載なし|明記なし")   # 12/12 穴さがし：夜のメモ（「休み：個別休止日の発表なし」）は文ごと落とす
+def _mmc(v):
+    if not isinstance(v, str) or not _MMEMO.search(v): return v
+    return "".join(s for s in re.split(r"(?<=。)", v) if s.strip() and not _MMEMO.search(s)).strip()
 # 11/27 夜が公式で確かめた時間・料金・駐車場・注意（data/odekake_more.json・scripts/yoru_more.py で【夜 1件の中身】の関東の行から作る）を一番上に
 try:
     for _nm, _r in json.load(open(os.path.join(R, "data", "odekake_more.json"), encoding="utf-8")).get("rows", {}).items():
         _k = re.sub(r"\s+", "", _nm); _m = dict(MORE.get(_k, {}))
-        _m.update({k: _r[k] for k in ("time", "price", "park", "note", "links") if _r.get(k)}); MORE[_k] = _m
+        _m.update({k: _mmc(_r[k]) for k in ("time", "price", "park", "note", "links") if _r.get(k) and _mmc(_r[k])}); MORE[_k] = _m
 except FileNotFoundError: pass
 except Exception as _x: print("odekake_more.json を読めなかった", _x)
 # 12/7 次の一歩（owner が貼った「買うまでの道」）：1件ページの最後に、その街を「わたしの街」にするボタンを1つ。トップの「わたしの街」と同じ tn_mine に入れる（関西と同じ）

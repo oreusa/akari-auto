@@ -200,6 +200,10 @@ jobs:
         run: python3 scripts/katachi.py site || true
       - name: 薄い季節の1件ページを検索に出さない（12/5 sm-status で本文600字未満が関東121。関西 usagi tools/seo/usuku_kisetsu.py の写し）
         run: python3 scripts/usuku_kisetsu.py site "$(echo ${LIFE_BASE:-https://kanto.townnote.app} | sed 's#https://##')" || true
+      - name: 穴さがし・変さがし（12/12 owner「いいきれないなら仕組み探していけ」。本番に出す物そのものを全ページ数える → data/ana-kanto.txt。月の機械が読む。失敗してもHPは出す）
+        run: |
+          (date -u +"%Y-%m-%dT%H:%MZ"; python3 scripts/ana.py /nonexistent site /nonexistent data/kaiten.json; python3 scripts/hen.py site 関東) > /tmp/ana-kanto.txt 2>&1 || true
+          head -60 /tmp/ana-kanto.txt || true
       - name: お客さんに見せてはいけない言葉が無いか（11/9 オーナー「燈？」「なんか対策ないの」→ 中の名前・変な言い方・作りかけの言葉が1つでもあれば、ここで止めて公開しない。言葉は scripts/ngwords.json）
         run: python3 scripts/ngcheck.py site
       - name: 公開する（Cloudflare Pages。鍵があるときだけ。アドレス lifenote.pages.dev と、前の usagi-life-notes.pages.dev にも同じ物）
@@ -243,6 +247,7 @@ jobs:
           git add notes/seichou.md data/seichou.json notes/gakushu.md data/gakushu.json data/shirei.json data/manabi.json data/yatta.json 2>/dev/null || true
           git add notes/room-daihon.md data/room-log.json data/room-today.json 2>/dev/null || true
           git add data/postimg.json data/postimg-rule.json notes/postimg-sample.jpg 2>/dev/null || true
+          cp /tmp/ana-kanto.txt data/ana-kanto.txt 2>/dev/null && git add data/ana-kanto.txt || true
           git add data/page-stats.json data/link-ok.json data/townnotes-geo.json data/townnotes-geo-checked.json data/kansai-yado.json data/kanto-yado.json data/venue_photos.json data/auto_tried.json site/assets/ph data/tanka.json data/kaiten.json data/kaiten_ogp.json data/odekake_ogp.json data/odekake_urls.json data/kaiten-seen-kanto.json data/kaimawari.json data/furusato.json data/present.json data/price-history.json data/nesage.json data/honto.json data/okaimono_img.json data/koe.json data/note-history.json 2>/dev/null || true
           if git diff --cached --quiet; then echo "変更なし"; exit 0; fi
           git commit -m "ページの数とリンクの確かめを記録"
