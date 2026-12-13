@@ -21,6 +21,8 @@ BANNED = [
     (re.compile(r"hb\.afl\.rakuten|px\.a8\.net", re.I), "アフィリエイトリンクを直接書かない（{{LINK}} と書き、link に入れる）"),
     (re.compile(r"(?<!ガス)燈(?=が|は|の|も|で|に|と|より)"), "中の名前（燈）をお客さんに見せない（11/9 オーナー「燈？」「頭悪いやろこれ」。「毎日記録しています」のように主語なしで書く）"),
 ]
+# 12/13 機械っぽい言葉（関西 usagi tools/book/gate.py の SLOP_BAD と同じ）。1本目だけ見る。
+SLOP_BAD = re.compile(r"魅力満載|魅力たっぷり|話題の|必見|楽しめます|ぜひ|いかがでしょうか|いかがでしたか|大人気|行列必至|絶景")
 ASOF_RE = re.compile(r"(\d{1,2})/(\d{1,2})時点")
 SLOT_RE = re.compile(r"^([01]\d|2[0-3]):[0-5]\d$")
 
@@ -202,6 +204,10 @@ def post_problems(p):
             out.append("link.type は ichiba・travel・a8・amazon のどれか")
     for ch in ("x", "threads"):
         out += _texts_problems(p.get(ch), ch, bool(link))
+        _t0 = (p.get(ch) or [""])[0] if isinstance(p.get(ch), list) else ""
+        _m = SLOP_BAD.search(_t0 or "")
+        if _m:
+            out.append(f"{ch}：機械っぽい言葉「{_m.group(0)}」（何があるか・いつ・いくら に言い換える。12/13 関西の門と同じ）")
         texts = p.get(ch) or []
         if link and isinstance(texts, list):
             joined = "\n".join(texts)

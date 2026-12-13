@@ -130,6 +130,8 @@ const ADS_HEAD = '<meta name="google-adsense-account" content="ca-' + ADS_PUB + 
 const GVERIFY = ["google89ea47473ae57497.html", "googleb251a60e7b6fcfa1.html"]; // 12/11 2つ目＝Search Console を機械が読むためのアカウントの印
 export async function onRequest(ctx) {
   const { request } = ctx;
+  // 12/13 夜の Google調べ：/kyu/（作り直す前の古いページ 約1,400枚）が今のページと同じ中身で開ける → 検索に載せない印（人は今まで通り開ける）
+  if (new URL(request.url).pathname.startsWith("/kyu/")) { const k0 = await onRequest0(ctx); const k1 = new Response(k0.body, k0); k1.headers.set("X-Robots-Tag", "noindex, follow"); return k1; }
   if (request.headers.get("x-tn-host")) return onRequest0(ctx);
   const url = new URL(request.url);
   const gh = request.method === "GET" || request.method === "HEAD";
@@ -137,6 +139,10 @@ export async function onRequest(ctx) {
   if (url.pathname === "/ads.txt") return new Response(ADS_TXT, { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=3600" } });
   const gv = url.pathname.match(/^\/(google[0-9a-f]{8,32}\.html)$/);
   if (gv) return GVERIFY.includes(gv[1]) ? new Response("google-site-verification: " + gv[1], { headers: { "content-type": "text/html; charset=utf-8" } }) : new Response("Not Found", { status: 404 });
+  // 12/13 Google 対策：Cloudflare が配るたびにできる下書きの写し（<番号>.lifenote-kanto.pages.dev など）は本物と同じ中身なので、検索に載せない印を付ける（本番の入口 x-tn-host は上で返しているので触らない）
+  if (url.hostname.endsWith(".pages.dev") && url.hostname !== "lifenote-kanto.pages.dev") {
+    const r0 = await onRequest0(ctx); const r1 = new Response(r0.body, r0); r1.headers.set("X-Robots-Tag", "noindex, nofollow"); return r1;
+  }
   const res = await onRequest0(ctx);
   if (request.method === "GET" && (res.headers.get("content-type") || "").includes("text/html")) {
     return new HTMLRewriter().on("head", { element(e) { e.append(ADS_HEAD, { html: true }); } }).transform(res);

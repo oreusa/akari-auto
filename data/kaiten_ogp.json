@@ -7,7 +7,7 @@
 },
 "https://bono-sagamiono.jp/floorguide/detail/?scd=000236": {
 "err": "HTTP Error 403: Forbidden",
-"tried": "2026-12-10"
+"tried": "2026-12-13"
 },
 "https://corp.ankerjapan.com/news/661": {
 "desc": "",
@@ -43,7 +43,7 @@
 "desc": "",
 "img": "",
 "site": "mes.premiumoutlets.co.jp",
-"tried": "2026-12-10"
+"tried": "2026-12-13"
 },
 "https://mitsui-shopping-park.com/lalaport/ebina/openrenewal/3634444.html": {
 "desc": "",
@@ -132,6 +132,18 @@
 "https://mitsui-shopping-park.com/lalaport/kashiwa/openrenewal/3717322.html": {
 "desc": "",
 "img": "https://mitsui-shopping-park.com/lalaport/kashiwa/openrenewal/3717322/image1.jpg",
+"site": "ららぽーと柏の葉",
+"tried": "2026-12-12"
+},
+"https://mitsui-shopping-park.com/lalaport/kashiwa/openrenewal/3717475.html": {
+"desc": "",
+"img": "https://mitsui-shopping-park.com/lalaport/kashiwa/openrenewal/3717475/image1.jpg",
+"site": "ららぽーと柏の葉",
+"tried": "2026-12-12"
+},
+"https://mitsui-shopping-park.com/lalaport/kashiwa/openrenewal/3717557.html": {
+"desc": "",
+"img": "https://mitsui-shopping-park.com/lalaport/kashiwa/openrenewal/3717557/image1.jpg",
 "site": "ららぽーと柏の葉",
 "tried": "2026-12-12"
 },
@@ -300,49 +312,49 @@
 "desc": "",
 "img": "",
 "site": "ppih.co.jp",
-"tried": "2026-12-10"
+"tried": "2026-12-13"
 },
 "https://ppih.co.jp/news/pdf/261113_news_takaido.pdf": {
 "desc": "",
 "img": "",
 "site": "ppih.co.jp",
-"tried": "2026-12-10"
+"tried": "2026-12-13"
 },
 "https://ppih.co.jp/news/pdf/news261116_rhkitashinjyuku.pdf": {
 "desc": "",
 "img": "",
 "site": "ppih.co.jp",
-"tried": "2026-12-10"
+"tried": "2026-12-13"
 },
 "https://ppih.co.jp/news/pdf/news261124_yokodai.pdf": {
 "desc": "",
 "img": "",
 "site": "ppih.co.jp",
-"tried": "2026-12-10"
+"tried": "2026-12-13"
 },
 "https://prtimes.jp/a/?c=13326&f=d13326-343-0b8d223100507099c6ca989c3d7dc446.pdf&r=343": {
 "desc": "",
 "img": "",
 "site": "PR TIMES",
-"tried": "2026-12-10"
+"tried": "2026-12-13"
 },
 "https://prtimes.jp/a/?c=147432&f=d147432-50-ba61709005e88087925e59de448c682a.pdf&r=50": {
 "desc": "",
 "img": "",
 "site": "PR TIMES",
-"tried": "2026-12-10"
+"tried": "2026-12-13"
 },
 "https://prtimes.jp/a/?c=189841&f=d189841-10-1d3c145968a5c603936fe3c64147425b.pdf&r=10": {
 "desc": "",
 "img": "",
 "site": "PR TIMES",
-"tried": "2026-12-10"
+"tried": "2026-12-13"
 },
 "https://prtimes.jp/a/?c=38980&f=d38980-442-038c1c62e26b5c992f3920d3ac53574c.pdf&r=442": {
 "desc": "",
 "img": "",
 "site": "PR TIMES",
-"tried": "2026-12-10"
+"tried": "2026-12-13"
 },
 "https://prtimes.jp/a/?c=38980&f=d38980-446-12c7f3fd29bcfca6b308e30b7f2b4dd5.pdf&r=446#page=1": {
 "desc": "",
@@ -961,6 +973,12 @@
 "img": "https://prcdn.freetls.fastly.net/release_image/182170/24/182170-24-2f5e65e6caacd0fc0f598e5531721be4-3200x2133.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
 "site": "PR TIMES",
 "tried": "2026-12-04"
+},
+"https://prtimes.jp/main/html/rd/p/000000025.000054079.html": {
+"desc": "チラクシー株式会社のプレスリリース（2026年12月12日 16時04分）【CHILLAXY】9月4日から新宿・歌舞伎町にCBD専門店「CHILLAXY CBD LOUNGE」をグランドオープン",
+"img": "https://prcdn.freetls.fastly.net/release_image/54079/25/54079-25-cde30f286eeaeebc3b52169a93de82e9-3900x2601.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+"site": "PR TIMES",
+"tried": "2026-12-12"
 },
 "https://prtimes.jp/main/html/rd/p/000000025.000129366.html": {
 "desc": "株式会社Mostfunのプレスリリース（2026年11月25日 10時10分）Mostfun初のイタリアン「魚とワイン BiBi」11月29日池袋にオープン",
@@ -1665,7 +1683,7 @@
 "tried": "2026-12-04"
 },
 "https://prtimes.jp/main/html/rd/p/000000187.000145570.html": {
-"desc": "株式会社ロイヤルマイルのプレスリリース（2026年12月2日 09時30分）【パフェのような華やかさ、デザートのような贅沢さ】最高金賞の完熟苺を使用した「ストロベリーベルベット」を公開！本日12月2日グランドオープン\u0000\u0000の「BAR 大塚 ウイスキーサロン」で季節限定提供！",
+"desc": "株式会社ロイヤルマイルのプレスリリース（2026年12月2日 09時30分）【パフェのような華やかさ、デザートのような贅沢さ】最高金賞の完熟苺を使用した「ストロベリーベルベット」を公開！本日12月2日グランドオープンの「BAR 大塚 ウイスキーサロン」で季節限定提供！",
 "img": "https://prcdn.freetls.fastly.net/release_image/145570/187/145570-187-b5c79d77352e13ad7fe53e937df2d161-1600x900.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
 "site": "PR TIMES",
 "tried": "2026-12-04"
@@ -1965,7 +1983,7 @@
 "tried": "2026-12-04"
 },
 "https://prtimes.jp/main/html/rd/p/000000386.000053263.html": {
-"desc": "株式会社SANKO MARKETING FOODSのプレスリリース（2026年11月17日 10時00分）“ボロボロになっても守りたかった味がある” 10年の歴史とともに、香川仕込みの味とこだわりの「だし」を承継し、『うどん038』第2章へ。11月23日、多店舗\u0000\u0000展開1号店「東池袋店」グランドオープン",
+"desc": "株式会社SANKO MARKETING FOODSのプレスリリース（2026年11月17日 10時00分）“ボロボロになっても守りたかった味がある” 10年の歴史とともに、香川仕込みの味とこだわりの「だし」を承継し、『うどん038』第2章へ。11月23日、多店舗展開1号店「東池袋店」グランドオープン",
 "img": "https://prcdn.freetls.fastly.net/release_image/53263/386/53263-386-ba520d79ee691673a88058a619a2d25f-1000x667.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
 "site": "PR TIMES",
 "tried": "2026-12-04"
@@ -2055,7 +2073,7 @@
 "tried": "2026-12-04"
 },
 "https://prtimes.jp/main/html/rd/p/000000442.000038980.html": {
-"desc": "株式会社ビーケー・ジャパンのプレスリリース（2026年11月6日 11時00分）バーガーキング®が全国400店を突破！福島県に初上陸！11月27日オープンの福島県伊達市「イオンモール伊達店」含め11月から12月中旬に一挙16店を新規出店！2028年600店舗に向けて出店を加\u0000\u0000速！",
+"desc": "株式会社ビーケー・ジャパンのプレスリリース（2026年11月6日 11時00分）バーガーキング®が全国400店を突破！福島県に初上陸！11月27日オープンの福島県伊達市「イオンモール伊達店」含め11月から12月中旬に一挙16店を新規出店！2028年600店舗に向けて出店を加速！",
 "img": "https://prcdn.freetls.fastly.net/release_image/38980/442/38980-442-b2f89145c7bb0b03a20e8f0c95a9fdef-1280x720.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
 "site": "PR TIMES",
 "tried": "2026-12-04"
@@ -2073,7 +2091,7 @@
 "tried": "2026-12-04"
 },
 "https://prtimes.jp/main/html/rd/p/000000449.000037031.html": {
-"desc": "株式会社資さんのプレスリリース（2026年12月9日 15時00分）千葉県内7店舗目！北九州のソウルフード資さんうどんは「資さんうどん 千葉千城台店」を2027/1/14（木）午前8時～グランドオープン！24時間いつでも、美味しいお食事と笑顔で幸せをお届けしま\u0000\u0000す 。",
+"desc": "株式会社資さんのプレスリリース（2026年12月9日 15時00分）千葉県内7店舗目！北九州のソウルフード資さんうどんは「資さんうどん 千葉千城台店」を2027/1/14（木）午前8時～グランドオープン！24時間いつでも、美味しいお食事と笑顔で幸せをお届けします 。",
 "img": "https://prcdn.freetls.fastly.net/release_image/37031/449/37031-449-2424bf7154423ae04c76776b830cd36f-1500x891.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
 "site": "PR TIMES",
 "tried": "2026-12-09"
@@ -2475,7 +2493,7 @@
 "tried": "2026-12-04"
 },
 "https://prtimes.jp/main/html/rd/p/000001121.000099487.html": {
-"desc": "フィットイージー株式会社のプレスリリース（2026年11月19日 13時30分）【有賀園ゴルフのフランチャイズ1号店がオープン】毎日をアップデートする楽しいから自然と通いたくなる新拠点！ゴルフ・サウナ・FIT-BEAUTY完備！FIT-EASY 有賀園千葉店がプレオー\u0000プンしました",
+"desc": "フィットイージー株式会社のプレスリリース（2026年11月19日 13時30分）【有賀園ゴルフのフランチャイズ1号店がオープン】毎日をアップデートする楽しいから自然と通いたくなる新拠点！ゴルフ・サウナ・FIT-BEAUTY完備！FIT-EASY 有賀園千葉店がプレオープンしました",
 "img": "https://prcdn.freetls.fastly.net/release_image/99487/1121/99487-1121-3896abf8eb33708dc3dd788d3b5c84b0-3900x2603.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
 "site": "PR TIMES",
 "tried": "2026-12-04"
@@ -2523,7 +2541,7 @@
 "tried": "2026-12-04"
 },
 "https://prtimes.jp/main/html/rd/p/000001286.000035909.html": {
-"desc": "株式会社オールハーツ・カンパニーのプレスリリース（2026年11月26日 10時20分）【千葉県千葉市に初出店！千葉中央駅す\u0000ぐ】コンパクト型の店舗モデルを起用した「ハートブレッドアンティーク 千葉中央店」が新規オープン！看板商品『マジカルチョコリング』をはじめ店舗限定のキューブパンを発売",
+"desc": "株式会社オールハーツ・カンパニーのプレスリリース（2026年11月26日 10時20分）【千葉県千葉市に初出店！千葉中央駅すぐ】コンパクト型の店舗モデルを起用した「ハートブレッドアンティーク 千葉中央店」が新規オープン！看板商品『マジカルチョコリング』をはじめ店舗限定のキューブパンを発売",
 "img": "https://prcdn.freetls.fastly.net/release_image/35909/1286/35909-1286-25c5be47b38f1d78de22fe203ffeea87-1834x1070.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
 "site": "PR TIMES",
 "tried": "2026-12-04"
@@ -2541,7 +2559,7 @@
 "tried": "2026-12-04"
 },
 "https://prtimes.jp/main/html/rd/p/000001309.000033462.html": {
-"desc": "ニラックス株式会社のプレスリリース（2026年11月24日 09時00分）【11/27リフレッシュOPEN‼】バラエティー豊かな食べ放題「ブッフェ エクスブルー ららぽーと横浜」にて、シズル感溢れる「グリルメニュー3種」が新登\u0000\u0000場！「プレミアムジェラート」も登場で魅力が倍増！",
+"desc": "ニラックス株式会社のプレスリリース（2026年11月24日 09時00分）【11/27リフレッシュOPEN‼】バラエティー豊かな食べ放題「ブッフェ エクスブルー ららぽーと横浜」にて、シズル感溢れる「グリルメニュー3種」が新登場！「プレミアムジェラート」も登場で魅力が倍増！",
 "img": "https://prcdn.freetls.fastly.net/release_image/33462/1309/33462-1309-872d66223d0e8893f562473c248b058b-1201x901.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
 "site": "PR TIMES",
 "tried": "2026-12-04"
@@ -2559,7 +2577,7 @@
 "tried": "2026-12-04"
 },
 "https://prtimes.jp/main/html/rd/p/000001351.000017643.html": {
-"desc": "株式会社 エーデルワイスのプレスリリース（2026年12月9日 09時30分）【焼き菓子専門店〈ビスキュイテリエ ブルトンヌ〉】濃厚な“ショコラづくし”と、華やかな“苺×紅茶”。毎年\u0000\u0000大人気のバレンタイン＆ホワイトデー限定クッキー缶2種がリニューアルして1月6日(水)より登場！",
+"desc": "株式会社 エーデルワイスのプレスリリース（2026年12月9日 09時30分）【焼き菓子専門店〈ビスキュイテリエ ブルトンヌ〉】濃厚な“ショコラづくし”と、華やかな“苺×紅茶”。毎年大人気のバレンタイン＆ホワイトデー限定クッキー缶2種がリニューアルして1月6日(水)より登場！",
 "img": "https://prcdn.freetls.fastly.net/release_image/17643/1351/17643-1351-ba958534d85236e4f1f2e593635dd6bb-1968x1410.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
 "site": "PR TIMES",
 "tried": "2026-12-09"
@@ -2818,11 +2836,11 @@
 },
 "https://store.united-arrows.co.jp/brand/glr/stores/gnk.html": {
 "err": "HTTP Error 403: Forbidden",
-"tried": "2026-12-10"
+"tried": "2026-12-13"
 },
 "https://store.united-arrows.co.jp/ua_columns/news/by/23505": {
 "err": "HTTP Error 403: Forbidden",
-"tried": "2026-12-10"
+"tried": "2026-12-13"
 },
 "https://stores.marugame.com/113251": {
 "desc": "丸亀製麺イオン三ツ境 | 神奈川県横浜市瀬谷区三ツ境7-1 | 丸亀製麺公式 - 讃岐釜揚げうどん,店舗,讃岐うどん,丸亀,うどん,Marugame,udon",
@@ -2999,7 +3017,7 @@
 "desc": "",
 "img": "",
 "site": "hellowork.mhlw.go.jp",
-"tried": "2026-12-10"
+"tried": "2026-12-13"
 },
 "https://www.jrccd.co.jp/nonowa/news/kunitachi/23886/": {
 "desc": "nonowa（ノノワ）公式サイト、nonowa 国立のご案内です。「緑×人×街 つながる」 中央線からはじまる、新しいライフスタイルを提案します。",
@@ -3033,7 +3051,7 @@
 },
 "https://www.perie.co.jp/files/upload/1794515031035649300.pdf": {
 "err": "<urlopen error timed out>",
-"tried": "2026-12-10"
+"tried": "2026-12-13"
 },
 "https://www.stepgolf.co.jp/news/2610161300": {
 "desc": "今年12月に、『ステップゴルフプラス川越駅前店』をグランドオープン予定です。 オープンに先駆けて、先行入会をスタートいたしました。",
