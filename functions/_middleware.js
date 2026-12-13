@@ -130,6 +130,8 @@ const ADS_HEAD = '<meta name="google-adsense-account" content="ca-' + ADS_PUB + 
 const GVERIFY = ["google89ea47473ae57497.html", "googleb251a60e7b6fcfa1.html"]; // 12/11 2つ目＝Search Console を機械が読むためのアカウントの印
 export async function onRequest(ctx) {
   const { request } = ctx;
+  // 12/13 夜の Google調べ：/kyu/（作り直す前の古いページ 約1,400枚）が今のページと同じ中身で開ける → 検索に載せない印（人は今まで通り開ける）
+  if (new URL(request.url).pathname.startsWith("/kyu/")) { const k0 = await onRequest0(ctx); const k1 = new Response(k0.body, k0); k1.headers.set("X-Robots-Tag", "noindex, follow"); return k1; }
   if (request.headers.get("x-tn-host")) return onRequest0(ctx);
   const url = new URL(request.url);
   const gh = request.method === "GET" || request.method === "HEAD";
