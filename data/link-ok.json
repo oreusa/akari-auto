@@ -101,6 +101,12 @@
   "sec": 1.7,
   "why": ""
  },
+ "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=109352": {
+  "at": "2026-12-13",
+  "ok": true,
+  "sec": 1.6,
+  "why": ""
+ },
  "https://chiai-knowledge.com/stamprally/": {
   "at": "2026-12-12",
   "ok": true,
@@ -2340,6 +2346,12 @@
   "sec": 1.0,
   "why": ""
  },
+ "https://shibukawa-foundation.or.jp/202610/machinakairumi.html": {
+  "at": "2026-12-13",
+  "ok": true,
+  "sec": 1.4,
+  "why": ""
+ },
  "https://shibuya-aonodokutsu.jp/": {
   "at": "2026-12-13",
   "ok": true,
@@ -2600,10 +2612,28 @@
   "sec": 0.2,
   "why": ""
  },
+ "https://www.city.atsugi.kanagawa.jp/soshiki/seishonenka/kagakukan/events/20153.html": {
+  "at": "2026-12-13",
+  "ok": true,
+  "sec": 2.2,
+  "why": ""
+ },
  "https://www.city.chiba.jp/keizainosei/keizai/kanko/makuharinazotokimeikyu.html": {
   "at": "2026-12-11",
   "ok": true,
   "sec": 0.9,
+  "why": ""
+ },
+ "https://www.city.chofu.lg.jp/100070/p060188.html": {
+  "at": "2026-12-13",
+  "ok": true,
+  "sec": 0.5,
+  "why": ""
+ },
+ "https://www.city.chofu.lg.jp/100070/p060190.html": {
+  "at": "2026-12-13",
+  "ok": true,
+  "sec": 0.6,
   "why": ""
  },
  "https://www.city.fuchu.tokyo.jp/art/tenrankai/kikakuten/2026_Postal-Art.html": {
@@ -2640,6 +2670,48 @@
   "at": "2026-12-11",
   "ok": true,
   "sec": 2.2,
+  "why": ""
+ },
+ "https://www.city.koto.lg.jp/380291/ekokkuru/event/r8/1/270109_ekokaruta.html": {
+  "at": "2026-12-13",
+  "ok": true,
+  "sec": 2.1,
+  "why": ""
+ },
+ "https://www.city.koto.lg.jp/380291/ekokkuru/event/r8/1/270110_kasaifuyudori.html": {
+  "at": "2026-12-13",
+  "ok": true,
+  "sec": 2.1,
+  "why": ""
+ },
+ "https://www.city.koto.lg.jp/380291/ekokkuru/event/r8/1/270123_huyunohoshizorakannboukai.html": {
+  "at": "2026-12-13",
+  "ok": true,
+  "sec": 1.0,
+  "why": ""
+ },
+ "https://www.city.koto.lg.jp/380291/ekokkuru/event/r8/1/270123_wakuwakukiyozumi.html": {
+  "at": "2026-12-13",
+  "ok": true,
+  "sec": 0.8,
+  "why": ""
+ },
+ "https://www.city.koto.lg.jp/380291/ekokkuru/event/r8/1/270130_mizubedebirdwatching.html": {
+  "at": "2026-12-13",
+  "ok": true,
+  "sec": 1.1,
+  "why": ""
+ },
+ "https://www.city.koto.lg.jp/380291/ekokkuru/event/r8/1/270130_sizennomegumimizo.html": {
+  "at": "2026-12-13",
+  "ok": true,
+  "sec": 0.9,
+  "why": ""
+ },
+ "https://www.city.koto.lg.jp/380291/ekokkuru/event/r8/1/270131_tsuchinonakanoikimono.html": {
+  "at": "2026-12-13",
+  "ok": true,
+  "sec": 2.1,
   "why": ""
  },
  "https://www.city.midori.gunma.jp/conodont": {
@@ -2682,6 +2754,12 @@
   "at": "2026-12-11",
   "ok": true,
   "sec": 2.7,
+  "why": ""
+ },
+ "https://www.city.sumida.lg.jp/eventcalendar/kankyo_chiiki/hosizorakansatsu.html": {
+  "at": "2026-12-13",
+  "ok": true,
+  "sec": 2.3,
   "why": ""
  },
  "https://www.city.tochigi.lg.jp/site/museum-tcam/92628.html": {
@@ -2955,6 +3033,12 @@
   "sec": 1.0,
   "why": ""
  },
+ "https://www.muse.pref.tochigi.lg.jp/event/experience.html": {
+  "at": "2026-12-13",
+  "ok": true,
+  "sec": 1.4,
+  "why": ""
+ },
  "https://www.nact.jp/artcommons/user/detail/80797": {
   "at": "2026-12-12",
   "ok": true,
@@ -3021,6 +3105,12 @@
   "sec": 1.3,
   "why": ""
  },
+ "https://www.pref.saitama.lg.jp/g2209/library-info/202612_saitamatokouku.html": {
+  "at": "2026-12-13",
+  "ok": true,
+  "sec": 1.9,
+  "why": ""
+ },
  "https://www.pref.saitama.lg.jp/g2213/library-info/20261024.html": {
   "at": "2026-12-12",
   "ok": true,
@@ -3029,6 +3119,12 @@
  },
  "https://www.pref.tochigi.lg.jp/c10/kouhou/kouhou/202610-12artm-kikaku.html": {
   "at": "2026-12-12",
+  "ok": true,
+  "sec": 0.4,
+  "why": ""
+ },
+ "https://www.pref.tochigi.lg.jp/m01/r8manabinomorinofuyuyasumi2.html": {
+  "at": "2026-12-13",
   "ok": true,
   "sec": 0.4,
   "why": ""
@@ -3175,6 +3271,12 @@
   "at": "2026-12-10",
   "ok": true,
   "sec": 1.1,
+  "why": ""
+ },
+ "https://www.tobu.co.jp/museum/information/2026/20261201.html": {
+  "at": "2026-12-13",
+  "ok": true,
+  "sec": 1.0,
   "why": ""
  },
  "https://www.tobuws.co.jp/storage/pdfs/6aaa33343de05.pdf": {
