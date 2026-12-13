@@ -65,7 +65,7 @@ def spec_for(post, day, slot, pk):
 
 
 EN = {"路線ごとの街ランキング": "KANTO TOWN RANKING", "ひと駅しらべ": "HITOEKI NOTE", "実家・空き家": "JIKKA NOTE",
-      "できる・開く": "NEW OPEN", "X速報": "NEW OPEN", "くらべた話": "KURABETA NOTE", "おでかけ": "WEEKEND"}
+      "できる・開く": "NEW OPEN", "X速報": "NEW OPEN", "開店速報": "NEW OPEN", "くらべた話": "KURABETA NOTE", "おでかけ": "WEEKEND"}
 PEN = {"東京": "TOKYO", "神奈川": "KANAGAWA", "千葉": "CHIBA", "埼玉": "SAITAMA", "茨城": "IBARAKI", "栃木": "TOCHIGI", "群馬": "GUNMA"}
 
 
