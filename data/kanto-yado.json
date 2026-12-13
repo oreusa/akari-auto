@@ -12386,5 +12386,75 @@
         "min": 6090
       }
     ]
+  },
+  "吉屋信子と宇野千代": {
+    "v": 2,
+    "t": "2026-12-13",
+    "ll": [
+      36.38244,
+      139.7341
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "かな半旅館",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D41393",
+        "km": 0.2,
+        "r": 4.6,
+        "rc": 138,
+        "min": 5600
+      },
+      {
+        "n": "business&activity chanvre(ホテル シャンブル)",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D181824",
+        "km": 1.1,
+        "r": 4.08,
+        "rc": 545,
+        "min": 5700
+      },
+      {
+        "n": "ホテルサンルート栃木",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D84757",
+        "km": 0.1,
+        "r": 4.01,
+        "rc": 835,
+        "min": 6200
+      }
+    ]
+  },
+  "キッズシアター「ムーミン谷とウィンターワンダーランド」": {
+    "v": 2,
+    "t": "2026-12-13",
+    "ll": [
+      36.59915,
+      140.65062
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "日立・太田尻海岸 うのしまヴィラ",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D147444",
+        "km": 3.4,
+        "r": 4.89,
+        "rc": 65,
+        "min": 10890
+      },
+      {
+        "n": "オーシャングランピング日立",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D189016",
+        "km": 1.9,
+        "r": 4.47,
+        "rc": 38,
+        "min": 8943
+      },
+      {
+        "n": "ツーリストホテル日立",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D50252",
+        "km": 0.7,
+        "r": 4.28,
+        "rc": 1264,
+        "min": 4500
+      }
+    ]
   }
 }
