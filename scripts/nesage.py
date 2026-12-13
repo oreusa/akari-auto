@@ -63,7 +63,14 @@ def short(name, n=46):
     t = re.sub(r"[【\[＜<《≪].*?[】\]＞>》≫]", " ", str(name))
     t = re.sub(r"(P\s*\d+倍|ポイント\s*\d+倍|\d+倍|\d{1,2}[/／]\d{1,2}\S*|\d{1,2}:\d\d\S*|\S*迄|送料無料|あす楽|クーポン\S*|最大\S*%\S*|\d+%\s*OFF)", " ", t, flags=re.I)
     name = " ".join(t.split()) or str(name)
-    return name if len(name) <= n else name[:n] + "…"
+    if len(name) <= n:
+        return name
+    cut = name[:n]
+    # 12/13 変さがし：切った所が（ ）の中だと片割れが残る→開いたかっこの手前で切る
+    for o, c in (("（", "）"), ("(", ")"), ("［", "］")):
+        if cut.rfind(o) > cut.rfind(c) and cut.rfind(o) >= 12:
+            cut = cut[:cut.rfind(o)]
+    return cut.rstrip(" 　・、") + "…"
 
 
 def item_page(code):

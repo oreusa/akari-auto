@@ -17,6 +17,18 @@ PAL = ["#4F86C6", "#E09A3E", "#5FA06A", "#D2697E", "#3FA3B5", "#9C7BB8", "#D9775
 FIX = {"いち押し": "#C2703F", "ふるさと納税": "#B5788A", "宿": "#5F9A9A", "お店のお得": "#8C7B6E", "楽天のセール": "#BF0000"}
 
 
+
+def _kiri(t, n):
+    # 12/13 変さがし：40字で切ると（ ）の片割れが残る→開いたかっこの手前で切る
+    t = str(t or "")
+    if len(t) <= n:
+        return t
+    c = t[:n]
+    for o, z in (("（", "）"), ("(", ")")):
+        if c.rfind(o) > c.rfind(z) and c.rfind(o) >= 8:
+            c = c[:c.rfind(o)]
+    return c.rstrip(" 　・、")
+
 def txt(s):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", s or ""))).strip()
 
@@ -312,7 +324,7 @@ def card_html(c, col, i=0):
     ph_cls = "kp" + ("" if img else " no")
     # 11/3 写真がない時も形をそろえる：種類の頭文字を種類の色で出す
     kpi = f'<span class="kpi">{E((c.get("cat") or "・")[0])}</span>'
-    go = (f'<a class="go" href="{E(c["href"])}" rel="{rel}" target="_blank" aria-label="{E(c["title"][:40])}を{shop}で見る">'
+    go = (f'<a class="go" href="{E(c["href"])}" rel="{rel}" target="_blank" aria-label="{E(_kiri(c["title"], 40))}を{shop}で見る">'
           f'<span class="nwp">{E(c["title"])}</span></a>')
     rate = c.get("rate") or ""
     rate = re.sub(r"★\s*([\d.]+)\s*[・ ]\s*レビュー\s*([\d,]+)件", r"★\1（\2件）", rate)
