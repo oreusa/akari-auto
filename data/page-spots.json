@@ -5008,6 +5008,68 @@
       "note": "宇都宮市｜入場無料。マルシェ・子ども向け体験ほか10:00〜15:00",
       "url": "https://www.pref.tochigi.lg.jp/g03/ichigooukoku/r8event_information.html",
       "checked": "2026-12-13"
+    },
+    {
+      "title": "天体観望会",
+      "pref": "神奈川",
+      "place": "神奈川工科大学厚木市子ども科学館プラネタリウム・厚木シティプラザ屋上",
+      "when": "12/19〜1/16",
+      "start": "2026-12-19",
+      "ends": "2027-01-16T23:00",
+      "free": false,
+      "note": "神奈川工科大学厚木市子ども科学館プラネタリウム・厚木シティプラザ屋上。無料",
+      "url": "https://www.city.atsugi.kanagawa.jp/soshiki/seishonenka/kagakukan/events/20153.html",
+      "checked": "2026-12-13",
+      "opennote": "2027/1/16 17:30～19:30、誰でも（小学生以下保護者同伴）、先着50人、電話受付は市内2026/12/19 9:00～・市外翌日～、悪天時は当日15時までに市ページで告知"
+    },
+    {
+      "title": "越冬する昆虫たち",
+      "pref": "神奈川",
+      "place": "茅ケ崎公園自然生態園",
+      "when": "12/18〜3/31",
+      "start": "2026-12-18",
+      "ends": "2027-03-31T23:00",
+      "free": false,
+      "note": "茅ケ崎公園自然生態園。運営協力金1人400円",
+      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=109352",
+      "checked": "2026-12-13"
+    },
+    {
+      "title": "豆でお正月飾りをつくろう",
+      "pref": "栃木",
+      "place": "栃木県立博物館 みーたん広場",
+      "when": "12/19",
+      "start": "2026-12-19",
+      "ends": "2026-12-19T23:00",
+      "free": false,
+      "note": "栃木県立博物館 みーたん広場。参加料無料",
+      "url": "https://www.muse.pref.tochigi.lg.jp/event/experience.html",
+      "checked": "2026-12-13",
+      "opennote": "2026/12/19 14:00〜15:30。小学生・保護者同伴。未就学児は電話で要相談。事前申込不要、当日会場へ"
+    },
+    {
+      "title": "モルック体験会",
+      "pref": "東京",
+      "place": "なるせ駅前市民センター4階ホール（南成瀬1-2-5、駐車場なし）",
+      "when": "1/17",
+      "start": "2027-01-17",
+      "ends": "2027-01-17T23:00",
+      "free": false,
+      "note": "なるせ駅前市民センター4階ホール（南成瀬1-2-5、駐車場なし）。無料",
+      "url": "https://www.city.machida.tokyo.jp/kurashi/touroku/shisetsu/04/news/morukkutaikenkai.html",
+      "checked": "2026-12-13"
+    },
+    {
+      "title": "親子イチゴ摘み取り体験",
+      "pref": "神奈川",
+      "place": "澁谷農園（末長1-18-1、車来場不可）",
+      "when": "2/27",
+      "start": "2027-02-27",
+      "ends": "2027-02-27T23:00",
+      "free": false,
+      "note": "澁谷農園（末長1-18-1、車来場不可）。大人・子ども各500円、当日現金",
+      "url": "https://www.city.kawasaki.jp/takatsu/page/0000192002.html",
+      "checked": "2026-12-13"
     }
   ]
 }
