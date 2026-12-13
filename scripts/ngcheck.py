@@ -144,6 +144,21 @@ try:
     bad += geocheck.check(root)
 except Exception as _ex:
     print("geocheck skipped", _ex)
+# 12/13 Google：旧アドレスが本当に新しいアドレスへ引っ越し（301）を返しているかを毎回1行だけ見る（止めはしない・Search Console では旧の表紙が「登録済み」のまま）
+try:
+    import urllib.request as _ur
+    class _NoRedir(_ur.HTTPRedirectHandler):
+        def redirect_request(self, *a, **k): return None
+    _op = _ur.build_opener(_NoRedir)
+    for _old in ("https://townnote.pages.dev/", "https://townnote.pages.dev/o/72bc768c", "https://lifenote-kanto.pages.dev/"):
+        for _ua in ("Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)", "Mozilla/5.0"):
+            try:
+                _r = _op.open(_ur.Request(_old, headers={"User-Agent": _ua}), timeout=15); _c, _loc = _r.status, _r.headers.get("Location", "")
+            except _ur.HTTPError as _e:
+                _c, _loc = _e.code, _e.headers.get("Location", "")
+            print(f"旧アドレス {_old} [{_ua[:20]}] → {_c} {_loc}")
+except Exception as _ex:
+    print("旧アドレスの確かめ skipped", _ex)
 for b in bad[:80]:
     print("×", b)
 print(f"ngcheck: {len(bad)} 件" if bad else "ngcheck: なし")
