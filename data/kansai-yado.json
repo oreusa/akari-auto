@@ -1154,7 +1154,7 @@
   },
   "ひこにゃん 彦根城に眠る謎を解け！（謎解き）": {
     "v": 2,
-    "t": "2026-12-06",
+    "t": "2026-12-13",
     "ll": [
       35.2771,
       136.25172
@@ -1166,24 +1166,24 @@
         "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D187651",
         "km": 2.5,
         "r": 4.83,
-        "rc": 339,
+        "rc": 342,
         "min": 22660
-      },
-      {
-        "n": "とばや旅館",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D108718",
-        "km": 1.3,
-        "r": 4.67,
-        "rc": 154,
-        "min": 6050
       },
       {
         "n": "料亭旅館やす井",
         "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D149302",
         "km": 1.5,
-        "r": 4.67,
-        "rc": 131,
+        "r": 4.68,
+        "rc": 132,
         "min": 31900
+      },
+      {
+        "n": "とばや旅館",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D108718",
+        "km": 1.3,
+        "r": 4.64,
+        "rc": 154,
+        "min": 6050
       }
     ]
   },
@@ -1579,21 +1579,13 @@
   },
   "Ensemble Gala 第2回コンサート": {
     "v": 2,
-    "t": "2026-12-06",
+    "t": "2026-12-13",
     "ll": [
       34.51402,
       135.79478
     ],
     "w": 1,
     "h": [
-      {
-        "n": "ゲストハウスはじまり",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177495",
-        "km": 0.5,
-        "r": 4.53,
-        "rc": 62,
-        "min": 3100
-      },
       {
         "n": "大和八木ゲストハウス 笑顔",
         "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D162872",
@@ -1603,11 +1595,19 @@
         "min": 3300
       },
       {
+        "n": "ゲストハウスはじまり",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177495",
+        "km": 0.5,
+        "r": 4.5,
+        "rc": 62,
+        "min": 3100
+      },
+      {
         "n": "CANDEO HOTELS(カンデオホテルズ)奈良橿原",
         "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D165797",
         "km": 0.3,
         "r": 4.44,
-        "rc": 1998,
+        "rc": 2011,
         "min": 6380
       }
     ]
@@ -8210,6 +8210,111 @@
         "r": 4.67,
         "rc": 87,
         "min": 2925
+      }
+    ]
+  },
+  "生誕140周年記念 詩人 有本芳水展": {
+    "v": 2,
+    "t": "2026-12-13",
+    "ll": [
+      34.84157,
+      134.6884
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ホテルモントレ姫路",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163181",
+        "km": 1.6,
+        "r": 4.46,
+        "rc": 3044,
+        "min": 5517
+      },
+      {
+        "n": "ダイワロイネットホテル姫路",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167604",
+        "km": 1.4,
+        "r": 4.41,
+        "rc": 2023,
+        "min": 4950
+      },
+      {
+        "n": "ホテル日航姫路",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D39176",
+        "km": 1.8,
+        "r": 4.32,
+        "rc": 5506,
+        "min": 4200
+      }
+    ]
+  },
+  "モネを問う": {
+    "v": 2,
+    "t": "2026-12-13",
+    "ll": [
+      34.83938,
+      134.69648
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ホテルモントレ姫路",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163181",
+        "km": 1.4,
+        "r": 4.46,
+        "rc": 3044,
+        "min": 5517
+      },
+      {
+        "n": "ダイワロイネットホテル姫路",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167604",
+        "km": 1.2,
+        "r": 4.41,
+        "rc": 2023,
+        "min": 4950
+      },
+      {
+        "n": "ホテル日航姫路",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D39176",
+        "km": 1.6,
+        "r": 4.32,
+        "rc": 5506,
+        "min": 4200
+      }
+    ]
+  },
+  "作ろう、あめ細工！": {
+    "v": 2,
+    "t": "2026-12-13",
+    "ll": [
+      35.02955,
+      135.75671
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "西陣 ならひ庵",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D160867",
+        "km": 0.7,
+        "r": 4.93,
+        "rc": 38,
+        "min": 14700
+      },
+      {
+        "n": "お宿 梅夜",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D160914",
+        "km": 0.9,
+        "r": 4.75,
+        "rc": 21,
+        "min": 3750
+      },
+      {
+        "n": "K-style御所西",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184793",
+        "km": 0.5,
+        "r": 4.41,
+        "rc": 64,
+        "min": 1792
       }
     ]
   }
