@@ -5990,6 +5990,68 @@
       "note": "音羽倶楽部。無料、交通費自己負担",
       "url": "https://www.city.maebashi.gunma.jp/soshiki/kankyo/kankyoseisaku/oshirase/51432.html",
       "checked": "2026-12-13"
+    },
+    {
+      "title": "第37回日立市民凧あげ大会",
+      "pref": "茨城",
+      "place": "会瀬青少年の家多目的広場",
+      "when": "1/9",
+      "start": "2027-01-09",
+      "ends": "2027-01-09T23:00",
+      "free": false,
+      "note": "会瀬青少年の家多目的広場。無料",
+      "url": "https://www-source.city.hitachi.lg.jp/museum/event_koza/1020213.html",
+      "checked": "2026-12-13",
+      "opennote": "2027/1/9 10:30〜12:00、当日10時受付。市販凧可、天候不良中止。駐車は会瀬海水浴場駐車場"
+    },
+    {
+      "title": "冬の特別イベント「空と宙の不思議展」",
+      "pref": "茨城",
+      "place": "日立シビックセンター科学館9階ひらめきアトリエ",
+      "when": "11/28〜1/11",
+      "start": "2026-11-28",
+      "ends": "2027-01-11T23:00",
+      "free": false,
+      "note": "日立シビックセンター科学館9階ひらめきアトリエ。科学館入館料大人500円、小中高生・65歳以上200円、幼児無料",
+      "url": "https://www.civic.jp/event.php?code=498&f=2&mode=detail",
+      "checked": "2026-12-13",
+      "opennote": "2026/11/28〜2027/1/11 9〜17時、発券・入館16:30まで。休館日除く。年末年始は12/28〜1/1休館、1/2〜11毎日開館"
+    },
+    {
+      "title": "冬のバードウォッチング 第3回",
+      "pref": "群馬",
+      "place": "桐生自然観察の森（駐車場集合）",
+      "when": "1/7〜1/17",
+      "start": "2027-01-07",
+      "ends": "2027-01-17T23:00",
+      "free": false,
+      "note": "桐生自然観察の森（駐車場集合）。無料",
+      "url": "https://www.city.kiryu.lg.jp/forest/mori/1012226/1027696.html",
+      "checked": "2026-12-13"
+    },
+    {
+      "title": "冬のバードウォッチング 第4回 カモ観察会",
+      "pref": "群馬",
+      "place": "渡良瀬川の太田頭首工（広沢町6丁目、直接現地集合）",
+      "when": "1/7〜1/24",
+      "start": "2027-01-07",
+      "ends": "2027-01-24T23:00",
+      "free": false,
+      "note": "渡良瀬川の太田頭首工（広沢町6丁目、直接現地集合）。無料",
+      "url": "https://www.city.kiryu.lg.jp/forest/mori/1012226/1022115.html",
+      "checked": "2026-12-13"
+    },
+    {
+      "title": "王朝装束着装実演",
+      "pref": "群馬",
+      "place": "大隅俊平美術館 講座室",
+      "when": "1/24",
+      "start": "2027-01-24",
+      "ends": "2027-01-24T23:00",
+      "free": false,
+      "note": "大隅俊平美術館 講座室。入館料300円、中学生以下無料",
+      "url": "https://www.city.ota.gunma.jp/page/1029706.html",
+      "checked": "2026-12-13"
     }
   ]
 }
