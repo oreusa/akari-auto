@@ -908,6 +908,9 @@ def build():
         for k in ("tm", "pt", "pl", "n"):
             if x.get(k): x[k] = re.sub(r"[(（]\s*仮\s*[)）]", "（予定）", x[k])
     live = [x for x in items if bucket(x)]
+    # 12/13 関西で上海の店が大阪の1店ページになっていた → 海外の店は外す（関西 tools/kaiten/build.py と同じ）
+    _KAIGAI = re.compile(r"(上海|北京|台北|香港|ソウル|シンガポール|バンコク|ニューヨーク|ロンドン|ロサンゼルス)[^\\s　]{0,6}(店|旗艦店|号店)|(中国|台湾|韓国|海外)・?[^、。\\s]{0,6}(にやってくる|に上陸|にオープン|で開業)")
+    live = [x for x in live if not _KAIGAI.search((x.get('n') or '') + ' ' + (x.get('pt') or ''))]
     for x in live:
         assert x["p"] in PREFS, x["n"]
     cnt = {k: sum(bucket(x) == k for x in live) for k in ("soon", "done", "close")}
