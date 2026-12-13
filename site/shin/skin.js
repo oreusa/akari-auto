@@ -29,7 +29,7 @@ var IC={now:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M1
  down:'<svg viewBox="0 0 24 24"><path d="M4 6l6 6 4-4 6 7"/><path d="M15 15h5v-5"/></svg>',
  buy:'<svg viewBox="0 0 24 24"><path d="M4 7h16l-1.5 11.5a2 2 0 0 1-2 1.5H7.5a2 2 0 0 1-2-1.5z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>'};
 /* ページの分野ごとの下のバーと MENU（11/19 owner「MENU はそのページの分野だけ」） */
-var FUD={nav:[["街をさがす","find","/fudosan-list"],["地価ランキング","rank","/chika-kanto"],["売りたい","sell","/uru"],["いくら？","yen","/ikura"]],
+var FUD={nav:[["街をさがす","find","/fudosan-list"],["地価ランキング","rank","/chika-kansai"],["売りたい","sell","/uru"],["いくら？","yen","/ikura"]],
   k:"Home & Land",menu:[["家と土地の相場","/fudosan-list"],["地価ランキング","/chika-kansai"],["家を売る前に","/uru"],["いくらで売れる？","/ikura"],["実家・空き家","/jikka/"],["解体の費用と補助金","/kaitai"],["年末年始のごみ・役所","/nenmatsu"]],
   rel:[["おでかけ","/odekake"],["おかいもの","/okaimono"],["開店・閉店","/kaiten"],["トップへ","/"]]};
 var ODE={nav:[["開催中","now","/odekake"],["今週末","we","/odekake?w=we"],["いまから","map","/ima"],["イルミ","now","/illumination"]],
@@ -41,7 +41,7 @@ var TOP={nav:[["おでかけ","now","/odekake"],["家と土地","find","/fudosan
   k:"Town Note",menu:[["トップ","/"],["関西のおでかけ","/odekake"],["家と土地の相場","/fudosan-list"],["日用品の値段くらべ","/okaimono"],["開店・閉店","/kaiten"]],rel:[]};
 /* 関東（kanto.townnote.app）も同じ物を読む。関東にあるページだけを出す */
 var KT=/kanto|lifenote|life-note|usagi-life/.test(location.hostname);
-if(KT){FUD.menu[1]=["地価ランキング","/chika-kanto"];ODE.menu[0]=["関東おでかけ","/odekake"];KAI.menu=[["関東の開店・閉店","/kaiten"]];TOP.menu[1]=["関東のおでかけ","/odekake"];}
+if(KT){FUD.menu[1]=["地価ランキング","/chika-kanto"];FUD.nav[1]=["地価ランキング","rank","/chika-kanto"];ODE.menu[0]=["関東おでかけ","/odekake"];KAI.menu=[["関東の開店・閉店","/kaiten"]];TOP.menu[1]=["関東のおでかけ","/odekake"];}
 var BR=KT?"LIFE NOTE":"TOWN NOTE",LG=KT?["/logo-s.png","/logo-s-night.png"]:["/assets/logo-s.png?v=2","/assets/logo-s-night.png"];
 var OKA={nav:[["品物","find","/okaimono"],["セール","down","/kaimawari"],["初売り","yen","/hatsuuri"],["ふるさと納税","buy","/furusato"]],
   k:"Shopping",menu:[["日用品の値段くらべ","/okaimono"],["セール","/kaimawari"],["ふるさと納税","/furusato"],["初売り・福袋","/hatsuuri"]],rel:[["おでかけ","/odekake"],["家と土地","/fudosan-list"],["開店・閉店","/kaiten"],["トップへ","/"]]};
