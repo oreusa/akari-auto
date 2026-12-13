@@ -652,6 +652,12 @@
 "site": "千葉県立美術館 - 千葉県立美術館の公式サイトです。千葉県ゆ",
 "tried": "2026-12-05"
 },
+"https://www.chiba-muse.or.jp/SCIENCE/visit/": {
+"desc": "開館時間 ９：００～１６：３０（入館は１６：００まで） 休館日 月曜日（祝日または振替休日の場合",
+"img": "",
+"site": "千葉県立現代産業科学館 - 千葉県立現代産業科学館の公式サイ",
+"tried": "2026-12-13"
+},
 "https://www.chiba-muse.or.jp/UMIHAKU/event/events/event-4841/": {
 "desc": "海の体験コーナー【微小貝をさがそう】 海岸の砂の中にまぎれている、小さな貝がらをさがします。見つかった貝がら",
 "img": "",
@@ -778,11 +784,23 @@
 "site": "市川市公式Webサイト",
 "tried": "2026-12-05"
 },
+"https://www.city.ichikawa.lg.jp/site/edu14/5235.html": {
+"desc": "市立市川考古博物館、歴史博物館に関する情報をご覧いただけます。",
+"img": "https://www.city.ichikawa.lg.jp/ogp.png",
+"site": "市川市公式Webサイト",
+"tried": "2026-12-13"
+},
 "https://www.city.kamagaya.chiba.jp/": {
 "desc": "",
 "img": "",
 "site": "city.kamagaya.chiba.jp",
 "tried": "2026-12-11"
+},
+"https://www.city.kashiwa.lg.jp/bunka/about_kashiwa/culture/bunkashisetsu/tenjishitsu.html": {
+"desc": "",
+"img": "",
+"site": "柏市",
+"tried": "2026-12-13"
 },
 "https://www.city.kashiwa.lg.jp/bunka/unesco/karuta20260131.html": {
 "desc": "",
@@ -856,6 +874,12 @@
 "site": "江東区",
 "tried": "2026-12-13"
 },
+"https://www.city.matsudo.chiba.jp/tojo/annai.html": {
+"desc": "",
+"img": "",
+"site": "city.matsudo.chiba.jp",
+"tried": "2026-12-13"
+},
 "https://www.city.midori.gunma.jp/conodont": {
 "desc": "群馬県みどり市",
 "img": "",
@@ -879,6 +903,24 @@
 "img": "",
 "site": "武蔵野市公式ホームページ",
 "tried": "2026-12-11"
+},
+"https://www.city.saitama.lg.jp/004/005/004/005/002/002/p032617.html": {
+"desc": "",
+"img": "",
+"site": "埼玉県さいたま市役所公式ホームページ",
+"tried": "2026-12-13"
+},
+"https://www.city.saitama.lg.jp/004/005/004/005/003/002/p032604.html": {
+"desc": "",
+"img": "",
+"site": "埼玉県さいたま市役所公式ホームページ",
+"tried": "2026-12-13"
+},
+"https://www.city.saitama.lg.jp/004/005/004/005/008/002/p032625.html": {
+"desc": "さいたま市立博物館は、原始・古代からさいたま市の歴史について知ることのできる博物館です。",
+"img": "",
+"site": "埼玉県さいたま市役所公式ホームページ",
+"tried": "2026-12-13"
 },
 "https://www.city.saitama.lg.jp/006/014/008/003/015/005/p132422.html": {
 "desc": "",
@@ -944,6 +986,12 @@
 "desc": "木のおもちゃのやさしい手ざわりやぬくもりに、親子でふれてみませんか。つくば市のおもちゃ広場では、お子さんと保護者の方が、さまざまな木のおもちゃで自由に遊べます。見て、さわって、動かして、遊ぶ中で、木の楽しさや心地よさを自然に感じられる時間です。親子でゆったり過ごしながら、お子さんの「やってみたい」を広げてみませんか。はじめての方もお気軽にご参加ください。",
 "img": "",
 "site": "city.tsukuba.lg.jp",
+"tried": "2026-12-13"
+},
+"https://www.civic.jp/event.php?code=498&f=2&mode=detail": {
+"desc": "イベント一覧のページです。",
+"img": "https://www.civic.jp/web_clip_icon.png",
+"site": "civic.jp",
 "tried": "2026-12-13"
 },
 "https://www.civic.jp/event.php?mode=detail&f=1&code=492": {
