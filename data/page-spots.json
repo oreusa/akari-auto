@@ -4726,7 +4726,7 @@
     {
       "title": "新春かるた教室",
       "pref": "千葉",
-      "place": "ラコルタ柏（柏市教育福祉会館）5階",
+      "place": "柏市教育福祉会館 千葉県柏市",
       "when": "12/20〜1/31",
       "start": "2026-12-20",
       "ends": "2027-01-31T23:00",
@@ -4924,6 +4924,90 @@
       "url": "https://www.city.ichikawa.lg.jp/site/edu14/80028.html",
       "checked": "2026-12-13",
       "opennote": "2027/1/16〜3/28 通常9:00〜16:30。月曜休館（祝日の月曜は開館し翌火曜休館）、臨時休館あり"
+    },
+    {
+      "title": "特別展「キミの世界はバグだらけ？―「脳のフシギ」科学展―」",
+      "pref": "埼玉",
+      "place": "川口市立科学館",
+      "when": "12/12〜2/7",
+      "start": "2026-12-12",
+      "ends": "2027-02-07T17:00",
+      "free": false,
+      "note": "川口市｜SKIPシティ内の科学館。科学展示入場料 一般300円・小中学生150円",
+      "url": "http://www.kawaguchi.science.museum/floor/archive_special/special2612-nounofushigi.html",
+      "checked": "2026-12-13"
+    },
+    {
+      "title": "渋川まちなかイルミネーション",
+      "pref": "群馬",
+      "place": "渋川駅",
+      "when": "11/28〜1/31",
+      "start": "2026-11-28",
+      "ends": "2027-01-31T20:00",
+      "free": true,
+      "note": "渋川市｜渋川駅前広場。17:00〜20:00に点灯",
+      "url": "https://shibukawa-foundation.or.jp/202610/machinakairumi.html",
+      "checked": "2026-12-13"
+    },
+    {
+      "title": "東武博物館 みんな集まれ！キッズコンサート",
+      "pref": "東京",
+      "place": "東武博物館",
+      "when": "12/27",
+      "start": "2026-12-27",
+      "ends": "2026-12-27T14:10",
+      "free": false,
+      "note": "墨田区｜11:05・12:30・13:45の各回約20分。参加無料（入館者対象）",
+      "url": "https://www.tobu.co.jp/museum/information/2026/20261201.html",
+      "checked": "2026-12-13"
+    },
+    {
+      "title": "歴史特集展示「埼玉と航空」",
+      "pref": "埼玉",
+      "place": "埼玉県立歴史と民俗の博物館",
+      "when": "12/15〜3/7",
+      "start": "2026-12-15",
+      "ends": "2027-03-07T16:30",
+      "free": false,
+      "note": "さいたま市｜一般300円・中学生以下無料。月曜休館",
+      "url": "https://www.pref.saitama.lg.jp/g2209/library-info/202612_saitamatokouku.html",
+      "checked": "2026-12-13"
+    },
+    {
+      "title": "博物館でお正月（れきみん）",
+      "pref": "埼玉",
+      "place": "埼玉県立歴史と民俗の博物館",
+      "when": "1/2〜1/3",
+      "start": "2027-01-02",
+      "ends": "2027-01-03T16:30",
+      "free": false,
+      "note": "さいたま市｜正月遊び体験。常設展 一般300円・中学生以下無料",
+      "url": "https://www.pref.saitama.lg.jp/g2209/library-info/202701_syougatu.html",
+      "checked": "2026-12-13"
+    },
+    {
+      "title": "学びの杜の冬休み",
+      "pref": "栃木",
+      "place": "栃木県総合教育センター",
+      "when": "12/19",
+      "start": "2026-12-19",
+      "ends": "2026-12-19T15:00",
+      "free": false,
+      "note": "宇都宮市｜幼児〜高校生と保護者向けの開放事業。9:30〜15:00",
+      "url": "https://www.pref.tochigi.lg.jp/m01/r8manabinomorinofuyuyasumi2.html",
+      "checked": "2026-12-13"
+    },
+    {
+      "title": "「いちご王国・栃木の日」記念イベント",
+      "pref": "栃木",
+      "place": "栃木県庁",
+      "when": "1/17",
+      "start": "2027-01-17",
+      "ends": "2027-01-17T15:00",
+      "free": true,
+      "note": "宇都宮市｜入場無料。マルシェ・子ども向け体験ほか10:00〜15:00",
+      "url": "https://www.pref.tochigi.lg.jp/g03/ichigooukoku/r8event_information.html",
+      "checked": "2026-12-13"
     }
   ]
 }
