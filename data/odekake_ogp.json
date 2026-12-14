@@ -724,6 +724,12 @@
 "site": "city.atsugi.kanagawa.jp",
 "tried": "2026-12-13"
 },
+"https://www.city.chiba.jp/kasori/infomation/guide.html": {
+"desc": "",
+"img": "",
+"site": "千葉市:加曽利貝塚博物館",
+"tried": "2026-12-14"
+},
 "https://www.city.chiba.jp/keizainosei/keizai/kanko/makuharinazotokimeikyu.html": {
 "desc": "",
 "img": "",
@@ -768,15 +774,24 @@
 },
 "https://www.city.funabashi.lg.jp/funakkonavi/event/8180/8779/05/p128808.html": {
 "desc": "船橋市の子育て応援・情報サイト",
-"img": "https://www.city.funabashi.lg.jp/share/imgs/main-ogimg.png",
+"img": "",
+"shared": 1,
 "site": "船橋市ホームページ",
 "tried": "2026-12-13"
 },
 "https://www.city.funabashi.lg.jp/funakkonavi/event/8180/8779/05/p128850.html": {
 "desc": "船橋市の子育て応援・情報サイト",
-"img": "https://www.city.funabashi.lg.jp/share/imgs/main-ogimg.png",
+"img": "",
+"shared": 1,
 "site": "船橋市ホームページ",
 "tried": "2026-12-13"
+},
+"https://www.city.funabashi.lg.jp/shisetsu/bunka/0001/0006/0001/p036786.html?fapp=1": {
+"desc": "",
+"img": "",
+"shared": 1,
+"site": "船橋市ホームページ",
+"tried": "2026-12-14"
 },
 "https://www.city.hitachi.lg.jp/shisetsu/kanko_bunka/1003958/1020616.html": {
 "desc": "日立市公式ウェブサイト",
@@ -1175,6 +1190,12 @@
 "img": "https://www.imperialhotel.co.jp/themes/custom/hotel_common/common/img/ogp.png?timestamp=1796362856",
 "site": "帝国ホテル",
 "tried": "2026-12-05"
+},
+"https://www.imuseum.jp/riyoannai/information/index.html": {
+"desc": "開館時間 午前9時から午後5時（入館は午後4時30分まで） 休館日 月曜日（祝日の場合は翌平日が休館）、12月29日から1月3日 ※その他臨時休館もあります 観覧料 一般300円、一般団体200円 高校生200円、高校生団体100円 （企画展・特別展については別料金） ※有料観覧者が20人以上の場合は団体料金適用 ※中学生以下無料 現金のほか、各種キャッシュレス決済（クレジットカード、電子マネー、QRコード）がご利用いただけます。 所在地 千葉県市原市能満1489番地 面積等 博物館：1,234．16平方メートル（鉄筋コンクリート造） 体験館：1,794．71平方メートル（鉄骨造）",
+"img": "",
+"site": "imuseum.jp",
+"tried": "2026-12-14"
 },
 "https://www.jiyugaoka-abc.com/": {
 "desc": "自由が丘のオフィシャルウェブサイトです。自由が丘の街にある素敵なお店や美味しいお店を紹介しています。",
