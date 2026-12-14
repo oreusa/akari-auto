@@ -850,6 +850,7 @@ def jikka_page(t):
 {kaitai_city_h(n)}
 {akiya_bank_h(n)}
 <p class="mk3">NEXT</p><h2 class="jh">次にできること</h2>
+<a class="jl" href="/machi/{t["id"]}" data-k="実家｜相場だけ見る｜{E(n)}">相談はせずに、{E(n)}の相場だけ見る（お名前・連絡先は要りません） <i>→</i></a>
 {JB_SELL}
 {JB_KATA}
 <a class="jb" href="/moushikomi?lite=1&amp;machi={t["id"]}&amp;want={_q("解体の見積り")}" data-k="実家｜解体の見積り｜{E(n)}">解体費用の見積りを頼む<small>無料・約1分</small></a>
