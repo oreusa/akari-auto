@@ -84,6 +84,11 @@ def pick(now, posts, sent):
             continue
         if KAITORI.search(x["n"]):
             continue
+        # 12/14 夜：調べた人が「新店に含めない」「改装再開」と書いた行・住所が「県」などの切れ端で始まる行は出さない（関東 まいばすけっと青葉台 が「県横浜」で出た）
+        if re.search(r"含めない|改装再開|リニューアル再開|移転のみ|要確認", (x.get("pl") or "") + (x.get("pt") or "") + (x.get("note") or "")):
+            continue
+        if re.match(r"^[県府都道]", x.get("pl") or ""):
+            continue
         if x.get("p") not in PREF or SOTO.search(x["n"] + (x.get("pl") or "")):
             continue
         plc = re.sub(r"^(東京都|神奈川県|埼玉県|千葉県|茨城県|栃木県|群馬県)\s*", "", x.get("pl") or "")
