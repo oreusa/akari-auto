@@ -1,6 +1,6 @@
 {
   "day": "2026-12-12",
-  "fetchedAt": "2026-12-14T07:38+09:00",
+  "fetchedAt": "2026-12-14T14:53+09:00",
   "posts": [
     {
       "service": "threads",
@@ -28,9 +28,9 @@
       "metrics": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 2.59,
+        "engagementRate": 2.52,
         "reposts": 0,
-        "impressions": 733,
+        "impressions": 754,
         "clicks": 0
       }
     },
@@ -92,9 +92,9 @@
       "metrics": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 1.72,
+        "engagementRate": 1.33,
         "reposts": 0,
-        "impressions": 58,
+        "impressions": 75,
         "clicks": 0
       }
     },
@@ -124,9 +124,9 @@
       "metrics": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 4.17,
+        "engagementRate": 3.85,
         "reposts": 0,
-        "impressions": 24,
+        "impressions": 26,
         "clicks": 0
       }
     },
@@ -154,11 +154,11 @@
       "url": "https://x.com/1753799832798629888/status/2131588861880897985",
       "img": 1,
       "metrics": {
-        "reactions": 1,
+        "reactions": 2,
         "comments": 1,
-        "engagementRate": 3.23,
+        "engagementRate": 3.7,
         "reposts": 0,
-        "impressions": 62,
+        "impressions": 81,
         "clicks": 0
       }
     },
@@ -204,9 +204,9 @@
       "metrics": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 2.56,
+        "engagementRate": 2.25,
         "reposts": 0,
-        "impressions": 78,
+        "impressions": 89,
         "clicks": 0
       }
     },
@@ -236,9 +236,9 @@
       "metrics": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 2.78,
+        "engagementRate": 3.45,
         "reposts": 0,
-        "impressions": 72,
+        "impressions": 87,
         "clicks": 0
       }
     },
@@ -289,7 +289,7 @@
         "comments": 0,
         "engagementRate": 0,
         "reposts": 0,
-        "impressions": 93,
+        "impressions": 100,
         "clicks": 0
       }
     }
