@@ -641,7 +641,7 @@ def main():
         sys.path.insert(0, os.path.join(R, "scripts"))
         import kaiten as K
         GC = {"カフェ": "#8A5A3B", "パン・スイーツ": "#C2557A", "ごはん": "#C0532B", "スーパー・コンビニ": "#2E8B6E", "ドラッグ・薬": "#2F7D9A", "服・雑貨": "#5B4B8A",
-              "美容・からだ": "#B7862A", "遊び・体験": "#3B5BA5", "車・家電": "#4F6681", "施設": "#6F8C68", "その他": "#6E6E73"}
+              "美容・からだ": "#B7862A", "遊び・体験": "#3B5BA5", "泊まる": "#6B4F8F", "車・家電": "#4F6681", "施設": "#6F8C68", "その他": "#6E6E73"}
         _op = os.path.join(R, "data", "kaiten_ogp.json")
         OGP = json.load(open(_op, encoding="utf-8")) if os.path.exists(_op) else {}
         # 12/6 PC で見たら「店舗検索」の文字だけの絵（サイト共通の絵）が開店の写真に出ていた → サイト全体で使い回しの絵（ogp.png・shop.jpg・logo など）や、2店以上で同じ絵は使わない
