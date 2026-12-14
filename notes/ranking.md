@@ -1,6 +1,6 @@
 # 楽天の売れ筋（毎晩 scripts/ranking.py が作る）
 
-取った時刻：2026-12-13 21:30（日本時間）
+取った時刻：2026-12-14 12:55（日本時間）
 夜の回はPR・HP・ROOMの商品をまずここの◎（レビュー1,000件以上・★4.0以上・1,000〜5,000円）から選ぶ。○は条件を満たすが値段帯の外。×は使わない。順位が高い＝いま人が買っている。
 
 ## 総合（ランキング）
@@ -144,7 +144,6 @@
 順位｜印｜商品名｜税込｜レビュー｜★｜URL
 1｜×｜ツヴィリング プロファイルα 三徳包丁＆ペティナイフ＆ナイフシャープナー 特別3点セット （上と同じ）｜8,990円｜1｜5.00｜https://item.rakuten.co.jp/ropping/112655/
 2｜◎｜【お一人様1個まで】安心のメーカ直販 パウンドケーキ型 ガラス グラタン皿 セラベイク C（上と同じ）｜2,640円｜1,824｜4.84｜https://item.rakuten.co.jp/shopishizuka/09430/
-3｜×｜【残りわずか】貝印 関孫六 新春福袋 6点セット 2027 | 貝印福袋 包丁 ナイフ キ（上と同じ）｜11,000円｜502｜4.63｜https://item.rakuten.co.jp/kai/ss0421/
 4｜◎｜【楽天総合1位】スターフィルター 換気扇フィルター レンジフードフィルター スターターセッ｜3,080円｜4,705｜4.57｜https://item.rakuten.co.jp/starfilter/sfsetm03/
 5｜×｜ステンレス防臭ワン φ89.5mm×64mm 排水トラップ LuLuPaL｜1,998円｜434｜4.56｜https://item.rakuten.co.jp/finelifestyle/ncc0206/
 6｜×｜＼新色予約販売中 楽天1位受賞／【20%OFFクーポン＆P10倍で実質2,146円】オイル｜2,980円｜645｜4.49｜https://item.rakuten.co.jp/shinra-life/202606002r1/
@@ -233,7 +232,6 @@
 21｜○｜【5,500円OFFクーポン】【正規品取扱店】【当店1年保証】【レビュー2,000件超】K（上と同じ）｜24,180円｜2,276｜4.68｜https://item.rakuten.co.jp/marble-inc/2915-001200/
 22｜○｜◆楽天1位◆スープメーカー【豪華選べる特典】自動調理ポット【30レシピ付】レコルト rec（上と同じ）｜13,200円｜18,004｜4.69｜https://item.rakuten.co.jp/hotch-potch/00014257_cooking_pot/
 23｜○｜【クーポンで最安5780円】「楽天1位」加湿器 ハイブリッド加湿器 大容量 5L 超音波式（上と同じ）｜6,780円｜12,537｜4.30｜https://item.rakuten.co.jp/liberesta/aqua-m1/
-24｜×｜49％OFF セール【Shark 公式】Shark シャーク EVOPOWER SYSTE｜43,275円｜195｜4.47｜https://item.rakuten.co.jp/shark/cs851jae-xkit07cs200j-mv/
 25｜×｜【豪華特典レシピ2冊付】◆楽天1位◆スープメーカー レコルト recolte 自動調理ポッ｜19,800円｜282｜4.70｜https://item.rakuten.co.jp/hotch-potch/00015379-cooking-pot-large/
 26｜×｜【価格破壊大セール中】＼楽天ランキング入賞／キヌージョ ストレートアイロン Kinujo ｜9,000円｜473｜4.64｜https://item.rakuten.co.jp/mycosmeticbox/wrinkle/
 27｜×｜【レビュー特典】シャープ 衣類乾燥除湿機 CV-S71-W CVS71 コンプレッサー方式｜20,580円｜681｜4.60｜https://item.rakuten.co.jp/superdeal/13771cvp71w2406/
