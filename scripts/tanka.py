@@ -468,6 +468,10 @@ def amount(cat, name):
         a, b = one(m), one(r)
         if pk and len(set(pk)) == 1 and a:  # 12ロール×4パック の形は掛ける
             b = int(pk[0][0]) * int(pk[0][1])
+        elif b and b <= 18 and a:  # 12/14 夜の調べ（阿南市）：「12ロール 100m(6パック)」は 12×6＝72ロール。×の無い「Nパック」が1つだけの時も掛ける
+            pp = [int(v) for v in re.findall(r"(?<![x×\d])(\d+)\s*(?:パック|袋)(?![\d])", t)]
+            if len(set(pp)) == 1 and 2 <= pp[0] <= 12:
+                b = b * pp[0]
         if not a or not b or a < 10 or a > 300:
             return None
         return a * b / 100, f"{a:g}m×{b}ロール"
