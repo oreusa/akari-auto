@@ -480,7 +480,7 @@ def amount(cat, name):
         ml = [float(v) for v in re.findall(NUM + r"\s*(?:ml|mL|ML|ミリリットル)", t)]
         ml += [float(v) * 1000 for v in re.findall(NUM + r"\s*(?:L|ℓ|リットル)(?![a-zA-Z])", t)]
         isg = False
-        if cat not in ("tea", "coffee") and not ml:  # 洗剤などの液体は g で売る物が多い（水に近い重さ）→ 1L・1kgあたりで同じに比べる
+        if cat not in ("tea", "coffee", "vjuice", "soymilk", "sports", "cola", "mugicha", "longmilk") and not ml:  # 12/14 UIUX：野菜ジュース 740g を L と同じ列に並べていた→飲み物は g を L にしない  # 洗剤などの液体は g で売る物が多い（水に近い重さ）→ 1L・1kgあたりで同じに比べる
             ml += [float(v) for v in re.findall(NUM + r"\s*(?:g|グラム)(?![a-zA-Z])", t)]
             ml += [float(v) * 1000 for v in re.findall(NUM + r"\s*(?:kg|KG|Kg|キロ)", t)]
             isg = True
