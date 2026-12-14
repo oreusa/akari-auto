@@ -6775,10 +6775,10 @@
       "key": "menbou",
       "title": "綿棒",
       "unit": "1本",
-      "seen": 148,
-      "read": 7,
+      "seen": 147,
+      "read": 8,
       "ok": 1,
-      "avg": 1.6,
+      "avg": 1.9,
       "rmin": 20,
       "top": [
         {
@@ -6803,10 +6803,10 @@
       "key": "napkin",
       "title": "生理用ナプキン",
       "unit": "1枚",
-      "seen": 147,
-      "read": 24,
+      "seen": 148,
+      "read": 22,
       "ok": 1,
-      "avg": 39.9,
+      "avg": 36.5,
       "rmin": 20,
       "top": [
         {
@@ -6832,9 +6832,9 @@
       "title": "マヨネーズ",
       "unit": "1kg",
       "seen": 60,
-      "read": 35,
+      "read": 36,
       "ok": 4,
-      "avg": 1450.5,
+      "avg": 1410.7,
       "rmin": 20,
       "top": [
         {
@@ -7073,6 +7073,7 @@
     "x9bc793",
     "x9c4c2f",
     "x9ed5b8",
+    "x9f0a54",
     "xa085ff",
     "xa127b9",
     "xa1d26d",
