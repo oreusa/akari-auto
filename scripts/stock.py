@@ -93,14 +93,15 @@ def goods(now):
     return keys, cnt
 
 
-def dead_links(now, timeout=12):
-    """page-spots.json の公式ページを開いてみる。開けない物（404など）を返す。商品はHPを作る時に楽天で確かめている。"""
+def dead_links(now, timeout=8, deadline=300):
+    """page-spots.json の公式ページを開いてみる。開けない物（404など）を返す。商品はHPを作る時に楽天で確かめている。
+    12/14：499件を1件ずつ12秒待つと metrics.yml の10分を超えて毎晩止まっていた → 16本並べて全体300秒で打ち切る。"""
+    import concurrent.futures as cf, time
     urls = [(it.get("title", ""), it.get("url", "")) for it in (load_json(path("data", "page-spots.json"), {}) or {}).get("items", [])]
-    bad = []
-    for name, u in urls:
-        if not u.startswith("https://"):
-            bad.append((name, u, "https でない"))
-            continue
+    bad = [(n, u, "https でない") for n, u in urls if not u.startswith("https://")]
+
+    def one(nu):
+        name, u = nu
         req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (akari-auto link check)"})
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -110,8 +111,19 @@ def dead_links(now, timeout=12):
         except Exception as e:  # つながらない
             code = type(e).__name__
         # 403・429・503 は「機械お断り」のサイトが多いので×にしない（人が開けば見られる）
-        if code in (404, 410) or (isinstance(code, str)):
-            bad.append((name, u, str(code)))
+        return (name, u, str(code)) if code in (404, 410) or isinstance(code, str) else None
+
+    t0 = time.time()
+    ex = cf.ThreadPoolExecutor(16)
+    futs = [ex.submit(one, nu) for nu in urls if nu[1].startswith("https://")]
+    try:
+        for f in cf.as_completed(futs, timeout=max(1, deadline - (time.time() - t0))):
+            r = f.result()
+            if r:
+                bad.append(r)
+    except cf.TimeoutError:
+        pass
+    ex.shutdown(wait=False, cancel_futures=True)
     return bad
 
 
