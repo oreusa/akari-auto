@@ -84,9 +84,7 @@
 "tried": "2026-12-07"
 },
 "https://edmont.metropolitan.jp/topics/Crystalgarden2026-2027.html": {
-"desc": "「食のエドモント」と称され、都心にありながら閑静なエリアに位置するホテルメトロポリタン エドモントのトピックス。用途や好みにあわせて選べる666の客室は、グループやファミリーでのご宿泊にも最適です。飯田橋駅・水道橋駅より徒歩5分。",
-"img": "https://edmont.metropolitan.jp/esiqtd00000000b3-img/SNS_edmont_white_2.jpg",
-"site": "アイガーデンエアイルミネーション「Crystal Garde",
+"err": "<urlopen error timed out>",
 "tried": "2026-12-14"
 },
 "https://en.aquaworld-oarai.com/2026/09/24/tomei-hyohon/": {
@@ -483,9 +481,7 @@
 "tried": "2026-12-05"
 },
 "https://tamaillumi.myportfolio.com/": {
-"desc": "",
-"img": "https://cdn.myportfolio.com/392f8a42-2fc1-418d-ab17-0a5e9f5b5e69/54e28b85-0959-43d7-949d-a9a80368ff5a_rw_600.png?h=e25cdb80b8c1d413c1f09af190acd721",
-"site": "tamaillumi.myportfolio.com",
+"err": "HTTP Error 403: Forbidden",
 "tried": "2026-12-14"
 },
 "https://tcv.roppongihills.com/jp/exhibitions/hoshinooujisama/index.html": {
@@ -1035,7 +1031,7 @@
 "tried": "2026-12-05"
 },
 "https://www.f-keibaevent.com/events/601/": {
-"err": "<urlopen error [Errno 113] No route to host>",
+"err": "<urlopen error timed out>",
 "tried": "2026-12-14"
 },
 "https://www.flower-park.jp/harmony-of-light/": {
