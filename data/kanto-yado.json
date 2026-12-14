@@ -13105,5 +13105,110 @@
         "min": 4500
       }
     ]
+  },
+  "千葉市立加曽利貝塚博物館": {
+    "v": 2,
+    "t": "2026-12-14",
+    "ll": [
+      35.62371,
+      140.16533
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ベッセルイン千葉駅前|サウナ付大浴場(千葉・京成千葉・幕張)",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D168546",
+        "km": 4.4,
+        "r": 4.57,
+        "rc": 2157,
+        "min": 3500
+      },
+      {
+        "n": "THE TSUBAKIMORI Hotel & Residence(椿森ホテル&レジデンス)",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D198773",
+        "km": 4.3,
+        "r": 4.55,
+        "rc": 64,
+        "min": 5500
+      },
+      {
+        "n": "ダイワロイネットホテル千葉中央",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D166219",
+        "km": 4.6,
+        "r": 4.52,
+        "rc": 1784,
+        "min": 4550
+      }
+    ]
+  },
+  "市原歴史博物館": {
+    "v": 2,
+    "t": "2026-12-14",
+    "ll": [
+      35.49806,
+      140.11556
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "五井グランドホテル",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D152",
+        "km": 3.3,
+        "r": 4.14,
+        "rc": 2069,
+        "min": 5500
+      },
+      {
+        "n": "ホテルクラウンヒルズ五井(BBHホテルグループ)",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D196632",
+        "km": 2.8,
+        "r": 4.11,
+        "rc": 394,
+        "min": 3700
+      },
+      {
+        "n": "市原インソーシャル五井",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1120",
+        "km": 3.3,
+        "r": 4.04,
+        "rc": 1229,
+        "min": 3850
+      }
+    ]
+  },
+  "飛ノ台史跡公園博物館": {
+    "v": 2,
+    "t": "2026-12-14",
+    "ll": [
+      35.71078,
+      139.97487
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ホテルフローラ船橋",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184600",
+        "km": 1.2,
+        "r": 4.48,
+        "rc": 674,
+        "min": 4650
+      },
+      {
+        "n": "レオ癒カプセルホテル 船橋店",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177004",
+        "km": 1.4,
+        "r": 4.4,
+        "rc": 600,
+        "min": 2700
+      },
+      {
+        "n": "ホテルシロー",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D27748",
+        "km": 1.8,
+        "r": 4.34,
+        "rc": 1039,
+        "min": 3750
+      }
+    ]
   }
 }
