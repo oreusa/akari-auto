@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-14 11:28",
+  "at": "2026-12-14 11:58",
   "cats": [
     {
       "key": "rice",
@@ -24,18 +24,6 @@
           "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/f434442-kosa/cabinet/11050416/imgrc0331216269.jpg?_ex=300x300"
         },
         {
-          "name": "令和8年産 新米 工藤さんの特別栽培米 はえぬき 無洗米 10kg（5kg×2袋） | 2026年産…",
-          "price": 14000,
-          "per": 7.1,
-          "amt": "5kg×2",
-          "rc": 32,
-          "av": 4.59,
-          "shop": "山形県鶴岡市",
-          "plain": "https://item.rakuten.co.jp/f062031-tsuruoka/10001814/",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00sv04o.m2lhf046.g00sv04o.m2lhge05/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff062031-tsuruoka%2F10001814%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff062031-tsuruoka%2Fi%2F10001814%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/f062031-tsuruoka/cabinet/champion02/2310773006412.jpg?_ex=300x300"
-        },
-        {
           "name": "令和8年産茨城県産コシヒカリ・あきたこまち 精米 お米詰合せ 合計10kg (5kg×2袋)…",
           "price": 14500,
           "per": 6.9,
@@ -46,6 +34,18 @@
           "plain": "https://item.rakuten.co.jp/f082031-tsuchiura/10003739/",
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00tg4bo.m2lhf948.g00tg4bo.m2lhg143/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff082031-tsuchiura%2F61203-40007345%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff082031-tsuchiura%2Fi%2F10003739%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
           "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/f082031-tsuchiura/cabinet/tajima/imgrc0121938403.jpg?_ex=300x300"
+        },
+        {
+          "name": "新米 ミルキークイーンのふるさと『稲敷市』からふっくらもっちりミルキークイーン10kg_ 米 こめ…",
+          "price": 15000,
+          "per": 6.7,
+          "amt": "10kg",
+          "rc": 83,
+          "av": 4.48,
+          "shop": "茨城県稲敷市",
+          "plain": "https://item.rakuten.co.jp/f082295-inashiki/10000195/",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00so86o.m2lhf4b1.g00so86o.m2lhgb37/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff082295-inashiki%2F1083437%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff082295-inashiki%2Fi%2F10000195%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/f082295-inashiki/cabinet/0148_1083437_01.jpg?_ex=300x300"
         },
         {
           "name": "令和8年産 米 まっしぐら 10kg [無洗米] 青森県産 新米 精米 10キロ (5kg×2) 特A…",
@@ -88,7 +88,7 @@
           "price": 17000,
           "per": 4800.0,
           "amt": "170m×48ロール",
-          "rc": 164,
+          "rc": 165,
           "av": 4.7,
           "shop": "静岡県富士市",
           "plain": "https://item.rakuten.co.jp/f222101-fuji/10001101/",
@@ -173,8 +173,8 @@
       "key": "water",
       "title": "水",
       "unit": "L",
-      "seen": 180,
-      "read": 32,
+      "seen": 178,
+      "read": 31,
       "ok": 1,
       "avg": 14.5,
       "page": false,
