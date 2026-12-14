@@ -164,7 +164,7 @@
 | 12-11 | 243 | 43 | card 33、direct 8、okaimono 2 |
 | 12-12 | 217 | 79 | direct 51、card 26、okaimono 2 |
 | 12-13 | 254 | 33 | card 18、direct 13、okaimono 2 |
-| 12-14 | 148 | 39 | direct 19、card 18、okaimono 2 |
+| 12-14 | 172 | 39 | direct 19、card 18、okaimono 2 |
 
 ## HPで押されたカード（7日の合計、多い順に15）
 | 欄｜名前 | 回数 |
