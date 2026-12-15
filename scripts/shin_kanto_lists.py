@@ -164,6 +164,14 @@ def build(write, cfg, IT, il, ky, ICONS, KINDS, R, S, TD, PREF, FULL, SLUG):
                     _c["foot"] = "各市区・各店・各主催の公式の案内をもとにしています。出かける前・出す前に公式の案内をご確認ください。"
                     write(_pth + ".html", _u, _ti, _c, _d, "doc", _de)
                 print(nm_, "1件ページ", len(_dt))
+                # 12/15 店名を直すと番号（名前から作る）が変わり、古い番号のページが残って公開の ng で止まった → 表に無い番号の古いページを消す（半分以上が残る時だけ）
+                _keep = {os.path.basename(_x[0]).replace(".html", "") for _x in _dt}
+                _dir = os.path.join(S, nm_)
+                if os.path.isdir(_dir):
+                    _old = [f for f in os.listdir(_dir) if f.endswith(".html") and f[:-5] not in _keep]
+                    if len(_keep) >= len(_old) * 2:
+                        for f in _old: os.remove(os.path.join(_dir, f))
+                        if _old: print(nm_, "古い1件ページを消した", len(_old))
                 for smn in ("sitemap.xml", "sitemap-all.xml"):
                     _p = os.path.join(S, smn)
                     if os.path.exists(_p):
