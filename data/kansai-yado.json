@@ -3631,36 +3631,36 @@
   },
   "海遊館イルミネーション": {
     "v": 2,
-    "t": "2026-12-12",
+    "t": "2026-12-15",
     "ll": [
-      34.91276,
-      135.6894
+      34.65449,
+      135.42896
     ],
     "w": 1,
     "h": [
       {
-        "n": "淀キャッスルイン",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D164624",
-        "km": 2.8,
-        "r": 4.27,
-        "rc": 115,
-        "min": 4450
+        "n": "桜島パークサイド・ハウスOSAKA-BAY",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183152",
+        "km": 0.9,
+        "r": 4.86,
+        "rc": 28,
+        "min": 20900
       },
       {
-        "n": "ホテルデュー大山崎",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D147173",
-        "km": 2.5,
-        "r": 3.83,
-        "rc": 146,
-        "min": 7500
+        "n": "HOTEL SAILS",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184907",
+        "km": 0.5,
+        "r": 4.85,
+        "rc": 136,
+        "min": 3762
       },
       {
-        "n": "ホテル ディスカバー 京都 長岡京",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D176945",
-        "km": 1.4,
-        "r": 3.77,
-        "rc": 140,
-        "min": 5500
+        "n": "TOMARO",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167983",
+        "km": 0.8,
+        "r": 4.74,
+        "rc": 47,
+        "min": 3750
       }
     ]
   },
