@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-15 22:18",
+  "at": "2026-12-15 22:49",
   "cats": [
     {
       "key": "water",
@@ -864,9 +864,9 @@
       "title": "シャンプー（詰め替え）",
       "unit": "1L・1kg",
       "seen": 150,
-      "read": 29,
+      "read": 27,
       "ok": 2,
-      "avg": 2692.9,
+      "avg": 2779.3,
       "rmin": 100,
       "top": [
         {
@@ -1040,9 +1040,9 @@
       "title": "食器用洗剤（詰め替え）",
       "unit": "1L・1kg",
       "seen": 172,
-      "read": 72,
+      "read": 70,
       "ok": 11,
-      "avg": 876.2,
+      "avg": 871.8,
       "rmin": 20,
       "top": [
         {
@@ -1258,9 +1258,9 @@
       "title": "おむつ",
       "unit": "1枚",
       "seen": 120,
-      "read": 45,
-      "ok": 45,
-      "avg": 54.6,
+      "read": 46,
+      "ok": 46,
+      "avg": 59.4,
       "rmin": 0,
       "top": [
         {
@@ -1373,20 +1373,6 @@
           "bd": "パンパース",
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00u65wo.m2lhf3c0.g00u65wo.m2lhgf2a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftry3-2%2F4987176155818%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftry3-2%2Fi%2F10009322%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
           "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/try3-2/cabinet/12383927/4987176386311.jpg?_ex=300x300",
-          "ship": ""
-        },
-        {
-          "name": "ユニチャーム マミーポコパンツ ドラえもん オムツ 36枚 ビッグより大きいサイズ…",
-          "price": 7180,
-          "per": 66.5,
-          "amt": "108枚",
-          "rc": 0,
-          "av": 0.0,
-          "shop": "まとめ買い応援本舗 楽天市場店",
-          "plain": "https://item.rakuten.co.jp/kurashio-en2/10001409/",
-          "bd": "マミーポコ",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00uv6ko.m2lhf536.g00uv6ko.m2lhg9ab/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashio-en2%2Fuc-mmpoko36bb-tcs%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashio-en2%2Fi%2F10001409%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashio-en2/cabinet/gazo3/uc-mmpoko36bb-tcs-1.jpg?_ex=300x300",
           "ship": ""
         }
       ],
@@ -1805,10 +1791,10 @@
       "key": "pasta",
       "title": "パスタ",
       "unit": "1kg",
-      "seen": 126,
-      "read": 82,
+      "seen": 125,
+      "read": 81,
       "ok": 27,
-      "avg": 663.1,
+      "avg": 656.1,
       "rmin": 50,
       "top": [
         {
@@ -2831,9 +2817,9 @@
       "title": "オートミール",
       "unit": "1kg",
       "seen": 126,
-      "read": 73,
+      "read": 74,
       "ok": 6,
-      "avg": 1652.6,
+      "avg": 1644.6,
       "rmin": 20,
       "top": [
         {
@@ -2928,7 +2914,7 @@
       "seen": 125,
       "read": 47,
       "ok": 25,
-      "avg": 3379.6,
+      "avg": 3380.7,
       "rmin": 20,
       "top": [
         {
@@ -3102,9 +3088,9 @@
       "title": "砂糖",
       "unit": "1kg",
       "seen": 60,
-      "read": 55,
+      "read": 56,
       "ok": 5,
-      "avg": 652.1,
+      "avg": 647.1,
       "rmin": 20,
       "top": [
         {
@@ -3143,9 +3129,9 @@
       "title": "しょうゆ",
       "unit": "1L・1kg",
       "seen": 145,
-      "read": 44,
+      "read": 43,
       "ok": 9,
-      "avg": 1104.9,
+      "avg": 1126.8,
       "rmin": 20,
       "top": [
         {
@@ -3252,9 +3238,9 @@
       "title": "衣類の漂白剤（詰め替え）",
       "unit": "1L・1kg",
       "seen": 126,
-      "read": 75,
+      "read": 74,
       "ok": 10,
-      "avg": 1049.7,
+      "avg": 1059.4,
       "rmin": 20,
       "top": [
         {
@@ -3757,9 +3743,9 @@
       "title": "マウスウォッシュ",
       "unit": "1L・1kg",
       "seen": 60,
-      "read": 42,
+      "read": 45,
       "ok": 4,
-      "avg": 1200.4,
+      "avg": 1194.3,
       "rmin": 20,
       "top": [
         {
@@ -3824,9 +3810,9 @@
       "title": "歯みがき粉",
       "unit": "1kg",
       "seen": 90,
-      "read": 18,
+      "read": 17,
       "ok": 2,
-      "avg": 4928.0,
+      "avg": 5251.7,
       "rmin": 20,
       "top": [
         {
@@ -3985,8 +3971,8 @@
       "key": "menbou",
       "title": "綿棒",
       "unit": "1本",
-      "seen": 149,
-      "read": 9,
+      "seen": 146,
+      "read": 8,
       "ok": 1,
       "avg": 1.7,
       "rmin": 20,
@@ -4014,9 +4000,9 @@
       "title": "生理用ナプキン",
       "unit": "1枚",
       "seen": 148,
-      "read": 32,
+      "read": 28,
       "ok": 1,
-      "avg": 42.2,
+      "avg": 41.2,
       "rmin": 20,
       "top": [
         {
@@ -4329,9 +4315,9 @@
       "title": "保存袋（フリーザーバッグ）",
       "unit": "1枚",
       "seen": 109,
-      "read": 32,
+      "read": 35,
       "ok": 5,
-      "avg": 30.2,
+      "avg": 31.3,
       "rmin": 20,
       "top": [
         {
@@ -4371,9 +4357,9 @@
       "title": "使い捨て手袋",
       "unit": "1枚",
       "seen": 149,
-      "read": 70,
+      "read": 74,
       "ok": 5,
-      "avg": 14.2,
+      "avg": 14.5,
       "rmin": 20,
       "top": [
         {
@@ -4452,9 +4438,9 @@
       "title": "使い捨てカイロ",
       "unit": "1個",
       "seen": 60,
-      "read": 24,
+      "read": 23,
       "ok": 1,
-      "avg": 50.9,
+      "avg": 48.8,
       "rmin": 20,
       "top": [
         {
@@ -4480,9 +4466,9 @@
       "title": "乾電池（単4）",
       "unit": "1本",
       "seen": 132,
-      "read": 35,
+      "read": 37,
       "ok": 30,
-      "avg": 88.9,
+      "avg": 103.3,
       "rmin": 20,
       "top": [
         {
@@ -4698,9 +4684,9 @@
       "title": "ペットシーツ",
       "unit": "1枚",
       "seen": 138,
-      "read": 20,
+      "read": 23,
       "ok": 9,
-      "avg": 22.2,
+      "avg": 23.3,
       "rmin": 20,
       "top": [
         {
@@ -4999,10 +4985,10 @@
       "key": "olive",
       "title": "オリーブオイル",
       "unit": "1L・1kg",
-      "seen": 124,
-      "read": 58,
+      "seen": 125,
+      "read": 59,
       "ok": 2,
-      "avg": 2943.5,
+      "avg": 2937.0,
       "rmin": 20,
       "top": [
         {
@@ -5066,12 +5052,26 @@
       "key": "vinegar",
       "title": "お酢",
       "unit": "1L・1kg",
-      "seen": 113,
-      "read": 56,
-      "ok": 1,
-      "avg": 838.4,
+      "seen": 111,
+      "read": 53,
+      "ok": 2,
+      "avg": 847.7,
       "rmin": 20,
       "top": [
+        {
+          "name": "タマノイ酢 ヘルシー穀物酢 1.8L PETボトル 6本入",
+          "price": 2450,
+          "per": 226.9,
+          "amt": "1.8L×6",
+          "rc": 15,
+          "av": 4.93,
+          "shop": "Re-light",
+          "plain": "https://item.rakuten.co.jp/k-relight/10005755/",
+          "bd": "タマノイ",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tvoao.m2lhffa0.g00tvoao.m2lhg0e4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fk-relight%2F20-4902087121028cs%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fk-relight%2Fi%2F10005755%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/k-relight/cabinet/tamanoisu/20-4902087121028cs.jpg?_ex=300x300",
+          "ship": ""
+        },
         {
           "name": "酢 美濃三年 500ml 飲みやすい 内堀 三年 粕 赤 江戸前赤 三年熟成 穀物 かす…",
           "price": 1000,
@@ -5094,10 +5094,10 @@
       "key": "mirin",
       "title": "みりん",
       "unit": "1L・1kg",
-      "seen": 60,
-      "read": 29,
+      "seen": 129,
+      "read": 72,
       "ok": 3,
-      "avg": 1297.7,
+      "avg": 1146.4,
       "rmin": 20,
       "top": [
         {
@@ -5150,9 +5150,9 @@
       "title": "マヨネーズ",
       "unit": "1kg",
       "seen": 60,
-      "read": 40,
+      "read": 38,
       "ok": 4,
-      "avg": 1466.3,
+      "avg": 1409.8,
       "rmin": 20,
       "top": [
         {
@@ -5231,9 +5231,9 @@
       "title": "みそ",
       "unit": "1kg",
       "seen": 150,
-      "read": 25,
+      "read": 24,
       "ok": 8,
-      "avg": 1111.9,
+      "avg": 1130.4,
       "rmin": 20,
       "top": [
         {
@@ -5340,9 +5340,9 @@
       "title": "食洗機用洗剤",
       "unit": "1L・1kg",
       "seen": 60,
-      "read": 40,
+      "read": 35,
       "ok": 1,
-      "avg": 1457.4,
+      "avg": 1435.9,
       "rmin": 20,
       "top": [
         {
@@ -5381,9 +5381,9 @@
       "title": "キッチン用漂白剤",
       "unit": "1L・1kg",
       "seen": 149,
-      "read": 75,
+      "read": 79,
       "ok": 4,
-      "avg": 532.9,
+      "avg": 521.2,
       "rmin": 20,
       "top": [
         {
@@ -5462,9 +5462,9 @@
       "title": "食品用ラップ",
       "unit": "100m",
       "seen": 121,
-      "read": 36,
+      "read": 35,
       "ok": 1,
-      "avg": 1237.0,
+      "avg": 1230.7,
       "rmin": 20,
       "top": [
         {
@@ -5490,9 +5490,9 @@
       "title": "紙コップ",
       "unit": "1個",
       "seen": 99,
-      "read": 48,
+      "read": 50,
       "ok": 8,
-      "avg": 10.4,
+      "avg": 11.0,
       "rmin": 20,
       "top": [
         {
@@ -5585,9 +5585,9 @@
       "title": "紙皿",
       "unit": "1枚",
       "seen": 150,
-      "read": 93,
+      "read": 85,
       "ok": 5,
-      "avg": 30.3,
+      "avg": 33.6,
       "rmin": 20,
       "top": [
         {
@@ -5627,9 +5627,9 @@
       "title": "粉末の洗濯洗剤",
       "unit": "1kg",
       "seen": 121,
-      "read": 42,
+      "read": 43,
       "ok": 2,
-      "avg": 921.5,
+      "avg": 900.2,
       "rmin": 20,
       "top": [
         {
@@ -5761,9 +5761,9 @@
       "title": "お風呂用洗剤（詰め替え）",
       "unit": "1L・1kg",
       "seen": 60,
-      "read": 27,
+      "read": 26,
       "ok": 1,
-      "avg": 1183.2,
+      "avg": 1206.0,
       "rmin": 20,
       "top": [
         {
@@ -5789,9 +5789,9 @@
       "title": "布の消臭スプレー（詰め替え）",
       "unit": "1L・1kg",
       "seen": 103,
-      "read": 44,
+      "read": 40,
       "ok": 2,
-      "avg": 1698.0,
+      "avg": 1730.8,
       "rmin": 20,
       "top": [
         {
@@ -5831,9 +5831,9 @@
       "title": "重曹",
       "unit": "1kg",
       "seen": 149,
-      "read": 40,
+      "read": 39,
       "ok": 2,
-      "avg": 716.3,
+      "avg": 724.7,
       "rmin": 20,
       "top": [
         {
@@ -5897,10 +5897,10 @@
       "key": "citric",
       "title": "クエン酸",
       "unit": "1kg",
-      "seen": 140,
+      "seen": 141,
       "read": 36,
       "ok": 10,
-      "avg": 2474.8,
+      "avg": 2449.2,
       "rmin": 20,
       "top": [
         {
@@ -5994,10 +5994,10 @@
       "key": "floorsheet",
       "title": "フローリングワイパーのシート",
       "unit": "1枚",
-      "seen": 97,
-      "read": 32,
+      "seen": 98,
+      "read": 34,
       "ok": 3,
-      "avg": 23.2,
+      "avg": 21.2,
       "rmin": 20,
       "top": [
         {
@@ -6171,9 +6171,9 @@
       "title": "デンタルフロス",
       "unit": "1本",
       "seen": 148,
-      "read": 48,
+      "read": 50,
       "ok": 13,
-      "avg": 23.1,
+      "avg": 24.8,
       "rmin": 20,
       "top": [
         {
@@ -6434,9 +6434,9 @@
       "title": "常温の牛乳（ロングライフ）",
       "unit": "1L",
       "seen": 73,
-      "read": 25,
+      "read": 24,
       "ok": 6,
-      "avg": 691.8,
+      "avg": 696.9,
       "rmin": 20,
       "top": [
         {
@@ -6733,9 +6733,9 @@
       "title": "ちゅ〜る（猫のおやつ）",
       "unit": "1本",
       "seen": 90,
-      "read": 61,
+      "read": 60,
       "ok": 21,
-      "avg": 66.8,
+      "avg": 71.5,
       "rmin": 20,
       "top": [
         {
@@ -6816,10 +6816,10 @@
       "key": "x35c699",
       "title": "ゴミ袋 45L",
       "unit": "1枚",
-      "seen": 59,
-      "read": 39,
+      "seen": 60,
+      "read": 42,
       "ok": 1,
-      "avg": 52.2,
+      "avg": 68.9,
       "rmin": 20,
       "top": [
         {
@@ -6847,7 +6847,7 @@
       "seen": 60,
       "read": 14,
       "ok": 1,
-      "avg": 26.0,
+      "avg": 40.3,
       "rmin": 20,
       "top": [
         {
@@ -6868,18 +6868,6 @@
       "amazon": [],
       "yahoo": [
         {
-          "name": "ペーパータオル キッチンペーパー 安い 伊藤忠紙 再生紙 小判 200枚…",
-          "price": 3880,
-          "per": 3.9,
-          "amt": "1000枚",
-          "rc": 141,
-          "av": 4.35,
-          "shop": "メガストア Yahoo!店",
-          "bd": "",
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3786665&pid=892753201&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetkan%2F7176102.html",
-          "img": "https://item-shopping.c.yimg.jp/i/g/petkan_7176102"
-        },
-        {
           "name": "ペーパータオル キッチンタオル キッチンペーパー 200組 6個セット 吊り下げ式…",
           "price": 1560,
           "per": 130.0,
@@ -6898,9 +6886,9 @@
       "title": "食器洗いスポンジ",
       "unit": "1個",
       "seen": 60,
-      "read": 22,
+      "read": 21,
       "ok": 2,
-      "avg": 314.3,
+      "avg": 289.8,
       "rmin": 20,
       "top": [
         {
@@ -7036,9 +7024,9 @@
       "title": "衣類ハンガー",
       "unit": "1本",
       "seen": 60,
-      "read": 30,
+      "read": 29,
       "ok": 4,
-      "avg": 156.6,
+      "avg": 131.0,
       "rmin": 20,
       "top": [
         {
