@@ -86,7 +86,7 @@
  "https://ballparkxmas.com/2026/": {
   "at": "2026-12-16",
   "ok": false,
-  "sec": 15.1,
+  "sec": 15.2,
   "why": "<urlopen error timed out>"
  },
  "https://bungaku.pref.gunma.jp/project/3148/": {
@@ -110,7 +110,7 @@
  "https://chiba-porttower.com/article.php?id=102": {
   "at": "2026-12-16",
   "ok": false,
-  "sec": 15.3,
+  "sec": 15.2,
   "why": "<urlopen error timed out>"
  },
  "https://christmasmarket.jp/202611-cocooncity/": {
@@ -2464,7 +2464,7 @@
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-16",
   "ok": false,
-  "sec": 7.1,
+  "sec": 9.2,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
