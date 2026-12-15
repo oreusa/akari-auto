@@ -6576,12 +6576,13 @@
    "p": "神奈川",
    "n": "L.L.Bean ららぽーと湘南平塚店",
    "pt": "1/11で閉店（公式の発表より）。",
-   "pl": "平塚市",
+   "pl": "平塚市天沼10-1（ららぽーと湘南平塚）",
    "tm": "",
    "u": "https://www.llbean.co.jp/news/info-20261128-1.html",
    "added": "2026-12-06",
    "src": "yoru",
-   "auto": 1
+   "auto": 1,
+   "fix": 1
   },
   {
    "d": "2027-01-11",
@@ -7644,13 +7645,14 @@
    "k": "pop",
    "p": "東京",
    "n": "PHARMA21",
-   "pt": "ヘアケアブランド「PHARMA21」が東京・大阪の@cosmeにてPOPUPイベントを開催！12月16日（水）より期間限定オープン",
-   "pl": "渋谷区神宮前1丁目14-27",
+   "pt": "ヘアケアブランド「PHARMA21」が、原宿の@cosme TOKYO 1Fに期間限定のPOP UPを出します（大阪はルクア イーレ3Fの別会場）。",
+   "pl": "渋谷区神宮前1-14-27 @cosme TOKYO 1F",
    "tm": "11:00〜21:00",
    "u": "https://prtimes.jp/main/html/rd/p/000000014.000187232.html",
    "added": "2026-12-11",
    "src": "prtimes",
-   "auto": 1
+   "auto": 1,
+   "fix": 1
   },
   {
    "d": "2026-12-18",
@@ -8406,19 +8408,6 @@
    "u": "https://prtimes.jp/main/html/rd/p/000000087.000041976.html",
    "added": "2026-12-15",
    "src": "prtimes",
-   "auto": 1
-  },
-  {
-   "d": "2027-01-11",
-   "k": "close",
-   "p": "神奈川",
-   "n": "L.L.Bean",
-   "pt": "ららぽーと湘南平塚のお店。この日で営業を終えます。",
-   "pl": "平塚市天沼10-1（ららぽーと湘南平塚）",
-   "tm": "",
-   "u": "https://mitsui-shopping-park.com/lalaport/hiratsuka/openrenewal/3717469.html",
-   "added": "2026-12-15",
-   "src": "lalaport",
    "auto": 1
   },
   {
