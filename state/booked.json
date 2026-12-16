@@ -17276,5 +17276,31 @@
       "tries": 3,
       "error": "出どころ https://kanto.townnote.app/kaiten/20261216-b60d60?f=x-sokuho がページがない（404）"
     }
+  },
+  "2026-12-16 11:30": {
+    "twitter": {
+      "tries": 1,
+      "img": 1,
+      "id": "6b21f3f711a78920f85cfc19",
+      "kind": "通常",
+      "at": "11:30",
+      "texts": [
+        "中原区・新城に「zen place pilates」がきょう12/16（水）オープン\n開いたら、行ってみたいですか？\n#神奈川",
+        "zen place pilatesのお知らせです（12/16時点）\nhttps://prtimes.jp/main/html/rd/p/000000482.000043196.html\n\n場所・日にち・時間は：https://kanto.townnote.app/kaiten/20261216-c6d777?f=x-sokuhou-1216s3"
+      ],
+      "topic": "神奈川"
+    },
+    "threads": {
+      "tries": 1,
+      "img": 1,
+      "id": "6b21f3f83bd148c2c9a15d39",
+      "kind": "通常",
+      "at": "11:30",
+      "texts": [
+        "中原区・新城に「zen place pilates」がきょう12/16（水）オープン\n開いたら、行ってみたいですか？",
+        "zen place pilatesのお知らせです（12/16時点）\nhttps://prtimes.jp/main/html/rd/p/000000482.000043196.html\n\n場所と時間は\nhttps://kanto.townnote.app/kaiten/20261216-c6d777?f=th-dekiru-1216s3"
+      ],
+      "topic": "神奈川"
+    }
   }
 }
