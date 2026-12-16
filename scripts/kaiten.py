@@ -16,6 +16,13 @@ WD = ["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"]
 TODAY = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date()
 
 
+def _pubd(d):
+    """12/16 夜 Google調べ：記事の公開・更新日に先の開店日を入れない（Google は未来の日付を記事の日付に使わない・食い違いの元）。きょう（日本時間）より先ならきょう"""
+    import datetime as _dt
+    t = (_dt.datetime.utcnow() + _dt.timedelta(hours=9)).date().isoformat()
+    return min(d, t)
+
+
 def add(rows):
     j = json.load(open(DATA, encoding="utf-8"))
     have = {(x["u"], x["n"]) for x in j["items"]}
@@ -849,7 +856,7 @@ def store_page(x, shell, near, nb=None):
              'お問い合わせからお送りください（無料で載せます）。</p><p class="sp-more"><a href="/contact" data-k="1店｜お店の方へ">お問い合わせへ →</a></p></section>')
     url = BASE + "kaiten/" + slug(x)
     ldj = [{"@context": "https://schema.org", "@type": "NewsArticle", "headline": title[:110], "description": desc,
-            "datePublished": (x.get("added") or x["d"]) + "T07:00:00+09:00", "dateModified": (x.get("added") or x["d"]) + "T07:00:00+09:00",
+            "datePublished": _pubd(x.get("added") or x["d"]) + "T07:00:00+09:00", "dateModified": _pubd(x.get("added") or x["d"]) + "T07:00:00+09:00",
             "mainEntityOfPage": url, "author": {"@type": "Organization", "name": "LIFE NOTE"}, "publisher": {"@type": "Organization", "name": "LIFE NOTE"},
             "about": {"@type": "Place", "name": x["n"], "address": {"@type": "PostalAddress", "addressRegion": PF, "streetAddress": pl2[:80]}}},
            {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
