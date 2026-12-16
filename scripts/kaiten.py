@@ -538,6 +538,15 @@ NOIDX = set()
 _OGP = None
 _NGW = None
 
+def _youbi_ng(t, y0):
+    """12/16 変さがし：発表の文の「11月28日(金)」が本当の曜日と違う（発表の誤り）＝その文は引用しない"""
+    import datetime as _dt
+    for m in re.finditer(r"(?:(\d{4})年)?(\d{1,2})月(\d{1,2})日\s*[（(]([月火水木金土日])[）)]", t or ""):
+        try:
+            if "月火水木金土日"[_dt.date(int(m.group(1) or y0), int(m.group(2)), int(m.group(3))).weekday()] != m.group(4): return True
+        except ValueError: pass
+    return False
+
 def ogp_desc(x):
     global _OGP
     if _OGP is None:
@@ -549,6 +558,9 @@ def ogp_desc(x):
     # 12/12 Gemini の目：1つの発表に別の都県の店も入っている時は、その紹介文を使わない
     _pf = set(re.findall(r"(北海道|青森|岩手|宮城|秋田|山形|福島|茨城|栃木|群馬|埼玉|千葉|東京|神奈川|新潟|富山|石川|福井|山梨|長野|岐阜|静岡|愛知|三重|滋賀|京都|大阪|兵庫|奈良|和歌山|鳥取|島根|岡山|広島|山口|徳島|香川|愛媛|高知|福岡|佐賀|長崎|熊本|大分|宮崎|鹿児島|沖縄)(?:都|道|府|県)", d))
     if _pf and x.get("p") not in _pf: return ""
+    if _youbi_ng(d, (x.get("d") or "2026")[:4]): return ""
+    d = d.replace("\\", "").strip()   # 12/16 変さがし：「✨新着情報✨ \\2027年春リニューアル!」の「\\」が本文に出た
+    if re.search(r"新着情報|お知らせ一覧|ニュース一覧", d): return ""   # 施設の一覧の見出し＝お店の紹介ではない
     return "" if re.search(r'(?i)not found|404|ページが見つかりません|お探しのページ|ページは存在しません|エラーが発生|javascript|cookie|アクセスが集中|ログインしてください|ブラウザ', d) else d  # 12/5 「Not found.」等の読み取り失敗を引用しない
 
 
@@ -595,7 +607,7 @@ def where_parts(x):
     pl = (x.get("pl") or "").strip("・ ")
     m = re.search(r"([^\s・は、のに()（）:：]{1,12}駅)(?:[東西南北]+口|改札)?(?:から)?徒歩(約?)(\d+)分", pl)
     st, mins = (m.group(1), m.group(2) + m.group(3)) if m else ("", "")
-    pl2 = re.sub(r"・?[^・]{1,14}駅から徒歩\d+分", "", pl).strip("・ ")
+    pl2 = re.sub(r"・?[^・]{1,14}駅から徒歩\d+分", "", re.sub(r"\s*[（(][^（）()]{0,24}徒歩約?\d+分[）)]?", "", pl)).strip("・ ")   # 12/16 変さがし：「…モール2階（有明テニスの森駅から徒歩3分）」の かっこごと外す（片割れ「）」が残っていた）
     PF = {"東京": "東京都"}.get(x["p"], x["p"] + "県")
     pl2 = pl2[len(PF):] if pl2.startswith(PF) else pl2
     city = (re.match(r"(.{1,6}?[市区町村])", pl2) or [None, ""])[1] if pl2 else ""
@@ -694,9 +706,9 @@ def store_page(x, shell, near, nb=None):
     verb = {"open": "オープン", "pop": "オープン（期間限定）", "close": "閉店"}[x["k"]] if not x.get("sub") else x["sub"] + "オープン"
     when = (fz if fz else wdate(d)) + " " + verb
     pl = (x.get("pl") or "").strip("・ ")
-    m = re.search(r"([^・]{1,14}駅から徒歩\d+分)", pl)
+    m = re.search(r"([^・\s（(]{1,14}駅から徒歩\d+分)", pl)   # 12/16 変さがし：「駅から」に「目24−9 平野ハイム(渋谷駅から徒歩8分」＝住所の切れはしが入った
     stn = m.group(1) if m else ""
-    pl2 = re.sub(r"・?[^・]{1,14}駅から徒歩\d+分", "", pl).strip("・ ")
+    pl2 = re.sub(r"・?[^・]{1,14}駅から徒歩\d+分", "", re.sub(r"\s*[（(][^（）()]{0,24}徒歩約?\d+分[）)]?", "", pl)).strip("・ ")   # 12/16 変さがし：「…モール2階（有明テニスの森駅から徒歩3分）」の かっこごと外す（片割れ「）」が残っていた）
     PF = {"東京": "東京都"}.get(x["p"], x["p"] + "県")
     pl2 = pl2[len(PF):] if pl2.startswith(PF) else pl2
     city = (re.match(r"(.{1,6}?[市区町村])", pl2) or [None, ""])[1] if pl2 else ""
