@@ -17614,5 +17614,40 @@
       ],
       "topic": "群馬"
     }
+  },
+  "2026-12-17 16:15": {
+    "threads": {
+      "tries": 1,
+      "img": 1,
+      "id": "6b2304ec95c98ae7d4a02e4f",
+      "kind": "通常",
+      "at": "16:15",
+      "texts": [
+        "関東のイルミネーション、いま開催中の97か所を都県ごとにまとめました。\n東京43、神奈川15、千葉11、埼玉9、群馬8、栃木7、茨城4か所です。\nこのうち57か所は、入場無料で見られます。\n日にち・場所・無料かどうかを1つのページに並べています。\n今年は、どこの光を見に行きますか。",
+        "関東イルミネーション 2026-2027 日程一覧のページです（12/17時点）\n日程は各会場の公式で確かめています\nhttps://kanto.townnote.app/illumination?f=th-odekake-1217m"
+      ],
+      "topic": "東京"
+    }
+  },
+  "2026-12-17 18:15": {
+    "threads": {
+      "tries": 1,
+      "error": "LimitReachedError: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+      "sig": "628b347b8d28"
+    }
+  },
+  "2026-12-17 18:16": {
+    "twitter": {
+      "tries": 1,
+      "img": 1,
+      "id": "6b2304ef702ba5b8c1893caf",
+      "kind": "通常",
+      "at": "18:16",
+      "texts": [
+        "美容の「ReFa」が、あす12/18（金）に酒々井プレミアム・アウトレットにいつもの店として開きます\nアウトレットは朝10時から夜8時まで（季節で変わる）\nなにを見に行く？\n#ReFa #酒々井",
+        "酒々井プレミアム・アウトレットのお知らせです（12/16時点）\nhttps://mes.premiumoutlets.co.jp/pdf/660/20261030_2.pdf\n\n開く日・場所・地図：https://kanto.townnote.app/kaiten/20261218-9600ad?f=x1816"
+      ],
+      "topic": "千葉"
+    }
   }
 }
