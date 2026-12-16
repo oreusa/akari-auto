@@ -152,11 +152,14 @@
     },
     "2026-12-16": {
       "note": "Bufferからは取れない（欄なし）"
+    },
+    "2026-12-17": {
+      "note": "Bufferからは取れない（欄なし）"
     }
   },
   "fields": [],
   "schema": {
-    "types": 431,
+    "types": 516,
     "roots": [
       "account",
       "assets",
@@ -179,6 +182,16 @@
       "trendingInstagramAudio",
       "instagramAudioCatalog",
       "searchInstagramAudioCatalog",
+      "engagementById",
+      "engagementConversationById",
+      "engagementConversations",
+      "engagementCountsByChannelIds",
+      "engagementCountsByPostIds",
+      "engagementInboxByChannelIds",
+      "engagementInboxByPostIds",
+      "engagementOwnCountsByPostIds",
+      "engagementScoreForChannels",
+      "postsWithEngagements",
       "configuration",
       "postTemplateCatalog",
       "postTemplateCatalogEntry",
