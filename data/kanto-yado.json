@@ -13140,5 +13140,110 @@
         "min": 3750
       }
     ]
+  },
+  "テーマ展「昔のこと知ってっけ？」": {
+    "v": 2,
+    "t": "2026-12-16",
+    "ll": [
+      36.55943,
+      139.86044
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ビジネスホテル サンライズ",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D148975",
+        "km": 2.9,
+        "r": 4.7,
+        "rc": 23,
+        "min": 4800
+      },
+      {
+        "n": "コンセーレ",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D27714",
+        "km": 1.6,
+        "r": 4.36,
+        "rc": 97,
+        "min": 4700
+      },
+      {
+        "n": "ホテル東日本宇都宮",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D15147",
+        "km": 3.5,
+        "r": 4.3,
+        "rc": 2826,
+        "min": 4125
+      }
+    ]
+  },
+  "テーマ展「縄落遺跡～那須の縄文時代～」": {
+    "v": 2,
+    "t": "2026-12-16",
+    "ll": [
+      36.55943,
+      139.86044
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ビジネスホテル サンライズ",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D148975",
+        "km": 2.9,
+        "r": 4.7,
+        "rc": 23,
+        "min": 4800
+      },
+      {
+        "n": "コンセーレ",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D27714",
+        "km": 1.6,
+        "r": 4.36,
+        "rc": 97,
+        "min": 4700
+      },
+      {
+        "n": "ホテル東日本宇都宮",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D15147",
+        "km": 3.5,
+        "r": 4.3,
+        "rc": 2826,
+        "min": 4125
+      }
+    ]
+  },
+  "企画展「首都圏ラッシュ大作戦」": {
+    "v": 2,
+    "t": "2026-12-16",
+    "ll": [
+      35.90185,
+      139.6306
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ホテルメトロポリタンさいたま新都心",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D161189",
+        "km": 0.9,
+        "r": 4.63,
+        "rc": 1555,
+        "min": 6600
+      },
+      {
+        "n": "レフ大宮 by ベッセルホテルズ|REF大宮|サウナ付大浴場(大宮駅東口)",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D179148",
+        "km": 0.6,
+        "r": 4.61,
+        "rc": 1429,
+        "min": 5313
+      },
+      {
+        "n": "ダイワロイネットホテル大宮西口",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D188736",
+        "km": 0.9,
+        "r": 4.57,
+        "rc": 1632,
+        "min": 6480
+      }
+    ]
   }
 }

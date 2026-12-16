@@ -110,13 +110,13 @@
  "https://chiba-porttower.com/article.php?id=102": {
   "at": "2026-12-16",
   "ok": false,
-  "sec": 15.4,
-  "why": "<urlopen error timed out>"
+  "sec": 0.6,
+  "why": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
  },
  "https://christmasmarket.jp/202611-cocooncity/": {
   "at": "2026-12-16",
   "ok": false,
-  "sec": 15.4,
+  "sec": 15.2,
   "why": "<urlopen error timed out>"
  },
  "https://daigo-rakuda-market.com/": {
@@ -2464,7 +2464,7 @@
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-16",
   "ok": false,
-  "sec": 8.5,
+  "sec": 10.5,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
@@ -3200,6 +3200,12 @@
   "sec": 1.2,
   "why": ""
  },
+ "https://www.pref.tochigi.lg.jp/c10/houdou/r8_museum_december_theme.html": {
+  "at": "2026-12-16",
+  "ok": true,
+  "sec": 0.4,
+  "why": ""
+ },
  "https://www.pref.tochigi.lg.jp/c10/kouhou/kouhou/202610-12artm-kikaku.html": {
   "at": "2026-12-16",
   "ok": true,
@@ -3216,6 +3222,12 @@
   "at": "2026-12-14",
   "ok": true,
   "sec": 0.9,
+  "why": ""
+ },
+ "https://www.railway-museum.jp/news/pdf/20261206_3.pdf": {
+  "at": "2026-12-16",
+  "ok": true,
+  "sec": 1.3,
   "why": ""
  },
  "https://www.rindo.co.jp/event/134": {
