@@ -883,6 +883,9 @@ def store_page(x, shell, near, nb=None):
 
 def build():
     items = mclean_all(json.load(open(DATA, encoding="utf-8"))["items"])
+    # 12/16 関東の外の店（会社の住所が東京で東京の区に化けた物）を落とす：data/kaiten_chiiki_out.json の names
+    _out = set(json.load(open(os.path.join(ROOT, "data", "kaiten_chiiki_out.json"), encoding="utf-8")).get("names", []))
+    items = [x for x in items if x.get("n") not in _out]
     # 12/12 Gemini の目（関西と同じ）：同じ日に手の行の店名が自動の行の題に入っていれば自動の行を落とす・リニューアルだけの発表は落とす・「総合店」だけの名前は題の「」から拾い直す
     _GENN = r"(総合|新|旗艦|本|直営)?店舗?|総合店|ショップ|ストア"
     _man = {}
