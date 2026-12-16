@@ -197,6 +197,8 @@ def sp_fig(x):
 
 
 def slug(x):
+    if x.get("slug"):  # 12/17 開店日が後で変わった店はアドレスを前のまま（usagi と同じ）
+        return x["slug"]
     return x["d"].replace("-", "") + "-" + hashlib.sha1((x["n"] + "|" + x["u"]).encode()).hexdigest()[:6]
 
 
