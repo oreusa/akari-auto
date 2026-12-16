@@ -84,6 +84,10 @@ def pick(now, posts, sent):
             continue
         if KAITORI.search(x["n"]):
             continue
+        # 12/16 基本スレッド：「リニューアル」だけの発表は kaiten.py が1店ページを作らない（site/kaiten に古い出力が残っていても本番は404）→ 速報にしない
+        _pt = re.sub(r"\s", "", x.get("pt") or "")
+        if "リニューアル" in _pt and not re.search(r"オープン|開店|出店|開業|OPEN", _pt):
+            continue
         # 12/14 夜：調べた人が「新店に含めない」「改装再開」と書いた行・住所が「県」などの切れ端で始まる行は出さない（関東 まいばすけっと青葉台 が「県横浜」で出た）
         if re.search(r"含めない|改装再開|リニューアル再開|移転のみ|要確認", (x.get("pl") or "") + (x.get("pt") or "") + (x.get("note") or "")):
             continue
