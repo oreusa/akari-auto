@@ -129,9 +129,9 @@
  },
  "https://edmont.metropolitan.jp/topics/Crystalgarden2026-2027.html": {
   "at": "2026-12-17",
-  "ok": false,
-  "sec": 15.3,
-  "why": "<urlopen error timed out>"
+  "ok": true,
+  "sec": 0.9,
+  "why": ""
  },
  "https://en.aquaworld-oarai.com/2026/09/24/tomei-hyohon/": {
   "at": "2026-12-04",
@@ -2905,8 +2905,8 @@
  "https://www.f-keibaevent.com/events/601/": {
   "at": "2026-12-17",
   "ok": false,
-  "sec": 15.2,
-  "why": "<urlopen error timed out>"
+  "sec": 1.4,
+  "why": "<urlopen error [Errno 113] No route to host>"
  },
  "https://www.flower-park.jp/harmony-of-light/": {
   "at": "2026-12-17",
