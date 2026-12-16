@@ -110,14 +110,14 @@
  "https://chiba-porttower.com/article.php?id=102": {
   "at": "2026-12-16",
   "ok": false,
-  "sec": 0.6,
+  "sec": 0.5,
   "why": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
  },
  "https://christmasmarket.jp/202611-cocooncity/": {
   "at": "2026-12-16",
   "ok": false,
-  "sec": 15.3,
-  "why": "<urlopen error timed out>"
+  "sec": 0.4,
+  "why": "<urlopen error [Errno 113] No route to host>"
  },
  "https://daigo-rakuda-market.com/": {
   "at": "2026-12-11",
@@ -2464,7 +2464,7 @@
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-16",
   "ok": false,
-  "sec": 9.9,
+  "sec": 8.2,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
