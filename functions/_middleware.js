@@ -54,6 +54,12 @@ async function onRequest0(ctx) {
   const url = new URL(request.url);
   const ua = request.headers.get("user-agent") || "";
   // 11/15 独自ドメイン：lifenote-kanto.pages.dev に直に来た人は kanto.townnote.app へ引っ越し（301）。townnote.app の入口（Worker）から来た分は x-tn-host が付くので飛ばさない
+  // 12/16 Google 対策：前のアドレスにだけ「前のアドレスのページ一覧」（/sitemap-old.xml）を置き、Search Console の前のプロパティに送って 301 を読ませる。
+  if (url.hostname === "lifenote-kanto.pages.dev" && !request.headers.get("x-tn-host") && url.pathname === "/sitemap-old.xml") {
+    const sm = await env.ASSETS.fetch(new Request(new URL("/sitemap-all.xml", url).toString()));
+    const body = (await sm.text()).split("https://kanto.townnote.app/").join("https://lifenote-kanto.pages.dev/");
+    return new Response(body, { headers: { "content-type": "application/xml; charset=utf-8", "cache-control": "public, max-age=3600" } });
+  }
   if (url.hostname === "lifenote-kanto.pages.dev" && !request.headers.get("x-tn-host") && (request.method === "GET" || request.method === "HEAD")) {
     return Response.redirect("https://kanto.townnote.app" + url.pathname + url.search, 301);
   }
