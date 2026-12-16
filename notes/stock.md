@@ -1,6 +1,6 @@
-# HPの在庫（12/17 00:45 機械が数えた）
+# HPの在庫（12/17 07:47 機械が数えた）
 
-判定：× 茨城のこれからがあと2件、新しい施設（もうすぐ・できた）が関東であと17件、開けないリンク27件
+判定：× 茨城のこれからがあと2件、新しい施設（もうすぐ・できた）が関東であと17件、開けないリンク30件
 
 集め係・夜の回は、×の欄から埋める。数は投稿した物とHPだけの物を合わせた、今HPに並んでいる数。
 
@@ -41,26 +41,29 @@
 - 秩父deワインフェア：https://www.seibu-leisure.co.jp/matsuri/info/chichibudewinefair/index.html（404）
 - Fly to the Moon: 月をめぐる5つの物語：https://www.haramuseum.or.jp/jp/arc/exhibition/2275/（URLError）
 - 偕楽園 もみじ谷ライトアップ：https://ibaraki-kairakuen.jp/news/detail?id=5899（404）
+- COCOON CITY Christmas Market 2026：https://christmasmarket.jp/202611-cocooncity/（URLError）
 - さのあかり まちなか寺社の光：https://www.city.sano.lg.jp/miryokuhasshin/event/29076.html（404）
 - 千葉ポートタワー クリスマススノーファンタジー2026：https://chiba-porttower.com/article.php?id=102（URLError）
 - 第49回 八街市産業まつり：https://www.city.yachimata.lg.jp/soshiki/19/44995.html（404）
 - 2026にゃん、少し犬フェス：https://www.city.funabashi.lg.jp/shisetsu/toshokankominkan/0002/0003/0003/p149667.html（404）
 - 港町バル in クリスマスマーケット：https://www.choshikanko.com/event/0414/（404）
+- Ezy Roller（軽井沢おもちゃ王国）：https://www.omochaoukoku.com/karuizawa/event/ezy_roller/（URLError）
 - Crystal Garden 2026-2027（アイガーデンエア）：https://edmont.metropolitan.jp/topics/Crystalgarden2026-2027.html（URLError）
-- COCOON CITY Christmas Market 2026：https://christmasmarket.jp/202611-cocooncity/（URLError）
 - 志木駅東口駅前イルミネーション：https://kanko-shiki.com/archives/5214（TimeoutError）
 - 放送30周年記念TVアニメ「名探偵コナン」展 横浜会場：https://l-tike.com/ntvzero/event/tvconanten-30th_yokohama.html（TimeoutError）
 - 第20回 長沼コミュニティまつり：https://naganumacc.jp/（URLError）
-- Let It Glow -A Winter Gift-：https://tokorozawa-sakuratown.com/event_all/lightup26.html（ConnectionResetError）
+- 玉原高原スノーシューハイク：https://event.montbell.jp/plan/disp_access.php?event_no=S10S02（URLError）
+- ホテルグリーンプラザ軽井沢 あそぼっ!ランド：https://www.omochaoukoku.com/karuizawa/（URLError）
+- Let It Glow -A Winter Gift-：https://tokorozawa-sakuratown.com/event_all/lightup26.html（TimeoutError）
 - おひなさまと浮世絵の源氏絵：https://www.seikado.or.jp/exhibition/schedule/（URLError）
-- 都筑民家園 ひな祭りお茶会：https://tminkaen.org/events/event_6728?mc_id=4280（URLError）
-- チョット昔のお正月遊び：https://tminkaen.org/events/event_6722?cid=mc_mini_widget-2&dy=&mc_id=4276&month=9&yr=2026（URLError）
 - 都筑民家園 節分行事：https://tminkaen.org/regular-events/annual（URLError）
-- 七草きざみ歌とお蔵開き：https://tminkaen.org/recommended-events（URLError）
+- 都筑民家園 ひな祭りお茶会：https://tminkaen.org/events/event_6728?mc_id=4280（URLError）
 - さいたま水族館 冬のイルミネーション：https://parks.or.jp/suizokukan/event/009/009401.html（404）
+- チョット昔のお正月遊び：https://tminkaen.org/events/event_6722?cid=mc_mini_widget-2&dy=&mc_id=4276&month=9&yr=2026（URLError）
+- 七草きざみ歌とお蔵開き：https://tminkaen.org/recommended-events（URLError）
 - 行田くりすます・まーけっと：https://www.gyoda-kankoukyoukai.jp/33606（404）
-- ところざわサクラタウン「クリスマスマルシェ」：https://tokorozawa-sakuratown.com/event_all/christmasmarche2026.html（ConnectionResetError）
 - わたしの森のクリスマス：https://www.city.mito.lg.jp/site/shinrinkoen/136148.html（404）
+- ところざわサクラタウン「クリスマスマルシェ」：https://tokorozawa-sakuratown.com/event_all/christmasmarche2026.html（TimeoutError）
 - 船橋競馬場 Christmas Market 2026：https://www.f-keibaevent.com/events/601/（URLError）
 
 ## 同じ物が2つ（1つ消す）
@@ -69,14 +72,4 @@
 
 ## 今朝、終わったので消した物
 
-- 伊香保温泉 紅葉ライトアップ2026
-- 新宿御苑 菊花壇展
-- 草津 道の駅紅葉ライトアップ 2026
-- ラー1グランプリ2026
-- 究極のレインボー花畑 東京ドイツ村
-- とちぎ秋まつり
-- 四季の香ローズガーデン 2026 オータムフェスティバル
-- さがみはら星空探査隊
-- 2026さいたまるしぇ in さいたまクリテリウム
-- 超ニョロニョロフェスタ
-- ホッチポッチ横浜 ごちゃまぜミュージックフェス
+- なし
