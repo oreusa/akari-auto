@@ -260,9 +260,9 @@ ul{{list-style:none;margin:0;padding:0}}.it{{margin:0 0 10px}}
 {pbox}
 <div class="calc"><h2>ポイントの計算</h2>
 <label>買ったお店の数<input id="kn" type="number" inputmode="numeric" min="1" max="10" value="5"></label>
-<label>買い物の合計（円）<input id="ky" type="number" inputmode="numeric" min="0" step="100" value="10000"></label>
+<label>対象商品の買い物の合計（税抜・円）<input id="ky" type="number" inputmode="numeric" min="0" step="100" value="10000"></label>
 <p class="res" id="kr"></p>
-<p class="sm">買いまわりで増える分だけの目安です（通常の1倍とほかのキャンペーンは入っていません）。上限は7,000ポイント。正しい条件は楽天のキャンペーンページで確かめてください。</p></div>
+<p class="sm">買いまわりで増える分だけの目安です（通常の1倍とほかのキャンペーンは入っていません）。店の数に入るのは1店あたり税込1,000円以上（クーポン後・送料などは除く）。上限の7,000ポイントは前の回の例で、回ごとに変わります。正しい条件は楽天のキャンペーンページで確かめてください。</p></div>
 <nav class="tabs" aria-label="ジャンル"><button type="button" data-f="" class="on">すべて</button>{tabs}</nav>
 <main>{secs}</main>
 <footer class="foot">
