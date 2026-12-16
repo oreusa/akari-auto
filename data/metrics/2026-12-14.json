@@ -1,6 +1,6 @@
 {
   "day": "2026-12-14",
-  "fetchedAt": "2026-12-16T07:38+09:00",
+  "fetchedAt": "2026-12-16T16:29+09:00",
   "posts": [
     {
       "service": "threads",
@@ -28,9 +28,9 @@
       "metrics": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 1.12,
+        "engagementRate": 0.75,
         "reposts": 0,
-        "impressions": 89,
+        "impressions": 133,
         "clicks": 0
       }
     },
@@ -60,9 +60,9 @@
       "metrics": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 9.09,
+        "engagementRate": 8.33,
         "reposts": 0,
-        "impressions": 11,
+        "impressions": 12,
         "clicks": 0
       }
     },
@@ -108,9 +108,9 @@
       "metrics": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 2.38,
+        "engagementRate": 1.96,
         "reposts": 0,
-        "impressions": 42,
+        "impressions": 51,
         "clicks": 0
       }
     },
@@ -140,9 +140,9 @@
       "metrics": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 1.85,
+        "engagementRate": 1.44,
         "reposts": 0,
-        "impressions": 108,
+        "impressions": 139,
         "clicks": 0
       }
     },
@@ -172,9 +172,9 @@
       "metrics": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 10,
+        "engagementRate": 7.84,
         "reposts": 0,
-        "impressions": 40,
+        "impressions": 51,
         "clicks": 0
       }
     },
@@ -204,9 +204,9 @@
       "metrics": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 3.03,
+        "engagementRate": 2.63,
         "reposts": 0,
-        "impressions": 33,
+        "impressions": 38,
         "clicks": 0
       }
     },
@@ -236,9 +236,9 @@
       "metrics": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 7.41,
+        "engagementRate": 6.9,
         "reposts": 0,
-        "impressions": 27,
+        "impressions": 29,
         "clicks": 0
       }
     },
@@ -252,9 +252,9 @@
       "metrics": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 4.76,
+        "engagementRate": 3.45,
         "reposts": 0,
-        "impressions": 21,
+        "impressions": 29,
         "clicks": 0
       }
     },
@@ -284,9 +284,9 @@
       "metrics": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 3.7,
+        "engagementRate": 2.08,
         "reposts": 0,
-        "impressions": 27,
+        "impressions": 48,
         "clicks": 0
       }
     },
@@ -316,9 +316,9 @@
       "metrics": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 2.13,
+        "engagementRate": 1.75,
         "reposts": 0,
-        "impressions": 47,
+        "impressions": 57,
         "clicks": 0
       }
     },
@@ -369,7 +369,7 @@
         "comments": 0,
         "engagementRate": 0,
         "reposts": 0,
-        "impressions": 66,
+        "impressions": 69,
         "clicks": 0
       }
     }
