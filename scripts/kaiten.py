@@ -493,6 +493,40 @@ def shop_links(x):
             f'<a class="s" href="{E(ya)}" target="_blank" rel="noopener sponsored" data-k="1店｜通販 Yahoo">Yahoo!で見る ↗</a>'
             '</div></section>')
 
+# 12/16 owner「アフィリエイトも全部やばい」：12/11 に外した通販リンクを「その店の品が本当に通販にある物だけ」で戻す（決めた語の表だけ・自動の店名検索はしない）。
+# 押された数は data-k「1店｜通販 楽天／Yahoo」で 7日見る（12/23）。0 なら外す。
+AFI_OK = [
+    (r"ちいかわ", "ちいかわ グッズ"), (r"スヌーピー|PEANUTS", "スヌーピー グッズ"), (r"サンリオ|キティ|シナモロール|クロミ", "サンリオ グッズ"),
+    (r"ポケモン|ポケットモンスター", "ポケモン グッズ"), (r"ミッフィー", "ミッフィー グッズ"), (r"大谷翔平", "大谷翔平 グッズ"),
+    (r"テニスの王子様", "テニスの王子様 グッズ"), (r"MEDICOM TOY|メディコム", "メディコム・トイ"),
+    (r"GODIVA|ゴディバ", "ゴディバ"), (r"資生堂パーラー", "資生堂パーラー"), (r"新宿高野", "新宿高野"), (r"ルピシア|LUPICIA", "ルピシア"),
+    (r"ル・クルーゼ|ルクルーゼ|Le Creuset", "ル・クルーゼ"), (r"KALDI|カルディ", "カルディ"), (r"成城石井", "成城石井"),
+    (r"ロクシタン|L'OCCITANE", "ロクシタン"), (r"Francfranc|フランフラン", "Francfranc"),
+    (r"ABC-MART|ABCマート", "ABC-MART"), (r"MOONSTAR|ムーンスター", "ムーンスター 靴"), (r"Zoff|ゾフ", "Zoff メガネ"), (r"OWNDAYS|オンデーズ", "OWNDAYS"),
+    (r"プチバトー|PETIT BATEAU", "プチバトー"), (r"グリーンレーベル", "グリーンレーベル リラクシング"), (r"ロペピクニック", "ロペピクニック"),
+    (r"靴下屋", "靴下屋"), (r"ハニーズ|Honeys", "ハニーズ"), (r"テチチ", "テチチ"), (r"レプシィム|LEPSIM", "レプシィム"),
+]
+
+
+def afi_links(x):
+    if x.get("k") == "close":
+        return ""
+    for pat, q0 in AFI_OK:
+        if re.search(pat, x.get("n", "")):
+            break
+    else:
+        return ""
+    q = urllib.parse.quote(q0)
+    ra = RAKU + urllib.parse.quote(f"https://search.rakuten.co.jp/search/mall/{q}/", safe="")
+    ya = YVC + urllib.parse.quote(f"https://shopping.yahoo.co.jp/search?p={q}", safe="")
+    return (f'<section class="sp-sec sp-buy"><h2>{E(q0.replace(" グッズ", ""))}の品を通販で見る</h2>'
+            f'<p class="sp-chk">お店に行けない日も、同じ品を家から見られます（広告のリンクです。紹介料をいただくことがあります）。</p>'
+            '<div class="sp-btn">'
+            f'<a class="s" href="{E(ra)}" target="_blank" rel="noopener sponsored" data-k="1店｜通販 楽天">楽天で見る ↗</a>'
+            f'<a class="s" href="{E(ya)}" target="_blank" rel="noopener sponsored" data-k="1店｜通販 Yahoo">Yahoo!で見る ↗</a>'
+            '</div></section>')
+
+
 
 
 # 11/27 月：1店のページから、その街の「家と土地の相場」（/machi/…）へ1本。検索の帳面で開店ページが一番見られている→街のページへ道を作る（Google が街のページを見つけやすく・売る相談への道）
@@ -826,6 +860,7 @@ def store_page(x, shell, near, nb=None):
         body += (f'<section class="sp-sec"><h2>この街の数字</h2><p class="sp-chk">{E(mn)}（国の地価公示などの公式の数字）</p>'
                  f'<p class="sp-more"><a href="{mu}" data-k="1店｜この街の数字">{E(mk)}の家と土地の相場も見る →</a></p></section>')
     # 12/11 関西と同じ：店名で楽天・Yahoo を検索する広告リンク（shop_links）と、府県のほかの店のカードをやめた＝同じ文・広告だけのページの山に見える元
+    body += afi_links(x)   # 12/16 決めた語の表の店だけ戻す
     pk = {"東京": "tokyo", "神奈川": "kanagawa", "埼玉": "saitama", "千葉": "chiba", "茨城": "ibaraki", "栃木": "tochigi", "群馬": "gunma"}.get(x["p"])
     if pk:  # 下の「あわせて見る」は一覧と同じ物がそのまま付くので、ここは府県のおでかけへの1本だけ
         body += f'<p class="sp-more"><a href="/odekake-{pk}" data-k="1店｜府県のおでかけ">{E(x["p"])}のおでかけ先も見る →</a></p>'
