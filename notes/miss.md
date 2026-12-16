@@ -1,4 +1,4 @@
-# 漏れの見張り（12/17 07:07 機械が調べた）
+# 漏れの見張り（12/17 07:38 機械が調べた）
 
 判定：× 5件
 
@@ -8,7 +8,7 @@
 - ○
 
 ## 出ていない投稿（1）
-- × 12/17 07:06 18:15 threads 予約×（2回目）：LimitReachedError: Scheduled posts limit reached. Y
+- × 12/17 07:38 18:15 threads 予約×（3回目）：LimitReachedError: Scheduled posts limit reached. Y
 
 ## HPの在庫（1）
 - × HPの在庫 ×2か所：茨城のこれからがあと2件、新しい施設（もうすぐ・できた）が関東であと17件、開けないリンク27件

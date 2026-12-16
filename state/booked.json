@@ -17408,7 +17408,8 @@
         "わたらせ渓谷鐵道の駅がある群馬の2市で、住宅地の地価がいちばん上がったのは、みどり市の+0.4%でした。\nみどり市は、前の年の+0.1%から、上がり方が大きくなりました。\n桐生市は、前の年の-1.2%から-1.0%へ、下がり方が小さくなりました。\n大間々駅のあるみどり市から、線路は渡良瀬川に沿って、栃木の日光市の間藤駅まで続きます。\nあなたの最寄りは、どの駅ですか。\nあすの朝7時15分は、ほかの路線です。",
         "群馬県「令和8年地価公示結果（群馬県分）」市町村別の住宅地の対前年平均変動率です（12/16時点）\nhttps://www.pref.gunma.jp/uploaded/attachment/692437.pdf\n\nみどり市の地価と、家を売る・買う前の順番はこちらです\nhttps://kanto.townnote.app/machi/gunma-12?f=t0715"
       ],
-      "topic": "群馬"
+      "topic": "群馬",
+      "seen": "出た"
     }
   },
   "2026-12-17 07:16": {
@@ -17422,7 +17423,8 @@
         "アニメ「葬送のフリーレン」のカフェが、きょう12/17（木）からルミネエスト新宿の8階で開かれます\n2027年2/7（日）まで\n予約金は税込660円で、A4クリアファイルつき\nスープかドリンク1品ごとに、コースター1枚（全4種からランダム）\nだれのがほしい？\n#フリーレン #新宿",
         "葬送のフリーレンCafeのお知らせです（12/16時点）\nhttps://prtimes.jp/main/html/rd/p/000000340.000086964.html\n\n開く日・場所・地図：https://kanto.townnote.app/kaiten/20261217-66fd36?f=x0716"
       ],
-      "topic": "東京"
+      "topic": "東京",
+      "seen": "出た"
     }
   },
   "2026-12-17 07:46": {
@@ -17631,7 +17633,7 @@
   },
   "2026-12-17 18:15": {
     "threads": {
-      "tries": 2,
+      "tries": 3,
       "error": "LimitReachedError: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
       "sig": "628b347b8d28"
     }
@@ -17648,6 +17650,32 @@
         "酒々井プレミアム・アウトレットのお知らせです（12/16時点）\nhttps://mes.premiumoutlets.co.jp/pdf/660/20261030_2.pdf\n\n開く日・場所・地図：https://kanto.townnote.app/kaiten/20261218-9600ad?f=x1816"
       ],
       "topic": "千葉"
+    }
+  },
+  "2026-12-17 08:35": {
+    "twitter": {
+      "tries": 1,
+      "img": 1,
+      "id": "6b2312de55ab2eb5f0256da4",
+      "kind": "通常",
+      "at": "08:35",
+      "texts": [
+        "新宿区・新宿三に「Alpen TOKYO」が12/18（金）オープン\n10:00〜21:00\n開いたら、行ってみたいですか？\n#東京",
+        "Alpen TOKYOのお知らせです（12/17時点）\nhttps://prtimes.jp/main/html/rd/p/000000724.000042346.html\n\n場所・日にち・時間は：https://kanto.townnote.app/kaiten/20261218-d6b29a?f=x-sokuhou-1217s1"
+      ],
+      "topic": "東京"
+    },
+    "threads": {
+      "tries": 1,
+      "img": 1,
+      "id": "6b2312df5124c03760e7365c",
+      "kind": "通常",
+      "at": "08:35",
+      "texts": [
+        "新宿区・新宿三に「Alpen TOKYO」が12/18（金）オープン\n時間は10:00〜21:00です。\n開いたら、行ってみたいですか？",
+        "Alpen TOKYOのお知らせです（12/17時点）\nhttps://prtimes.jp/main/html/rd/p/000000724.000042346.html\n\n場所と時間は\nhttps://kanto.townnote.app/kaiten/20261218-d6b29a?f=th-dekiru-1217s1"
+      ],
+      "topic": "東京"
     }
   }
 }
