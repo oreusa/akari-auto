@@ -110,13 +110,13 @@
  "https://chiba-porttower.com/article.php?id=102": {
   "at": "2026-12-16",
   "ok": false,
-  "sec": 0.5,
+  "sec": 0.4,
   "why": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
  },
  "https://christmasmarket.jp/202611-cocooncity/": {
   "at": "2026-12-16",
   "ok": false,
-  "sec": 15.4,
+  "sec": 15.1,
   "why": "<urlopen error timed out>"
  },
  "https://daigo-rakuda-market.com/": {
@@ -2464,7 +2464,7 @@
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-16",
   "ok": false,
-  "sec": 6.4,
+  "sec": 9.7,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
