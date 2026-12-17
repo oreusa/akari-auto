@@ -1,19 +1,19 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "now": {
-  "views": 1588,
-  "come": 412,
+  "views": 1838,
+  "come": 506,
   "post": 0,
-  "ask": 107,
+  "ask": 129,
   "cost": 0,
-  "open": 0,
+  "open": 1,
   "sent": 0,
   "buy": 0,
   "days": 7
  },
  "prev": {
-  "views": 689,
-  "come": 133,
+  "views": 779,
+  "come": 150,
   "post": 0,
   "ask": 0,
   "cost": 0,
@@ -23,34 +23,34 @@
   "days": 7
  },
  "kino": {
-  "day": "2026-12-16",
-  "views": 255,
-  "come": 101,
+  "day": "2026-12-17",
+  "views": 362,
+  "come": 115,
   "post": 0,
-  "ask": 43,
-  "open": 0,
+  "ask": 22,
+  "open": 1,
   "sent": 0,
   "buy": 0
  },
  "slots": [
   {
    "name": "th-dekiru-1216s4",
-   "n": 29
+   "n": 30
   },
   {
    "name": "x0716",
-   "n": 18
+   "n": 19
   },
   {
    "name": "x1216",
    "n": 16
   },
   {
-   "name": "x0916",
-   "n": 14
+   "name": "x0946",
+   "n": 15
   },
   {
-   "name": "x0946",
+   "name": "x0916",
    "n": 14
   }
  ],
