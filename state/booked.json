@@ -17646,9 +17646,7 @@
   },
   "2026-12-17 18:15": {
     "threads": {
-      "tries": 3,
-      "error": "LimitReachedError: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
-      "sig": "628b347b8d28"
+      "tries": 0
     }
   },
   "2026-12-17 18:16": {
