@@ -211,10 +211,9 @@
 },
 "https://mitsui-shopping-park.com/lalaport/hiratsuka/openrenewal/3692337.html": {
 "desc": "",
-"img": "",
-"shared": 1,
+"img": "https://mitsui-shopping-park.com/lalaport/common/image/common/og-lalaport.jpg",
 "site": "ららぽーと湘南平塚",
-"tried": "2026-12-04"
+"tried": "2026-12-17"
 },
 "https://mitsui-shopping-park.com/lalaport/hiratsuka/openrenewal/3717469.html": {
 "desc": "",
@@ -302,10 +301,9 @@
 },
 "https://mitsui-shopping-park.com/lalaport/tachikawa/openrenewal/3707193.html": {
 "desc": "",
-"img": "",
-"shared": 1,
+"img": "https://mitsui-shopping-park.com/lalaport/common/image/common/og-lalaport.jpg",
 "site": "ららぽーと立川立飛",
-"tried": "2026-12-04"
+"tried": "2026-12-17"
 },
 "https://mitsui-shopping-park.com/lalaport/tachikawa/openrenewal/3715299.html": {
 "desc": "",
@@ -2970,6 +2968,12 @@
 "img": "https://prcdn.freetls.fastly.net/release_image/14607/1189/14607-1189-a7a40b6647fcf9a016a7fb0f7537ac9e-1290x650.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
 "site": "PR TIMES",
 "tried": "2026-12-04"
+},
+"https://prtimes.jp/main/html/rd/p/000001203.000020364.html": {
+"desc": "株式会社サンシャインシティのプレスリリース（2026年12月17日 11時00分）「味の小路」が新たな食の拠点に生まれ変わる サンシャインシティ初のフードホール「BUKURO FOOD HALL」2027年4月15日(木)オープン",
+"img": "https://prcdn.freetls.fastly.net/release_image/20364/1203/20364-1203-bc583d4ed38d91fd757a1472aae004eb-3000x2000.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+"site": "PR TIMES",
+"tried": "2026-12-17"
 },
 "https://prtimes.jp/main/html/rd/p/000001216.000014225.html": {
 "desc": "株式会社ファイブフォックスのプレスリリース（2026年11月17日 15時44分）ファッション、アート、職人技 ― 五感で出会う、新しい銀座の感動舞台「コムサステージ銀座店」11月21日（土）オープン",
