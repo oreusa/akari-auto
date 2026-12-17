@@ -123,7 +123,7 @@
  "https://christmasmarket.jp/202611-cocooncity/": {
   "at": "2026-12-18",
   "ok": true,
-  "sec": 0.7,
+  "sec": 0.9,
   "why": ""
  },
  "https://daigo-rakuda-market.com/": {
@@ -2477,7 +2477,7 @@
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-18",
   "ok": false,
-  "sec": 8.4,
+  "sec": 10.4,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
@@ -2927,7 +2927,7 @@
  "https://www.f-keibaevent.com/events/601/": {
   "at": "2026-12-18",
   "ok": false,
-  "sec": 0.4,
+  "sec": 0.6,
   "why": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
  },
  "https://www.flower-park.jp/harmony-of-light/": {
@@ -2987,7 +2987,7 @@
  "https://www.haramuseum.or.jp/jp/arc/exhibition/2275/": {
   "at": "2026-12-18",
   "ok": false,
-  "sec": 0.7,
+  "sec": 0.5,
   "why": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
  },
  "https://www.hkc.or.jp/takaosan/momiji_fes/": {
