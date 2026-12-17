@@ -1,0 +1,327 @@
+"""12/17 不動産・おかいもの v2（手本スレッドの見本 kanri/kaizou/mihon-1217/shinsekkei/fudosan-v2.md）。
+v2.py の最後から呼ぶ。前の形は /shin/_old/<name>.html（noindex）・?ab=old で戻る。止める＝TN_V2=0。
+カードは1種類（164px・1:1・角16）。写真の無い街・市は小さい地図（map.json の陸と境＋緑の点）。数だけの灰色の箱は使わない。"""
+import datetime, html, json, os, re
+
+E = html.escape
+PREF = ["大阪", "京都", "兵庫", "奈良", "滋賀", "和歌山"]
+PH = {"大阪": "e41c4c1b", "京都": "9873561d", "兵庫": "d2913a56", "滋賀": "bb99bc31", "奈良": "b48bdd2e", "和歌山": "3db431ab"}
+CHEV = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>'
+HEART = '<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>'
+
+
+def _data(s):
+    m = re.search(r'<script id="d" type="application/json">(.*?)</script>', s, re.S)
+    return json.loads(m.group(1)) if m else {}
+
+
+def xy(t):
+    return (t["lo"] - 134) * 82.2, (36 - t["la"]) * 100
+
+
+def defs(MAP):
+    land = "".join(MAP["land"].values())
+    return ('<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>'
+            f'<path id="ld" d="{land}"/><path id="mbp" d="{MAP["mb"]}"/></defs></svg>')
+
+
+def tile(x, y, W=26):
+    return (f'<svg class="mpv" viewBox="{x - W / 2:.2f} {y - W / 2:.2f} {W} {W}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'
+            f'<rect x="{x - 80:.1f}" y="{y - 80:.1f}" width="160" height="160" fill="#dfe9f0"/><use href="#ld" fill="#f3f4f1"/>'
+            f'<use href="#mbp" fill="none" stroke="#d6d8d2" stroke-width="{W / 87:.2f}"/>'
+            f'<circle cx="{x:.2f}" cy="{y:.2f}" r="{W / 10:.2f}" fill="#17703d" fill-opacity=".14"/>'
+            f'<circle cx="{x:.2f}" cy="{y:.2f}" r="{W / 27:.2f}" fill="#17703d" stroke="#fff" stroke-width="{W / 65:.2f}"/></svg>')
+
+
+def card(href, t, l1, l2, bd="", img="", mp=None, rk=None, p="", q="", f="", kk="ie"):
+    """mp=(x, y, W) で地図のカード・img で写真のカード"""
+    if img:
+        ph = f'<div class="ph"><img src="{E(img)}" alt="" loading="lazy" decoding="async" width="164" height="164">'
+    else:
+        ph = f'<div class="ph mp">{tile(*mp)}'
+    ph += (f'<span class="bd"><b>{E(bd)}</b></span>' if bd else "")
+    ph += f'<button type="button" class="hr" aria-label="保存する" data-u="{E(href)}" data-t="{E(t[:60])}" data-kk="{kk}">{HEART}</button>'
+    ph += (f'<span class="rk">{rk}</span>' if rk else "") + "</div>"
+    return (f'<a class="c" href="{E(href)}" data-f="{E(f)}" data-p="{E(p)}" data-k="" data-q="{E((q or t)[:240])}" data-s="" data-e="">'
+            f'{ph}<h3>{E(t)}</h3><p class="m k">{E(l1)}</p><p class="m">{E(l2)}</p></a>')
+
+
+def sec(title, cards, more="", href="", key=""):
+    if not cards: return ""
+    a = (f'<a href="{E(href)}" class="more">{E(more)} {CHEV}</a>' if href else (f'<span class="more">{E(more)}</span>' if more else ""))
+    return f'<section class="sec"{f" data-g={chr(34)}{E(key)}{chr(34)}" if key else ""}><div class="sh"><h2>{E(title)}</h2>{a}</div><div class="row">{"".join(cards)}</div></section>'
+
+
+def man(v):
+    return f"{round(v):,}万円"
+
+
+def pct(v):
+    return ("+" if v > 0 else ("−" if v < 0 else "")) + f"{abs(v):.1f}%"
+
+
+def render(path, L, ver, name, page, h1, sub, chips, body, bar="", extra_head="", ph="", hero=""):
+    old = os.path.join(L, "shin", "_old", name + ".html"); os.makedirs(os.path.dirname(old), exist_ok=True)
+    open(old, "w", encoding="utf-8").write(page.replace("<head>", '<head><meta name="robots" content="noindex">', 1))
+    head = page[page.find("<head>") + 6: page.find("</head>")]
+    head = re.sub(r'<link rel="stylesheet" href="/shin/shin\.css[^"]*">|<link rel="preload" href="/shin/sora\.js[^"]*" as="script">|<script>try\{if\(localStorage\.getItem\("usagi_theme"\).*?</script>|<script type="speculationrules">.*?</script>|<script>try\{if\(localStorage\.getItem\("tn_ty2"\).*?</script>|<link rel="stylesheet" href="/shin/look\.css[^"]*"[^>]*>|<script src="/shin/look\.js[^"]*" defer></script>', "", head, flags=re.S)
+    ch = "".join(f'<button type="button" class="chip{" on" if k == "all" else ""}" data-c="{E(k)}" aria-pressed="{"true" if k == "all" else "false"}">{E(t)}<em>{c}</em></button>' for k, t, c in chips)
+    top = ('<div class="top"><button type="button" class="sp" id="q" aria-label="言葉で探す">'
+           '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>'
+           f'<span class="q"><b>{E(h1)}</b><small>{E(sub)}</small></span><span id="qn" hidden></span></button>'
+           f'<div class="sf" hidden><input type="search" id="qi" placeholder="{E(ph or "街の名前（例：吹田市）")}" enterkeyhint="search" aria-label="言葉で探す"><button type="button" id="qx">閉じる</button></div>'
+           + (f'<div class="chips" role="toolbar" aria-label="絞り込み">{ch}</div>' if ch else "") + '</div>')
+    if hero: top = hero + '<span id="qn" hidden></span>'
+    ix = "".join(re.findall(r'<section class="ix[^"]*".*?</section>', page, re.S))
+    scripts = "".join(re.findall(r'<script id="cfg" type="application/json">.*?</script>', page, re.S))
+    import v2list
+    body = (f'<body class="v2l v2f" data-l="{E(name)}">' + ("" if hero else f'<h1 class="vh">{E(h1)}</h1>') + f'{top}<main id="main">{body}'
+            '<p class="none" hidden>当てはまる物がありません。言葉を短くするか、チップを「すべて」にしてください。</p></main>'
+            f'{ix}{bar}{v2list.nav("find") if not bar else ""}<div class="sheetx" id="hozon" hidden></div>')
+    out = ('<!doctype html>\n<html lang="ja" data-v2="1"><head>'
+           + '<script>try{var q=location.search.match(/[?&]ab=(old|new)/);if(q)localStorage.setItem("tn_ab",q[1]);if(localStorage.getItem("tn_ab")==="old")location.replace("/shin/_old/' + name + '"+location.search)}catch(e){}</script>'
+           + head + f'<link rel="stylesheet" href="/shin/v2l.css?v={ver("v2l.css")}">' + extra_head
+           + '<script type="speculationrules">{"prerender":[{"where":{"href_matches":["/machi/*","/jikka/*","/kaitai-*","/uru*","/ikura"]},"eagerness":"moderate"}]}</script>'
+           + "</head>" + body + scripts + f'<script src="/shin/v2list.js?v={ver("v2list.js")}" defer></script><script src="/shin/ip.js" type="module" defer></script></body></html>\n')
+    open(path, "w", encoding="utf-8").write(out)
+    return True
+
+
+def ie(path, L, ver, region="関西"):
+    """家と土地（/fudosan-list ← shin/ie.html）"""
+    if not os.path.exists(path): return False
+    page = open(path, encoding="utf-8").read()
+    if 'data-v2="1"' in page: return False
+    d = _data(page); T = d.get("towns") or []
+    try: MAP = json.load(open(os.path.join(L, "shin", "map.json"), encoding="utf-8"))
+    except Exception: MAP = {}
+    if len(T) < 50 or not MAP.get("land"): return False
+    T = [t for t in T if t.get("xy") or True]
+    tw = json.load(open(os.path.join(L, "assets", "towns.json"), encoding="utf-8"))
+    LL = {t["id"]: t for t in tw if t.get("la")}
+    def href(t): return f"/machi/{t['id']}"
+    def mp(t):
+        g = LL.get(t["id"]); W = 26 if t["n"].endswith("区") else 60  # 見本の決まり：区は幅26・市町は60
+        return (*xy(g), W) if g else (125.6, 128.9, 60)
+    def q(t): return " ".join([t["n"], t.get("s", ""), t.get("k", ""), t["p"]])
+    def l2(t):
+        if t.get("m"): return "マンション " + man(t["m"][1])
+        if t.get("h"): return "一戸建て " + man(t["h"][1])
+        return f"{t['p']}で{t.get('rk')}位" if t.get("rk") else ""
+    secs = ""
+    # 1 府県ごと（写真）
+    pc = []
+    for p in PREF:
+        v = [t["r8"] for t in T if t["p"] == p and t.get("r8") is not None]
+        if not v: continue
+        av = sum(v) / len(v)
+        pc.append(card(f"?p={p}", p, "住宅地の地価・街の平均", f"{len(v)}の街・上がった{sum(a > 0 for a in v)}", pct(av), img=f"/assets/ph/m/{PH[p]}.webp", p=p, q=p))
+    secs += sec("府県ごとの地価", pc, f"{len(pc)}府県")
+    # 2 上がった街
+    up = sorted([t for t in T if t.get("r8") is not None], key=lambda t: -t["r8"])[:12]
+    secs += sec("地価が上がった街", [card(href(t), t["n"], "住宅地の地価・1年", l2(t), pct(t["r8"]), mp=mp(t), rk=i + 1, p=t["p"], q=q(t)) for i, t in enumerate(up)], f"{len(T)}の街", "#all")
+    secs += ('<a class="cta" href="/ikura"><span><b>うちの家、いくらで売れる？</b><small>街をえらんで30秒・名前も要りません</small></span>'
+             '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>')
+    # 3 中古マンションが手ごろ・4 一戸建て
+    ms = sorted([t for t in T if t.get("m") and t["m"][0] >= 10], key=lambda t: t["m"][1])[:12]
+    secs += sec("中古マンションが手ごろな街", [card(href(t), t["n"], "中古マンションの平均", (f"地価 {pct(t['r8'])}" if t.get("r8") is not None else f"{t['m'][0]}件の平均"), man(t["m"][1]), mp=mp(t), rk=i + 1, p=t["p"], q=q(t)) for i, t in enumerate(ms)])
+    hs = sorted([t for t in T if t.get("h") and t["h"][0] >= 10], key=lambda t: t["h"][1])[:12]
+    secs += sec("中古一戸建てが手ごろな街", [card(href(t), t["n"], "中古一戸建ての平均", f"土地 {round(t['h'][2])}㎡・{t['h'][0]}件", man(t["h"][1]), mp=mp(t), rk=i + 1, p=t["p"], q=q(t)) for i, t in enumerate(hs)])
+    dn = sorted([t for t in T if t.get("r8") is not None and t["r8"] < 0], key=lambda t: t["r8"])[:12]
+    secs += sec("地価が下がった街", [card(href(t), t["n"], "住宅地の地価・1年", l2(t), pct(t["r8"]), mp=mp(t), p=t["p"], q=q(t)) for t in dn])
+    # 5 府県ごとに全部の街（地価の上がり順）
+    secs += '<div id="all"></div>'
+    for p in PREF:
+        tp = sorted([t for t in T if t["p"] == p], key=lambda t: -(t.get("r8") if t.get("r8") is not None else -99))
+        secs += sec(f"{p}の街", [card(href(t), t["n"], "住宅地の地価・1年" if t.get("r8") is not None else "", l2(t), pct(t["r8"]) if t.get("r8") is not None else "", mp=mp(t), p=p, q=q(t)) for t in tp], f"{len(tp)}の街", key=p)
+    foot = re.search(r'"foot":\s*"((?:[^"\\]|\\.)*)"', page)
+    note = json.loads('"' + foot.group(1) + '"') if foot else ""
+    secs += f'<p class="src">{note}</p>' if note else ""
+    chips = [("all", region, len(T))] + [("p:" + p, p, sum(t["p"] == p for t in T)) for p in PREF if any(t["p"] == p for t in T)]
+    return render(path, L, ver, "ie", page, f"{region}の家と土地", f"{len(T)}の街 · 2026年の地価と売れた値段", chips, defs(MAP) + secs)
+
+
+IE = {}
+
+
+def run(L, ver):
+    out = {}
+    try:  # 家と土地の街の数（実家の値段にも使う）。ie を v2 にする前に読む
+        IE.update({t["id"]: t for t in (_data(open(os.path.join(L, "shin", "ie.html"), encoding="utf-8").read()).get("towns") or [])})
+    except Exception:
+        pass
+    for nm, fn in (("ie", ie), ("kaitai-ranking", kaitai), ("jikka", jikka), ("uru", uru), ("kau", oka)):
+        try:
+            out[nm] = fn(os.path.join(L, "shin", nm + ".html"), L, ver)
+        except Exception as e:
+            out[nm] = "×" + repr(e)[:120]
+    return out
+
+
+def run_kanto(L, ver):
+    """関東（akari site/・平たい置き場）：おかいものだけ"""
+    try:
+        return {"okaimono": oka(os.path.join(L, "okaimono.html"), L, ver, "関東", "okaimono")}
+    except Exception as e:
+        return {"okaimono": "×" + repr(e)[:120]}
+
+
+def _lab(L):
+    try:
+        m = json.load(open(os.path.join(L, "shin", "map.json"), encoding="utf-8"))
+    except Exception:
+        return {}, {}
+    lab = {}
+    for n, x, y, p, *_ in m["lab"]:
+        lab.setdefault((n, p), (x, y)); lab.setdefault((n, ""), (x, y))
+    return m, lab
+
+
+def kaitai(path, L, ver, region="関西"):
+    """解体の補助金ランキング（/kaitai-ranking ← shin/kaitai-ranking.html）"""
+    if not os.path.exists(path): return False
+    page = open(path, encoding="utf-8").read()
+    if 'data-v2="1"' in page: return False
+    d = _data(page); h = d.get("html") or ""
+    MAP, lab = _lab(L)
+    rows = re.findall(r'<tr data-p="([^"]+)"><th>(\d+)位</th><td><a href="([^"]+)"[^>]*>([^<]+)</a><small[^>]*>([^<]*)</small>.*?</td><td><b>([^<]+)</b>(?:<small[^>]*>([^<]*)</small>)?</td></tr>', h, re.S)
+    if len(rows) < 10 or not MAP: return False
+    cards = []
+    for pf, rk, href, n, sm, amt, note in rows:
+        p = pf[:-1] if pf[-1] in "府県" else pf
+        CEN = {"大阪市": ("中央区", "大阪"), "京都市": ("中京区", "京都"), "神戸市": ("中央区", "兵庫"), "堺市": ("堺区", "大阪")}
+        xy0 = lab.get((n, p)) or lab.get(CEN.get(n, ("", ""))) or lab.get((n, ""))
+        if not xy0: continue
+        end = "受付終了" in sm
+        c = card(href, n, sm.replace("・", " · "), note or "条件は市のページで", amt, mp=(xy0[0], xy0[1], 60), rk=int(rk), p=p, q=f"{n} {pf} {note}", kk="ie")
+        if end: c = c.replace('<span class="bd">', '<span class="bd off">', 1)
+        cards.append(c)
+    R = re.search(r'var R=(\{.*?\}),K=', d.get("js") or "")
+    R = json.loads(R.group(1)) if R else {"wood": [3, 5, "木造"], "steel": [4, 7, "鉄骨造"], "rc": [6, 8, "鉄筋コンクリート造"]}
+    go = re.search(r'id="kt-go" href="([^"]+)"', h); go = html.unescape(go.group(1)) if go else "/moushikomi?lite=1"
+    calc = ('<section class="blk"><div class="sh"><h2>30秒で費用の目安</h2><a href="#kaitai" class="more">くわしく ' + CHEV + '</a></div>'
+            '<div class="calc" id="kc" data-r="' + E(json.dumps(R, ensure_ascii=False)) + '"><div class="seg" role="group" aria-label="建物の種類">'
+            + "".join(f'<button type="button" data-k="{k}"{" class=on" if k == "wood" else ""}>{E(v[2].replace("鉄筋コンクリート造", "鉄筋"))}</button>' for k, v in R.items())
+            + '</div><div class="tb" role="group" aria-label="広さ">' + "".join(f'<button type="button" data-v="{v}"{" class=on" if v == 30 else ""}>{v}坪</button>' for v in (20, 25, 30, 35, 40, 50))
+            + f'</div><div class="big" aria-live="polite"><span id="kv">{R["wood"][0] * 30}万〜{R["wood"][1] * 30}</span><small>万円</small></div><p id="kl">木造30坪・建物だけの目安。塀・庭木・荷物は別</p></div></section>'
+            '<script>(function(){var k=document.getElementById("kc"),R=JSON.parse(k.dataset.r),t="wood",v=30;function d(){k.querySelector("#kv").textContent=(R[t][0]*v)+"万〜"+(R[t][1]*v);k.querySelector("#kl").textContent=R[t][2]+v+"坪・建物だけの目安。塀・庭木・荷物は別";'
+            'k.querySelectorAll(".seg button").forEach(function(b){b.classList.toggle("on",b.dataset.k===t)});k.querySelectorAll(".tb button").forEach(function(b){b.classList.toggle("on",+b.dataset.v===v)})}'
+            'k.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;if(b.dataset.k)t=b.dataset.k;if(b.dataset.v)v=+b.dataset.v;d()})})()</script>')
+    # 読み物（費用・補助の中身・片付け・順番）は前の中身をそのまま v2 の字で
+    i = h.find('<section id="kaitai"'); doc = h[i:] if i > 0 else ""
+    tail = re.search(r'<section id="rank".*?</table></div>(.*?)</section>', h, re.S)
+    notes = tail.group(1) if tail else ""
+    doc = re.sub(r'<a class="dbtn[^"]*"[^>]*>.*?</a>|<button[^>]*>.*?</button>', "", notes + doc, flags=re.S)
+    body = (defs(MAP) + sec("上限が高い市", cards, f"{len(cards)}市", "#kaitai") + calc
+            + f'<div class="doc">{doc}</div>')
+    bar = f'<div class="bar"><div><b>うちの場合はいくら？</b><u>無料・書くのは3つだけ</u></div><a class="go" href="{E(go)}" data-k="下の帯｜無料で聞く">無料で聞く</a></div>'
+    pc = {}
+    for pf, *_ in rows: p = pf[:-1] if pf[-1] in "府県" else pf; pc[p] = pc.get(p, 0) + 1
+    chips = [("all", "すべて", len(cards))] + [("p:" + p, p, pc[p]) for p in PREF if p in pc]
+    out = render(path, L, ver, "kaitai-ranking", page, "解体の補助金", f"{region}{len(cards)}市 · 公式で確かめた上限額", chips, body, bar=bar)
+    s = open(path, encoding="utf-8").read().replace('<body class="v2l v2f"', '<body class="v2l v2f hasbar"', 1)
+    open(path, "w", encoding="utf-8").write(s)
+    return out
+
+
+def jikka(path, L, ver, region="関西"):
+    """実家・空き家ノート（/jikka/ ← shin/jikka.html）"""
+    if not os.path.exists(path): return False
+    page = open(path, encoding="utf-8").read()
+    if 'data-v2="1"' in page: return False
+    d = _data(page); h = d.get("html") or ""
+    MAP, lab = _lab(L)
+    tw = {t["id"]: t for t in json.load(open(os.path.join(L, "assets", "towns.json"), encoding="utf-8")) if t.get("la")}
+    by = {}
+    for x in d.get("tw") or []:  # 12/17 一覧の全部の街（HTML は大阪だけ・ほかは JS が出していた）。値段は家と土地の表（レインズ 2025年度）
+        t = tw.get(x["id"]); n = x["n"]
+        if not t or not os.path.exists(os.path.join(L, "shin", "jikka", x["id"] + ".html")): continue
+        W = 26 if n.endswith("区") else 60
+        hh = (IE.get(x["id"]) or {}).get("h")
+        by.setdefault(x["p"], []).append(card(f"/jikka/{x['id']}", n, "一戸建ての平均" if hh else "実家のこと・順番", "レインズ 2025年度" if hh else "売れた値段は少なく出せません", man(hh[1]) if hh else "", mp=(*xy(t), W), p=x["p"], q=f"{n} {t.get('k', '')} {t.get('s', '')} {x.get('k', '')}"))
+    n_all = sum(len(v) for v in by.values())
+    if n_all < 50 or not MAP: return False
+    steps = [("1", "名義を確かめる", "相続の登記は、知った日から3年以内に", "/jikka/shindan/"), ("2", "中の物を片付ける", "片付けの費用の目安", "/kaitai-ranking#katazuke"),
+             ("3", "売る・貸す・残すを決める", "街の売れた値段から", "/uru"), ("4", "古ければ解体も", "補助のある市のランキング", "/kaitai-ranking")]
+    ls = ('<section class="blk"><div class="sh"><h2>実家のこと、この順番で</h2><a href="/jikka/shindan/" class="more">3問の診断 ' + CHEV + '</a></div><div class="ls">'
+          + "".join(f'<a href="{u}"><i>{a}</i><div><b>{E(b)}</b><small>{E(c)}</small></div>{CHEV}</a>' for a, b, c, u in steps) + '</div></section>')
+    body = defs(MAP)
+    for i, p in enumerate([p for p in PREF if p in by]):
+        body += sec(f"{p}の一戸建てが売れた値段" if i == 0 else f"{p}の街", by[p], f"{len(by[p])}の街", key=p)
+        if i == 0: body += ls
+    note = re.search(r'<p class="dnote">.*?</p>', h, re.S)
+    body += f'<div class="doc">{note.group(0)}</div>' if note else ""
+    bar = '<div class="bar"><div><b>何から始める？</b><u>3問・約30秒・名前は要りません</u></div><a class="go" href="/jikka/shindan/" data-k="下の帯｜診断する">診断する</a></div>'
+    chips = [("p:" + p, p, len(by[p])) for p in PREF if p in by]
+    chips = [("all", region, n_all)] + chips
+    out = render(path, L, ver, "jikka", page, "実家・空き家ノート", f"{region}{n_all}の街 · 売れた値段と順番", chips, body, bar=bar)
+    s = open(path, encoding="utf-8").read().replace('<body class="v2l v2f"', '<body class="v2l v2f hasbar"', 1)
+    open(path, "w", encoding="utf-8").write(s)
+    return out
+
+
+def uru(path, L, ver, region="関西"):
+    """家を売る前に（/uru ← shin/uru.html）：写真の上＋白いシート＋3つの順番＋街の売れた値段＋読み物＋下の帯"""
+    if not os.path.exists(path): return False
+    page = open(path, encoding="utf-8").read()
+    if 'data-v2="1"' in page: return False
+    d = _data(page); h = d.get("html") or ""
+    MAP, lab = _lab(L)
+    tw = {t["id"]: t for t in json.load(open(os.path.join(L, "assets", "towns.json"), encoding="utf-8")) if t.get("la")}
+    T = [t for t in IE.values() if t.get("m") and t["m"][0] >= 20 and t["id"] in tw]
+    if len(T) < 10 or not MAP or not h: return False
+    T.sort(key=lambda t: -t["m"][0])
+    go = re.search(r'href="(/moushikomi[^"]+)"', h); go = html.unescape(go.group(1)) if go else "/moushikomi?lite=1"
+    cards = [card(f"/machi/{t['id']}", t["n"], "中古マンションの平均", (f"{t['m'][0]}件・地価 {pct(t['r8'])}" if t.get("r8") is not None else f"{t['m'][0]}件の平均"), man(t["m"][1]),
+                  mp=(*xy(tw[t["id"]]), 26 if t["n"].endswith("区") else 60), p=t["p"], q=f"{t['n']} {t.get('k', '')}") for t in T[:24]]
+    hero = ('<div class="hero"><img src="/assets/ph/m/9873561d.webp" alt="" width="390" height="260" fetchpriority="high">'
+            '<a class="hb" href="/fudosan-list" aria-label="家と土地へ戻る"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a></div>'
+            f'<div class="sheet"><h1>家を売る前に</h1><p class="sub">{region}{len(IE)}の街の、実際に売れた値段から</p>'
+            f'<div class="st3"><a href="#towns"><b>1</b><span>相場を見る</span></a><a href="/ikura"><b>2</b><span>30秒で目安</span></a><a href="{E(go)}"><b>3</b><span>無料で聞く</span></a></div>'
+            '<p class="now"><i></i>売るか決めていなくても大丈夫・名字だけでOK</p></div>')
+    doc = re.sub(r'<input [^>]*>|<div id="tqo"></div>', "", h)
+    body = defs(MAP) + '<div id="towns"></div>' + sec("あなたの街の売れた値段", cards, f"{len(IE)}の街", "/fudosan-list") + f'<div class="doc">{doc}</div>'
+    bar = f'<div class="bar"><div><b>うちの家、いくら？</b><u>無料・名字だけでOK・約1分</u></div><a class="go" href="{E(go)}" data-k="下の帯｜無料で聞く">無料で聞く</a></div>'
+    out = render(path, L, ver, "uru", page, "家を売る前に", "", [], body, bar=bar, hero=hero)
+    s = open(path, encoding="utf-8").read().replace('<body class="v2l v2f"', '<body class="v2l v2f hasbar nohead"', 1)
+    open(path, "w", encoding="utf-8").write(s)
+    return out
+
+
+def oka(path, L, ver, region="関西", name="kau"):
+    """日用品の値段くらべ（/okaimono ← 関西 shin/kau.html・関東 okaimono.html）"""
+    if not os.path.exists(path): return False
+    page = open(path, encoding="utf-8").read()
+    if 'data-v2="1"' in page: return False
+    d = _data(page); cats = d.get("cats") or []
+    if len(cats) < 10: return False
+    gk = {}
+    for g, ks in d.get("groups") or []:
+        for k in ks: gk.setdefault(k, g)
+    def drop(o):
+        h = [v for v in (o.get("h") or []) if v]
+        return round((1 - o["p"] / max(h)) * 100) if h and max(h) > o["p"] else 0
+    def pcard(c, o, grid=False):
+        dp = drop(o); g = gk.get(c["k"], "その他")
+        u = (f'{o["u"]:.1f}円' if o["u"] < 10 else f'{round(o["u"]):,}円') if o.get("u") is not None else f'{o["p"]:,}円'
+        bd = f'<span class="bd">値下がり −{dp}%</span>' if dp >= 10 else ""
+        ext = o.get("w") or ""
+        return (f'<a class="c" href="{E(o["url"])}" target="_blank" rel="sponsored noopener" data-f="{"down" if dp >= 10 else ""}" data-p="{E(g)}" data-k="" data-q="{E((c["nm"] + " " + o.get("n", "") + " " + g)[:240])}" data-s="" data-e="">'
+                f'<div class="ph pd"><img src="{E(o.get("img", ""))}" alt="" loading="lazy" decoding="async" width="164" height="164" referrerpolicy="no-referrer">{bd}'
+                f'<button type="button" class="hr" aria-label="保存する" data-u="{E("/okaimono#" + c["k"])}" data-t="{E(c["nm"])}" data-kk="kau">{HEART}</button></div>'
+                f'<h3 class="h1l">{E(c["nm"])}</h3><p class="pr">{u}<small>{E(c.get("unit", ""))}あたり</small></p>'
+                f'<p class="m">{E(o.get("a", ""))}で{o["p"]:,}円 · {E(ext)}が安い</p></a>')
+    best = [(c, c["o"][0]) for c in cats if c.get("o")]
+    down = sorted([x for x in best if drop(x[1]) >= 10], key=lambda x: -drop(x[1]))
+    body = sec("いま値下がり中", [pcard(c, o) for c, o in down], "30日でいちばん下がった順") if down else ""
+    order = [g for g, _ in d.get("groups") or []]
+    for g in order + ["その他"]:
+        cs = [pcard(c, o) for c, o in best if gk.get(c["k"], "その他") == g]
+        body += sec(g, cs, f"{len(cs)}品", key=g)
+    foot = re.search(r'"foot":\s*"((?:[^"\\]|\\.)*)"', page)
+    note = json.loads('"' + foot.group(1) + '"') if foot else "このページのお店へのリンクは広告（PR）です。"
+    body += f'<p class="src">{note}</p>'
+    at = d.get("at", "")[:16]
+    chips = [("all", "すべて", len(best))] + ([("down", "値下がり", len(down))] if down else []) + [("p:" + g, g, sum(gk.get(c["k"], "その他") == g for c, _ in best)) for g in order if any(gk.get(c["k"]) == g for c, _ in best)]
+    sub = f"{len(best)}品 · 楽天とYahoo!の送料込み" + (f" · {int(at[5:7])}/{int(at[8:10])} 調べ" if len(at) >= 16 else "")
+    return render(path, L, ver, name, page, "日用品の値段くらべ", sub, chips, '<p class="pr0">広告（PR）を含みます</p>' + body, ph="例：トイレットペーパー 洗剤")

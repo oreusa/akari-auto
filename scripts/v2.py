@@ -230,6 +230,8 @@ if __name__ == "__main__":
             print("v2 一覧 おでかけ（関東）：", v2list.odekake(os.path.join(L, "odekake.html"), L, lambda f: ver(L, f), "関東"))
             print("v2 一覧 開店（関東）：", v2list.kaiten(os.path.join(L, "kaiten.html"), L, lambda f: ver(L, f), "関東"))
             print("v2 表紙（関東）：", v2list.cover(os.path.join(L, "index.html"), L, lambda f: ver(L, f), "関東", os.path.join(L, "odekake.html"), os.path.join(L, "kaiten.html")))
+            import v2fudo
+            print("v2 おかいもの（関東）：", v2fudo.run_kanto(L, lambda f: ver(L, f)))
         except Exception as ex:
             print("v2 一覧 できなかった", repr(ex))
     if not flat:
@@ -241,3 +243,8 @@ if __name__ == "__main__":
             print("v2 表紙：", v2list.cover(os.path.join(L, "shin", "cover.html"), L, lambda f: ver(L, f), "関西", os.path.join(L, "shin", "odekake.html"), os.path.join(L, "shin", "kaiten.html")))
         except Exception as ex:
             print("v2 一覧 できなかった", repr(ex))
+        try:  # 12/17 不動産・おかいもの v2（tools/shin/v2fudo.py）
+            import v2fudo
+            print("v2 不動産：", v2fudo.run(L, lambda f: ver(L, f)))
+        except Exception as ex:
+            print("v2 不動産 できなかった", repr(ex))
