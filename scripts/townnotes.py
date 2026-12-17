@@ -55,6 +55,15 @@ def gsi(q):
     return [(x['geometry']['coordinates'][1], x['geometry']['coordinates'][0]) for x in r[:3]]
 
 
+# 12/17 夜 C-3：小田原の「神奈川県立生命の星・地球博物館」が神奈川県庁（横浜）の場所になり、「横浜から2.7km・約20分」と出ていた。
+# 「県立〇〇」を地図で引くと県庁が返ることがある → 都県庁の場所に落ちた答えは、言葉に「庁」が無ければ使わない
+CHOU = [(35.44774, 139.64253), (35.6895, 139.69171), (35.85694, 139.64889), (35.60472, 140.12333), (36.34139, 140.44667), (36.56583, 139.88361), (36.39111, 139.06083)]
+
+
+def chou(ll, q=''):
+    return '庁' not in (q or '') and any(abs(ll[0] - a) < 0.0004 and abs(ll[1] - b) < 0.0004 for a, b in CHOU)
+
+
 def inside(p, ll):
     b = BOX.get(p)
     return b and b[0] <= ll[0] <= b[1] and b[2] <= ll[1] <= b[3]
@@ -188,6 +197,8 @@ def main():
         if ck in cache and cache[ck][0] is None and (cache[ck] + [''])[3] <= time.strftime('%Y-%m-%d', time.gmtime(time.time() - 7 * 86400)):
             del cache[ck]
         c0 = cache.get(ck)
+        if c0 and c0[0] is not None and c0[2] != 'manual' and chou(c0, ck):
+            print('都県庁の場所に落ちていた→調べ直す', ck, c0); del cache[ck]; checked.pop(ck, None); c0 = None
         if c0 and c0[0] is not None and c0[2] != 'manual' and checked.get(ck) != '%s,%s' % (c0[0], c0[1]) and time.time() < stop:
             v = verify(pref, place or name, c0)
             if v is False:
@@ -201,12 +212,13 @@ def main():
         if ck not in cache:
             got = None
             base = place.replace(' ' + pref, '').strip() if place else ''
-            tries = [('place', nomi, place), ('place', gsi, base), ('place', photon, base), ('name', nomi, (name + ' ' + FULL.get(pref, '')).strip()),
+            b2 = re.sub(r'^(?:東京都|神奈川県|埼玉県|千葉県|茨城県|栃木県|群馬県)立\s*', '', re.sub(r'\s*\d+階.*$', '', base))  # 12/17「県立」と「2階…入口」を外した名前でも引く
+            tries = [('place', gsi, b2 if b2 != base else ''), ('place', nomi, b2 if b2 != base else ''),('place', nomi, place), ('place', gsi, base), ('place', photon, base), ('name', nomi, (name + ' ' + FULL.get(pref, '')).strip()),
                      ('place', nomi, (base + ' ' + FULL.get(pref, '')).strip() if base else ''), ('place', photon, base.split(' ')[0] if base else '')]
             for kind, fn, q in tries:
                 if not q:
                     continue
-                ll = next((x for x in fn(q) if inside(pref, x) and verify(pref, place or name, x) is not False), None)
+                ll = next((x for x in fn(q) if inside(pref, x) and not chou(x, q) and verify(pref, place or name, x) is not False), None)
                 if ll:
                     got = [round(ll[0], 5), round(ll[1], 5), kind]
                     break
