@@ -896,8 +896,8 @@ def store_page(x, shell, near, nb=None):
                  + _ls(sc) + "</section>")
     mk, mu, mn = machi_nums(pl2)
     if mn:  # 12/4 この街の数字（街のページの数字をそのまま・1〜2行。関西と同じ）
-        body += (f'<section class="sp-sec"><h2>この街の数字</h2><p class="sp-chk">{E(mn)}（国の地価公示などの公式の数字）</p>'
-                 f'<p class="sp-more"><a href="{mu}" data-k="1店｜この街の数字">{E(mk)}の家と土地の相場も見る →</a></p></section>')
+        # 12/17 PC の目視：どの1店ページにも同じ「この街の数字」（地価・人口）の文が入り、ジムにまで出ていた＝同じ文の山 → 数字の文は外し、相場への1行だけ
+        body += f'<p class="sp-more"><a href="{mu}" data-k="1店｜この街の数字">{E(mk)}の家と土地の相場を見る →</a></p>'
     # 12/11 関西と同じ：店名で楽天・Yahoo を検索する広告リンク（shop_links）と、府県のほかの店のカードをやめた＝同じ文・広告だけのページの山に見える元
     body += afi_links(x)   # 12/16 決めた語の表の店だけ戻す
     pk = {"東京": "tokyo", "神奈川": "kanagawa", "埼玉": "saitama", "千葉": "chiba", "茨城": "ibaraki", "栃木": "tochigi", "群馬": "gunma"}.get(x["p"])
