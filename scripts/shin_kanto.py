@@ -20,6 +20,8 @@ JST = datetime.timezone(datetime.timedelta(hours=9))
 TD = datetime.datetime.now(JST).date().isoformat()
 J = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 ver = lambda f: hashlib.sha1(open(os.path.join(S, "shin", f), "rb").read()).hexdigest()[:8]
+# 12/17 速さ：LCP 8.7秒。sora.js は shin.js が動いてから読み始めていた（直列）→ 頭で先に読み始める（preload）。版は shin.js の中の ?v= と同じ
+_sora_v = lambda: (re.search(r'sora\.js\?v=(\w+)', open(os.path.join(S, 'shin', 'shin.js'), encoding='utf-8').read()) or re.search('(.*)', '')).group(1)
 rd = lambda *p: json.load(open(os.path.join(R, *p), encoding="utf-8"))
 
 PREF = ["東京", "神奈川", "埼玉", "千葉", "茨城", "栃木", "群馬"]
@@ -297,7 +299,7 @@ def write(fname, url, title, cfg, data, js, desc):
             {"@context": "https://schema.org", "@type": "Organization", "name": "LIFE NOTE 編集部", "url": SITE + "/",
              "sameAs": [x[1] for x in ((data.get("sns") if isinstance(data, dict) else None) or cfg.get("sns") or [])]}], ensure_ascii=False) + '</script>'
     page = (TPL.replace("__TITLE__", html.escape(title)).replace("__HEAD__", head).replace("__CFG__", J(cfg)).replace("__DATA__", J(data))
-            .replace("__CV__", ver("shin.css")).replace("__JV__", ver("shin.js")).replace("__PAGE__", js).replace("__PV__", ver(js + ".js")))
+            .replace("__CV__", ver("shin.css")).replace("__JV__", ver("shin.js")).replace("__SV__", _sora_v()).replace("__PAGE__", js).replace("__PV__", ver(js + ".js")))
     # 11/20 検索の機械にも中身とリンクが見えるように、ページの下の「一覧」を HTML のまま（scripts/shin/ix.py・関西と同じ）
     # 12/11 MENU は JS が描く＝HTML に a が無い → 全部の一覧への a を HTML のまま置く（関西 tools/shin/build.py と同じ）
     _nv = '<section class="ix nv" aria-label="ページの一覧"><details><summary>LIFE NOTE のページ一覧</summary><ul>' + ''.join(
