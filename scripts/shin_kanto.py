@@ -565,14 +565,37 @@ def docs():
         kc = {"nav": [{"t": "開店閉店", "ic": "now", "href": "/kaiten"}], "menu": {"k": "New Shops", "items": [["関東の開店・閉店", "/kaiten", 1]]},
               "foot": "日付・場所は各社の公式の発表をもとにしています。出かける前に公式の発表をご確認ください。"}
         import copy as _cp
+        # 12/17 手本の採点⑤：関東の1店のページに写真が無かった（関西は tools/shin/build.py の _kphoto で公式の発表の絵を題の下に入れている）→ 同じ決まりで入れる
+        _kp = {}
+        try:
+            sys.path.insert(0, os.path.join(R, "scripts"))
+            import kaiten as _K
+            import collections as _co2
+            _og = json.load(open(os.path.join(R, "data", "kaiten_ogp.json"), encoding="utf-8"))
+            _c2 = _co2.Counter(v.get("img") for v in _og.values() if isinstance(v, dict) and v.get("img"))
+            for _x in json.load(open(os.path.join(R, "data", "kaiten.json"), encoding="utf-8"))["items"]:
+                _v = _og.get(_x["u"]) or {}
+                _i = _v.get("img") if isinstance(_v, dict) else None
+                if _i and _c2[_i] < 2 and not re.search(r"/(common|shared|share|icon|logo)[^/]*/|/(shop|logo|default|noimage|no_image|ogp_comimg)[^/]*\.(png|jpe?g|webp|gif)(\?|$)", _i, re.I):
+                    _kp[_K.slug(_x) + ".html"] = (_i, _v.get("site") or "発表元", _x["u"])
+        except Exception as _e:
+            print("kaiten 1店の写真：読めない", repr(_e))
+        _kn = 0
         for f in sorted(os.listdir(kd)):
             if not re.match(r"^\d{8}-[0-9a-f]+\.html$", f): continue
-            p_ = os.path.join(kd, f); d = Y.shop(p_)
+            p_ = os.path.join(kd, f)
+            if f in _kp:
+                _h = open(p_, encoding="utf-8").read()
+                if 'class="sp-ph"' not in _h and '<div class="sp-when"' in _h:
+                    _i, _st, _u = _kp[f]
+                    _h = _h.replace('<div class="sp-when"', f'<figure class="sp-ph"><img src="{html.escape(_i)}" alt="" fetchpriority="high" decoding="async"><figcaption> 写真：<a href="{html.escape(_u)}" target="_blank" rel="noopener">画像：{html.escape(_st)}（公式の発表より）</a></figcaption></figure><div class="sp-when"', 1)
+                    open(p_, "w", encoding="utf-8").write(_h); _kn += 1
+            d = Y.shop(p_)
             if not d: continue
             ti, de = Y.meta(p_)
             write("kaiten/" + f, "/kaiten/" + f[:-5], ti, _cp.deepcopy(kc), d, "doc", de)
             Y.keep_head(p_, p_); n += 1
-        print("kaiten 1店: 新しい形", n)
+        print("kaiten 1店: 新しい形", n, "・公式の発表の写真を入れた", _kn)
     except Exception as e:
         print("shin_kanto: 開店閉店の1店は前のまま", repr(e))
     # 11/23 買いまわり 1,000円ぽっきり（kaimawari.py が作った前のページ → 新しい土台。前のページは site/kyu/kaimawari.html＝関西も読む）
