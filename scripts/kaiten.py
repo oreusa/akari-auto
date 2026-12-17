@@ -989,7 +989,8 @@ def store_page(x, shell, near, nb=None):
 
 
 
-def build():
+def items_all():
+    """12/17 一覧（shin_kanto.py）と1店ページで同じ行を使う：手の直し kaiten_fix.json・関東の外の店・重なりを落とした後の行"""
     _raw = json.load(open(DATA, encoding="utf-8"))["items"]
     # 12/17 手で直した行（data/kaiten_fix.json）を必ず上に置く：page.yml の「取り直し」が data/kaiten.json を古い形に戻すことがあった（くうや 2/10・〒 など）
     try:
@@ -1014,6 +1015,12 @@ def build():
         if any(m and len(m) >= 4 and m in pt for m in _man.get(x.get("d"), [])): return True
         return "リニューアル" in pt and not re.search(r"オープン|開店|出店|開業|OPEN", pt)
     items = [x for x in items if not _autobad(x)]
+    return items
+
+
+def build():
+    items = items_all()
+    _GENN = r"(総合|新|旗艦|本|直営)?店舗?|総合店|ショップ|ストア"
     for _x in items:
         if _x.get("src") == "prtimes" and re.fullmatch(_GENN, _x.get("n", "").strip()):
             _c = [c for c in re.findall(r"「([^」]{3,40})」", _x.get("pt", "")) if re.search(r"店|館|ストア|STORE|SHOP", c) and not re.fullmatch(_GENN, c)]
