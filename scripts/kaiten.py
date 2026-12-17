@@ -1104,6 +1104,16 @@ def build():
         open(os.path.join(SPD, slug(x) + ".html"), "w", encoding="utf-8").write(store_page(x, s, [card(y) for y in nb[:5]], (sb, sc)).replace('<div class="sp-map">', quick_next(x, sb, sc, nb, pages, items) + '<div class="sp-map">', 1))
         if slug(x) not in NOIDX:
             made.append(slug(x))
+    # 12/17 名前・日付を直す前に一度出した1店ページのアドレス → 案内だけ（noindex・正しいページへ）。表は data/kaiten_moved.json {"前のslug": "今のslug"}
+    try:
+        _mv = json.load(open(os.path.join(os.path.dirname(__file__), "..", "data", "kaiten_moved.json"), encoding="utf-8"))
+    except Exception:
+        _mv = {}
+    for a, b in _mv.items():
+        if a in pages or b not in pages:
+            continue
+        u = f"{BASE}kaiten/{b}"
+        open(os.path.join(SPD, a + ".html"), "w", encoding="utf-8").write(f'<!doctype html><html lang="ja" data-moved="1"><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{u}"><meta http-equiv="refresh" content="0;url=/kaiten/{b}"><title>このページは移りました</title></head><body><p>同じ店のページをまとめました。<a href="/kaiten/{b}">新しいページへ</a></p></body></html>')
     for smn in ("sitemap.xml", "sitemap-all.xml", "sitemap-main.xml"):
         sm = os.path.join(SITE, smn)
         if os.path.exists(sm):
