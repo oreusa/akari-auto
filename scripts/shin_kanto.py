@@ -157,6 +157,8 @@ cm = open(os.path.join(S, "assets", "cardmark.js"), encoding="utf-8").read()
 ICONS = dict(re.findall(r"^(\w+):'(<[^']+)',?$", cm[cm.find("var I={"):cm.find("};", cm.find("var I={"))], re.M))
 RULES = re.findall(r"\[/(.+?)/(i?),'(\w+)'\]", cm[cm.find("var R=["):cm.find("var PCM")])
 def kind(*txt):
+    # 12/18 手本スレッドの確かめ：「ブーダン展 印象派の父 ─ 光を求めて」が題の「光」で光・イルミに入っていた → 題が「〇〇展」の物は展示
+    if txt and re.search(r"\S展(?:\s|　|$|[（(「『])", txt[0] or ""): return "art"
     for t in txt:
         for pat, fl, k in RULES:
             if re.search(pat.replace("\\/", "/"), t or "", re.I if fl else 0): return k
