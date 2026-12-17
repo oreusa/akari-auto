@@ -957,10 +957,11 @@ def main():
     except Exception:
         cached = None
     if cached and len(cached) >= 2:
-        cats = [{"rmin": RMIN.get(c["key"], RMIN_NEW)} | c | {"yh": c.get("yahoo") or [], "amz": c.get("amazon") or []} for c in cached]
+        _ck = {c[0] for c in CATS}  # 12/18 止めた種類（okai_cats_extra の on:false）は前の結果からも外す（ゴミ袋が2枚出ていた）
+        cats = [{"rmin": RMIN.get(c["key"], RMIN_NEW)} | c | {"yh": c.get("yahoo") or [], "amz": c.get("amazon") or []} for c in cached if c["key"] in _ck]
         # 12/4 オーナー「お買い物21種類？少なすぎない？」→ 種類を足した時は、足した物だけすぐ楽天に聞く（10時間待たない）。
         #   その回に取れなかった物は、次の取り直しまで聞き直さない（tried）
-        REDO, REDO_ID = {"flour", "oil", "menbou", "napkin", "ryorishu", "mayo", "curry", "foil", "cooksheet", "cottonpad", "chips"}, "1204e"  # 12/4 本番で見つけた混ざり（粉末洗剤にオキシクリーン・歯間ブラシにフロス）  # 12/4 読みまちがい・0件を直した種類：前の結果を捨ててすぐ聞き直す（REDO_ID ごとに1回だけ）
+        REDO, REDO_ID = {"powdermilk"}, "1218a"  # 12/18 粉ミルクの外す語（つよいこ・ステップ等）を足したので前の結果を捨てて聞き直す  # 12/4 本番で見つけた混ざり（粉末洗剤にオキシクリーン・歯間ブラシにフロス）  # 12/4 読みまちがい・0件を直した種類：前の結果を捨ててすぐ聞き直す（REDO_ID ごとに1回だけ）
         if d.get("redo") != REDO_ID:
             cats = [c for c in cats if c["key"] not in REDO]
             d["tried"] = [k for k in (d.get("tried") or []) if k not in REDO]
