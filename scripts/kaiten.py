@@ -150,6 +150,7 @@ def is_chain(x):
 # 12/11 夜（owner「また穴あったのか・全て無くせ」）：夜や集める機械の中のメモ（不明・未確認・要確認…）がお客さんのページに約300か所出ていた → 読み込んだ所で必ず落とす
 _MEMO = re.compile(r"未確認|要確認|未照合|不明|確認中|発表なし|ではなく|と区別|同時予定|通常案内")
 def mclean(v):
+    if isinstance(v, str) and not v.startswith("http"): v = re.sub(r"^[\s］\]）)」』】〕、。，,・:：;；]+", "", v)   # 12/17 夜 C-2：「］11:00〜20:00」「］東京都中央区」＝頭に残った閉じかっこ・句読点を外す
     if isinstance(v, str) and not v.startswith("http"): v = re.sub(r"[\U0001F000-\U0001FAFF\ufe0f\x00-\x08\x0b\x0c\x0e-\x1f]", "", v).replace("\u208b", "-")   # 12/12 絵文字（📢）は落とす・下つきの「₋」は「-」
     if isinstance(v, str) and len(v) < 140 and not v.startswith("http"):   # 12/12 変さがし：絵文字を落とす・閉じるかっこだけ余った物（「…1-7-1、総支配人:○○)のレストラン…」）は その区切りの前まで
         _d = 0
