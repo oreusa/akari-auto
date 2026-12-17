@@ -25,40 +25,5 @@ def rank(u):
     p = path(u)
     return 0 if p == "" else 1 if "ranking" in p else 2 if p.startswith("kaitai") else 3
 keep.sort(key=rank)
-# 12/17 月（夜の提案808・関西 #2264 と同じ考え）：関東の lastmod は毎回きょう＝Google が日付を信じない。
-#   ページの中身の指紋（日付の印を除く）を前回の公開分 sitemap-dates.json と比べ、変わった日だけ進める。
-#   site/ はリポジトリに残らないので、前回の表は公開中のサイトから読む（読めなければ今回の日付で始める）。
-import os, json, hashlib, urllib.request
-_site = os.path.dirname(os.path.abspath(src))
-_base = os.environ.get("LIFE_BASE", "https://kanto.townnote.app").rstrip("/")
-try:
-    _db = json.loads(urllib.request.urlopen(_base + "/sitemap-dates.json", timeout=15).read().decode())
-except Exception:
-    _db = {}
-def _fp(p):
-    for c in ([os.path.join(_site, "index.html")] if p == "" else [os.path.join(_site, p.rstrip("/") + ".html"), os.path.join(_site, p.rstrip("/"), "index.html")]):
-        if os.path.exists(c):
-            h = open(c, encoding="utf-8", errors="ignore").read()
-            h = re.sub(r'<meta property="article:modified_time"[^>]*>|"dateModified":\s*"[^"]*"|\d{4}年\d{1,2}月\d{1,2}日\s*更新|<script>\(function\(\)\{.*?sendBeacon.*?</script>', "", h, flags=re.S)
-            return hashlib.sha1(h.encode()).hexdigest()[:16]
-    return None
-_today = _t.isoformat(); _new = dict(_db); _moved = 0
-def _lm(u):
-    global _moved
-    p = path(u); h = _fp(p)
-    if h is None: return u
-    old = _db.get(p)
-    if not old or old[0] != h:
-        _new[p] = [h, _today]; _moved += 1
-    else:
-        _new[p] = old
-    d = _new[p][1]
-    return re.sub(r"<lastmod>[^<]*</lastmod>", f"<lastmod>{d}</lastmod>", u) if "<lastmod>" in u else u.replace("</loc>", f"</loc><lastmod>{d}</lastmod>", 1)
-keep = [_lm(u) for u in keep]
-try:
-    json.dump(_new, open(os.path.join(_site, "sitemap-dates.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
-except Exception:
-    pass
-print("sitemap-main lastmod: 前回の表", len(_db), "件・きょう変わった", _moved)
 open(out, "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(keep) + "\n</urlset>\n")
 print("sitemap-main:", len(keep), "/", len(urls))
