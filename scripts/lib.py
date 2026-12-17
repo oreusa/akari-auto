@@ -342,7 +342,23 @@ def rakuten_env():
     return {k: os.environ[k] for k in need}
 
 
+# 12/17 月：関東の公開（page.yml）が 楽天の応答待ちで1回34〜50分かかった（1回の検索が つながらない時 最長 約5分）。
+# 1つの機械（tanka.py・nesage.py など）で楽天に使う時間を RAKUTEN_BUDGET 秒（ふだん600）までにし、
+# つながらない・5xx が4回続いたらその回は楽天をやめる。やめた時は RAKUTEN_TRIP に理由が入る（呼ぶ側は前のページを残す）。
+RAKUTEN_TRIP = ""
+_RK = {"t0": 0.0, "fail": 0}
+
+
 def _rakuten_search(params):
+    global RAKUTEN_TRIP
+    if RAKUTEN_TRIP:
+        return None, RAKUTEN_TRIP
+    if not _RK["t0"]:
+        _RK["t0"] = time.time()
+    elif time.time() - _RK["t0"] > float(os.environ.get("RAKUTEN_BUDGET") or 600):
+        RAKUTEN_TRIP = "楽天 時間切れ（この回はやめた）"
+        print("!! " + RAKUTEN_TRIP)
+        return None, RAKUTEN_TRIP
     env = rakuten_env()
     base = {
         "format": "json", "formatVersion": 2,
@@ -359,6 +375,13 @@ def _rakuten_search(params):
         if status != 429 or not wait:
             break
         time.sleep(wait)
+    if status == 0 or status >= 500:
+        _RK["fail"] += 1
+        if _RK["fail"] >= 4:
+            RAKUTEN_TRIP = f"楽天につながらない（{status}）が4回続いた（この回はやめた）"
+            print("!! " + RAKUTEN_TRIP)
+    else:
+        _RK["fail"] = 0
     if status != 200:
         return None, f"楽天API {status}: {txt[:150]}"
     items = json.loads(txt).get("Items") or []

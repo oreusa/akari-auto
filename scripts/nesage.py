@@ -201,7 +201,7 @@ def main():
         if err:
             errs.append(f"{c[0]}: {err[:80]}")
         rows += r
-    if len(rows) < 30:  # 少なすぎる時は記録もページも前のまま
+    if len(rows) < 30 or lib.RAKUTEN_TRIP:  # 少なすぎる時・楽天を途中でやめた時（12/17）は記録もページも前のまま
         print(json.dumps({"nesage": "少なすぎるので前のまま", "rows": len(rows), "errs": errs}, ensure_ascii=False))
         return
     titles = {c[0]: c[1] for c in CATS}

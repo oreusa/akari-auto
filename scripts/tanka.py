@@ -984,7 +984,7 @@ def main():
             cats.append(r)
     print(json.dumps({"tanka": [(c["key"], c["seen"], c["read"], c["ok"], len(c["top"])) for c in cats], "errs": errs},
                      ensure_ascii=False))
-    if len(cats) < 2:  # 少なすぎる時は前のページを残す
+    if len(cats) < 2 or lib.RAKUTEN_TRIP:  # 少なすぎる時・楽天を途中でやめた時（12/17）は前のページを残す
         return
     site = os.path.join(ROOT, "site")
     os.makedirs(site, exist_ok=True)
