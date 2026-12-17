@@ -5,6 +5,43 @@
 出す所：site/index.html・site/odekake.html・site/odekake-<都県>.html を新しい形に書き替える（前の物は site/kyu/ に残す）。
 page.yml の最後の方（投稿の画像を撮った後・skin_bake の前）で動かす。python3 scripts/shin_kanto.py"""
 # 12/11 月：ページの分野の表（kbn.json）を sora.js・shin.js・skin.js の頭の1行へ（5か所の写しをやめた）
+
+import json, os, re
+# 12/17 夜 C-3：「12/12・13・19・20・24の5日だけ」の催しを、間の日にも「きょう開いている」と出していた → 飛び飛びの日を読んで、その日だけにする
+_TS = None
+def _tsuika():
+    global _TS
+    if _TS is None:
+        _TS = {}
+        for f in ('data/yoru_tsuika.json', 'tools/yoru_tsuika.json'):
+            try:
+                d = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', f), encoding='utf-8'))
+                for v in (d if isinstance(d, list) else [v for vs in d.values() if isinstance(vs, list) for v in vs]):
+                    if isinstance(v, dict) and v.get('name'): _TS[re.sub(r'\s+', '', v['name'])] = v
+            except Exception: pass
+    return _TS
+_DAYS = re.compile(r'((?:\d{1,2}/)?\d{1,2}(?:日)?(?:\s*[・、,]\s*(?:\d{1,2}/)?\d{1,2}(?:日)?){1,12})\s*(?:の\s*\d+\s*日)?\s*(?:だけ|のみ|限定)')
+def tobi(x, TD):
+    """飛び飛びの開催日が書いてあれば、TD（YYYY-MM-DD）がその日か。書いていなければ None"""
+    # 夜の FAQ で「毎日開催？」「〜以降に出る日は？」の答えが日の並び＋だけ／のみ の時だけ（ショー・入場料・時間の FAQ は催し全体の日ではない）
+    m = None
+    for q, a in (_tsuika().get(re.sub(r'\s+', '', x.get('t', '')), {}).get('faq') or []):
+        if re.search(r'毎日|開催|出る日|やっている|会える日|やる日', q) and not re.search(r'ショー|入場料|料金|階段|何時|点灯|時間', q):
+            m = re.match(r'\s*(?:\d{4}年)?\s*(?:土日の|週末の)?\s*' + _DAYS.pattern, a)
+            if m: break
+    if not m: return None
+    y, mo = int(TD[:4]), None; ds = set()
+    for tok in re.split(r'[・、,]', m.group(1)):
+        tok = tok.strip().rstrip('日')
+        if '/' in tok: mo, d = map(int, tok.split('/'))
+        elif mo: d = int(tok)
+        else: return None
+        if not (1 <= mo <= 12 and 1 <= d <= 31): return None
+        yy = y + (1 if mo < int(TD[5:7]) - 6 else 0) - (1 if mo > int(TD[5:7]) + 6 else 0)
+        ds.add(f'{yy:04d}-{mo:02d}-{d:02d}')
+    return TD in ds if len(ds) >= 2 else None
+
+
 import subprocess as _kbn_sp, sys as _kbn_sys, os as _kbn_os
 _kbn_sp.run([_kbn_sys.executable, _kbn_os.path.join(_kbn_os.path.dirname(_kbn_os.path.abspath(__file__)), "kbn.py")], check=False)
 import os, re, sys, json, html, hashlib, datetime, shutil
@@ -616,6 +653,7 @@ def main():
     for src in (IT, il, ky):
         for x in src:
             if not x.get("xy") or x["s"] > TD or x["e"] < TD: continue
+            if tobi(x, TD) is False: continue
             k = re.sub(r"\s+", "", x["t"])
             if k in seen: continue
             seen.add(k)
@@ -761,7 +799,7 @@ def main():
     furu()
     ie_kanto()
     # ---------- 表紙 ----------
-    now = [x for x in IT if x["s"] <= TD <= x["e"]]
+    now = [x for x in IT if x["s"] <= TD <= x["e"] and tobi(x, TD) is not False]
     pc = {p: sum(1 for x in now if x["p"] == p) for p in PREF}
     ph = [x for x in sorted(now, key=lambda x: ((1 if (x.get("k") == "light" and not x.get("nt")) or (x.get("k") == "koyo" and not x.get("wm")) else 0), -(x.get("vb") or 0)//6, x["e"])) if x.get("im")]
     top, used = [], set()
