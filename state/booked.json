@@ -17784,5 +17784,31 @@
       "topic": "千葉",
       "seen": "出た"
     }
+  },
+  "2026-12-17 16:35": {
+    "twitter": {
+      "tries": 1,
+      "img": 1,
+      "id": "6b238a59df101201b0de16a1",
+      "kind": "通常",
+      "at": "16:35",
+      "texts": [
+        "渋谷区に「大野修聖」がきょう12/17（木）オープン\n開いたら、行ってみたいですか？\n#東京",
+        "大野修聖のお知らせです（12/17時点）\nhttps://prtimes.jp/main/html/rd/p/000000007.000132779.html\n\n場所・日にち・時間は：https://kanto.townnote.app/kaiten/20261217-e52568?f=x-sokuhou-1217s5"
+      ],
+      "topic": "東京"
+    },
+    "threads": {
+      "tries": 1,
+      "img": 1,
+      "id": "6b238a59df101201b0de16a2",
+      "kind": "通常",
+      "at": "16:35",
+      "texts": [
+        "渋谷区に「大野修聖」がきょう12/17（木）オープン\n開いたら、行ってみたいですか？",
+        "大野修聖のお知らせです（12/17時点）\nhttps://prtimes.jp/main/html/rd/p/000000007.000132779.html\n\n場所と時間は\nhttps://kanto.townnote.app/kaiten/20261217-e52568?f=th-dekiru-1217s5"
+      ],
+      "topic": "東京"
+    }
   }
 }
