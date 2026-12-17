@@ -93,6 +93,12 @@ def pick(now, posts, sent):
             continue
         if re.match(r"^[県府都道]", x.get("pl") or ""):
             continue
+        # 12/17 オーナー「この間違いはダメだろ」：鶏笑 秦野渋沢店は同じ住所に前から店があった再オープンだった（発表は「オープン」だけ）。
+        # 再オープン・移転の印がある行は出さない。チェーンの「〇〇店」は、夜の開店確認（kaiten_kakunin）で shinki が付いた行だけ出す。
+        if x.get("sub") == "再" or x.get("mae") or re.search(r"再オープン|移転|建て替え|建替", (x.get("pt") or "") + (x.get("note") or "")):
+            continue
+        if re.search(r"店$", re.sub(r"[\s）)]+$", "", x["n"])) and x.get("shinki") != "新規":
+            continue
         if x.get("p") not in PREF or SOTO.search(x["n"] + (x.get("pl") or "")):
             continue
         plc = re.sub(r"^(東京都|神奈川県|埼玉県|千葉県|茨城県|栃木県|群馬県)\s*", "", x.get("pl") or "")
