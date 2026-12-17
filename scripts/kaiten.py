@@ -897,7 +897,7 @@ def store_page(x, shell, near, nb=None):
         o = ""
         for y in [y for y in ys if isinstance(y, dict)][:5]:
             dy = datetime.date.fromisoformat(y["d"])
-            o += f'<li><a href="/kaiten/{slug(y)}" data-k="1店｜同じ建物・近く">{dy.month}/{dy.day} {E(y["n"])}</a></li>'
+            o += f'<li><a href="/kaiten/{slug(y)}" data-k="1店｜同じ建物・近く">{dy.month}/{dy.day} {E(y["n"])}{("（閉店）" if y.get("k") == "close" else "（開いた）") if dy < TODAY else ""}</a></li>'
         return '<ul class="sp-ls" style="list-style:none;margin:6px 0 0;padding:0;line-height:2.4">' + o + "</ul>"
     # 12/5 同じ店の2件目（店名の書き方違い・同じ日）は「同じ時期に開くお店」に出さない（関西と同じ）
     _dup = lambda y: y.get("d") == x.get("d") and re.sub(r"\s", "", y.get("n", ""))[:3] == re.sub(r"\s", "", x["n"])[:3]
