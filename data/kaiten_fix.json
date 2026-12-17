@@ -1,0 +1,91 @@
+{
+ "note": "12/17 手で直した開店の行。page.yml の「取り直し」が data/kaiten.json を古い形に戻すことがあるので、組み立ての時に必ずこちらを上に置く（scripts/kaiten.py）。",
+ "fix": [
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000000552.000159118.html",
+   "n": "ガシャポンバンダイオフィシャルショップ",
+   "set": {
+    "n": "ガシャポンバンダイオフィシャルショップ イトーヨーカドーアリオ柏店",
+    "slug": "20261127-454b33"
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000000018.000186441.html",
+   "n": "月島もんじゃ くうや",
+   "set": {
+    "d": "2026-12-10",
+    "slug": "20270210-3034ab"
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000000567.000159118.html",
+   "n": "ガシャポンバンダイオフィシャルショップ",
+   "set": {
+    "n": "ガシャポンバンダイオフィシャルショップ ハンズ横浜店",
+    "slug": "20261204-74f20e"
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000000571.000159118.html",
+   "n": "ガシャポンバンダイオフィシャルショップ",
+   "set": {
+    "n": "ガシャポンバンダイオフィシャルショップ ハンズららぽーと湘南平塚店",
+    "slug": "20261211-f680b2"
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000000570.000159118.html",
+   "n": "ガシャポンバンダイオフィシャルショップ",
+   "set": {
+    "n": "ガシャポンバンダイオフィシャルショップ 流山おおたかの森S・C店",
+    "slug": "20261211-1b9224"
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000000045.000062707.html",
+   "n": "Twinkle Twinkle",
+   "set": {
+    "n": "POP MART「Twinkle Twinkle」ポップアップ 六本木ヒルズ",
+    "slug": "20261216-76e545"
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000000019.000180540.html",
+   "n": "UDX DINING＆SHOP",
+   "set": {
+    "n": "ローストビーフ大野 秋葉原UDX店",
+    "slug": "20261210-5270ef"
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000000576.000159118.html",
+   "n": "ガシャポンバンダイオフィシャルショップ",
+   "set": {
+    "n": "ガシャポンバンダイオフィシャルショップ TSUTAYA西荻窪店",
+    "slug": "20261218-33b84f"
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000000192.000035374.html",
+   "n": "ちいかわもぐもぐ本舗 鎌倉店",
+   "set": {
+    "slug": "20261221-28f34a"
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000000035.000084098.html",
+   "n": "食堂すゞめ 秋葉原UDX店",
+   "set": {
+    "pl": "千代田区外神田4-14-1 秋葉原UDX"
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000000192.000035374.html",
+   "n": "ちいかわもぐもぐ本舗 鎌倉店",
+   "set": {
+    "slug": "20261221-28f34a",
+    "u2": "https://www.chiikawamogumogu.jp/stores/kamakura/"
+   }
+  }
+ ]
+}

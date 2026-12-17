@@ -990,7 +990,16 @@ def store_page(x, shell, near, nb=None):
 
 
 def build():
-    items = mclean_all(json.load(open(DATA, encoding="utf-8"))["items"])
+    _raw = json.load(open(DATA, encoding="utf-8"))["items"]
+    # 12/17 手で直した行（data/kaiten_fix.json）を必ず上に置く：page.yml の「取り直し」が data/kaiten.json を古い形に戻すことがあった（くうや 2/10・〒 など）
+    try:
+        for _f in json.load(open(os.path.join(ROOT, "data", "kaiten_fix.json"), encoding="utf-8"))["fix"]:
+            for _x in _raw:
+                if _x.get("u") == _f["u"] and _x.get("n") in (_f["n"], _f["set"].get("n")):
+                    _x.update(_f["set"])
+    except Exception as _e:
+        print("kaiten_fix.json を読めない", repr(_e))
+    items = mclean_all(_raw)
     # 12/16 関東の外の店（会社の住所が東京で東京の区に化けた物）を落とす：data/kaiten_chiiki_out.json の names
     _out = set(json.load(open(os.path.join(ROOT, "data", "kaiten_chiiki_out.json"), encoding="utf-8")).get("names", []))
     items = [x for x in items if x.get("n") not in _out]
