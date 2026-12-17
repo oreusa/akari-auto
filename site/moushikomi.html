@@ -207,20 +207,20 @@ document.documentElement.classList.add("lite");
 var O=false;try{O=localStorage.getItem("usagi_owner")==="1";}catch(e){}
 if(!O)try{navigator.sendBeacon&&navigator.sendBeacon("/c",JSON.stringify({k:"申し込み｜かんたん｜表示"}));}catch(e){}
 var $=function(i){return document.getElementById(i)},hide=function(el){if(el)el.style.display="none";},lab=function(el){return el?el.previousElementSibling:null;};
-var nm=$("nm"),ln=lab(nm);if(ln)ln.innerHTML="お名前<em>名字だけでも大丈夫です</em>";nm.placeholder="例）山田";var kw=$("kw");if(kw)kw.open=false;
+var nm=$("nm"),ln=lab(nm);if(ln)ln.innerHTML="お名前<em>必須・名字だけでOK</em>";nm.placeholder="例）山田";var kw=$("kw");if(kw)kw.open=false;
 ["kind","want"].forEach(function(n){var r=f.querySelector('input[name="'+n+'"]');if(r){var c=r.closest(".ch");hide(c);hide(lab(c));}});
 var W=P.get("want")||"",kt=/片付け/.test(W)?"片付け":"解体";
 var h=document.querySelector(".s3h h1"),l=document.querySelector(".s3l"),m=document.querySelector(".s3m");
 if(h)h.textContent="うちの場合の概算を聞く";document.title=kt+"の費用を聞く｜LIFE NOTE";
-if(l)l.innerHTML="書くのは4つだけです。お名前は名字だけでも大丈夫です。<br><small style=\"font-size:12.5px;color:#857A70\">関東（東京・神奈川・埼玉・千葉・茨城・栃木・群馬）のお家が対象です。</small>";
+if(l)l.innerHTML="必須は3つだけ（場所・お名前・メールか電話）。お名前は名字だけで大丈夫です。<br><small style=\"font-size:12.5px;color:#857A70\">関東（東京・神奈川・埼玉・千葉・茨城・栃木・群馬）のお家が対象です。</small>";
 if(m)m.innerHTML="<b style=\"display:block;font-size:13.5px;color:#231E1B\">お約束</b>・お返事は、メールかお電話、ご希望の方で。2営業日以内にお返事します。<br>・会社のご紹介は、お話をうかがって、ご希望があった時だけです。<br>・見積りだけで終わっても、費用はかかりません。";
 /* 並び：場所 → 聞きたいこと → お名前 → 連絡先 */
 var pl=$("pl"),tx=$("tx"),em=$("em"),tl=$("tl"),first=f.firstElementChild;
 [lab(pl),pl,lab(tx),tx].forEach(function(el){if(el)f.insertBefore(el,first);});
-var lt=lab(tx);if(lt)lt.innerHTML="聞きたいこと<em>ひとことで大丈夫です</em>";tx.placeholder="例）木造2階建て、30坪くらい。家の中に荷物が残っています";tx.style.minHeight="88px";
+var lt=lab(tx);if(lt)lt.innerHTML="聞きたいこと<em>任意・ひとことでOK</em>";tx.placeholder="例）木造2階建て、30坪くらい。家の中に荷物が残っています";tx.style.minHeight="88px";
 var memo=(P.get("memo")||"").slice(0,80);if(memo&&!tx.value)tx.value="目安で見た内容："+memo+"\n";
-var le=lab(em);if(le)le.innerHTML="メールアドレス<em>メールかお電話の、どちらかだけ</em>";
-var ll=lab(tl);if(ll)ll.innerHTML="電話番号<em>お電話でのお返事をご希望の方</em>";
+var le=lab(em);if(le)le.innerHTML="メールアドレス<em>メールか電話、どちらか1つ必須</em>";
+var ll=lab(tl);if(ll)ll.innerHTML="電話番号<em>メールか電話、どちらか1つ必須</em>";
 var tt=$("ttw");
 var ag=f.querySelector(".ag span");if(ag)ag.innerHTML='<a href="/privacy" target="_blank" rel="noopener">プライバシーポリシー</a>を読み、同意します（ご相談は、まず運営窓口に届きます。会社へお伝えするのは、ご希望をうかがった後だけです）';
 $("sb").textContent="この内容で聞く（無料）";
