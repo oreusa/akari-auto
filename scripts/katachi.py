@@ -158,7 +158,7 @@ def cal(seg, h1, pf, rows, url, path):
     elif seg == "hatsuuri":
         x = md(d.get("いつ"))
         if not x: return ""
-        # 12/17 夜 C-23：予約の始まり（12月）が 2027/12 の暦になる穴 → 初売りは1〜2月の日だけ。年が書いてあればその年
+        # 12/17 夜 C-23：滋賀竜王の「12/5（予約の始まり）」が 2027/12/5 の暦になっていた → 初売りは1〜2月の日だけ。年が書いてあればその年
         x = [v for v in x if v[1] in (1, 2)]
         if not x: return ""
         y, m, dd = x[0]; a = f"{y or 2027}{m:02d}{dd:02d}"; _w = "年始の営業" if EIGYO.search(d.get("福袋", "")) else "初売り"; lbl = f"{m}/{dd}の{_w}をカレンダーに入れる"; t = f"{_w}：{h1}"
