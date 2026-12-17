@@ -786,14 +786,20 @@ def store_page(x, shell, near, nb=None):
     verb = {"open": "オープン", "pop": "オープン（期間限定）", "close": "閉店"}[x["k"]] if not x.get("sub") else x["sub"] + "オープン"
     when = (fz if fz else wdate(d)) + " " + verb
     pl = (x.get("pl") or "").strip("・ ")
-    m = re.search(r"([^・\s（(]{1,14}駅から徒歩\d+分)", pl)   # 12/16 変さがし：「駅から」に「目24−9 平野ハイム(渋谷駅から徒歩8分」＝住所の切れはしが入った
+    m = re.search(r"([^・\s（(]{1,20}駅(?:から|[^・\s]{0,6})徒歩\d+分)", pl)   # 12/16 変さがし：「駅から」に「目24−9 平野ハイム(渋谷駅から徒歩8分」＝住所の切れはしが入った
     stn = m.group(1) if m else ""
-    pl2 = re.sub(r"・?[^・]{1,14}駅から徒歩\d+分", "", re.sub(r"\s*[（(][^（）()]{0,24}徒歩約?\d+分[）)]?", "", pl)).strip("・ ")   # 12/16 変さがし：「…モール2階（有明テニスの森駅から徒歩3分）」の かっこごと外す（片割れ「）」が残っていた）
+    pl2 = re.sub(r"・?[^・]{1,20}駅(?:から|[^・\s]{0,6})徒歩\d+分", "", re.sub(r"\s*[（(][^（）()]{0,24}徒歩約?\d+分[）)]?", "", pl)).strip("・ ")   # 12/16 変さがし：「…モール2階（有明テニスの森駅から徒歩3分）」の かっこごと外す（片割れ「）」が残っていた）
     PF = {"東京": "東京都"}.get(x["p"], x["p"] + "県")
     pl2 = pl2[len(PF):] if pl2.startswith(PF) else pl2
     city = (re.match(r"(.{1,6}?[市区町村])", pl2) or [None, ""])[1] if pl2 else ""
     area = city if city.startswith(x["p"]) else PF + city
     q = urllib.parse.quote(re.sub(r"（.*?）|「|」", " ", x["n"]) + " " + (pl2 or x["p"]))
+    # 12/17 夜【夜 HP見た】地図の行き先が違う店（OWNDAYS 下北沢＝閉店した旧店・Anker＝八重洲のミッドタウン・三軒茶屋＝駅の案内が混入）→ 番地まで分かる店は「住所（建物）＋店名」で、駅の案内・階・かっこは外す
+    _ad = re.sub(r"[（(][^（）()]{0,30}[）)]", "", pl2 or "")
+    _ad = re.sub(r"・?[^・]{0,20}(駅|線)[^・]{0,20}徒歩\d+分|・?[^・]{0,16}駅直結", "", _ad)
+    _ad = re.sub(r"\s*(地下)?\d+階|\s*B?\d+F\b", "", _ad).strip("・ ")
+    if re.search(r"\d+[-−‐ー－]\d+", _ad):
+        q = urllib.parse.quote(PF + _ad + " " + re.sub(r"（.*?）|「|」", " ", x["n"]).strip())
     host = urllib.parse.urlparse(x["u"]).netloc.replace("www.", "")
     srcname = "PR TIMES（会社の発表）" if "prtimes" in host else ("ららぽーとの公式のお知らせ" if "mitsui-shopping-park" in host else host)
     lab = {"open": "開店", "pop": "期間限定", "close": "閉店"}[x["k"]]
@@ -834,6 +840,8 @@ def store_page(x, shell, near, nb=None):
     if _sh.get("job"):  # 12/5 夜が公式の求人ページを確かめた店だけ（【夜 外 見本】・【夜 開店 詳しく】9つ目）
         rows.append(("求人", f'<a href="{E(_sh["job"])}" target="_blank" rel="noopener" data-k="1店｜求人">このお店のスタッフ募集（公式） ↗</a>'))
     rows.append(("元の発表", f'<a href="{E(x["u"])}" target="_blank" rel="noopener" data-k="1店｜公式の発表">{E(srcname)} ↗</a>'))
+    if x.get("u2"):   # 12/17 夜：発表と店のページが「 ／ 」で1本につながっていた → 2本に
+        rows.append(("お店のページ", f'<a href="{E(x["u2"])}" target="_blank" rel="noopener" data-k="1店｜店のページ">{E(urllib.parse.urlparse(x["u2"]).netloc.replace("www.", ""))} ↗</a>'))
     chk = datetime.date.fromisoformat(x.get("added") or TODAY.isoformat())
     body = (f'<nav class="sp-bc" aria-label="現在地"><a href="/kaiten">関東の開店・閉店ニュース</a> › <a href="/kaiten?p={urllib.parse.quote(x["p"])}">{E(x["p"])}</a> › {E(x["n"])}</nav>'
             f'<div class="sp-hero"><div class="dc cmb" style="--pc:{PCM.get(x["p"], "#8a8f98")}"><div class="ib"><svg viewBox="0 0 24 24">{ICON[ic]}</svg><span class="lb">{LBL.get(g, "SHOP")}</span></div></div>'
