@@ -115,6 +115,8 @@ def _kt_group(kt):
         m['a'] = "・".join(sorted({x['p'] for x in g}, key=[x['p'] for x in g].index))
         m['rows'] = [(['場所', '・'.join(f"{r}（{x['p']}）" for r, x in zip(rest, g))] if r0[0] == '場所' else r0) for r0 in a.get('rows', [])]
         m.pop('im', None); m.pop('cr', None); m.pop('cu', None)
+        # 12/18 P0（uiux 57）：まとめた1枚は1店のページにしか行けなかった→ v2 の一覧は g の1店ずつに戻す
+        m['g'] = [{k: x.get(k) for k in ('t', 'sp', 'p', 'a', 'd', 'id', 'w', 'bg', 'im') if x.get(k)} for x in g]
         out.append(m)
     return out
 
