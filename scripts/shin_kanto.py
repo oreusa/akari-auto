@@ -893,6 +893,11 @@ def main():
         _wk = _week(IT, ktl, _tw5 or tw, (od_ if "od_" in dir() else {}).get("cats") or [], TD, "関東")
     except Exception as _e:
         print("wk", _e); _wk = None
+    try:
+        from ix import answers as _ans
+        _an = _ans(IT, TD, tobi)
+    except Exception as _e:
+        print("ans", _e); _an = None
     c["nav"] = [{"t": "おでかけ", "ic": "now", "href": "/odekake"}, {"t": "家と土地", "ic": "find", "href": "/fudosan-list"}, {"t": "おかいもの", "ic": "yen", "href": "/okaimono"}, {"t": "開店閉店", "ic": "buy", "href": "/kaiten"}]
     c["menu"] = {"k": "Life Note", "items": [["トップ", "/", 1], ["おでかけ", "/odekake"], ["家と土地", "/fudosan-list"], ["おかいもの", "/okaimono"], ["開店・閉店", "/kaiten"]]}
     write("index.html", "/", "LIFE NOTE（ライフノート）｜関東の今週末のおでかけ・新しいお店・家と土地の値段", c,
@@ -902,7 +907,7 @@ def main():
                   ["家と土地", [["家と土地の相場", "/fudosan-list"], ["地価ランキング", "/chika-kanto"], ["まちランキング", "/ranking"], ["家を売る前に", "/uru"], ["いくらで売れる？", "/ikura"], ["家を買いたい", "/sagasu"], ["実家・空き家ノート", "/jikka/"], ["3問でわかる実家の診断", "/jikka/shindan/"], ["解体・片付けの費用", "/kaitai"], ["解体の補助金", "/kaitai-ranking"], ["空き家が多い街", "/akiya-ranking"]]],
                   ["おかいもの", [["日用品の値段くらべ", "/okaimono"], ["値下がりした物", "/nesage"], ["ふるさと納税", "/furusato"], ["開店・閉店ニュース", "/kaiten"], ["今週オープンのお店", "/kaiten-week"]]],
                   ["このサイト", [["相談・申し込み", "/moushikomi"], ["リクエスト・感想", "/koe"], ["プライバシーポリシー", "/privacy"], ["運営者情報", "/about"], ["お問い合わせ", "/contact"]]]],
-           "sns": [["Instagram", "https://www.instagram.com/usagichan_ai_si/"], ["Threads", "https://www.threads.com/@usagichan_ai_si"], ["X", "https://x.com/ai_usagichan"]], "wk": _wk},
+           "sns": [["Instagram", "https://www.instagram.com/usagichan_ai_si/"], ["Threads", "https://www.threads.com/@usagichan_ai_si"], ["X", "https://x.com/ai_usagichan"]], "wk": _wk, "ans": _an},
           "cover2", f"関東（東京・神奈川・埼玉・千葉・茨城・栃木・群馬）の開催中のおでかけ・イベント{len(now)}件、もうすぐ開く新しいお店、街の地価と家の値段、日用品のいちばん安い値段を、公式の発表と数字で毎日更新。")
     # 12/6 わたしの街（関西 tools/shin/mine.py の写し＝shin_mine.py）
     try:
