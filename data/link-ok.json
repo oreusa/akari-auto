@@ -2905,8 +2905,8 @@
  "https://www.f-keibaevent.com/events/601/": {
   "at": "2026-12-17",
   "ok": false,
-  "sec": 3.0,
-  "why": "<urlopen error [Errno 113] No route to host>"
+  "sec": 15.2,
+  "why": "<urlopen error timed out>"
  },
  "https://www.flower-park.jp/harmony-of-light/": {
   "at": "2026-12-17",
