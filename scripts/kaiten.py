@@ -693,11 +693,12 @@ def _bkey(b):
 
 
 def quick_next(x, sb, sc, nb, pages, items):
-    pick = [y for y in (sb + sc) if slug(y) in pages][:3]
+    pick = [y for y in (sb + sc) if slug(y) in pages and y["d"] >= TODAY.isoformat()][:3]
     hd = "近くで新しく開くお店" if pick else f'{x["p"]}で新しく開くお店'
     for y in nb:
         if len(pick) >= 3: break
-        if slug(y) in pages and y not in pick: pick.append(y)
+        if slug(y) in pages and y not in pick and y["d"] >= TODAY.isoformat(): pick.append(y)
+    pick = [y for y in pick if y["d"] >= TODAY.isoformat()]   # 12/17 夜 C-2：「近くで新しく開く」に、もう開いた 12/1・12/16 が混ざっていた → きょう以降だけ
     if not pick: return ""
     if any(y.get("k") == "close" for y in pick):   # 12/11 夜：閉店の店が並ぶのに見出しが「新しく開くお店」だった
         hd = "近くのお店の開店・閉店" if hd.startswith("近く") else f'{x["p"]}のお店の開店・閉店'
