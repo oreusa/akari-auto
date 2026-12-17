@@ -366,6 +366,16 @@
    "day": "2026-12-16",
    "item": "hp",
    "what": "検索の入口：関東の開店に出ていた兵庫県川西市の「Moff animal cafe ラソラ川西店」（kaiten.json は茨城・石岡市と誤り）を data/kaiten_chiiki_out.json で外した"
+  },
+  {
+   "day": "2026-12-17",
+   "item": "toukou",
+   "what": "12/18 の Threads の開店・発見・おでかけ5本と X 6本を全部1件ページへ（台帳の指令：一番来た th-dekiru-1216s4 と同じ行き先の型）。08:15 は解体補助の市区ページ /kaitai-chofu へ。X 07:16 は当たり（X 235）のちいかわベーカリー mini を開く当日の続報に。路線は初めての2本（京成本線・JR相模線）"
+  },
+  {
+   "day": "2026-12-17",
+   "item": "kanto-okaimono",
+   "what": "/okaimono-citric のくらべに楽天の「サンザシ ドライフルーツ」が混じり平均を押し上げていた。scripts/tanka.py のクエン酸の外す言葉に「サンザシ」「ドライフルーツ」を足した"
   }
  ]
 }
