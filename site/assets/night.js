@@ -187,9 +187,9 @@
  h.classList.add("tk-boot");var done=0,q=null,mo=null;
  function show(){if(done)return;done=1;try{if(mo)mo.disconnect();}catch(e){}clearTimeout(q);h.classList.add("tk-in");h.classList.remove("tk-boot");setTimeout(function(){h.classList.remove("tk-in");},400);}
  function quiet(){clearTimeout(q);q=setTimeout(show,120);}
- function ready(){try{mo=new MutationObserver(quiet);mo.observe(d.body||h,{childList:true,subtree:true});}catch(e){}quiet();setTimeout(show,700);}
+ function sk(){if(d.querySelector(".skc")){requestAnimationFrame(show);return 1}}function ready(){if(h.classList.contains("sk")){if(sk())return;try{mo=new MutationObserver(sk);mo.observe(d.body||h,{childList:true,subtree:true});}catch(e){}setTimeout(show,700);return}try{mo=new MutationObserver(quiet);mo.observe(d.body||h,{childList:true,subtree:true});}catch(e){}quiet();setTimeout(show,700);}
  if(d.readyState==="loading")d.addEventListener("DOMContentLoaded",ready);else ready();
- setTimeout(show,1500);addEventListener("pageshow",function(e){if(e.persisted)show();});
+ setTimeout(function(){if(h.classList.contains("sk")&&!d.querySelector(".skc"))setTimeout(show,1500);else show()},1500);addEventListener("pageshow",function(e){if(e.persisted)show();});
 }catch(e){try{document.documentElement.classList.remove("tk-boot");}catch(x){}}})();
 /* 11/18 見本（関東）：?mihon=1 を付けた人だけ mihon.js を読む（月と同じ）。?mihon=0 で消える。普通のお客さんには何も出ない */
 (function(){try{var m=location.search.match(/[?&]mihon=([012])/);if(m){if(m[1]!=="0")localStorage.setItem("tn_mihon",m[1]);else localStorage.removeItem("tn_mihon");}var MV=localStorage.getItem("tn_mihon");
