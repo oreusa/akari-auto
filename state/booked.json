@@ -17716,5 +17716,31 @@
       "topic": "東京",
       "seen": "出た"
     }
+  },
+  "2026-12-17 13:35": {
+    "twitter": {
+      "tries": 1,
+      "img": 1,
+      "id": "6b235225df101201b0cbf65d",
+      "kind": "通常",
+      "at": "13:35",
+      "texts": [
+        "台東区・花川戸に「KOKO HOTEL Residence 浅草二天門」がきょう12/17（木）オープン\n開いたら、行ってみたいですか？\n#東京",
+        "KOKO HOTEL Residence 浅草二天門のお知らせです（12/17時点）\nhttps://prtimes.jp/main/html/rd/p/000000064.000119847.html\n\n場所・日にち・時間は：https://kanto.townnote.app/kaiten/20261217-a677e0?f=x-sokuhou-1217s3"
+      ],
+      "topic": "東京"
+    },
+    "threads": {
+      "tries": 1,
+      "img": 1,
+      "id": "6b2352264de1011d29f22c08",
+      "kind": "通常",
+      "at": "13:35",
+      "texts": [
+        "台東区・花川戸に「KOKO HOTEL Residence 浅草二天門」がきょう12/17（木）オープン\n開いたら、行ってみたいですか？",
+        "KOKO HOTEL Residence 浅草二天門のお知らせです（12/17時点）\nhttps://prtimes.jp/main/html/rd/p/000000064.000119847.html\n\n場所と時間は\nhttps://kanto.townnote.app/kaiten/20261217-a677e0?f=th-dekiru-1217s3"
+      ],
+      "topic": "東京"
+    }
   }
 }
