@@ -3319,7 +3319,9 @@
    "added": "2026-11-27",
    "src": "prtimes",
    "auto": 1,
-   "fix": 1
+   "fix": 1,
+   "sub": "再",
+   "mae": "夜の確かめ：再オープン。旧ホテルアソシア新横浜と同じ新横浜2-100-45。2/5の計画変更、7/16休館、改称改装し12/18再開予定。県内初ブランドと新設施設は別。 根拠 https://jr-central.co.jp/news/release/_pdf/000044898.pdf  https://prtimes.jp/main/html/rd/p/000000095.000160429.html  https://www.associa.com/syh/"
   },
   {
    "d": "2027-01-25",
@@ -3446,7 +3448,9 @@
    "pt": "体験型宿泊施設。11/1からプレオープン分を予約受付",
    "u": "https://prtimes.jp/main/html/rd/p/000000191.000043533.html",
    "added": "2026-11-27",
-   "src": "yoru"
+   "src": "yoru",
+   "sub": "再",
+   "mae": "夜の確かめ：再オープン。新ブランド拠点だが宿泊棟は藤原3832-13の既存民宿を継承・改修。10/7計画。12/19は記念行事、一般客は12/24客室限定のプレ開業。別県の施設が地図の名称検索先頭に出るため、位置は住所で合わせる。 根拠 https://prtimes.jp/main/html/rd/p/000001047.000024241.html  https://prtimes.jp/main/html/rd/p/000000202.000043533.html  https://bub-resort.com/minakami/  https://www.town.minakami.gunma.jp/politics/05kouhou/files/r031001_03_minakamiheartpay_kanko.pdf#page=2"
   },
   {
    "k": "open",
@@ -3940,7 +3944,8 @@
    "pt": "韓国料理レストラン業態として千葉県初",
    "u": "https://www.perie.co.jp/files/upload/1794515031035649300.pdf",
    "added": "2026-11-27",
-   "src": "yoru"
+   "src": "yoru",
+   "shinki": "新規"
   },
   {
    "k": "open",
@@ -4168,7 +4173,8 @@
    "pt": "千葉市初",
    "u": "https://www.perie.co.jp/files/upload/1794515031035649300.pdf",
    "added": "2026-11-27",
-   "src": "yoru"
+   "src": "yoru",
+   "shinki": "新規"
   },
   {
    "k": "open",
@@ -7252,7 +7258,8 @@
    "added": "2026-12-09",
    "src": "prtimes",
    "auto": 1,
-   "rechk": "2026-12-17"
+   "rechk": "2026-12-17",
+   "shinki": "新規"
   },
   {
    "d": "2026-12-10",
@@ -7803,7 +7810,9 @@
    "u": "https://www.mybasket.co.jp/news/detail/20261105142719.html",
    "added": "2026-12-13",
    "src": "yoru",
-   "auto": 1
+   "auto": 1,
+   "sub": "リニューアル",
+   "mae": "夜の確かめ：改装。11/16発表。11/26〜12/17休業、12/18改装再開。住所は横浜市青葉区青葉台2-5-11、青葉台2丁目店は別。個票の場所欄に編集メモが露出し「新しく開くお店」も誤り。 根拠 https://www.mybasket.co.jp/news/detail/20261105142719.html  https://www.mybasket.co.jp/news/2026/shop/  https://map.yahoo.co.jp/v3/place/VAH7yL389dM"
   },
   {
    "d": "2026-12-14",
@@ -8682,7 +8691,8 @@
    "src": "prtimes",
    "auto": 1,
    "sub": "リニューアル",
-   "rechk": "2026-12-17"
+   "rechk": "2026-12-17",
+   "mae": "夜の確かめ：改装。8/20改装休館予告。同名・相模原市南区鵜野森1-24-9、12/21再開。町田市ではない。個票のリニューアルを維持。 根拠 https://www.ousama2603.com/news/571/  https://www.ousama2603.com/news/705/  https://tt-resort.co.jp/news/detail/40"
   },
   {
    "d": "2027-01-30",

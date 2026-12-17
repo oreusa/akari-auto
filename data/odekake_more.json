@@ -686,7 +686,7 @@
    "src": "https://www.e-tix.jp/turner2026-27/index.html"
   },
   "特別展「生きものたちの性」": {
-   "time": "10/31～2/21、9:00～17:00（16:30まで）",
+   "time": "10/31～2/21、9:00～17:00（16:30まで）（最終入場 16:30）",
    "note": "休み：月曜ほか12/28～1/1・1/12（例外あり）。1/11・2/15の月曜は開館。",
    "day": "2026-11-28",
    "src": "https://www.ikimono-sei.jp/outline.html"
@@ -1002,7 +1002,7 @@
    "src": "https://www.wahhhp.com/gaudi"
   },
   "まるっとオビツ製作所": {
-   "time": "会期と時刻は公式スケジュール参照",
+   "time": "会期と時刻は公式スケジュール参照（最終入場 16:30）",
    "price": "大人1,200円・小中学生600円・未就学無料（入館料込み）",
    "note": "休み：月曜・12/28〜1/4休。横浜人形の家。物販やワークショップは展示券と別になる場合あり。",
    "day": "2026-11-29",
@@ -1950,6 +1950,121 @@
   "歴史特集展示「埼玉と航空」": {
    "time": "〜16:30（最終入場 16:00）",
    "src": "https://www.pref.saitama.lg.jp/g2209/library-info/202612_saitamatokouku.html",
+   "day": "2026-12-17"
+  },
+  "東京都美術館開館100周年記念オルセー美術館所蔵いまを生きる歓び": {
+   "time": "〜17:30（最終入場 17:00）",
+   "src": "https://www.tobikan.jp/exhibition/2026_orsay.html",
+   "day": "2026-12-17"
+  },
+  "特別企画「銀座の金魚百華展」": {
+   "time": "〜19:00（最終入場 18:00）",
+   "src": "https://artaquarium.jp/time_price/",
+   "day": "2026-12-17"
+  },
+  "大チーバくん展さかざきちはるとチーバくんの20年": {
+   "time": "〜16:30（最終入場 16:00）",
+   "src": "https://www.chiba-muse.or.jp/ART/exhibition/events/event-10036/",
+   "day": "2026-12-17"
+  },
+  "ウジェーヌ・ブーダン展印象派の父─光を求めて": {
+   "time": "〜17:00（最終入場 16:30）",
+   "src": "https://mmag.pref.gunma.jp/faq",
+   "day": "2026-12-17"
+  },
+  "特別展「キミの世界はバグだらけ？―「脳のフシギ」科学展―」": {
+   "time": "〜17:00（最終入場 16:30）",
+   "src": "https://www.kawaguchi.science.museum/floor/index.html",
+   "day": "2026-12-17"
+  },
+  "草間彌生美術館パァーッと光が出て、キラキラッていろんなものが見えてくる。": {
+   "time": "〜17:30（最終入場 16:30）",
+   "src": "https://yayoikusamamuseum.jp/exhibition/upcoming/",
+   "day": "2026-12-17"
+  },
+  "三島由紀夫のアオハル―中島飛行機からの出発―": {
+   "time": "〜17:00（最終入場 16:30）",
+   "src": "https://bungaku.pref.gunma.jp/project/3148/",
+   "day": "2026-12-17"
+  },
+  "百段階段文化財建築特別公開": {
+   "time": "〜17:00（最終入場 16:30）",
+   "src": "https://megurogajoen.co.jp/exhibition2026",
+   "day": "2026-12-17"
+  },
+  "円山応挙リアルの先へ空間革命東京会場": {
+   "time": "〜17:30（最終入場 17:00）",
+   "src": "https://www.edo-tokyo-museum.or.jp/s-exhibition/okyo.html",
+   "day": "2026-12-17"
+  },
+  "歌川広重江戸のベストアングル": {
+   "time": "〜17:00（最終入場 16:30）",
+   "src": "https://www.tnm.jp/modules/r_free_page/index.php?id=2759",
+   "day": "2026-12-17"
+  },
+  "横浜アンパンマンこどもミュージアムクリスマス": {
+   "time": "〜17:00（最終入場 16:00）",
+   "src": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw12729",
+   "day": "2026-12-17"
+  },
+  "サンリオキャラクターズエキシビション": {
+   "time": "〜18:00（最終入場 17:30）",
+   "src": "https://floria-tokyo.jp/",
+   "day": "2026-12-17"
+  },
+  "SHIBUYASKYSparklingView": {
+   "time": "〜22:30（最終入場 21:20）",
+   "src": "https://www.shibuya-scramble-square.com/sky/index.html",
+   "day": "2026-12-17"
+  },
+  "TOKYOTOWERCITYLIGHTFANTASIA2026Winter": {
+   "time": "〜23:00（最終入場 22:30）",
+   "src": "https://www.tokyotower.co.jp/fee/",
+   "day": "2026-12-17"
+  },
+  "エリック・カールといのちの色―同じ世界で、ちがう色―": {
+   "time": "〜17:00（最終入場 16:30）",
+   "src": "https://www.aquarium.gr.jp/open-calendar",
+   "day": "2026-12-17"
+  },
+  "冬景色―押絵羽子板とともに": {
+   "time": "〜17:00（最終入場 16:30）",
+   "src": "https://www.kamakura-arts.or.jp/kaburaki/exhibition/r08_kikaku3.html",
+   "day": "2026-12-17"
+  },
+  "「こぐまちゃんとしろくまちゃん」展": {
+   "time": "〜17:00（最終入場 16:30）",
+   "src": "https://play2020.jp/article/kogumachan/",
+   "day": "2026-12-17"
+  },
+  "第34回「むかしの勉強・むかしの遊び」展": {
+   "time": "〜17:00（最終入場 16:30）",
+   "src": "https://www.city.kawagoe.saitama.jp/museum/1013701/1013703.html",
+   "day": "2026-12-17"
+  },
+  "冬の特別イベント「空と宙の不思議展」": {
+   "time": "〜17:00（最終入場 16:30）",
+   "src": "https://www.civic.jp/event.php?code=498&f=2&mode=detail",
+   "day": "2026-12-17"
+  },
+  "テーマ展「昔のこと知ってっけ？」": {
+   "time": "〜17:00（最終入場 16:30）",
+   "src": "https://www.muse.pref.tochigi.lg.jp/info/open.html",
+   "day": "2026-12-17"
+  },
+  "テーマ展「縄落遺跡～那須の縄文時代～」": {
+   "time": "〜17:00（最終入場 16:30）",
+   "src": "https://www.muse.pref.tochigi.lg.jp/info/open.html",
+   "day": "2026-12-17"
+  },
+  "企画展「首都圏ラッシュ大作戦」": {
+   "time": "〜17:00（最終入場 16:30）",
+   "src": "https://www.railway-museum.jp/",
+   "day": "2026-12-17"
+  },
+  "企画展Xmas＆令和9年未年年賀状展": {
+   "time": "〜17:30（最終入場 17:00）",
+   "src": "https://www.postalmuseum.jp/guide/open.html",
    "day": "2026-12-17"
   }
  }
