@@ -588,7 +588,7 @@ def docs():
                 _h = open(p_, encoding="utf-8").read()
                 if 'class="sp-ph"' not in _h and '<div class="sp-when"' in _h:
                     _i, _st, _u = _kp[f]
-                    _h = _h.replace('<div class="sp-when"', f'<figure class="sp-ph"><img src="{html.escape(_i)}" alt="" fetchpriority="high" decoding="async"><figcaption> 写真：<a href="{html.escape(_u)}" target="_blank" rel="noopener">画像：{html.escape(_st)}（公式の発表より）</a></figcaption></figure><div class="sp-when"', 1)
+                    _h = _h.replace('<div class="sp-when"', f'<figure class="sp-ph"><img src="{html.escape(_i)}" alt="" fetchpriority="high" decoding="async"><figcaption> 写真：<a href="{html.escape(_u)}" target="_blank" rel="noopener">{html.escape(_st)}（公式の発表より）</a></figcaption></figure><div class="sp-when"', 1)
                     open(p_, "w", encoding="utf-8").write(_h); _kn += 1
             d = Y.shop(p_)
             if not d: continue
