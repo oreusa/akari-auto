@@ -211,7 +211,8 @@
 },
 "https://mitsui-shopping-park.com/lalaport/hiratsuka/openrenewal/3692337.html": {
 "desc": "",
-"img": "https://mitsui-shopping-park.com/lalaport/common/image/common/og-lalaport.jpg",
+"img": "",
+"shared": 1,
 "site": "ららぽーと湘南平塚",
 "tried": "2026-12-04"
 },
@@ -301,7 +302,8 @@
 },
 "https://mitsui-shopping-park.com/lalaport/tachikawa/openrenewal/3707193.html": {
 "desc": "",
-"img": "https://mitsui-shopping-park.com/lalaport/common/image/common/og-lalaport.jpg",
+"img": "",
+"shared": 1,
 "site": "ららぽーと立川立飛",
 "tried": "2026-12-04"
 },
@@ -441,6 +443,13 @@
 "img": "https://mitsui-shopping-park.com/lalaport/yokohama/openrenewal/3712123/image1.jpg",
 "site": "ららぽーと横浜",
 "tried": "2026-12-06"
+},
+"https://mitsui-shopping-park.com/lalaport/yokohama/openrenewal/3721183.html": {
+"desc": "",
+"img": "",
+"shared": 1,
+"site": "ららぽーと横浜",
+"tried": "2026-12-17"
 },
 "https://narita.aeonmall.jp/news/renewal/ee38b03f-4fac-4896-ab7f-72830e425409": {
 "desc": "いつもご愛顧頂き誠にありがとうございます。 この度、誠に勝手ながら アナヒータストーンズ成田店は2027年1月31日（日）をもちまして閉店させていただくことになりました。 これまでアナヒータストーンズ成田店をご愛顧頂きましたこと、深く感謝申し上げます。 閉店に伴い、ビーズ販売およびオーダー・リメイク受付は（結",
@@ -1174,6 +1183,12 @@
 "site": "PR TIMES",
 "tried": "2026-12-04"
 },
+"https://prtimes.jp/main/html/rd/p/000000025.000051995.html": {
+"desc": "株式会社 傑さくのプレスリリース（2026年12月17日 10時00分）【千葉駅徒歩5分】A5ランクの和牛雌牛を堪能！「焼肉けっさく千葉店」が2026年12月17日グランドオープン！同じ3F、馬肉専門店「馬菜」と並び、牛か馬か、上質な生食を選べる希少なフロアに！",
+"img": "https://prcdn.freetls.fastly.net/release_image/51995/25/51995-25-f22cc01ceba47b585b16de671bfaf60b-1536x1536.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+"site": "PR TIMES",
+"tried": "2026-12-17"
+},
 "https://prtimes.jp/main/html/rd/p/000000025.000054079.html": {
 "desc": "チラクシー株式会社のプレスリリース（2026年12月12日 16時04分）【CHILLAXY】9月4日から新宿・歌舞伎町にCBD専門店「CHILLAXY CBD LOUNGE」をグランドオープン",
 "img": "https://prcdn.freetls.fastly.net/release_image/54079/25/54079-25-cde30f286eeaeebc3b52169a93de82e9-3900x2601.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
@@ -1431,6 +1446,12 @@
 "img": "https://prcdn.freetls.fastly.net/release_image/162351/63/162351-63-9e74ba2a16328db5082befdbeb6a070a-1200x600.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
 "site": "PR TIMES",
 "tried": "2026-12-04"
+},
+"https://prtimes.jp/main/html/rd/p/000000064.000119847.html": {
+"desc": "ポラリス・ホールディングス株式会社のプレスリリース（2026年12月17日 10時00分）浅草寺徒歩１分「KOKO HOTEL Residence 浅草二天門」2026年12月17日（木）グランドオープン",
+"img": "https://prcdn.freetls.fastly.net/release_image/119847/64/119847-64-b7b3a0616f939b03925cd03b49e27dba-1471x668.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+"site": "PR TIMES",
+"tried": "2026-12-17"
 },
 "https://prtimes.jp/main/html/rd/p/000000064.000129232.html": {
 "desc": "Mom's Touch & Co.のプレスリリース（2026年11月17日 11時00分）韓国No.1バーガー＆チキンブランド「マムズタッチ ジャパン」、日本FC2号店「MOM’S TOUCH 板橋駅東口店」が11月20日オープン",
@@ -1762,6 +1783,12 @@
 "site": "PR TIMES",
 "tried": "2026-12-04"
 },
+"https://prtimes.jp/main/html/rd/p/000000127.000078951.html": {
+"desc": "株式会社白寿生科学研究所のプレスリリース（2026年12月17日 10時00分）東京都杉並区に新たな健康体験の拠点が誕生 体験型ショールーム「ハクジュプラザ 八幡山店」 2026年12月21日（月）新規オープン",
+"img": "",
+"site": "PR TIMES",
+"tried": "2026-12-17"
+},
 "https://prtimes.jp/main/html/rd/p/000000128.000083916.html": {
 "desc": "株式会社富澤商店のプレスリリース（2026年11月25日 11時23分）富澤商店 アトレ中野店が2026年12月9日（水）オープン！",
 "img": "https://prcdn.freetls.fastly.net/release_image/83916/128/83916-128-366f6fcc322efd3948b46637d34dc40d-1200x630.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
@@ -1869,6 +1896,12 @@
 "img": "https://prcdn.freetls.fastly.net/release_image/136132/153/136132-153-f80cb8a5028f5966c78d9c42a98be996-1173x660.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
 "site": "PR TIMES",
 "tried": "2026-12-04"
+},
+"https://prtimes.jp/main/html/rd/p/000000156.000162689.html": {
+"desc": "株式会社リブ・マックスのプレスリリース（2026年12月17日 10時52分）ホテル一体型のコインランドリー「MAX WASH 東京潮見駅前店」2026年12月17日（木）新規オープン！",
+"img": "https://prcdn.freetls.fastly.net/release_image/162689/156/162689-156-521db98c6b83b37de64f4a854afbc01b-1200x900.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+"site": "PR TIMES",
+"tried": "2026-12-17"
 },
 "https://prtimes.jp/main/html/rd/p/000000159.000136132.html": {
 "desc": "株式会社保険見直し本舗グループのプレスリリース（2026年12月10日 10時00分）＜栃木県 宇都宮市＞「保険見直し本舗 宇都宮FKDインターパーク店」が2026年12月11日 金曜日 オープン",
@@ -2902,6 +2935,12 @@
 "site": "PR TIMES",
 "tried": "2026-12-04"
 },
+"https://prtimes.jp/main/html/rd/p/000001108.000003436.html": {
+"desc": "株式会社スタイリングライフ・ホールディングス プラザスタイル カンパニーのプレスリリース（2026年12月17日 10時00分）韓国発トラベル・ライフスタイルブランド『RAWROW』日本初の常設店『RAWROW SHIBUYA』が12月25日オープン！",
+"img": "https://prcdn.freetls.fastly.net/release_image/3436/1108/3436-1108-3bc6a4bae201db2599de160ac93cd808-3900x2601.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+"site": "PR TIMES",
+"tried": "2026-12-17"
+},
 "https://prtimes.jp/main/html/rd/p/000001121.000099487.html": {
 "desc": "フィットイージー株式会社のプレスリリース（2026年11月19日 13時30分）【有賀園ゴルフのフランチャイズ1号店がオープン】毎日をアップデートする楽しいから自然と通いたくなる新拠点！ゴルフ・サウナ・FIT-BEAUTY完備！FIT-EASY 有賀園千葉店がプレオープンしました",
 "img": "https://prcdn.freetls.fastly.net/release_image/99487/1121/99487-1121-3896abf8eb33708dc3dd788d3b5c84b0-3900x2603.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
@@ -3021,6 +3060,12 @@
 "img": "https://prcdn.freetls.fastly.net/release_image/10686/1409/10686-1409-59a5c168594e0465a89c3804fe7c723a-3900x2600.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
 "site": "PR TIMES",
 "tried": "2026-12-04"
+},
+"https://prtimes.jp/main/html/rd/p/000001423.000060567.html": {
+"desc": "株式会社イオンファンタジーのプレスリリース（2026年12月17日 10時00分）群馬県初出店！クレーンゲーム専門店「クレーン横丁 極(きわみ) 高崎店」12月19日（土）にグランドオープン",
+"img": "https://prcdn.freetls.fastly.net/release_image/60567/1423/60567-1423-66fcb577df2e5dc6147c8a624e5a97be-1840x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+"site": "PR TIMES",
+"tried": "2026-12-17"
 },
 "https://prtimes.jp/main/html/rd/p/000001588.000044964.html": {
 "desc": "株式会社物語コーポレーションのプレスリリース（2026年12月7日 10時00分）【丸源ラーメン】『丸源ラーメン 秦野店』が2026年12⽉14日(月)にグランドオープン！",
