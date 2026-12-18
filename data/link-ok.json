@@ -2459,7 +2459,7 @@
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-19",
   "ok": false,
-  "sec": 10.4,
+  "sec": 8.2,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
@@ -2963,7 +2963,7 @@
  "https://www.haramuseum.or.jp/jp/arc/exhibition/2275/": {
   "at": "2026-12-19",
   "ok": false,
-  "sec": 0.7,
+  "sec": 0.5,
   "why": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
  },
  "https://www.hitachikaihin.jp/event/winterfair2026/winter-fair.html": {
