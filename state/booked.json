@@ -18183,5 +18183,31 @@
       "topic": "東京",
       "seen": "出た"
     }
+  },
+  "2026-12-18 17:00": {
+    "twitter": {
+      "tries": 1,
+      "img": 1,
+      "id": "6b24e45d53ff05cb290ded4e",
+      "kind": "通常",
+      "at": "17:00",
+      "texts": [
+        "川崎区・駅前本町に「瑠璃色」が12/22（火）オープン\nランチ 11:30〜15:00／ディナー 17:00〜23:00\n開いたら、行ってみたいですか？\n#神奈川",
+        "瑠璃色のお知らせです（12/18時点）\nhttps://prtimes.jp/main/html/rd/p/000001782.000007303.html\n\n場所・日にち・時間は：https://kanto.townnote.app/kaiten/20261222-9f0acd?f=x-sokuhou-1218s5"
+      ],
+      "topic": "神奈川"
+    },
+    "threads": {
+      "tries": 1,
+      "img": 1,
+      "id": "6b24e45e93eccca857beca70",
+      "kind": "通常",
+      "at": "17:00",
+      "texts": [
+        "川崎区・駅前本町に「瑠璃色」が12/22（火）オープン\n時間はランチ 11:30〜15:00／ディナー 17:00〜23:00です。\n開いたら、行ってみたいですか？",
+        "瑠璃色のお知らせです（12/18時点）\nhttps://prtimes.jp/main/html/rd/p/000001782.000007303.html\n\n場所と時間は\nhttps://kanto.townnote.app/kaiten/20261222-9f0acd?f=th-dekiru-1218s5"
+      ],
+      "topic": "神奈川"
+    }
   }
 }
