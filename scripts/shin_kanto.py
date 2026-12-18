@@ -750,9 +750,12 @@ def main():
             d = re.sub(r"^[^。]{0,160}?(株式会社|有限会社|合同会社|グループ|ホールディングス)[^。]{0,160}?は、", "", d)
             if len(d) < 20: return ""
             out = ""
+            _NGZ = re.compile(r"求人|スタッフ(大)?募集|アルバイト|採用情報|一緒に働|システムメンテナンス|ご不便を?おかけ|ご迷惑を?おかけ")  # 12/18 見回り：公式の紹介文が求人の定型文（「アルバイト募集システムを停止」）＝kaiten.ptc と同じ言葉の文を外す
             for z in re.split(r"(?<=[。！!])", d):
+                if _NGZ.search(z): continue
                 if len(out) + len(z) > 110: break
                 out += z
+            if not out and _NGZ.search(d): return ""
             return (out or d[:100].rstrip("、 ") + "…").strip()
         kt = []
         for x in sorted([x for x in K.items_all() if K.bucket(x)], key=lambda x: x["d"]):  # 12/17 1店ページと同じ行（関東の外の店・手の直しを入れた後）
