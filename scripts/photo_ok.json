@@ -399,5 +399,32 @@
  "light_ng": [
   "109b9c8c.webp"
  ],
- "light_pref_note": "12/18 21:05 月が目で選んだ関東の光の写真（東京タワーの夜景・ドイツ村）。109b9c8c は夕方の車道なので外す"
+ "light_pref_note": "12/18 21:05 月が目で選んだ関東の光の写真（東京タワーの夜景・ドイツ村）。109b9c8c は夕方の車道なので外す",
+ "genre_pref": {
+  "xmas": [
+   "232138c8.webp",
+   "b52ba8a6.webp"
+  ],
+  "spot": [
+   "b3670135.webp",
+   "a943cdfb.webp"
+  ],
+  "quest": [
+   "2bda43bc.webp",
+   "db72b09a.webp"
+  ],
+  "play": [
+   "b11be06a.webp",
+   "8051bba2.webp"
+  ]
+ },
+ "genre_ng": [
+  "3db431ab.webp",
+  "53a30b0c.webp",
+  "3f053e76.webp",
+  "605c2e01.webp",
+  "0f170cab.webp",
+  "70bb9cbe.webp"
+ ],
+ "note_genre": "12/19 0:30 月：伏せ b49 ②「入口の写真が中身と合わない（ただのビル・暗い樽・暗いスキー場）」→ ジャンルが写る明るい写真を目で選んで先（genre_pref）、合わない・暗い・季節外れは後ろ（genre_ng）"
 }
