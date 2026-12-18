@@ -2483,7 +2483,7 @@
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-18",
   "ok": false,
-  "sec": 6.4,
+  "sec": 7.2,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
@@ -2938,9 +2938,9 @@
  },
  "https://www.f-keibaevent.com/events/601/": {
   "at": "2026-12-18",
-  "ok": false,
-  "sec": 15.1,
-  "why": "<urlopen error timed out>"
+  "ok": true,
+  "sec": 1.1,
+  "why": ""
  },
  "https://www.flower-park.jp/harmony-of-light/": {
   "at": "2026-12-17",
@@ -3005,7 +3005,7 @@
  "https://www.haramuseum.or.jp/jp/arc/exhibition/2275/": {
   "at": "2026-12-18",
   "ok": false,
-  "sec": 0.5,
+  "sec": 0.8,
   "why": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
  },
  "https://www.hkc.or.jp/takaosan/momiji_fes/": {

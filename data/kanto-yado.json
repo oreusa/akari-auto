@@ -13457,5 +13457,40 @@
         "min": 4000
       }
     ]
+  },
+  "船橋競馬場ChristmasMarket2026": {
+    "v": 2,
+    "t": "2026-12-18",
+    "ll": [
+      35.68981,
+      139.99795
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ホテルフローラ船橋",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184600",
+        "km": 2.0,
+        "r": 4.48,
+        "rc": 674,
+        "min": 4650
+      },
+      {
+        "n": "ダブル船橋",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D179161",
+        "km": 0.4,
+        "r": 4.47,
+        "rc": 149,
+        "min": 2850
+      },
+      {
+        "n": "JR東日本ホテルメッツ津田沼",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1709",
+        "km": 2.0,
+        "r": 4.41,
+        "rc": 1607,
+        "min": 4200
+      }
+    ]
   }
 }
