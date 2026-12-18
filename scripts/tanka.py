@@ -986,6 +986,20 @@ def main():
     print(json.dumps({"tanka": [(c["key"], c["seen"], c["read"], c["ok"], len(c["top"])) for c in cats], "errs": errs},
                      ensure_ascii=False))
     if len(cats) < 2 or lib.RAKUTEN_TRIP:  # 少なすぎる時・楽天を途中でやめた時（12/17）は前のページを残す
+        # 12/18 22時 月：site/tanka.html はコミットしない（.gitignore）ので、Actions の新しい場所には「前のページ」が無く /tanka が404 になっていた。
+        #   前の data/tanka.json（確かめた時刻のまま）でページを作る
+        site = os.path.join(ROOT, "site")
+        if not os.path.exists(os.path.join(site, f"{PAGE}.html")):
+            try:
+                d = json.load(open(os.path.join(ROOT, "data", "tanka.json"), encoding="utf-8"))
+                _ck = {c[0] for c in CATS}
+                old = [{"rmin": RMIN.get(c["key"], RMIN_NEW)} | c | {"yh": c.get("yahoo") or [], "amz": c.get("amazon") or []} for c in d["cats"] if c["key"] in _ck]
+                if len(old) >= 2:
+                    os.makedirs(site, exist_ok=True)
+                    open(os.path.join(site, f"{PAGE}.html"), "w", encoding="utf-8").write(render(old, datetime.strptime(d["at"], "%Y-%m-%d %H:%M").replace(tzinfo=JST)))
+                    print("楽天を途中でやめたので、前の取り直し（" + d["at"] + "）でページを作った")
+            except Exception as e:
+                print("前の data/tanka.json でページを作れない", repr(e))
         return
     site = os.path.join(ROOT, "site")
     os.makedirs(site, exist_ok=True)
