@@ -1,42 +1,42 @@
-2026-12-18T03:36Z
+2026-12-18T04:02Z
 ・関東の本番：canonical 外 0・noindex 3018枚・サイトマップ 890枚
 × 穴（関東）求人の決まり文句：kaiten.html に 1か所（例 kaiten.html「ンビニ 現在、システムメンテナンスのため一時的にアルバイト募集システムを停止してお」）
 ？ 変さがし：まだ見ていない候補 10種類（関西 0・関東 10・本番で読んだ物 0）→ python3 tools/allcheck/hen.py で見て、穴なら直す＋ana.py に1行／穴でなければ hen_ok.txt に1行
-？ 変（関東）かっこの片割れ：hatsuuri/* に 248か所（例 hatsuuri/f2b52f.html「初売り 1/3 本館 高島屋 10:00〜19:30（S館… 元日・1/2 休み」）
-？ 変（関東）かっこの片割れ：shin/_old/hatsuuri/* に 245か所（例 shin/_old/hatsuuri/f2b52f.html「初売り 1/3 本館 高島屋 10:00〜19:30（S館… 元日・1/2 休み」）
+？ 変（関東）かっこの片割れ：hatsuuri/* に 248か所（例 hatsuuri/22b9e8.html「初売り 1/3 本館 10:00〜19:00（レストランは… 元日・1/2 休み」）
+？ 変（関東）かっこの片割れ：shin/_old/hatsuuri/* に 245か所（例 shin/_old/hatsuuri/22b9e8.html「初売り 1/3 本館 10:00〜19:00（レストランは… 元日・1/2 休み」）
 ？ 変（関東）かっこの片割れ：nenmatsu/* に 6か所（例 nenmatsu/5047b6.html「ごみ 年末の最後の収集と年始のはじめは地区で違う（今年の日付は市の広報12月号」）
-？ 変（関東）かっこの片割れ：o/* に 5か所（例 o/184291bd.html「Gunma Flower Park +（ぐんまフでは「ランタンを手に、冬の夜のぐんまフラワーパークプラスをめぐる光の花摘み」と紹介されていま」）
-？ 変（関東）かっこの片割れ：shin/_old/o/* に 5か所（例 shin/_old/o/2fb3c976.html「東京タワー東京TOKYO表参道（神宮橋〜表参道交差…」）
+？ 変（関東）かっこの片割れ：o/* に 5か所（例 o/5d40de7e.html「あり（棚田下」）
+？ 変（関東）かっこの片割れ：shin/_old/o/* に 5か所（例 shin/_old/o/5d40de7e.html「駐車場あり（棚田下」）
 ？ 変（関東）かっこの片割れ：nesage.html に 4か所（例 nesage.html「大人用紙おむつ パンツ サルバ うす型やわ楽パンツ Mサイズ(腰周り：60〜90…11/3から46日、ずっと6,336円です。」）
-？ 変（関東）かっこの片割れ：kaiten/* に 4か所（例 kaiten/20261212-3ecccc.html「11:00〜19:00LO18:30）」）
-？ 変（関東）かっこの片割れ：okaimono-softener.html に 1か所（例 okaimono-softener.html「ファーファ(FaFa) 柔軟剤 ファインフレグランス(FINE」）
+？ 変（関東）かっこの片割れ：kaiten/* に 4か所（例 kaiten/20270131-0f3642.html「9:00〜22:00予定):[平 日]」）
 ？ 変（関東）かっこの片割れ：okaimono-petsheet.html に 1か所（例 okaimono-petsheet.html「デオシート しっかり超吸収 無香消臭タイプ レギュラー(」）
-？ 変（関東）かっこの片割れ：okaimono-copypaper.html に 1か所（例 okaimono-copypaper.html「コピー用紙 A4 5000枚(500枚×10冊)ペーパーワン（PAPER」）
 ？ 変（関東）かっこの片割れ：hatsuuri.html に 1か所（例 hatsuuri.html「柏高島屋千葉・千葉県・福袋 あり・1/3・4に柏高島屋の福袋（限定企画…」）
+？ 変（関東）かっこの片割れ：okaimono-copypaper.html に 1か所（例 okaimono-copypaper.html「コピー用紙 A4 5000枚(500枚×10冊)ペーパーワン（PAPER」）
+？ 変（関東）かっこの片割れ：okaimono-softener.html に 1か所（例 okaimono-softener.html「ファーファ(FaFa) 柔軟剤 ファインフレグランス(FINE」）
 ？ 変（関東）かっこの片割れ：shin/_old/* に 1か所（例 shin/_old/hatsuuri.html「柏高島屋千葉・千葉県・福袋 あり・1/3・4に柏高島屋の福袋（限定企画…」）
 ？ 変（関東）めずらしい記号：kaimawari.html に 2か所（例 kaimawari.html「「≫」(U+226B) ≪先着クーポンは特集でチェック！12/19夜20時〜≫ うどん 讃岐うどん 最大…1,000円（送料込み） ★4.2」）
 ？ 変（関東）めずらしい記号：index.html に 1か所（例 index.html「「▾」(U+25BE) 横浜市 ▾」）
 ？ 変（関東）句読点の崩れ：kaiten/* に 1か所（例 kaiten/20261201-6f4298.html「東京・国立市中1-9-52 KUNITACHI MIRAI SQUARE 1階・」）
-？ 変（関東）句読点の崩れ：machi/* に 225か所（例 machi/tokyo-31.html「令和7年の数字：」）
-？ 変（関東）句読点の崩れ：o/* に 2か所（例 o/9556632b.html「としまや別荘 海と空と・・・」）
+？ 変（関東）句読点の崩れ：machi/* に 225か所（例 machi/tokyo-05.html「令和7年の数字：」）
+？ 変（関東）句読点の崩れ：o/* に 2か所（例 o/22a61e55.html「12:00〜21:00初日16:00から・」）
 ？ 変（関東）句読点の崩れ：shin/_old/o/* に 1か所（例 shin/_old/o/9556632b.html「としまや別荘 海と空と・・・」）
-？ 変（関東）同じ文が1ページに2回：kaiten/* に 214か所（例 kaiten/20261116-af716b.html「東京・大田区大森北1丁目11-5 共和七番館ビル 3F・大森駅」）
-？ 変（関東）同じ文が1ページに2回：hatsuuri/* に 124か所（例 hatsuuri/4578b9.html「1/1休業、1/2・3 10:00〜18:00」）
-？ 変（関東）同じ文が1ページに2回：o/* に 54か所（例 o/33bded50.html「神奈川県横浜市西区のMARK IS みなとみらい」）
+？ 変（関東）同じ文が1ページに2回：kaiten/* に 214か所（例 kaiten/20261025-cf30e4.html「茨城・つくば市学園の森3-8-4 そよらつくば学園の森2F」）
+？ 変（関東）同じ文が1ページに2回：hatsuuri/* に 124か所（例 hatsuuri/22b9e8.html「物販・サービス10:00〜19:00、飲食11:00〜20:00、フードコート11:00〜19:00。1/2以降は通常」）
+？ 変（関東）同じ文が1ページに2回：o/* に 54か所（例 o/2624f6ab.html「神奈川県相模原市緑区のさがみ湖MORI MORI」）
 ？ 変（関東）同じ文が1ページに2回：christmas.html に 13か所（例 christmas.html「表参道 ディオール イルミネーション 2026」）
-？ 変（関東）同じ文が1ページに2回：toshikoshi/* に 8か所（例 toshikoshi/8768c8.html「浅草駅（銀座線・東武伊勢崎線は徒歩5分、都営浅草線・つくばエクスプレスは徒歩7分）」）
-？ 変（関東）同じ文が1ページに2回：christmas/* に 6か所（例 christmas/64a4f9.html「11/26〜12/25、光の散歩道〜2027/2/23」）
+？ 変（関東）同じ文が1ページに2回：toshikoshi/* に 8か所（例 toshikoshi/4441b4.html「12/31開場18:30・20:00開演予定、1/1にまたぐ」）
+？ 変（関東）同じ文が1ページに2回：christmas/* に 6か所（例 christmas/0f582c.html「入園券18〜64歳1,800円、中高生1,500円、3歳〜小学生・65歳以上1,000円」）
 ？ 変（関東）同じ文が1ページに2回：hatsuuri.html に 5か所（例 hatsuuri.html「ミスターマックス Select ユーカリが丘店」）
 ？ 変（関東）同じ文が1ページに2回：okaimono-contactsol.html に 2か所（例 okaimono-contactsol.html「1,054円/1L・1kg 総額 4,490円」）
 ？ 変（関東）同じ文が1ページに2回：hatsumode/* に 2か所（例 hatsumode/4481e6.html「祈願の受付 12/31〜元日 8:30から夜通し（元日は19時まで）、2日・3日 6:00〜18:00。御祈願料は5,500円（2025/9」）
-？ 変（関東）同じ文が1ページに2回：okaimono-soymilk.html に 1か所（例 okaimono-soymilk.html「マルサン 毎日おいしい 無調整豆乳 1L 紙パック 1000ml」）
-？ 変（関東）同じ文が1ページに2回：kaiten.html に 1か所（例 kaiten.html「KUA`AINA’s Smashed Burger」）
-？ 変（関東）同じ文が1ページに2回：okaimono-battery.html に 1か所（例 okaimono-battery.html「単3形 40本 三菱電機 アルカリ乾電池 LR6N/10S x4パック 水銀」）
-？ 変（関東）同じ文が1ページに2回：okaimono-x8762f3.html に 1か所（例 okaimono-x8762f3.html「キュレル ローション ポンプ 410mL 3個セット 化粧水 スキンケア 花王」）
-？ 変（関東）同じ文が1ページに2回：okaimono-tp.html に 1か所（例 okaimono-tp.html「トイレットペーパー ダブル まとめ買い 3倍長持ち スコッティ フラワーパック」）
-？ 変（関東）同じ文が1ページに2回：okaimono-pasta.html に 1か所（例 okaimono-pasta.html「バリラ No.5 5kg 3袋 業務用 パスタ スパゲティ」）
-？ 変（関東）同じ文が1ページに2回：okaimono-copypaper.html に 1か所（例 okaimono-copypaper.html「PPC コピー用紙 A4 5000枚 高白色（500枚×10冊） 印」）
 ？ 変（関東）同じ文が1ページに2回：okaimono-mugicha.html に 1か所（例 okaimono-mugicha.html「サントリー GREEN DA KA RA グリーン ダカラ やさしい麦茶」）
 ？ 変（関東）同じ文が1ページに2回：okaimono.html に 1か所（例 okaimono.html「2000ml×9本で1,080円 · 楽天の値段（Yahoo!のいちばん安い物は135円）」）
-？ 変（関東）同じ文が1ページに2回：okaimono-tissue.html に 1か所（例 okaimono-tissue.html「スコッティ カシミヤ ティッシュペーパー 220組 20箱 まとめ買い」）
+？ 変（関東）同じ文が1ページに2回：okaimono-pasta.html に 1か所（例 okaimono-pasta.html「バリラ No.5 5kg 3袋 業務用 パスタ スパゲティ」）
+？ 変（関東）同じ文が1ページに2回：okaimono-tp.html に 1か所（例 okaimono-tp.html「トイレットペーパー ダブル まとめ買い 3倍長持ち スコッティ フラワーパック」）
+？ 変（関東）同じ文が1ページに2回：okaimono-x8762f3.html に 1か所（例 okaimono-x8762f3.html「キュレル ローション ポンプ 410mL 3個セット 化粧水 スキンケア 花王」）
+？ 変（関東）同じ文が1ページに2回：okaimono-copypaper.html に 1か所（例 okaimono-copypaper.html「PPC コピー用紙 A4 5000枚 高白色（500枚×10冊） 印」）
+？ 変（関東）同じ文が1ページに2回：okaimono-soymilk.html に 1か所（例 okaimono-soymilk.html「マルサン 毎日おいしい 無調整豆乳 1L 紙パック 1000ml」）
+？ 変（関東）同じ文が1ページに2回：okaimono-battery.html に 1か所（例 okaimono-battery.html「単3形 40本 三菱電機 アルカリ乾電池 LR6N/10S x4パック 水銀」）
 ？ 変（関東）同じ文が1ページに2回：okaimono-water.html に 1か所（例 okaimono-water.html「クリスタルガイザー 水 CRYSTAL GEYSER 500ml × 48本」）
+？ 変（関東）同じ文が1ページに2回：okaimono-tissue.html に 1か所（例 okaimono-tissue.html「スコッティ カシミヤ ティッシュペーパー 220組 20箱 まとめ買い」）
+？ 変（関東）同じ文が1ページに2回：kaiten.html に 1か所（例 kaiten.html「KUA`AINA’s Smashed Burger」）
