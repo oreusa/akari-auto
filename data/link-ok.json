@@ -2281,6 +2281,12 @@
   "sec": 1.7,
   "why": ""
  },
+ "https://namekan.jp/2026/12/04/%e9%9c%9e%e3%82%b1%e6%b5%a6%e3%81%b5%e3%82%8c%e3%81%82%e3%81%84%e3%83%a9%e3%83%b3%e3%83%89%e8%99%b9%e3%81%ae%e5%a1%94%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%a9%e3%82%a4%e3%83%88%e3%82%a2/": {
+  "at": "2026-12-18",
+  "ok": true,
+  "sec": 1.1,
+  "why": ""
+ },
  "https://nasushiobara-kanko.jp/events/36783/": {
   "at": "2026-12-04",
   "ok": true,
@@ -2477,7 +2483,7 @@
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-18",
   "ok": false,
-  "sec": 6.4,
+  "sec": 8.1,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
@@ -2882,6 +2888,12 @@
   "sec": 2.4,
   "why": ""
  },
+ "https://www.city.yokohama.lg.jp/nishi/event-bosyu/kanko/candle.html": {
+  "at": "2026-12-18",
+  "ok": true,
+  "sec": 2.0,
+  "why": ""
+ },
  "https://www.civic.jp/event.php?code=498&f=2&mode=detail": {
   "at": "2026-12-18",
   "ok": true,
@@ -2978,6 +2990,12 @@
   "sec": 1.4,
   "why": ""
  },
+ "https://www.hama-midorinokyokai.or.jp/cross-patio/details/hello-leaf-art-world-in-yokohama-4th-season.php": {
+  "at": "2026-12-18",
+  "ok": true,
+  "sec": 0.8,
+  "why": ""
+ },
  "https://www.hama-midorinokyokai.or.jp/park/negishi/": {
   "at": "2026-12-18",
   "ok": true,
@@ -2987,7 +3005,7 @@
  "https://www.haramuseum.or.jp/jp/arc/exhibition/2275/": {
   "at": "2026-12-18",
   "ok": false,
-  "sec": 0.6,
+  "sec": 0.8,
   "why": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
  },
  "https://www.hkc.or.jp/takaosan/momiji_fes/": {
