@@ -210,7 +210,7 @@ def _mmc(v):
 try:
     for _nm, _r in json.load(open(os.path.join(R, "data", "odekake_more.json"), encoding="utf-8")).get("rows", {}).items():
         _k = re.sub(r"\s+", "", _nm); _m = dict(MORE.get(_k, {}))
-        _m.update({k: _mmc(_r[k]) for k in ("time", "price", "park", "note", "links") if _r.get(k) and _mmc(_r[k])}); MORE[_k] = _m
+        _m.update({k: _mmc(_r[k]) for k in ("time", "price", "park", "note", "links", "cal") if _r.get(k) and _mmc(_r[k])}); MORE[_k] = _m
 except FileNotFoundError: pass
 except Exception as _x: print("odekake_more.json を読めなかった", _x)
 # 12/7 次の一歩（owner が貼った「買うまでの道」）：1件ページの最後に、その街を「わたしの街」にするボタンを1つ。トップの「わたしの街」と同じ tn_mine に入れる（関西と同じ）
@@ -324,7 +324,7 @@ def overlap(a, b):
     if not (a["st"] and b["st"]): return False
     return a["st"] <= (b["en"] or b["st"]) and b["st"] <= (a["en"] or a["st"])
 # 12/4 夜の回：同じ催しが2枚（重複 → 正）。2枚目は正のページへ canonical・サイトマップに入れない（関西 odekake_spot.py の SAME と同じ）
-SAME = {"79738df2": "a0f2dbd3", "69f9a5a0": "d5a37c41"}  # 上野スカイブリッジ・古代蓮の里
+SAME = {"79738df2": "a0f2dbd3", "69f9a5a0": "d5a37c41", "55a85516": "3861d926"}  # 上野スカイブリッジ・古代蓮の里
 urls = []
 # 11/23 夜の見回り（関西と同じ）：料金・年齢の言葉（「小学生以下は無料」など）は場所に使わない
 for _o in spots:
@@ -412,7 +412,15 @@ for sp in spots:
         _cu = ("https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + urllib.parse.quote(nm if _short else f"{nm}（きょうまで）")
                + f"&dates={_a:%Y%m%d}/{(_b + datetime.timedelta(days=1)):%Y%m%d}&ctz=Asia%2FTokyo"
                + ("&location=" + urllib.parse.quote(sp["q"]) if sp["q"] else "") + "&details=" + urllib.parse.quote(f"公式ページ：{sp['url']}\nLIFE NOTE：https://kanto.townnote.app/o/{sp['id']}"))
-        act += f'<a class="g" href="{e(_cu)}" target="_blank" rel="noopener" data-k="1件｜カレンダー">{"行く日をカレンダーに入れる" if _short else f"{_e.month}/{_e.day}までをカレンダーに入れる"}</a>'
+        if not mo.get("cal"): act += f'<a class="g" href="{e(_cu)}" target="_blank" rel="noopener" data-k="1件｜カレンダー">{"行く日をカレンダーに入れる" if _short else f"{_e.month}/{_e.day}までをカレンダーに入れる"}</a>'
+    # 12/18 会場ごとに最終日が違う催し（足立 光の祭典：公園12/25・駅前1/11）は odekake_more の cal＝[[会場, 最終日, 地図の言葉, "17:00-21:00"]] で会場ごとに出す
+    for _vn, _ve, _vq, _vt in (mo.get("cal") or []):
+        if _ve < TODAY: continue
+        _d = datetime.date.fromisoformat(_ve); _h1, _h2 = _vt.split("-")
+        _cu = ("https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + urllib.parse.quote(f"{nm}（{_vn}・最終日）")
+               + f"&dates={_d:%Y%m%d}T{_h1.replace(':','')}00/{_d:%Y%m%d}T{_h2.replace(':','')}00&ctz=Asia%2FTokyo&location=" + urllib.parse.quote(_vq)
+               + "&details=" + urllib.parse.quote(f"{_vn}は{_d.month}/{_d.day}まで・{_h1}〜{_h2}\n公式ページ：{sp['url']}\nLIFE NOTE：https://kanto.townnote.app/o/{sp['id']}"))
+        act += f'<a class="g" href="{e(_cu)}" target="_blank" rel="noopener" data-k="1件｜カレンダー">{e(_vn)}（{_d.month}/{_d.day}まで）をカレンダーに入れる</a>'
     yh, ads = "", False
     if Y.get(sp["key"]):
         ads = True

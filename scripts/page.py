@@ -10,6 +10,7 @@
 """
 import glob
 import html
+import hashlib
 import json
 import os
 import re
@@ -148,7 +149,10 @@ def _page_spots(now, ended=None):
             if it.get("ends") and datetime.fromisoformat(it["ends"]).replace(tzinfo=JST) < now:
                 continue
             if it.get("start") and datetime.fromisoformat(it["start"]).replace(tzinfo=JST) > now + timedelta(days=SPOT_AHEAD):
-                continue
+                # 12/18 月：もう /o/ ページがある物は先の催しでも載せる（外すと古い日付のページが作り直されず残っていた・調布お面 12/8〜1/9 の誤り）
+                _oid = hashlib.md5(re.sub(r"\s+", "", it.get("title", "")).encode()).hexdigest()[:8]
+                if not os.path.exists(path("site", "o", _oid + ".html")):
+                    continue
         except ValueError:
             continue
         if not str(it.get("url", "")).startswith("https://") or not it.get("title"):

@@ -115,6 +115,8 @@ def _kt_group(kt):
         m['a'] = "・".join(sorted({x['p'] for x in g}, key=[x['p'] for x in g].index))
         m['rows'] = [(['場所', '・'.join(f"{r}（{x['p']}）" for r, x in zip(rest, g))] if r0[0] == '場所' else r0) for r0 in a.get('rows', [])]
         m.pop('im', None); m.pop('cr', None); m.pop('cu', None)
+        # 12/18 P0（uiux 57）：まとめた1枚は1店のページにしか行けなかった→ v2 の一覧は g の1店ずつに戻す
+        m['g'] = [{k: x.get(k) for k in ('t', 'sp', 'p', 'a', 'd', 'id', 'w', 'bg', 'im') if x.get(k)} for x in g]
         out.append(m)
     return out
 
@@ -157,6 +159,8 @@ cm = open(os.path.join(S, "assets", "cardmark.js"), encoding="utf-8").read()
 ICONS = dict(re.findall(r"^(\w+):'(<[^']+)',?$", cm[cm.find("var I={"):cm.find("};", cm.find("var I={"))], re.M))
 RULES = re.findall(r"\[/(.+?)/(i?),'(\w+)'\]", cm[cm.find("var R=["):cm.find("var PCM")])
 def kind(*txt):
+    # 12/18 手本スレッドの確かめ：「ブーダン展 印象派の父 ─ 光を求めて」が題の「光」で光・イルミに入っていた → 題が「〇〇展」の物は展示
+    if txt and re.search(r"\S展(?:\s|　|$|[（(「『])", txt[0] or ""): return "art"
     for t in txt:
         for pat, fl, k in RULES:
             if re.search(pat.replace("\\/", "/"), t or "", re.I if fl else 0): return k
@@ -367,7 +371,7 @@ def write(fname, url, title, cfg, data, js, desc):
             .replace("__CV__", ver("shin.css")).replace("__JV__", ver("shin.js")).replace("__SV__", _sora_v()).replace("__PAGE__", js).replace("__PV__", ver(js + ".js")))
     # 11/20 検索の機械にも中身とリンクが見えるように、ページの下の「一覧」を HTML のまま（scripts/shin/ix.py・関西と同じ）
     # 12/11 MENU は JS が描く＝HTML に a が無い → 全部の一覧への a を HTML のまま置く（関西 tools/shin/build.py と同じ）
-    _nv = '<section class="ix nv" aria-label="ページの一覧"><details><summary>LIFE NOTE のページ一覧</summary><ul>' + ''.join(
+    _nv = '<section class="ix nv" aria-label="ページの一覧"><details><summary>TOWN NOTE のページ一覧</summary><ul>' + ''.join(
         f'<li><a href="{u}">{html.escape(t)}</a></li>' for t, u in [['トップ', '/']] + [x[:2] for k in MENUS for x in MENUS[k]]) + '</ul></details></section>'
     page = page.replace('<div id="app"></div>', '<div id="app">' + PRE(data) + '</div>' + IX(fname[:-5], data, S) + _nv, 1)
     dst = os.path.join(S, fname)

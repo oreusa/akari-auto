@@ -88,9 +88,11 @@ for sm in ("sitemap.xml", "sitemap-all.xml", "sitemap-main.xml"):
     if y != x: rm += x.count("<url>") - y.count("<url>"); open(p, "w", encoding="utf-8").write(y)
 print(f"季節の1件ページ：薄い {len(thin)}枚 noindex・サイトマップから {rm}行外した／中身あり {len(keep)}枚")
 
-# 12/17 新しい設計 v2 の1件ページ（scripts/v2.py＝usagi tools/shin/v2.py と同じ）。ほかの直しが全部済んだ後に組み直す。止める時は TN_V2=0
+# 12/17 新しい設計 v2 の1件ページ（tools/shin/v2.py）。ほかの直し（katachi・tsuika・この noindex）が全部済んだ後に組み直す。止める時は TN_V2=0
 try:
     import subprocess as _sp
-    _sp.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "v2.py"), R, "--flat"], timeout=600)
+    _h = os.path.dirname(os.path.abspath(__file__))  # 12/17 関西（tools/seo→tools/shin/v2.py）と関東（scripts/v2.py --flat）の両方で動く形（毎時の写しで関東の道が壊れて v2 が止まっていた）
+    _v = os.path.join(_h, "..", "shin", "v2.py")
+    _sp.run([sys.executable, _v, R] if os.path.exists(_v) else [sys.executable, os.path.join(_h, "v2.py"), R, "--flat"], timeout=600)
 except Exception as _e:
     print("v2 は動かなかった", repr(_e))

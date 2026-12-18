@@ -86,7 +86,12 @@ def boxes(kind, rows, s, e, today, osp):
             n = (s - today).days
             m = re.search(r'data-k="(\w+)"', osp); k = (m.group(1) if m else "open")
             verb = {"close": "閉店", "pop": "はじまる"}.get(k, "オープン")
-            B.append((("あと" + str(n) + "日") if n > 0 else ("きょう" if n == 0 else md(s)), md(s) + " " + verb, "cd"))
+            fz = re.search(r'class="sp-when[^"]*"[^>]*><b>([^<]+)<small>', osp)
+            if fz and not re.fullmatch(r"\s*\d{1,2}/\d{1,2}\s*", fz.group(1)):
+                # 12/18 手本スレッドの確かめ（TOKIO KYOTO）：日が未発表（1月中旬など）の店に、アドレスの日付から「あと14日 1/1オープン」と出ていた → 発表の言葉だけ・あと何日は出さない
+                B.append((re.sub(r"^\d{4}年", "", fz.group(1).strip()), verb + "（日は未発表）", ""))
+            else:
+                B.append((("あと" + str(n) + "日") if n > 0 else ("きょう" if n == 0 else md(s)), md(s) + " " + verb, "cd"))
         else:
             if today < s: B.append(("あと" + str((s - today).days) + "日", md(s) + ("から" if e and e != s else ""), "cd"))
             elif e and today <= e: B.append((("あと" + str((e - today).days) + "日") if e > today else "きょう まで", md(e) + "まで", "cd"))
@@ -99,7 +104,13 @@ def boxes(kind, rows, s, e, today, osp):
     # 2つ目：料金
     k, v = pick(rows, [r"料金", r"入場", r"拝観", r"値段", r"価格"])
     if v and not re.search(r"公式で確認|確認中", tx(v)):
-        t = tx(v); m = re.search(r"無料|[\d,]+円", t)
+        t = tx(v)
+        # 12/18 東京メガイルミ「未就学6歳未満無料」が「無料」の札になっていた → 子ども・条件つきの無料は札にしない（円があれば円）
+        def _bad(x):
+            if x.group(0) != "無料": return False
+            return bool(re.search(r"歳|未満|以下|小学|未就学|幼児|乳児|障が?い|同伴|中学|高校|学生|シニア|会員|初回|先着|一部|のみ|対象", t[max(0, x.start() - 14):x.start()])
+                        or re.search(r"\d円|有料|入園料|入場料|入館料", t))  # 12/18 イルミナイト「マッピング観覧無料、自然文化園入園料 高校生以上260円」→ 円があれば円
+        m = next((x for x in re.finditer(r"無料|[\d,]+円", t) if not _bad(x)), None)
         if m:
             lab = re.search(r"(一般|大人|中学生以上|高校生以上|おとな)", t)
             B.append((m.group(0), (lab.group(1) if lab else k)[:10], ""))
@@ -109,14 +120,60 @@ def boxes(kind, rows, s, e, today, osp):
         t = ampm(tx(v)); m = re.search(r"\d{1,2}:\d\d\s*[〜~～-]\s*\d{1,2}:\d\d", t) or re.search(r"\d{1,2}:\d\d[^、。・（(]{0,6}", t)
         if m:
             rest = re.split(r"[（(、。]", tx(t.replace(m.group(0), "", 1)).strip("（）()・、。 "))[0].strip("・ ")
+            if re.match(r"\d{1,2}/\d{1,2}|\d{4}/", rest or ""): rest = ""  # 12/18「10/31～2027」と日付の切れはしが札の下に出ていた
+            # 12/18 手本 recheck5：足立 光の祭典「元渕江公園は12/25まで」を10字で切り「元渕江公園は12/2」と読めた → 数字の途中では切らない。時間が2つ以上ある時は「会場・日で違う」
+            if rest and len(rest) > 10 and re.search(r"\d", rest[8:12]): rest = "会場・日で違う" if len(re.findall(r"\d{1,2}:\d\d\s*[〜~～-]", t)) >= 2 else ""
             B.append((re.sub(r"\s+", "", m.group(0)).replace("~", "〜").replace("～", "〜"), (rest[:10] if rest else k), ""))
     return B[:3]
 
 
-def status(kind, s, e, today, rows):
+_KS = None
+def _ks():
+    """開催日の表（関西 tools/kaisaibi.json・関東 data/kaisaibi.json）"""
+    global _KS
+    if _KS is None:
+        _KS = {}
+        h = os.path.dirname(os.path.abspath(__file__))
+        for kp in (("..", "kaisaibi.json"), ("..", "..", "tools", "kaisaibi.json"), ("..", "data", "kaisaibi.json"), ("..", "..", "data", "kaisaibi.json")):
+            f = os.path.join(h, *kp)
+            if os.path.exists(f):
+                try: _KS = {re.sub(r"\s+", "", k): v for k, v in json.load(open(f, encoding="utf-8")).items()}
+                except Exception: pass
+                break
+    return _KS
+
+
+def open_days(h1, s, e, today, rows):
+    """12/18 手本スレッドの確かめ：飛び飛びの日・曜日だけ・休館日のある催しが、開いていない日にも「いま開催中・あと◯日」と出ていた。
+    v2kisetsu と同じ決まり（期間の行・kaisaibi.json・曜日だけ）で、きょうから120日の開く日を返す。毎日開く物は None"""
+    try: import v2kisetsu as K
+    except Exception: return None, False
+    x = {"t": re.sub(r"<[^>]+>", "", h1), "rows": [[k, tx(v)] for k, v in rows], "s": s.isoformat() if s else "", "e": e.isoformat() if e else "", "hk": ""}
+    ks = _ks()
+    if K.unsure(x) and not ks.get(re.sub(r"\s+", "", x["t"])): return None, True  # 12/18 開催日の表にあれば表の日で
+    pr = K.period(x, today) or ((s, e or s, None) if s else None)
+    if not pr: return None, False
+    every = True; od = []
+    k = ks.get(re.sub(r"\s+", "", x["t"]))
+    if pr[2] is not None or K.dow_only(x) is not None or k: every = False
+    if every: return None, False
+    for i in range(120):
+        d = today + datetime.timedelta(days=i)
+        if d > pr[1]: break
+        if K.is_open(x, d, ks, pr): od.append(d)
+    return od, False
+
+
+def status(kind, s, e, today, rows, h1=""):
     if not s: return ""
     if kind == "kaiten":
         return "オープンしました" if s <= today else ""
+    od, uns = open_days(h1, s, e, today, rows) if kind != "kaiten" else (None, False)
+    if uns and s <= today <= (e or s): return "開く日は公式で確かめて"
+    if od is not None:
+        if not od: return ""
+        if od[0] == today: return "きょう開いています · 開く日だけの催し"
+        d = od[0]; return f"きょうは休み · 次は {d.month}/{d.day}（{'月火水木金土日'[d.weekday()]}）"
     if s <= today <= (e or s):
         k, v = pick(rows, [r"休み", r"休館", r"定休"])
         return "いま開催中" + (" · " + tx(v)[:24] if v else "")
@@ -141,7 +198,7 @@ def convert(path, L, rel, kind):
     m = re.search(r'<section class="dsec osp"[^>]*>(.*?)</section>', a, re.S)
     osp = m.group(1) if m else ""
     rest = a[m.end():] if m else a
-    today = datetime.date.today()
+    today = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date()
     rows = rows_of(osp)
     s, e = dates_of(page, osp)
     # 写真
@@ -149,12 +206,14 @@ def convert(path, L, rel, kind):
     lead = re.search(r'<p class="dtx olead[^"]*">(.*?)</p>', osp, re.S)
     off = re.search(r'<a class="dbtn" href="([^"]+)"', osp)
     mp = re.search(r'<a class="dbtn2"[^>]*href="(https://www\.google\.com/maps/[^"]+)"', osp) or re.search(r'href="(https://www\.google\.com/maps/search/[^"]+)"', osp)
-    cal = re.search(r'<a class="dbtn2[^"]*" href="(https://calendar\.google\.com/[^"]+)"[^>]*>(.*?)</a>', osp, re.S)
+    cals = re.findall(r'<a class="dbtn2[^"]*" href="(https://calendar\.google\.com/[^"]+)"[^>]*>(.*?)</a>', osp, re.S)
+    cal = bool(cals)  # 12/18 会場ごとに最終日が違う催し（足立 光の祭典）はカレンダーが2つ＝全部出す
     note = "".join(re.findall(r'<p class="dnote(?! dnbx)[^"]*">.*?</p>', osp, re.S))
     kfix = "".join(re.findall(r'<p class="dnote dnbx">.*?</p>', osp, re.S))
     _, plv = pick(rows, [r"^場所", r"会場", r"住所"])
     pl = tx(plv)
-    pl2 = re.sub(r"・?[^・]{0,20}(駅|線)[^・]{0,20}(徒歩|約|分|直結)[^・]*", "", pl).strip("・ ")
+    # 12/18 手本スレッド：「東京・中野区中野4-9-26 アトレ中野4F（JR中野駅の新改札直結）」が「東京・中野区中」に切れていた → 「・」で分けた区切りごとに、番地の無い駅からの道の区切りだけ外す
+    pl2 = "・".join(x for x in pl.split("・") if not (re.search(r"(駅|線)", x) and re.search(r"(徒歩|約|分|直結)", x) and not re.search(r"\d+(-|丁目|番)", x))).strip("・ ")
     sub = re.split(r"[。（(]", pl2)[0][:40] if pl2 else ""
     pname = re.sub(r"^(大阪|京都|兵庫|奈良|滋賀|和歌山)・", "", sub)
     pname = re.sub(r"^.{2,3}?[都道府県](?!立)", "", pname)
@@ -164,7 +223,8 @@ def convert(path, L, rel, kind):
     pname = re.split(r"\s*(?:地下)?\d+階|\s*B?\d+F\b", pname)[0].strip()
     pname = re.split(r"[、]| (?=\d)", pname)[0][:22]
     B = boxes(kind, rows, s, e, today, osp)
-    st = status(kind, s, e, today, rows)
+    st = status(kind, s, e, today, rows, h1)
+    _od = open_days(h1, s, e, today, rows)[0] if kind != "kaiten" and s else None
     used = {"いまは"}
     # 12/17 手本スレッド：「入場 公式で確認」のように中身の無い行は表に出さない（確かめてほしい所は下の一文 dnbx に出る）
     dl = "".join(f'<div><dt>{html.escape(k)}</dt><dd>{v}</dd></div>' for k, v in rows if k not in used and not re.fullmatch(r"(公式で確認|確認中|未定|ー|-)", tx(v)))
@@ -182,8 +242,11 @@ def convert(path, L, rel, kind):
     body = (f'<body class="v2d">{hero}<main class="sheet"{sd}><h1>{h1}</h1>'
             + (f'<p class="sub">{html.escape(sub)}</p>' if sub else "")
             + (f'<div class="st">{stb}</div>' if B else "")
-            + (f'<p class="now"><i></i>{html.escape(st)}</p>' if st else "")
-            + (f'<a class="cal" href="{cal.group(1)}" target="_blank" rel="noopener" data-k="v2｜カレンダー">{tx(cal.group(2))}</a>' if cal else "")
+            + (f'<p class="now"{(" data-od=" + chr(34) + ",".join(d.isoformat() for d in _od) + chr(34)) if _od else ""}><i></i>{html.escape(st)}</p>' if st else "")
+            + ('<script>(function(){var p=document.querySelector(".now[data-od]");if(!p)return;var L=p.dataset.od.split(","),t=new Date(),z=function(n){return(n<10?"0":"")+n},T=t.getFullYear()+"-"+z(t.getMonth()+1)+"-"+z(t.getDate());'
+               'var n=L.filter(function(d){return d>=T})[0];if(!n){p.hidden=true;return}var d=new Date(n+"T00:00:00");'
+               'p.lastChild.textContent=n===T?"きょう開いています · 開く日だけの催し":"きょうは休み · 次は "+(d.getMonth()+1)+"/"+d.getDate()+"（"+"日月火水木金土"[d.getDay()]+"）"})()</script>' if _od else "")
+            + ("".join(f'<a class="cal" href="{_cu}" target="_blank" rel="noopener" data-k="v2｜カレンダー">{tx(_ct)}</a>' for _cu, _ct in cals))
             + (f'<hr><dl class="dl">{dl}</dl>' if dl else "")
             + kfix
             + (f'<hr><h2 class="s">{KIND.get(kind, "どんな所？")}</h2><p class="t">{lead.group(1)}</p>' if lead else "")
@@ -230,6 +293,10 @@ if __name__ == "__main__":
             print("v2 一覧 おでかけ（関東）：", v2list.odekake(os.path.join(L, "odekake.html"), L, lambda f: ver(L, f), "関東"))
             print("v2 一覧 開店（関東）：", v2list.kaiten(os.path.join(L, "kaiten.html"), L, lambda f: ver(L, f), "関東"))
             print("v2 表紙（関東）：", v2list.cover(os.path.join(L, "index.html"), L, lambda f: ver(L, f), "関東", os.path.join(L, "odekake.html"), os.path.join(L, "kaiten.html")))
+            import v2fudo
+            print("v2 おかいもの（関東）：", v2fudo.run_kanto(L, lambda f: ver(L, f)))
+            import v2kisetsu
+            print("v2 季節（関東）：", v2kisetsu.run_kanto(L, lambda f: ver(L, f)))
         except Exception as ex:
             print("v2 一覧 できなかった", repr(ex))
     if not flat:
@@ -241,3 +308,13 @@ if __name__ == "__main__":
             print("v2 表紙：", v2list.cover(os.path.join(L, "shin", "cover.html"), L, lambda f: ver(L, f), "関西", os.path.join(L, "shin", "odekake.html"), os.path.join(L, "shin", "kaiten.html")))
         except Exception as ex:
             print("v2 一覧 できなかった", repr(ex))
+        try:  # 12/17 不動産・おかいもの v2（tools/shin/v2fudo.py）
+            import v2fudo
+            print("v2 不動産：", v2fudo.run(L, lambda f: ver(L, f)))
+        except Exception as ex:
+            print("v2 不動産 できなかった", repr(ex))
+        try:  # 12/17 季節 v2（tools/shin/v2kisetsu.py・まずクリスマス）
+            import v2kisetsu
+            print("v2 季節：", v2kisetsu.run(L, lambda f: ver(L, f)))
+        except Exception as ex:
+            print("v2 季節 できなかった", repr(ex))

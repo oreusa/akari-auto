@@ -65,7 +65,7 @@ GEN = [  # (名前, 目印の絵, 言葉)
     ("車・家電", "car", r"自動車|バイク|タイヤ|カー用品|家電|電機|ヤマダデンキ|ビックカメラ|ヨドバシ|エディオン|ケーズデンキ|ジョーシン|アップガレージ|ナップス|ライダース"),
     ("施設", "bldg", r"モール|ショッピングセンター|SC|駅ビル|百貨店|商業施設|ルミネ|パルコ|PARCO|ららぽーと|アウトレット|ビル"),
 ]
-STRONG = [("その他", "shop", r"コインランドリー|ランドリー|WASH|介護|デイサービス|老人ホーム|グループホーム|サービス付き高齢者|保育園|こども園|学童"),  # 12/17 夜 C-2：ホテル一体型のコインランドリーが「泊まる」・介護の施設が「スーパー」
+STRONG = [("くらし・介護", "shop", r"コインランドリー|ランドリー|WASH|介護|デイサービス|老人ホーム|グループホーム|サービス付き高齢者|保育園|こども園|学童"),  # 12/17 夜 C-2：ホテル一体型のコインランドリーが「泊まる」・介護の施設が「スーパー」
           ("美容・からだ", "spark", r"LifeFit|chocoZAP|チョコザップ|エニタイム|ANYTIME|カーブス|RIZAP|ライザップ|ジム|フィットネス"),
           ("遊び・体験", "star", r"タイトー|TAITO|ゲーセン|ラウンドワン|ROUND1|アニタッチ|スキー場|スノーパーク|ふれあい"),
           ("スーパー・コンビニ", "cart", r"リカーマウンテン|リカー|酒販|酒のやまや|カクヤス"),
@@ -113,7 +113,7 @@ def genre(x):
 
 
 LBL = {"カフェ": "CAFE", "パン・スイーツ": "SWEETS", "ごはん": "FOOD", "スーパー・コンビニ": "MARKET", "ドラッグ・薬": "DRUG",
-       "服・雑貨": "SHOP", "美容・からだ": "BEAUTY", "遊び・体験": "PLAY", "泊まる": "HOTEL", "車・家電": "CAR", "施設": "MALL", "その他": "SHOP"}
+       "服・雑貨": "SHOP", "美容・からだ": "BEAUTY", "遊び・体験": "PLAY", "泊まる": "HOTEL", "車・家電": "CAR", "施設": "MALL", "くらし・介護": "LIFE", "その他": "SHOP"}
 # おでかけのカード（assets/cardmark.js）と同じ府県の色
 PCM = {"大阪": "#B97A62", "京都": "#8A7495", "兵庫": "#4F6681", "奈良": "#6F8C68", "滋賀": "#5F8F98", "和歌山": "#C4925A",
        "東京": "#4F86C6", "群馬": "#9C7BB8", "栃木": "#D2697E", "千葉": "#D9775A", "埼玉": "#E09A3E", "神奈川": "#3FA3B5", "茨城": "#5FA06A"}
@@ -373,7 +373,7 @@ def make_top(cnt, gcount, days_html, live):
            + "".join(f'<button type="button" data-p="{p}" aria-pressed="false">{p}<small></small></button>' for p in PREFS if any(x["p"] == p for x in live))
            + '<button type="button" data-p="♡" aria-pressed="false">♡ 保存<small id="n-fav"></small></button></div></div>'
            '<div class="kbar2"><div class="row" id="kgen" role="group" aria-label="ジャンル"><button type="button" data-g="" aria-pressed="true">ぜんぶ</button>'
-           + "".join(f'<button type="button" data-g="{g}" aria-pressed="false">{svg(ic)}{g}</button>' for g, ic, _ in GEN + [("その他", "shop", "")] if gcount.get(g))
+           + "".join(f'<button type="button" data-g="{g}" aria-pressed="false">{svg(ic)}{g}</button>' for g, ic, _ in GEN + [("くらし・介護", "shop", ""), ("その他", "shop", "")] if gcount.get(g))
            + '</div><label class="sch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>'
            '<input id="kq" type="search" placeholder="お店・駅・街の名前で探す" enterkeyhint="search" autocomplete="off"></label></div>'
            '<p class="sum" id="ksum"></p>'
@@ -775,7 +775,7 @@ def shosai(n, d=""):
     if k in _SHOSAI:
         return _SHOSAI[k]
     for a, b in _SHOSAI.items():
-        if (len(a) >= 6 and a in k) or (len(k) >= 6 and k in a) or (d and b.get("d") == d and a[:3] == k[:3]):
+        if (len(a) >= 6 and a in k) or (len(k) >= 6 and k in a) or (d and b.get("d") == d and a[:3] == k[:3] and __import__("difflib").SequenceMatcher(None, a, k).ratio() >= 0.85):  # 12/18 同じ日の同じチェーン（chocoZAP 萩中・東池袋）に府中若松の中身が付いていた → 頭3字だけで決めない
             return b
     return {}
 
@@ -897,7 +897,7 @@ def store_page(x, shell, near, nb=None):
         o = ""
         for y in [y for y in ys if isinstance(y, dict)][:5]:
             dy = datetime.date.fromisoformat(y["d"])
-            o += f'<li><a href="/kaiten/{slug(y)}" data-k="1店｜同じ建物・近く">{dy.month}/{dy.day} {E(y["n"])}</a></li>'
+            o += f'<li><a href="/kaiten/{slug(y)}" data-k="1店｜同じ建物・近く">{dy.month}/{dy.day} {E(y["n"])}{("（閉店）" if y.get("k") == "close" else "（開いた）") if dy < TODAY else ""}</a></li>'
         return '<ul class="sp-ls" style="list-style:none;margin:6px 0 0;padding:0;line-height:2.4">' + o + "</ul>"
     # 12/5 同じ店の2件目（店名の書き方違い・同じ日）は「同じ時期に開くお店」に出さない（関西と同じ）
     _dup = lambda y: y.get("d") == x.get("d") and re.sub(r"\s", "", y.get("n", ""))[:3] == re.sub(r"\s", "", x["n"])[:3]
@@ -989,6 +989,9 @@ def store_page(x, shell, near, nb=None):
 
 
 
+_KAIGAI_ALL = re.compile(r"(上海|北京|台北|香港|ソウル|シンガポール|バンコク|ニューヨーク|ロンドン|ロサンゼルス|パリ|クアラルンプール|ホーチミン|ハノイ|ジャカルタ|マニラ|ドバイ|シドニー|ハワイ|ホノルル)[^\\s　]{0,6}(店|旗艦店|号店)|(中国|台湾|韓国|海外|マレーシア|タイ|ベトナム|インドネシア|フィリピン|シンガポール|アメリカ|米国|フランス|イギリス|英国|オーストラリア|カナダ|ドバイ|UAE|香港)・?[^、。\\s]{0,6}(にやってくる|に上陸|にオープン|で開業|に初出店|へ初出店|に出店|へ進出|に進出)|海外(初|[0-9０-９]+号)")
+
+
 def items_all():
     """12/17 一覧（shin_kanto.py）と1店ページで同じ行を使う：手の直し kaiten_fix.json・関東の外の店・重なりを落とした後の行"""
     _raw = json.load(open(DATA, encoding="utf-8"))["items"]
@@ -1004,6 +1007,8 @@ def items_all():
     # 12/16 関東の外の店（会社の住所が東京で東京の区に化けた物）を落とす：data/kaiten_chiiki_out.json の names
     _out = set(json.load(open(os.path.join(ROOT, "data", "kaiten_chiiki_out.json"), encoding="utf-8")).get("names", []))
     items = [x for x in items if x.get("n") not in _out]
+    # 12/18 海外の店（niko and ... マレーシア初出店が東京の開店に）：一覧・1店ページ・v2 の全部で外す（下の _KAIGAI と同じ式）
+    items = [x for x in items if not _KAIGAI_ALL.search((x.get("n") or "") + " " + (x.get("pt") or ""))]
     # 12/12 Gemini の目（関西と同じ）：同じ日に手の行の店名が自動の行の題に入っていれば自動の行を落とす・リニューアルだけの発表は落とす・「総合店」だけの名前は題の「」から拾い直す
     _GENN = r"(総合|新|旗艦|本|直営)?店舗?|総合店|ショップ|ストア"
     _man = {}
@@ -1036,7 +1041,7 @@ def build():
             if x.get(k): x[k] = re.sub(r"[(（]\s*仮\s*[)）]", "（予定）", x[k])
     live = [x for x in items if bucket(x)]
     # 12/13 関西で上海の店が大阪の1店ページになっていた → 海外の店は外す（関西 tools/kaiten/build.py と同じ）
-    _KAIGAI = re.compile(r"(上海|北京|台北|香港|ソウル|シンガポール|バンコク|ニューヨーク|ロンドン|ロサンゼルス)[^\\s　]{0,6}(店|旗艦店|号店)|(中国|台湾|韓国|海外)・?[^、。\\s]{0,6}(にやってくる|に上陸|にオープン|で開業)")
+    _KAIGAI = re.compile(r"(上海|北京|台北|香港|ソウル|シンガポール|バンコク|ニューヨーク|ロンドン|ロサンゼルス|パリ|クアラルンプール|ホーチミン|ハノイ|ジャカルタ|マニラ|ドバイ|シドニー|ハワイ|ホノルル)[^\\s　]{0,6}(店|旗艦店|号店)|(中国|台湾|韓国|海外|マレーシア|タイ|ベトナム|インドネシア|フィリピン|シンガポール|アメリカ|米国|フランス|イギリス|英国|オーストラリア|カナダ|ドバイ|UAE|香港)・?[^、。\\s]{0,6}(にやってくる|に上陸|にオープン|で開業|に初出店|へ初出店|に出店|へ進出|に進出)|海外(初|[0-9０-９]+号)")
     live = [x for x in live if not _KAIGAI.search((x.get('n') or '') + ' ' + (x.get('pt') or ''))]
     for x in live:
         assert x["p"] in PREFS, x["n"]
@@ -1104,6 +1109,16 @@ def build():
         open(os.path.join(SPD, slug(x) + ".html"), "w", encoding="utf-8").write(store_page(x, s, [card(y) for y in nb[:5]], (sb, sc)).replace('<div class="sp-map">', quick_next(x, sb, sc, nb, pages, items) + '<div class="sp-map">', 1))
         if slug(x) not in NOIDX:
             made.append(slug(x))
+    # 12/17 名前・日付を直す前に一度出した1店ページのアドレス → 案内だけ（noindex・正しいページへ）。表は data/kaiten_moved.json {"前のslug": "今のslug"}
+    try:
+        _mv = json.load(open(os.path.join(os.path.dirname(__file__), "..", "data", "kaiten_moved.json"), encoding="utf-8"))
+    except Exception:
+        _mv = {}
+    for a, b in _mv.items():
+        if a in pages or b not in pages:
+            continue
+        u = f"{BASE}kaiten/{b}"
+        open(os.path.join(SPD, a + ".html"), "w", encoding="utf-8").write(f'<!doctype html><html lang="ja" data-moved="1"><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{u}"><meta http-equiv="refresh" content="0;url=/kaiten/{b}"><title>このページは移りました</title></head><body><p>同じ店のページをまとめました。<a href="/kaiten/{b}">新しいページへ</a></p></body></html>')
     for smn in ("sitemap.xml", "sitemap-all.xml", "sitemap-main.xml"):
         sm = os.path.join(SITE, smn)
         if os.path.exists(sm):
