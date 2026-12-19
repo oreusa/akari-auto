@@ -467,6 +467,19 @@ def source_problem(texts):
     return ""
 
 
+def chain_ok(post):
+    """チェーンの「〇〇店」は data/kaiten.json で shinki が「新規」の店だけ出す（関東 sokuhou_auto.py と同じ）"""
+    n = re.sub(r"[\s）)]+$", "", post.get("name") or "")
+    if not re.search(r"店$", n):
+        return True
+    try:
+        K = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "kaiten.json"), encoding="utf-8"))
+    except Exception:
+        return True
+    K = K if isinstance(K, list) else K.get("items", [])
+    return any((x.get("n") or "") == post.get("name") and x.get("shinki") == "新規" for x in K)
+
+
 def choose(post, day, now):
     """出す中身を決め、出どころのページも確かめる。"""
     xs, ths, topic, kind, why = _choose(post, day, now)
@@ -553,6 +566,9 @@ def run(now=None):
                 todo = [s for s in todo if s != "twitter"]
             if post.get("threads_off"):  # 11/13 X だけの速報の枠（x07〜x21）。予定表で "threads_off": true の枠は X だけ出す
                 todo = [s for s in todo if s != "threads"]
+            if post.get("series") == "X速報" and not chain_ok(post):  # 12/20 投稿スレッド：燈の予定表の X速報 にも、開店確認（shinki=新規）の無いチェーンの「〇〇店」が入っていた → sokuhou_auto と同じ決まりで出さない
+                append_log(day, f"{slot} 中止：チェーンの「〇〇店」で開店確認（shinki=新規）が無い（{post.get('name','')}）")
+                continue
             if not todo:
                 continue
             xs, ths, topic, kind, why = choose(post, day, now)
