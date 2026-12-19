@@ -18626,5 +18626,15 @@
       "topic": "東京",
       "seen": "出た"
     }
+  },
+  "2026-12-19 18:40": {
+    "twitter": {
+      "tries": 3,
+      "error": "出どころ https://kanto.townnote.app/kaiten/20261219-b5baea?f=x-sokuho がページがない（404）"
+    },
+    "threads": {
+      "tries": 3,
+      "error": "出どころ https://kanto.townnote.app/kaiten/20261219-b5baea?f=x-sokuho がページがない（404）"
+    }
   }
 }
