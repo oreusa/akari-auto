@@ -18869,5 +18869,26 @@
       ],
       "topic": "群馬"
     }
+  },
+  "2026-12-20 16:15": {
+    "threads": {
+      "tries": 1,
+      "error": "LimitReachedError: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+      "sig": "81d730fe1a5d"
+    }
+  },
+  "2026-12-20 18:16": {
+    "twitter": {
+      "tries": 1,
+      "img": 1,
+      "id": "6b26f956544619e160c2d919",
+      "kind": "通常",
+      "at": "18:16",
+      "texts": [
+        "テラスモール松戸の1階が、2027年春にかけて新しくなります\n1/29（金）ニトリ発の「デコホーム」\n2月に「coca」\n3月にゴンチャ・ケンタッキー・ミスタードーナツ\nどの店が楽しみ？\n#松戸 #テラスモール松戸",
+        "テラスモール松戸の1階のリニューアルのお知らせです（12/19時点）\nhttps://terracemall.mom/matsudo/event/detail/?cd=001405\n\n開く日・場所・地図：https://kanto.townnote.app/kaiten/20270129-910df9?f=x1816"
+      ],
+      "topic": "千葉"
+    }
   }
 }
