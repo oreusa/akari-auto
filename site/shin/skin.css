@@ -238,3 +238,6 @@ html.sk.nt[data-k] .cmpt-l b u,html.sk.nt[data-k] .cmpt-few{color:#F6C66B;border
 html.sk:not(.nosora) .skc>.wrap:not(:has(>.soh)){padding-bottom:40px!important}
 html.sk.svk:not(.nosora) h1:not(:has(+.svw)){padding-bottom:50px}
 html.sk.svo:not(.nosora) h1:not(:has(+.svw)){padding-bottom:20px}
+
+/* 12/19 owner 16:31「ロゴの枠いらない・もう少し明るく・ホームだけで中途半端」→ 全ページのロゴを枠なしで明るく（昼だけ・shin.css と同じ） */
+html:not(.nt) #logo,html:not(.nt) img[src*="logo-s"]{filter:brightness(1.35) saturate(1.25) drop-shadow(0 0 1px rgba(255,255,255,.95)) drop-shadow(0 0 5px rgba(255,255,255,.85))}
