@@ -351,7 +351,8 @@ def _nv_k3(data):
     kau = [q.get('img') for q in ((d.get('kau') or {}).get('ks') or []) if q.get('img')]
     kai = (d.get('kai') or {})
     kq = [q for q in ([kai.get('x')] + list(kai.get('l') or [])) if isinstance(q, dict) and q.get('im')]
-    ph = {'Odekake': _im(od[0].get('im') if od else ''), 'Home & Land': '',  # 関東に街の写真が無い→家の絵の札
+    import ix as _ixm
+    ph = {'Odekake': (_ixm.K3_OK or [''])[0] or _im(od[0].get('im') if od else ''), 'Home & Land': '',  # 関東に街の写真が無い→家の絵の札
           'Shopping': kau[0] if kau else '', 'New Shops': _im(kq[0]['im']) if kq else ''}
     nm = {'Odekake': 'おでかけ', 'Home & Land': '家と土地', 'Shopping': 'おかいもの', 'New Shops': '開店・閉店'}
     out = []
@@ -395,9 +396,10 @@ def write(fname, url, title, cfg, data, js, desc):
     # 12/11 MENU は JS が描く＝HTML に a が無い → 全部の一覧への a を HTML のまま置く（関西 tools/shin/build.py と同じ）
     _nv = '<section class="ix nv" aria-label="ページの一覧"><details><summary>LIFE NOTE のページ一覧</summary><ul>' + ''.join(
         f'<li><a href="{u}">{html.escape(t)}</a></li>' for t, u in [['トップ', '/']] + [x[:2] for k in MENUS for x in MENUS[k]]) + '</ul></details></section>'
-    if url == "/": _nv = _nv_k3(data)  # 12/19 第3案の 8（関西 tools/shin/build.py と同じ）
     nm = "cover" if url == "/" else fname[:-5]
-    page = page.replace('<div id="app"></div>', '<div id="app">' + PRE(data) + '</div>' + IX(nm, data, S) + _nv, 1)
+    _ix = IX(nm, data, S)
+    if url == "/": _nv = _nv_k3(data)  # 12/19 第3案の 8（関西 tools/shin/build.py と同じ）
+    page = page.replace('<div id="app"></div>', '<div id="app">' + PRE(data) + '</div>' + _ix + _nv, 1)
     dst = os.path.join(S, fname)
     if os.path.exists(dst):
         old = open(dst, encoding="utf-8").read()
