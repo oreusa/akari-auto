@@ -1,4 +1,4 @@
-# HPの在庫（12/20 00:45 機械が数えた）
+# HPの在庫（12/20 04:19 機械が数えた）
 
 判定：× 神奈川のこれからがあと4件、埼玉のこれからがあと1件、茨城のこれからがあと2件、栃木のこれからがあと5件、群馬のこれからがあと2件、新しい施設（もうすぐ・できた）が関東であと20件
 
@@ -52,32 +52,32 @@
 
 ## 開けないリンク（直すか消す）
 
-- 戦国の関宿 無双之名地：https://maruchiba.jp/event/detail_13095.html（404）
 - ジオパーク巡回展 地球時間の旅：https://maruchiba.jp/event/detail_16063.html（404）
+- 戦国の関宿 無双之名地：https://maruchiba.jp/event/detail_13095.html（404）
 - 蜷川実花展 はじまりの光：https://www.city.kawaguchi.lg.jp/material/files/group/184/0803Release.pdf（404）
 - 秩父deワインフェア：https://www.seibu-leisure.co.jp/matsuri/info/chichibudewinefair/index.html（404）
 - Fly to the Moon: 月をめぐる5つの物語：https://www.haramuseum.or.jp/jp/arc/exhibition/2275/（URLError）
-- 偕楽園 もみじ谷ライトアップ：https://ibaraki-kairakuen.jp/news/detail?id=5899（404）
 - 小石川後楽園 深山光葉を楽しむ：https://www.tokyo-park.or.jp/special/koishikawa_lightingup/index.html（404）
+- 偕楽園 もみじ谷ライトアップ：https://ibaraki-kairakuen.jp/news/detail?id=5899（404）
 - さのあかり まちなか寺社の光：https://www.city.sano.lg.jp/miryokuhasshin/event/29076.html（404）
-- 第49回 八街市産業まつり：https://www.city.yachimata.lg.jp/soshiki/19/44995.html（404）
 - 2026にゃん、少し犬フェス：https://www.city.funabashi.lg.jp/shisetsu/toshokankominkan/0002/0003/0003/p149667.html（404）
+- 第49回 八街市産業まつり：https://www.city.yachimata.lg.jp/soshiki/19/44995.html（404）
 - 港町バル in クリスマスマーケット：https://www.choshikanko.com/event/0414/（404）
 - 国宝 動植綵絵 いろどりの世界：https://shozokan.nich.go.jp/exhibitions/grand-opening-2（URLError）
-- Ezy Roller（軽井沢おもちゃ王国）：https://www.omochaoukoku.com/karuizawa/event/ezy_roller/（URLError）
-- Crystal Garden 2026-2027（アイガーデンエア）：https://edmont.metropolitan.jp/topics/Crystalgarden2026-2027.html（URLError）
 - 都筑民家園 ひな祭りお茶会：https://tminkaen.org/events/event_6728?mc_id=4280（404）
 - チョット昔のお正月遊び：https://tminkaen.org/events/event_6722?cid=mc_mini_widget-2&dy=&mc_id=4276&month=9&yr=2026（404）
+- Crystal Garden 2026-2027（アイガーデンエア）：https://edmont.metropolitan.jp/topics/Crystalgarden2026-2027.html（URLError）
 - 放送30周年記念TVアニメ「名探偵コナン」展 横浜会場：https://l-tike.com/ntvzero/event/tvconanten-30th_yokohama.html（TimeoutError）
 - 皇室の至宝―美いづるところ：https://shozokan.nich.go.jp/feature/grand-opening/beauty/（URLError）
 - さいたま水族館 冬のイルミネーション：https://parks.or.jp/suizokukan/event/009/009401.html（404）
 - 玉原高原スノーシューハイク：https://event.montbell.jp/plan/disp_access.php?event_no=S10S02（URLError）
-- 行田くりすます・まーけっと：https://www.gyoda-kankoukyoukai.jp/33606（404）
-- ホテルグリーンプラザ軽井沢 あそぼっ!ランド：https://www.omochaoukoku.com/karuizawa/（URLError）
-- Let It Glow -A Winter Gift-：https://tokorozawa-sakuratown.com/event_all/lightup26.html（TimeoutError）
-- おひなさまと浮世絵の源氏絵：https://www.seikado.or.jp/exhibition/schedule/（URLError）
 - わたしの森のクリスマス：https://www.city.mito.lg.jp/site/shinrinkoen/136148.html（404）
+- 行田くりすます・まーけっと：https://www.gyoda-kankoukyoukai.jp/33606（404）
+- Let It Glow -A Winter Gift-：https://tokorozawa-sakuratown.com/event_all/lightup26.html（TimeoutError）
 - ところざわサクラタウン「クリスマスマルシェ」：https://tokorozawa-sakuratown.com/event_all/christmasmarche2026.html（ConnectionResetError）
+- おひなさまと浮世絵の源氏絵：https://www.seikado.or.jp/exhibition/schedule/（URLError）
+- 向島百花園 梅まつり：https://www.tokyo-park.or.jp/park/mukojima-hyakkaen/news/2026/umematsuri.html（TimeoutError）
+- おえかき凧をとばしちゃおう！：https://www.tokyo-park.or.jp/park/oizumi-chuo/news/2026/park_info_12.html（TimeoutError）
 - 西区キャンドルアート 2026：https://www.city.yokohama.lg.jp/nishi/event-bosyu/kanko/candle.html（404）
 
 ## 同じ物が2つ（1つ消す）

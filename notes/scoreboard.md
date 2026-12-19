@@ -189,7 +189,7 @@
 | 12-17 | 362 | 141 | card 59、direct 53、okaimono 28、okaibuy 1 |
 | 12-18 | 325 | 40 | direct 30、card 6、okaimono 4 |
 | 12-19 | 400 | 92 | direct 55、card 31、okaimono 6 |
-| 12-20 | 6 | 3 | card 3 |
+| 12-20 | 44 | 3 | card 3 |
 
 ## HPで押されたカード（7日の合計、多い順に15）
 | 欄｜名前 | 回数 |
