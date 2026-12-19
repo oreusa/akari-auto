@@ -13,7 +13,7 @@ ODE_NAV = lambda cur: [dict(n, **({"cur": 1} if n["href"] == cur else {})) for n
     {"t": "開催中", "ic": "now", "href": "/odekake"}, {"t": "今週末", "ic": "we", "href": "/odekake?w=we"},
     {"t": "いまから", "ic": "map", "href": "/ima"}, {"t": "泊まり", "ic": "inn", "href": "/tomari"}]]
 ALSO = [["関東のおでかけ・イベント", "/odekake"], ["関東のイルミネーション", "/illumination"], ["関東の紅葉", "/koyo"],
-        ["いまから行けるおでかけ", "/ima"], ["泊まりで行くおでかけ", "/tomari"], ["関東の初詣", "/hatsumode"], ["初売り・福袋2027", "/hatsuuri"]]
+        ["いまから行けるおでかけ", "/ima"], ["泊まりで行くおでかけ", "/tomari"], ["関東の初詣", "/hatsumode"], ["年末年始のごみ・役所", "/nenmatsu"], ["初売り・福袋2027", "/hatsuuri"]]
 # 泊まりで行く所：大きな街の真ん中（東京駅・新宿・横浜）から25km以上（scripts/kansai_yado.py の kanto と同じ）
 CENTERS, FAR_KM = [(35.6812, 139.7671), (35.6896, 139.7006), (35.4658, 139.6223)], 25
 
@@ -144,14 +144,14 @@ def build(write, cfg, IT, il, ky, ICONS, KINDS, R, S, TD, PREF, FULL, SLUG):
             except Exception as _e: print("年末年始の1件ページは作らない", repr(_e)); _dt = []
             if nm_ == "hatsuuri":
                 c = cfg("/okaimono"); c["menu"] = {"k": "Shopping", "items": [["初売り・福袋", "/hatsuuri", 1]]}
-                c["nav"] = [{"t": "おかいもの", "ic": "yen", "href": "/okaimono"}, {"t": "初売り", "ic": "now", "href": "/hatsuuri", "cur": 1}]  # 12/18 19:31 owner：年末年始・ごみの入口は外す
-                pg_.setdefault("also", [["関東の初詣", "/hatsumode"], ["日用品の値段くらべ", "/okaimono"], ["お得な物", "/otoku"]])
+                c["nav"] = [{"t": "おかいもの", "ic": "yen", "href": "/okaimono"}, {"t": "初売り", "ic": "now", "href": "/hatsuuri", "cur": 1}, {"t": "年末年始", "ic": "we", "href": "/nenmatsu"}]
+                pg_.setdefault("also", [["年末年始のごみ・役所", "/nenmatsu"], ["関東の初詣", "/hatsumode"], ["日用品の値段くらべ", "/okaimono"], ["お得な物", "/otoku"]])
                 write(nm_ + ".html", url_, ti_, c, {"items": its_, "icons": ICONS, "page": pg_}, "list", de_)
                 made.add(url_)
             else:
-                pg_.setdefault("also", {"christmas": [["クリスマスケーキ予約の締切", "/cake"], ["関東のイルミネーション", "/illumination"], ["関東のおでかけ・イベント", "/odekake"]],
-                                        "toshikoshi": [["関東の初詣", "/hatsumode"], ["クリスマスの催し", "/christmas"]],
-                                    "kawaru": [["関東の初詣", "/hatsumode"], ["関東のおでかけ・イベント", "/odekake"]],
+                pg_.setdefault("also", {"christmas": [["クリスマスケーキ予約の締切", "/cake"], ["関東のイルミネーション", "/illumination"], ["除夜の鐘・年越し", "/toshikoshi"], ["関東のおでかけ・イベント", "/odekake"]],
+                                        "toshikoshi": [["関東の初詣", "/hatsumode"], ["年末年始のごみ・役所", "/nenmatsu"], ["クリスマスの催し", "/christmas"]],
+                                    "kawaru": [["関東の初詣", "/hatsumode"], ["年末年始のごみ・役所", "/nenmatsu"], ["関東のおでかけ・イベント", "/odekake"]],
                                     "cake": [["クリスマスの催し", "/christmas"], ["クリスマスプレゼント", "/present"], ["関東のイルミネーション", "/illumination"]]}.get(nm_,
                                        [["初売り・福袋2027", "/hatsuuri"], ["関東の初詣", "/hatsumode"], ["関東のおでかけ・イベント", "/odekake"]]))
                 ode(nm_ + ".html", url_, ti_, de_, pg_, its_, url_)

@@ -115,8 +115,6 @@ def _kt_group(kt):
         m['a'] = "・".join(sorted({x['p'] for x in g}, key=[x['p'] for x in g].index))
         m['rows'] = [(['場所', '・'.join(f"{r}（{x['p']}）" for r, x in zip(rest, g))] if r0[0] == '場所' else r0) for r0 in a.get('rows', [])]
         m.pop('im', None); m.pop('cr', None); m.pop('cu', None)
-        # 12/18 P0（uiux 57）：まとめた1枚は1店のページにしか行けなかった→ v2 の一覧は g の1店ずつに戻す
-        m['g'] = [{k: x.get(k) for k in ('t', 'sp', 'p', 'a', 'd', 'id', 'w', 'bg', 'im') if x.get(k)} for x in g]
         out.append(m)
     return out
 
@@ -159,8 +157,6 @@ cm = open(os.path.join(S, "assets", "cardmark.js"), encoding="utf-8").read()
 ICONS = dict(re.findall(r"^(\w+):'(<[^']+)',?$", cm[cm.find("var I={"):cm.find("};", cm.find("var I={"))], re.M))
 RULES = re.findall(r"\[/(.+?)/(i?),'(\w+)'\]", cm[cm.find("var R=["):cm.find("var PCM")])
 def kind(*txt):
-    # 12/18 手本スレッドの確かめ：「ブーダン展 印象派の父 ─ 光を求めて」が題の「光」で光・イルミに入っていた → 題が「〇〇展」の物は展示
-    if txt and re.search(r"\S展(?:\s|　|$|[（(「『])", txt[0] or ""): return "art"
     for t in txt:
         for pat, fl, k in RULES:
             if re.search(pat.replace("\\/", "/"), t or "", re.I if fl else 0): return k
@@ -208,8 +204,6 @@ def items():
         v = byn.get(norm(name)) or byu.get(it.get("u")) or {}
         for k in ("im", "cr", "cu", "hk"):
             if v.get(k) and k not in it: it[k] = v[k]
-        if it.get("im") and KS_NG(it["im"], it.get("k", "")):
-            for _k in ("im", "cr", "cu"): it.pop(_k, None)
         if v.get("vn") and not it.get("v"): it["v"] = v["vn"]
         if it.get("im") in phh: it["th"] = phh[it["im"]]
         _oid = hashlib.md5(re.sub(r"\s+", "", name).encode()).hexdigest()[:8]  # 11/20 イルミ・紅葉のカードからも1件ページへ（関西の fin と同じ）
@@ -260,7 +254,7 @@ SEC = {"Odekake": "/odekake", "Home & Land": "/fudosan-list", "Shopping": "/okai
 # 11/20 owner「統一されてない・整理されてない」：MENU の項目と並び順は分野ごとにここ1か所だけ（関西 tools/shin/build.py の MENUS・skin.js と同じ形）
 MENUS = {
     "Odekake": [["関東おでかけ", "/odekake"], ["イルミネーション", "/illumination"], ["紅葉", "/koyo"], ["いまから行ける", "/ima"], ["泊まり", "/tomari"], ["初詣", "/hatsumode"], ["クリスマス", "/christmas"], ["ケーキ予約の締切", "/cake"], ["除夜の鐘・年越し", "/toshikoshi"]],
-    "Home & Land": [["家と土地の相場", "/fudosan-list"], ["地価ランキング", "/chika-kanto"], ["まちランキング", "/ranking"], ["家を売る前に", "/uru"], ["いくらで売れる？", "/ikura"], ["実家・空き家", "/jikka/"], ["解体の費用と補助金", "/kaitai"]],
+    "Home & Land": [["家と土地の相場", "/fudosan-list"], ["地価ランキング", "/chika-kanto"], ["まちランキング", "/ranking"], ["家を売る前に", "/uru"], ["いくらで売れる？", "/ikura"], ["実家・空き家", "/jikka/"], ["解体の費用と補助金", "/kaitai"], ["年末年始のごみ・役所", "/nenmatsu"]],
     "Shopping": [["日用品の値段くらべ", "/okaimono"], ["本当に安い？", "/nesage"], ["お得な物", "/otoku"], ["ふるさと納税", "/furusato"], ["初売り・福袋", "/hatsuuri"]],
     "New Shops": [["関東の開店・閉店", "/kaiten"]],
 }
@@ -296,22 +290,6 @@ def PHM(f):
         return _PM[f]
     except Exception:
         return _PM.get(f)
-# 12/19 手本「季節外れの写真」（関西 build.py KS_NG と同じ）→ 12〜2月は紅葉・新緑・花畑・夏空の写真をカードに使わない。光の催しの昼の写真は残す（関西の光の写真で夜は55枚中1枚だけ＝外すと段が字だけになる）。
-try: _KSNG = set(json.load(open(os.path.join(R, "scripts", "photo_ok.json"), encoding="utf-8")).get("kisetsu_ng", []))
-except Exception: _KSNG = set()
-def KS_NG(f, k=""):
-    if not f or "/" in f: return False
-    if f in _KSNG: return True
-    import datetime as _dt
-    if (_dt.datetime.utcnow() + _dt.timedelta(hours=9)).month not in (12, 1, 2): return False
-    m = PHM(f)
-    if not m or len(m) < 7: return False
-    nt = IS_NIGHT(m)
-    if k in ("koyo", "flower"): return True
-    if k != "xmas" and m[1] >= .35 and not nt: return True
-    if m[2] >= .25: return True
-    if m[6] >= .5 and m[2] >= .12: return True
-    return False
 # 11/21 写真の見た目の点（関西 tools/photo/best.py visual_im と同じ物差し・テーマなし）。data/photo_b.json にためる
 _PBF = os.path.join(R, "data", "photo_b.json")
 try: _PB = json.load(open(_PBF, encoding="utf-8"))
@@ -389,7 +367,7 @@ def write(fname, url, title, cfg, data, js, desc):
             .replace("__CV__", ver("shin.css")).replace("__JV__", ver("shin.js")).replace("__SV__", _sora_v()).replace("__PAGE__", js).replace("__PV__", ver(js + ".js")))
     # 11/20 検索の機械にも中身とリンクが見えるように、ページの下の「一覧」を HTML のまま（scripts/shin/ix.py・関西と同じ）
     # 12/11 MENU は JS が描く＝HTML に a が無い → 全部の一覧への a を HTML のまま置く（関西 tools/shin/build.py と同じ）
-    _nv = '<section class="ix nv" aria-label="ページの一覧"><details><summary>TOWN NOTE のページ一覧</summary><ul>' + ''.join(
+    _nv = '<section class="ix nv" aria-label="ページの一覧"><details><summary>LIFE NOTE のページ一覧</summary><ul>' + ''.join(
         f'<li><a href="{u}">{html.escape(t)}</a></li>' for t, u in [['トップ', '/']] + [x[:2] for k in MENUS for x in MENUS[k]]) + '</ul></details></section>'
     page = page.replace('<div id="app"></div>', '<div id="app">' + PRE(data) + '</div>' + IX(fname[:-5], data, S) + _nv, 1)
     dst = os.path.join(S, fname)
@@ -587,37 +565,14 @@ def docs():
         kc = {"nav": [{"t": "開店閉店", "ic": "now", "href": "/kaiten"}], "menu": {"k": "New Shops", "items": [["関東の開店・閉店", "/kaiten", 1]]},
               "foot": "日付・場所は各社の公式の発表をもとにしています。出かける前に公式の発表をご確認ください。"}
         import copy as _cp
-        # 12/17 手本の採点⑤：関東の1店のページに写真が無かった（関西は tools/shin/build.py の _kphoto で公式の発表の絵を題の下に入れている）→ 同じ決まりで入れる
-        _kp = {}
-        try:
-            sys.path.insert(0, os.path.join(R, "scripts"))
-            import kaiten as _K
-            import collections as _co2
-            _og = json.load(open(os.path.join(R, "data", "kaiten_ogp.json"), encoding="utf-8"))
-            _c2 = _co2.Counter(v.get("img") for v in _og.values() if isinstance(v, dict) and v.get("img"))
-            for _x in json.load(open(os.path.join(R, "data", "kaiten.json"), encoding="utf-8"))["items"]:
-                _v = _og.get(_x["u"]) or {}
-                _i = _v.get("img") if isinstance(_v, dict) else None
-                if _i and _c2[_i] < 2 and not re.search(r"/(common|shared|share|icon|logo)[^/]*/|/(shop|logo|default|noimage|no_image|ogp_comimg)[^/]*\.(png|jpe?g|webp|gif)(\?|$)", _i, re.I):
-                    _kp[_K.slug(_x) + ".html"] = (_i, _v.get("site") or "発表元", _x["u"])
-        except Exception as _e:
-            print("kaiten 1店の写真：読めない", repr(_e))
-        _kn = 0
         for f in sorted(os.listdir(kd)):
             if not re.match(r"^\d{8}-[0-9a-f]+\.html$", f): continue
-            p_ = os.path.join(kd, f)
-            if f in _kp:
-                _h = open(p_, encoding="utf-8").read()
-                if 'class="sp-ph"' not in _h and '<div class="sp-when"' in _h:
-                    _i, _st, _u = _kp[f]
-                    _h = _h.replace('<div class="sp-when"', f'<figure class="sp-ph"><img src="{html.escape(_i)}" alt="" fetchpriority="high" decoding="async"><figcaption> 写真：<a href="{html.escape(_u)}" target="_blank" rel="noopener">{html.escape(_st)}（公式の発表より）</a></figcaption></figure><div class="sp-when"', 1)
-                    open(p_, "w", encoding="utf-8").write(_h); _kn += 1
-            d = Y.shop(p_)
+            p_ = os.path.join(kd, f); d = Y.shop(p_)
             if not d: continue
             ti, de = Y.meta(p_)
             write("kaiten/" + f, "/kaiten/" + f[:-5], ti, _cp.deepcopy(kc), d, "doc", de)
             Y.keep_head(p_, p_); n += 1
-        print("kaiten 1店: 新しい形", n, "・公式の発表の写真を入れた", _kn)
+        print("kaiten 1店: 新しい形", n)
     except Exception as e:
         print("shin_kanto: 開店閉店の1店は前のまま", repr(e))
     # 11/23 買いまわり 1,000円ぽっきり（kaimawari.py が作った前のページ → 新しい土台。前のページは site/kyu/kaimawari.html＝関西も読む）
@@ -768,15 +723,12 @@ def main():
             d = re.sub(r"^[^。]{0,160}?(株式会社|有限会社|合同会社|グループ|ホールディングス)[^。]{0,160}?は、", "", d)
             if len(d) < 20: return ""
             out = ""
-            _NGZ = re.compile(r"求人|スタッフ(大)?募集|アルバイト|採用情報|一緒に働|システムメンテナンス|ご不便を?おかけ|ご迷惑を?おかけ")  # 12/18 見回り：公式の紹介文が求人の定型文（「アルバイト募集システムを停止」）＝kaiten.ptc と同じ言葉の文を外す
             for z in re.split(r"(?<=[。！!])", d):
-                if _NGZ.search(z): continue
                 if len(out) + len(z) > 110: break
                 out += z
-            if not out and _NGZ.search(d): return ""
             return (out or d[:100].rstrip("、 ") + "…").strip()
         kt = []
-        for x in sorted([x for x in K.items_all() if K.bucket(x)], key=lambda x: x["d"]):  # 12/17 1店ページと同じ行（関東の外の店・手の直しを入れた後）
+        for x in sorted([x for x in K.mclean_all(rd("data", "kaiten.json")["items"]) if K.bucket(x)], key=lambda x: x["d"]):
             b = K.bucket(x); g, _ = K.genre(x); h = K.hatsu(x); v = K.vphoto(x); d = datetime.date.fromisoformat(x["d"])
             lab = {"open": "開店", "pop": "期間限定", "close": "閉店"}[x["k"]]
             wd = "月火水木金土日"[d.weekday()]
