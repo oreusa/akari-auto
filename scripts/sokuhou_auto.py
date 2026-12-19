@@ -25,6 +25,18 @@ PREF = {"東京", "神奈川", "埼玉", "千葉", "茨城", "栃木", "群馬"}
 STATE = os.path.join(R, "state", "sokuhou_auto.json")
 
 
+
+def live_page(s):
+    """本番 https://kanto.townnote.app/kaiten/<slug> が 200 で開くか（届かない時は出さない側に倒す）"""
+    import urllib.request
+    try:
+        req = urllib.request.Request(f"https://kanto.townnote.app/kaiten/{s}", method="GET",
+                                     headers={"User-Agent": "townnote-sokuhou-check"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return r.status == 200
+    except Exception:
+        return False
+
 def load(p, d):
     try:
         with open(p, encoding="utf-8") as f:
@@ -115,6 +127,11 @@ def pick(now, posts, sent):
             continue
         s = slug(x)
         if s in sent or not os.path.exists(os.path.join(R, "site", "kaiten", s + ".html")):
+            continue
+        # 12/19 投稿スレッド：site/kaiten に古いファイルが残っていても本番は404のことがある（18:40 大空間の平屋展示場・yep's と同じ形）
+        # → 本番の1店ページが開くか（200）で見る。開かない店は速報にしない
+        if not live_page(s):
+            print(f"本番に1店ページが無いので出さない：/kaiten/{s}")
             continue
         if "/kaiten/" + s in seen or x["n"] in seen or x["n"].split()[0] in seen:
             continue
