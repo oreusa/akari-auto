@@ -339,6 +339,32 @@ def FIT(items, kind):
         b = PHB(it["im"])
         if b: it["vb"] = b
 
+def _nv_k3(data):
+    """12/19 owner「月に任せる」→ 第3案の 8：表紙の section.ix.nv を「INDEX／ページ一覧」の分野ごとのガラスの札4つ（写真44px＋分野名＋›・下に丸いボタン）。
+    /nenmatsu・/toshikoshi は出さない（12/18 owner「年末年始とかゴミとかいらない」）。ほかのリンクは全部残す"""
+    NO = {'/nenmatsu', '/toshikoshi'}
+    d = data if isinstance(data, dict) else {}
+    def _im(x):
+        x = str(x or '')
+        return x if (x.startswith('/') or x.startswith('http')) else ('/assets/ph/m/' + x if x else '')
+    od = ((d.get('od') or {}).get('ph') or [{}])
+    kau = [q.get('img') for q in ((d.get('kau') or {}).get('ks') or []) if q.get('img')]
+    kai = (d.get('kai') or {})
+    kq = [q for q in ([kai.get('x')] + list(kai.get('l') or [])) if isinstance(q, dict) and q.get('im')]
+    ph = {'Odekake': _im(od[0].get('im') if od else ''), 'Home & Land': '',  # 関東に街の写真が無い→家の絵の札
+          'Shopping': kau[0] if kau else '', 'New Shops': _im(kq[0]['im']) if kq else ''}
+    nm = {'Odekake': 'おでかけ', 'Home & Land': '家と土地', 'Shopping': 'おかいもの', 'New Shops': '開店・閉店'}
+    out = []
+    for k, items in MENUS.items():
+        top = items[0][1]
+        rest = [x for x in items[1:] if x[1] not in NO]
+        i = f'<img src="{html.escape(ph[k])}" alt="" loading="lazy" decoding="async" onerror="this.style.visibility=\'hidden\'">' if ph.get(k) else '<i class="k3ico"><svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></i>'
+        out.append(f'<div class="k3g k3gp"><a class="k3gh" href="{top}">{i}<b>{nm[k]}</b><span class="k3ch">›</span></a>'
+                   + (('<div class="k3chips">' + ''.join(f'<a href="{u}">{html.escape(t)}</a>' for t, u in rest) + '</div>') if rest else '') + '</div>')
+    return ('<section class="ix nv k3nv" aria-label="ページの一覧"><div class="k3h"><span class="k3eb">INDEX</span><h2>ページ一覧</h2></div>'
+            '<div class="k3grid">' + ''.join(out) + '</div></section>')
+
+
 def write(fname, url, title, cfg, data, js, desc):
     cfg["reg"] = REG
     if isinstance(data, dict) and isinstance(data.get("items"), list):
@@ -369,7 +395,9 @@ def write(fname, url, title, cfg, data, js, desc):
     # 12/11 MENU は JS が描く＝HTML に a が無い → 全部の一覧への a を HTML のまま置く（関西 tools/shin/build.py と同じ）
     _nv = '<section class="ix nv" aria-label="ページの一覧"><details><summary>LIFE NOTE のページ一覧</summary><ul>' + ''.join(
         f'<li><a href="{u}">{html.escape(t)}</a></li>' for t, u in [['トップ', '/']] + [x[:2] for k in MENUS for x in MENUS[k]]) + '</ul></details></section>'
-    page = page.replace('<div id="app"></div>', '<div id="app">' + PRE(data) + '</div>' + IX(fname[:-5], data, S) + _nv, 1)
+    if url == "/": _nv = _nv_k3(data)  # 12/19 第3案の 8（関西 tools/shin/build.py と同じ）
+    nm = "cover" if url == "/" else fname[:-5]
+    page = page.replace('<div id="app"></div>', '<div id="app">' + PRE(data) + '</div>' + IX(nm, data, S) + _nv, 1)
     dst = os.path.join(S, fname)
     if os.path.exists(dst):
         old = open(dst, encoding="utf-8").read()
