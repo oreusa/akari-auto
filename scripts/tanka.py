@@ -218,6 +218,24 @@ def brand_first(key, rows, n):
     a = [r for r in rows if r.get("bd")]
     return (a + [r for r in rows if r not in a])[:n]
 
+# 12/19 本番の全434品を1件ずつ見て見つけた混ざり（別の物）。名前にこの語があれば、その種類に入れない
+EXTRA_NG = {"miso": ("もつ煮", "モツ煮", "乾燥大豆", "有機栽培大豆", "トヨマサリ", "とよまさり", "ユキホマレ", "豆腐用"),
+            "amazake": ("酒粕", "酒かす", "ねり酒"), "dogtreat": ("冷凍", "鶏肉", "とり肉"), "paperplate": ("まな板",),
+            "mouthwash": ("ポンプ", "専用キャップ", "ロックキャップ"), "toiletclean": ("無香空間", "消臭ビーズ", "クエン酸", "カビ取り", "部屋用"),
+            "nuts": ("落花生", "らっかせい", "ピーナッツ(生)"), "x941b5b": ("ハンドタオル", "中判", "小判"),
+            "x8b933f": ("キーホルダー", "パーツ", "マグネット ピン", "ピン 20個"), "citric": ("サンザシ", "ドライフルーツ")}
+
+
+def bad_word(key, nm):
+    """その種類に入れない物か（理由。空なら入れてよい）。"""
+    if any(w in nm for w in EXTRA_NG.get(key, ())):
+        return "別の物"
+    if key == "conditioner" and "シャンプー" in nm:  # LUX シャンプーがコンディショナーに出ていた（シャンプーが先に書いてある物・セットは外す）
+        ps = [nm.find(w) for w in ("コンディショナー", "トリートメント") if w in nm]
+        if not ps or nm.find("シャンプー") < min(ps) or re.search(r"シャンプー\s*[&＆]", nm):
+            return "シャンプー"
+    return ""
+
 
 def must_ok(key, name):
     """名前に必ずある言葉（どれか1つ）。検索で別の物が混ざるため。"""
@@ -631,7 +649,7 @@ def fetch(cat):
             seen.add(code)
             n_all += 1
             name = it.get("itemName") or ""
-            if any(w in name for w in ng) or not must_ok(key, name):
+            if any(w in name for w in ng) or not must_ok(key, name) or bad_word(key, name):
                 continue
             am = amount(key, name)
             price = int(it.get("itemPrice") or 0)
@@ -647,7 +665,7 @@ def fetch(cat):
                 continue
             if not on_sale_now(it):  # 12/3 売上の調査 B2：楽天で「販売期間前」の物が最安に出て、今すぐ買えなかった
                 continue
-            rows.append({"name": short(name), "price": price, "per": round(per, 1), "amt": am[1],
+            rows.append({"name": short(name), "full": name[:200], "price": price, "per": round(per, 1), "amt": am[1],
                          "rc": int(it.get("reviewCount") or 0), "av": float(it.get("reviewAverage") or 0),
                          "shop": it.get("shopName") or "", "url": aff, "plain": item_page(it),
                          "img": lib._item_image(it), "bd": brand_of(key, name),
@@ -800,7 +818,7 @@ def yahoo_rows(cat):
     out, shops = [], set()
     for it in hits:
         name = it.get("name") or ""
-        if any(w in name for w in ng) or not must_ok(key, name):
+        if any(w in name for w in ng) or not must_ok(key, name) or bad_word(key, name):
             continue
         am = amount(key, name)
         price = int(it.get("price") or 0)
@@ -815,7 +833,7 @@ def yahoo_rows(cat):
         if not (lo <= per <= hi) or shop in shops:
             continue
         shops.add(shop)
-        out.append({"name": short(name), "price": price, "per": round(per, 1), "amt": am[1], "rc": rc, "av": av, "shop": shop, "bd": brand_of(key, name),
+        out.append({"name": short(name), "full": name[:200], "price": price, "per": round(per, 1), "amt": am[1], "rc": rc, "av": av, "shop": shop, "bd": brand_of(key, name),
                     "url": (it.get("url") or "") if VC_PID else ((MOSHIMO_YAHOO + urllib.parse.quote(it.get("url") or "", safe="")) if MOSHIMO_YAHOO else (it.get("url") or "")), "img": (it.get("image") or {}).get("medium") or ""})
     return brand_first(key, sorted(out, key=lambda r: r["per"]), 2)
 
@@ -961,6 +979,7 @@ def main():
     if cached and len(cached) >= 2:
         _ck = {c[0] for c in CATS}  # 12/18 止めた種類（okai_cats_extra の on:false）は前の結果からも外す（ゴミ袋が2枚出ていた）
         cats = [{"rmin": RMIN.get(c["key"], RMIN_NEW)} | c | {"yh": c.get("yahoo") or [], "amz": c.get("amazon") or []} for c in cached if c["key"] in _ck]
+        cats, _n = recheck_cats(cats)  # 12/19 前の結果も今の決まりで確かめ直す
         # 12/4 オーナー「お買い物21種類？少なすぎない？」→ 種類を足した時は、足した物だけすぐ楽天に聞く（10時間待たない）。
         #   その回に取れなかった物は、次の取り直しまで聞き直さない（tried）
         REDO, REDO_ID = {"powdermilk"}, "1218a"  # 12/18 粉ミルクの外す語（つよいこ・ステップ等）を足したので前の結果を捨てて聞き直す  # 12/4 本番で見つけた混ざり（粉末洗剤にオキシクリーン・歯間ブラシにフロス）  # 12/4 読みまちがい・0件を直した種類：前の結果を捨ててすぐ聞き直す（REDO_ID ごとに1回だけ）
@@ -981,46 +1000,110 @@ def main():
         open(os.path.join(site, f"{PAGE}.html"), "w", encoding="utf-8").write(render(cats, at))
         print(f"前の取り直し（{d['at']}）から10時間たっていないので、楽天を呼ばずに作った")
         return
-    for c in CATS:
+    # 12/19 楽天に使える時間（RAKUTEN_BUDGET 600秒）では84種類を1回で取り切れず、毎回「時間切れ」で 12/17 の結果のまま止まっていた。
+    #   → 前に取った時刻が古い種類から聞き、時間切れになったら、取れた種類は新しい値段・残りは前の結果（今の決まりで確かめ直した物）で作って保存する。
+    old_at, old_c = {}, {}
+    try:
+        d0 = json.load(open(os.path.join(ROOT, "data", "tanka.json"), encoding="utf-8"))
+        _clean_names(d0)
+        for c in d0["cats"]:
+            old_at[c["key"]] = c.get("at") or d0["at"]
+            old_c[c["key"]] = {"rmin": RMIN.get(c["key"], RMIN_NEW)} | c | {"yh": c.get("yahoo") or [], "amz": c.get("amazon") or []}
+    except Exception:
+        d0 = None
+    nowt = now.strftime("%Y-%m-%d %H:%M")
+    for c in sorted(CATS, key=lambda c: old_at.get(c[0], "")):
+        if lib.RAKUTEN_TRIP:
+            break
         r = one_cat(c, errs)
-        if r:
+        if r and not lib.RAKUTEN_TRIP:
+            r["at"] = nowt
             cats.append(r)
     print(json.dumps({"tanka": [(c["key"], c["seen"], c["read"], c["ok"], len(c["top"])) for c in cats], "errs": errs},
                      ensure_ascii=False))
-    if len(cats) < 2 or lib.RAKUTEN_TRIP:  # 少なすぎる時・楽天を途中でやめた時（12/17）は前のページを残す
-        # 12/18 22時 月：site/tanka.html はコミットしない（.gitignore）ので、Actions の新しい場所には「前のページ」が無く /tanka が404 になっていた。
-        #   前の data/tanka.json（確かめた時刻のまま）でページを作る
-        site = os.path.join(ROOT, "site")
-        if not os.path.exists(os.path.join(site, f"{PAGE}.html")):
-            try:
-                d = json.load(open(os.path.join(ROOT, "data", "tanka.json"), encoding="utf-8"))
-                _ck = {c[0] for c in CATS}
-                old = [{"rmin": RMIN.get(c["key"], RMIN_NEW)} | c | {"yh": c.get("yahoo") or [], "amz": c.get("amazon") or []} for c in d["cats"] if c["key"] in _ck]
-                if len(old) >= 2:
-                    os.makedirs(site, exist_ok=True)
-                    open(os.path.join(site, f"{PAGE}.html"), "w", encoding="utf-8").write(render(old, datetime.strptime(d["at"], "%Y-%m-%d %H:%M").replace(tzinfo=JST)))
-                    print("楽天を途中でやめたので、前の取り直し（" + d["at"] + "）でページを作った")
-            except Exception as e:
-                print("前の data/tanka.json でページを作れない", repr(e))
+    if lib.RAKUTEN_TRIP and old_c:
+        got = {c["key"] for c in cats}
+        rest, _n = recheck_cats([old_c[k] for k in old_c if k not in got and any(k == c[0] for c in CATS)])
+        order = {c[0]: i for i, c in enumerate(CATS)}
+        cats = sorted(cats + rest, key=lambda c: order.get(c["key"], 999))
+        print(f"楽天が時間切れ：新しく取れた {len(got)} 種類＋前の結果 {len(rest)} 種類（確かめ直しで外した {_n} 件）")
+    if len(cats) < 2:
         return
+    oldest = min((c.get("at") or nowt) for c in cats)
+    at = datetime.strptime(oldest, "%Y-%m-%d %H:%M").replace(tzinfo=JST)
     site = os.path.join(ROOT, "site")
     os.makedirs(site, exist_ok=True)
-    open(os.path.join(site, f"{PAGE}.html"), "w", encoding="utf-8").write(render(cats, now))
-    save(cats, now)
+    open(os.path.join(site, f"{PAGE}.html"), "w", encoding="utf-8").write(render(cats, at))
+    save(cats, at)
 
 
 def save(cats, at, tried=None, redo=0):
     slim = [{k: c[k] for k in ("key", "title", "unit", "seen", "read", "ok", "avg")} | {"rmin": c.get("rmin", 1000)} |
-            {"top": [{k: r.get(k, "") for k in ("name", "price", "per", "amt", "rc", "av", "shop", "plain", "bd", "url", "img", "ship")} for r in c["top"]],
+            {"top": [{k: r.get(k, "") for k in ("name", "full", "price", "per", "amt", "rc", "av", "shop", "plain", "bd", "url", "img", "ship")} for r in c["top"]],
              "amazon": [{k: r.get(k, "") for k in ("asin", "name", "price", "per", "amt", "rc", "av", "url")} for r in c.get("amz", [])],
-             "yahoo": [{k: r.get(k, "") for k in ("name", "price", "per", "amt", "rc", "av", "shop", "bd", "url", "img")} for r in c.get("yh", [])]}
+             "yahoo": [{k: r.get(k, "") for k in ("name", "full", "price", "per", "amt", "rc", "av", "shop", "bd", "url", "img")} for r in c.get("yh", [])]}
             for c in cats]
+    for s, c in zip(slim, cats):
+        s["at"] = c.get("at") or at.strftime("%Y-%m-%d %H:%M")  # 12/19 種類ごとの取り直しの時刻（時間切れの回も取れた分だけ新しくする）
     o = {"at": at.strftime("%Y-%m-%d %H:%M"), "cats": slim}
     if tried:
         o["tried"] = tried
     if redo:
         o["redo"] = 1
     lib.save_json(os.path.join(ROOT, "data", "tanka.json"), o)
+
+# 12/19 owner「そのミスは絶対だめ意味無い確認しろ」（キッチンペーパー「1枚115円」）：
+#   楽天が時間切れの回は 12/17 の古い結果をそのまま出していて、後から足した読み方の直し・外す語が効いていなかった。
+#   前の結果を使う時も、今の決まり（外す語・必ずある語・選べる物・量の読み）で1件ずつ確かめ直し、合わない物は出さない。
+def recheck(key, r):
+    """前の回の1件が今の決まりで通るか。通らない時は理由（空なら通る）。"""
+    cat = next((c for c in CATS if c[0] == key), None)
+    if not cat:
+        return "止めた種類"
+    full = bool(r.get("full"))  # 前の回の物は名前が46字で切れている：「無い」で外すのは全文がある時だけ（ある語で外すのは切れていても確か）
+    nm = r.get("full") or r.get("name") or ""
+    if any(w in nm for w in cat[5]):
+        return "外す語"
+    bw = bad_word(key, nm)
+    if bw:
+        return bw
+    if full and not must_ok(key, nm):
+        return "必ずある語が無い"
+    if ambiguous(nm):
+        return "量や数を選べる"
+    if KIND.get(key) == "pcs" and re.search(r"\d+\s*組|[2２二]枚重ね", z2h(nm)):
+        return "組・重ねの物を枚で比べていた"
+    if full:
+        am = amount(key, nm)
+        if am is None:
+            return "今の読み方では量が読めない"
+        if am[1] != r.get("amt"):
+            return f"今の読み方では {am[1]}"
+    lo, hi = cat[6]
+    try:
+        if not (lo <= float(r.get("per") or 0) <= hi):
+            return "1単位の値段がありえない幅"
+    except Exception:
+        return "1単位の値段が読めない"
+    return ""
+
+
+def recheck_cats(cats):
+    """種類ごとに top・yahoo を確かめ直す。外した物は印字して残りだけにする（行は増やさない）。"""
+    n = 0
+    for c in cats:
+        for f in ("top", "yh"):
+            keep = []
+            for r in c.get(f) or []:
+                why = recheck(c["key"], r)
+                if why:
+                    n += 1
+                    print("!! おかいもの 読み直しで外した", c["key"], why, r.get("price"), r.get("amt"), (r.get("full") or r.get("name") or "")[:50])
+                else:
+                    keep.append(r)
+            if f in c:
+                c[f] = keep
+    return [c for c in cats if c.get("top")], n
 
 
 def one_cat(c, errs):

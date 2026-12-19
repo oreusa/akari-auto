@@ -181,6 +181,15 @@ def origin(name):
     return "・".join(sorted(got))
 
 
+def _recheck(k, t):
+    try:
+        import tanka
+        return tanka.recheck(k, t)
+    except Exception as e:  # 確かめられない時は出さない方へ倒さない（ページが空になる）が、印字して毎時の点検で拾う
+        print("!! おかいもの 確かめ直しが動かない", repr(e)[:80])
+        return ""
+
+
 def build():
     d = json.load(open(os.path.join(R, "data", "tanka.json"), encoding="utf-8"))
     try:
@@ -197,6 +206,10 @@ def build():
         for site, rows in (("楽天", c.get("top", [])), ("Yahoo!", c.get("yahoo", []))):
             for t in rows:
                 if not t.get("per") or not t.get("price"):
+                    continue
+                why = _recheck(k, t)  # 12/19 owner「そのミスは絶対だめ」：出す前に今の決まりで量の読みを確かめ直す（キッチンペーパー「1枚115円」）
+                if why:
+                    print("!! おかいもの 出す前に外した", k, why, t.get("price"), t.get("amt"), (t.get("full") or t.get("name") or "")[:50])
                     continue
                 url = t.get("url") or ""
                 if site == "Yahoo!" and not url:  # 前の回のデータには行き先が無い → 押せない物は出さない
