@@ -208,6 +208,8 @@ def items():
         v = byn.get(norm(name)) or byu.get(it.get("u")) or {}
         for k in ("im", "cr", "cu", "hk"):
             if v.get(k) and k not in it: it[k] = v[k]
+        if it.get("im") and KS_NG(it["im"], it.get("k", "")):
+            for _k in ("im", "cr", "cu"): it.pop(_k, None)
         if v.get("vn") and not it.get("v"): it["v"] = v["vn"]
         if it.get("im") in phh: it["th"] = phh[it["im"]]
         _oid = hashlib.md5(re.sub(r"\s+", "", name).encode()).hexdigest()[:8]  # 11/20 イルミ・紅葉のカードからも1件ページへ（関西の fin と同じ）
@@ -294,6 +296,22 @@ def PHM(f):
         return _PM[f]
     except Exception:
         return _PM.get(f)
+# 12/19 手本「季節外れの写真」（関西 build.py KS_NG と同じ）→ 12〜2月は紅葉・新緑・花畑・夏空の写真をカードに使わない。光の催しの昼の写真は残す（関西の光の写真で夜は55枚中1枚だけ＝外すと段が字だけになる）。
+try: _KSNG = set(json.load(open(os.path.join(R, "scripts", "photo_ok.json"), encoding="utf-8")).get("kisetsu_ng", []))
+except Exception: _KSNG = set()
+def KS_NG(f, k=""):
+    if not f or "/" in f: return False
+    if f in _KSNG: return True
+    import datetime as _dt
+    if (_dt.datetime.utcnow() + _dt.timedelta(hours=9)).month not in (12, 1, 2): return False
+    m = PHM(f)
+    if not m or len(m) < 7: return False
+    nt = IS_NIGHT(m)
+    if k in ("koyo", "flower"): return True
+    if k != "xmas" and m[1] >= .35 and not nt: return True
+    if m[2] >= .25: return True
+    if m[6] >= .5 and m[2] >= .12: return True
+    return False
 # 11/21 写真の見た目の点（関西 tools/photo/best.py visual_im と同じ物差し・テーマなし）。data/photo_b.json にためる
 _PBF = os.path.join(R, "data", "photo_b.json")
 try: _PB = json.load(open(_PBF, encoding="utf-8"))

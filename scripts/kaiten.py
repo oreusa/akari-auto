@@ -1009,6 +1009,9 @@ def items_all():
     items = [x for x in items if x.get("n") not in _out]
     # 12/18 海外の店（niko and ... マレーシア初出店が東京の開店に）：一覧・1店ページ・v2 の全部で外す（下の _KAIGAI と同じ式）
     items = [x for x in items if not _KAIGAI_ALL.search((x.get("n") or "") + " " + (x.get("pt") or ""))]
+    # 12/19 手本「開店にモデルハウス・展示場・スキー場の今季の営業開始が出ている」→ 店ではないので一覧・ホーム・1店ページの全部で外す
+    _NOTSHOP = re.compile(r"モデルハウス|モデル店|モデル棟|住宅展示場|展示場|分譲|マンションギャラリー|スキー場|スノーパーク|ゲレンデ|ホワイトピーク|今季の営業|シーズン営業")
+    items = [x for x in items if not _NOTSHOP.search((x.get("n") or "") + " " + (x.get("t") or "") + " " + (x.get("k") or ""))]
     # 12/12 Gemini の目（関西と同じ）：同じ日に手の行の店名が自動の行の題に入っていれば自動の行を落とす・リニューアルだけの発表は落とす・「総合店」だけの名前は題の「」から拾い直す
     _GENN = r"(総合|新|旗艦|本|直営)?店舗?|総合店|ショップ|ストア"
     _man = {}
