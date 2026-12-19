@@ -241,3 +241,5 @@ html.sk.svo:not(.nosora) h1:not(:has(+.svw)){padding-bottom:20px}
 
 /* 12/19 owner 16:31「ロゴの枠いらない・もう少し明るく・ホームだけで中途半端」→ 全ページのロゴを枠なしで明るく（昼だけ・shin.css と同じ） */
 html:not(.nt) #logo,html:not(.nt) img[src*="logo-s"]{filter:brightness(1.35) saturate(1.25) drop-shadow(0 0 1px rgba(255,255,255,.95)) drop-shadow(0 0 5px rgba(255,255,255,.85))}
+/* 12/19 owner「丸い台いらない」→ 夜も台の無いロゴ（shin.js・skin.js が夜も logo-s を使う）。明るさは昼より控えめ */
+html.nt #logo,html.nt img[src*="logo-s"]{filter:brightness(1.12) drop-shadow(0 0 3px rgba(255,255,255,.35))}
