@@ -503,6 +503,8 @@ def amount(cat, name):
         return _per_pack(t, g, 100, 30000, lambda a: f"{a / 1000:g}kg" if a >= 1000 else f"{a:g}g", 1000)
     if k in ("pcs", "hon", "ko"):
         w = {"pcs": "枚", "hon": "本", "ko": "個"}[k]
+        if k == "pcs" and re.search(r"\d+\s*組|[2２二]枚重ね", t):  # 12/19 夜：キッチンペーパー「2枚重ね200組×6個」を12枚と読み1枚115円と出していた（本当は1,200組）→ 組・重ねの物は枚で比べない
+            return None
         tot = re.findall(r"(?:合計|計)\s*(\d+)\s*" + w, t)
         if len(set(tot)) == 1:
             a = int(tot[0])
