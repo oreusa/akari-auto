@@ -211,7 +211,8 @@
 },
 "https://mitsui-shopping-park.com/lalaport/hiratsuka/openrenewal/3692337.html": {
 "desc": "",
-"img": "https://mitsui-shopping-park.com/lalaport/common/image/common/og-lalaport.jpg",
+"img": "",
+"shared": 1,
 "site": "ららぽーと湘南平塚",
 "tried": "2026-12-17"
 },
@@ -301,7 +302,8 @@
 },
 "https://mitsui-shopping-park.com/lalaport/tachikawa/openrenewal/3707193.html": {
 "desc": "",
-"img": "https://mitsui-shopping-park.com/lalaport/common/image/common/og-lalaport.jpg",
+"img": "",
+"shared": 1,
 "site": "ららぽーと立川立飛",
 "tried": "2026-12-17"
 },
@@ -465,7 +467,7 @@
 "img": "",
 "shared": 1,
 "site": "ららぽーと横浜",
-"tried": "2026-12-17"
+"tried": "2026-12-20"
 },
 "https://mitsui-shopping-park.com/lalaport/yokohama/openrenewal/3724067.html": {
 "desc": "",
@@ -557,6 +559,12 @@
 "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR T",
 "tried": "2026-12-18"
 },
+"https://prtimes.com/main/html/rd/p/000000547.000080252.html": {
+"desc": "株式会社いーふらんのプレスリリース（2026年12月20日 09時10分）【新店舗】高価買取おたからやが東京都狛江市の「Odakyu OX 狛江店」に進出！｜「高価買取おたからやOdakyu OX 狛江店」2026年12月14日（月）オープン！",
+"img": "https://prcdn.freetls.fastly.net/release_image/80252/547/80252-547-4a417a4ea152466c618be3e1928407fb-3900x2925.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+"site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR T",
+"tried": "2026-12-20"
+},
 "https://prtimes.com/main/html/rd/p/000000591.000013913.html": {
 "desc": "株式会社ダイナムのプレスリリース（2026年12月18日 12時00分）物価高の時代に、遊びながら生活必需品を獲得する新体験野菜・卵・イチゴなど生鮮品がクレーンゲームの景品に！スーパーマーケット型クレーンゲーム専門店が関東初出店「クレーンマート千葉四街道店」新規オープン",
 "img": "https://prcdn.freetls.fastly.net/release_image/13913/591/13913-591-9293694a803fc5393fa3b9deb0ece9af-1996x779.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
@@ -609,7 +617,7 @@
 "desc": "",
 "img": "",
 "site": "PR TIMES",
-"tried": "2026-12-17"
+"tried": "2026-12-20"
 },
 "https://prtimes.jp/main/html/rd/p/000000001.000193679.html": {
 "desc": "COZENE BASE合同会社のプレスリリース（2026年11月16日 10時28分）冷涼産地のワインとフレンチ出身シェフのビストロ料理 祐天寺「COZENE BASE（コジーンベース）」11月17日プレオープン、12月1日グランドオープン！",
