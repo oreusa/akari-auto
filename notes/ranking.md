@@ -1,6 +1,6 @@
 # 楽天の売れ筋（毎晩 scripts/ranking.py が作る）
 
-取った時刻：2026-12-20 21:30（日本時間）
+取った時刻：2026-12-21 02:27（日本時間）
 夜の回はPR・HP・ROOMの商品をまずここの◎（レビュー1,000件以上・★4.0以上・1,000〜5,000円）から選ぶ。○は条件を満たすが値段帯の外。×は使わない。順位が高い＝いま人が買っている。
 
 ## 総合（ランキング）
@@ -37,39 +37,39 @@
 29｜○｜|【Zoff 福袋2027 】〈27年1月上旬頃から順次発送〉ゾフ店舗で使える10,000｜6,600円｜1,166｜4.31｜https://item.rakuten.co.jp/zoff/lucky_bag_ec/
 30｜◎｜【大感謝祭 20%OFF 12/24 1:59まで】芋國屋 干し芋 訳あり 1kg 国産 ｜2,392円｜38,311｜4.56｜https://item.rakuten.co.jp/imokuniya/10000012/
 
-## 日用品雑貨（レビュー件数順（ランキングAPIが使えなかった））
+## 日用品雑貨（ランキング）
 
 順位｜印｜商品名｜税込｜レビュー｜★｜URL
-1｜○｜【1枚890円！20周年クーポン】 日本製 ホテルスタイルタオル ビッグフェイスタオル 【（上と同じ）｜980円｜118,621｜4.49｜https://item.rakuten.co.jp/toucher-home/10000264/
-2｜◎｜現在4年連続1位 創業48年日本自社工場開発生産 みてるちゃん 500万 5GHz ベビー｜3,980円｜50,930｜4.49｜https://item.rakuten.co.jp/wtw-cctv-camera/wtw-ipw108/
-3｜◎｜【50円OFFクーポン配布中】印鑑 はんこ 実印 銀行印 認印 黒水牛 高級もみ革印鑑ケー｜1,297円｜47,695｜4.60｜https://item.rakuten.co.jp/hankoya-shop/k-jituin/
-4｜○｜【20周年SALE 869円→特価790円】 日本製 ホテルスタイルタオル スタンダード ｜790円｜41,572｜4.50｜https://item.rakuten.co.jp/toucher-home/10000530/
-5｜◎｜本日限定 P20倍【 楽天1位 会話ができる 】防犯カメラ 見守りカメラ 500万画素 首｜3,280円｜36,576｜4.42｜https://item.rakuten.co.jp/secupcs/001-lc52/
-6｜○｜全11種類【 なのらぼ 足快バスマット 】日本製 珪藻土バスマット 珪藻土マット 足ふきマ｜7,480円｜29,457｜4.59｜https://item.rakuten.co.jp/yamayuu/ubs-1/
-7｜◎｜【エントリーで最大10万ポイントバック 3%OFFクーポン発行】【楽天ランキング入賞】シヤ｜1,200円｜28,802｜4.73｜https://item.rakuten.co.jp/ogawahan/10002465/
-8｜○｜【50円OFFクーポン配布中】印鑑・はんこ・銀行印・認印 おしゃれなマーブルカラー印鑑 全｜498円｜27,172｜4.60｜https://item.rakuten.co.jp/hankoya-shop/color-580/
-9｜○｜＼24日 1:59迄 クーポン利用で15%OFF！／ タオル ヘアドライタオル 0359 ｜880円｜26,923｜4.67｜https://item.rakuten.co.jp/soutowelshop/0359/
-10｜○｜【50円OFFクーポン配布中】印鑑 はんこ 実印 銀行印 認印 黒水牛 高級もみ皮印鑑ケー｜999円｜25,487｜4.53｜https://item.rakuten.co.jp/hankoya-shop/k-take-1023/
-11｜◎｜楽天1位【 フェイヴァ Ag銀イオン 風呂ふた 防カビプラス 】全13サイズ 奥行65～8｜3,988円｜24,506｜4.52｜https://item.rakuten.co.jp/yamayuu/tpr-403399-l15/
-12｜○｜特典あり《 アラミック 節水シャワーヘッド プロプレミアム 》Arromic 日本製 水圧｜6,160円｜22,458｜4.42｜https://item.rakuten.co.jp/bathroom/st-x3b/
-13｜◎｜【20周年SALE 4752円→特価3800円】 日本製 ホテルスタイルタオル ビッグフェ｜3,800円｜18,480｜4.52｜https://item.rakuten.co.jp/toucher-home/925619/
-14｜○｜【500円OFFクーポン★ポイント5倍】 印鑑 実印 はんこ 銀行印 認印 個人印鑑 黒水｜999円｜18,236｜4.54｜https://item.rakuten.co.jp/hankomaturi/1457238/
-15｜○｜印鑑 はんこ ジョインティ 回転式ネーム印 Jointy J9 キャップレス ネーム印 ゴ｜740円｜17,830｜4.50｜https://item.rakuten.co.jp/hankoya-shop/gomu-32/
-16｜◎｜シャチハタ キャップレス9 送料無料 印面付で即日使用可能 リニューアル 印鑑 認印 浸透｜1,200円｜17,631｜4.64｜https://item.rakuten.co.jp/online-kobo/sha-xl-cl/
-17｜◎｜【エントリーで最大10万ポイントバック 3%OFFクーポン発行】【楽天ランキング入賞】 【｜1,680円｜17,117｜4.81｜https://item.rakuten.co.jp/ogawahan/10002596/
-18｜◎｜サライウォーター2L 次亜塩素酸水 除菌 消臭【12/9リアルタイムランキング1位】次亜塩｜2,794円｜16,506｜4.60｜https://item.rakuten.co.jp/g-sarai/10000074/
-19｜◎｜シャチハタ 印鑑 シャチハタ キャップレス9 リール付き ストラップ 伸びる キーホルダー｜1,330円｜15,809｜4.67｜https://item.rakuten.co.jp/bugyo/b04-12-011/
-20｜◎｜【20周年SALE 5016円→特価4200円】 日本製 ホテルスタイルタオル バスタオル｜4,200円｜14,268｜4.40｜https://item.rakuten.co.jp/toucher-home/10000143/
-21｜◎｜【特価1848円→1690円】 日本製 【お値打ち】 フェイスタオル 4枚同色セット 【圧｜1,690円｜13,811｜4.32｜https://item.rakuten.co.jp/toucher-home/10000786/
-22｜◎｜ジェットストリーム 名入れ無料 ボールペン 名前入りボールペン 0.38mm 0.5mm ｜1,000円｜13,786｜4.78｜https://item.rakuten.co.jp/bugyo/b06-21-277/
-23｜◎｜12/19 20時からエントリーでP5倍！【待望のスモールサイズ新登場！】《楽天1位》【 ｜1,980円｜13,311｜4.68｜https://item.rakuten.co.jp/sinkatec/hu_shair_catcher/
-24｜○｜【Mofuwa】バスタオル セット 4枚 ヒアルロン酸配合でしっとり フェイスタオル マイ｜690円｜13,205｜4.65｜https://item.rakuten.co.jp/oflife/of01041/
-25｜◎｜【クーポン対象】ブックカバー サイズオーダー可「SION」名入れ 文庫 A5 単行本 新書｜1,490円｜13,121｜4.60｜https://item.rakuten.co.jp/tees-factory/sion_b_main/
-26｜◎｜【楽天6冠×レビュー13,000件超】★4.57 海外 変換プラグ 世界200カ国以上対応｜2,180円｜13,113｜4.57｜https://item.rakuten.co.jp/next-online/10000139/
-27｜○｜【楽天1位】【88%OFF⇒2,980円】シャワーヘッド マイクロナノバブル 90%節水シ｜5,960円｜12,904｜4.34｜https://item.rakuten.co.jp/tritre/ythuasa/
-28｜◎｜【LINE追加300円クーポン】トイレットペーパーホルダー おしゃれ 2連 ダブル アイア｜4,480円｜12,839｜4.63｜https://item.rakuten.co.jp/alamode/41-0380/
-29｜◎｜【500円OFFクーポン★ポイント5倍】 印鑑 実印 はんこ 【認印プレゼント】 銀行印 ｜1,290円｜11,513｜4.50｜https://item.rakuten.co.jp/hankomaturi/10044024/
-30｜◎｜【即納★大感謝祭 20%OFFcpあり！】【防臭袋全回数分付き】簡易トイレ 非常用トイレ ｜1,180円｜11,157｜4.56｜https://item.rakuten.co.jp/h2brothers/portabletoilet01/
+1｜×｜【最大40%オフクーポン★アフターセール】キッチンたわし ステンレスたわし ステンレスブラ（上と同じ）｜1,780円｜828｜4.53｜https://item.rakuten.co.jp/angelingg/ag-r-00190/
+2｜×｜【最大40%オフクーポン★アフターセール】水切りワイパー スクイージー ガラスワイパー ミ（上と同じ）｜1,000円｜555｜3.99｜https://item.rakuten.co.jp/angelingg/ag-r-00175/
+3｜◎｜12/19 20:00～【先着クーポンで50％OFF】楽天1位 滑らないハンガー スリム （上と同じ）｜1,680円｜1,507｜4.55｜https://item.rakuten.co.jp/eunicedress/euni-53/
+4｜×｜【12/19 20時～60％OFF★4時間限定クーポン】NISHIZARC 隙間掃除ブラシ（上と同じ）｜1,280円｜557｜4.55｜https://item.rakuten.co.jp/decori/y-600/
+5｜×｜シャワーヘッド スキンケア 節水 高洗浄力 手元止水 うるおい 美肌 ケア 汚れ 除去 6（上と同じ）｜9,080円｜663｜4.31｜https://item.rakuten.co.jp/exception5251/f-00096/
+6｜×｜【最大40%オフクーポン★アフターセール】マグネット 小物収納 ホルダー リモコンホルダー（上と同じ）｜1,000円｜417｜4.57｜https://item.rakuten.co.jp/angelingg/ag-r-00178/
+7｜◎｜【最大40%オフクーポン★アフターセール】ほこり取り スポンジ ダスタースポンジ ほこり取（上と同じ）｜1,280円｜1,504｜4.34｜https://item.rakuten.co.jp/angelingg/ag-r-00180/
+8｜◎｜【最大40%オフクーポン★アフターセール】吸盤フック 強力 おしゃれ 浴室 玄関 キッチン（上と同じ）｜1,280円｜2,083｜4.17｜https://item.rakuten.co.jp/angelingg/ag-r-00154/
+9｜◎｜【200枚限定★40%OFF 12/24 1:59迄】 最大1年保証 オート ソープディス（上と同じ）｜2,980円｜1,513｜4.51｜https://item.rakuten.co.jp/auc-risecreation/r0399/
+10｜×｜【予約】[ボンドロ最大57％OFF開催中]ボンボンドロップシール（アニマル）ハシビロコウ/（上と同じ）｜440円｜0｜0.00｜https://item.rakuten.co.jp/jewelie/jw169947095/
+11｜○｜【1種類を選べる】アタック 抗菌EX 洗濯洗剤 詰替 超特大サイズ 梱販売用(6袋入)【ア（上と同じ）｜6,171円｜4,368｜4.68｜https://item.rakuten.co.jp/rakuten24/404889/
+12｜×｜【最大40%オフクーポン★アフターセール】隙間ブラシ 掃除ブラシ すき間掃除ブラシ すきま（上と同じ）｜1,980円｜61｜4.64｜https://item.rakuten.co.jp/angelingg/ag-r-00187/
+13｜×｜「枚数限定」発売記念クーポンあり【楽天オリジナル】トイレットペーパー ダブル シングル 2（上と同じ）｜2,530円｜0｜0.00｜https://item.rakuten.co.jp/rakutenoriginal-daily/ro-dl-002/
+14｜×｜【200枚限定★50％OFFクーポン 12/19 20:00-12/20 23:59】 ＼（上と同じ）｜3,980円｜829｜4.60｜https://item.rakuten.co.jp/auc-risecreation/r0667/
+15｜○｜TVCM放送中【冬の乾燥に。浴びるだけで全身美容】 ReFa公式 リファ シャワーヘッド （上と同じ）｜30,000円｜1,642｜4.61｜https://item.rakuten.co.jp/mtgec-beauty/1579320101/
+16｜○｜半額！【COUPONで3,187円〜美容師監修＆99%塩素除去】 シャワーヘッド マイクロ（上と同じ）｜6,780円｜3,790｜4.51｜https://item.rakuten.co.jp/ennshopstore/b1hs13/
+17｜×｜【予約】[ボンドロ最大57％OFF開催中]しずくちゃん ボンボンドロップシール/うるおいち（上と同じ）｜550円｜0｜0.00｜https://item.rakuten.co.jp/jewelie/jw169947098/
+18｜○｜【1枚890円！20周年クーポン】 日本製 ホテルスタイルタオル ビッグフェイスタオル 【（上と同じ）｜980円｜118,615｜4.49｜https://item.rakuten.co.jp/toucher-home/10000264/
+19｜◎｜【50円OFFクーポン配布中】 ボールペン 名入れ無料 ジェットストリーム 4＆1 選べる｜1,000円｜8,946｜4.53｜https://item.rakuten.co.jp/hankoya-shop/jetstream-4105/
+20｜◎｜【楽天ランキング1位】滑らないハンガー 跡がつかない 即納 10〜50本セット ハンガーす｜3,980円｜1,490｜4.57｜https://item.rakuten.co.jp/exception5251/f-00010/
+21｜×｜業務用マルチクリーナー 500ml 掃除用 洗剤 清掃 キッチン 台所 油汚れ カーペット｜1,690円｜221｜4.33｜https://item.rakuten.co.jp/orbtech/a002/
+22｜◎｜【楽天ランキング1位】※即納 浴室ラック マグネット 収納 棚 バスルーム バスケット バ｜4,580円｜1,826｜4.42｜https://item.rakuten.co.jp/exception5251/f-00120/
+23｜×｜【クーポンで49％OFF】ソフトパックティッシュ まとめ買い 320枚160組 24パック｜3,980円｜40｜4.53｜https://item.rakuten.co.jp/eunicedress/euni-304/
+24｜○｜【12/19-24限定500円OFFクーポン】 ＼ 1年保証 ／ ソープディスペンサー ス｜5,990円｜2,015｜4.62｜https://item.rakuten.co.jp/e-kit/ek-sdp/
+25｜×｜【先着クーポンで44％OFF】楽天1位 ステンレス製 浴室ラック 浴室収納 バスラック バ｜3,880円｜589｜4.52｜https://item.rakuten.co.jp/eunicedress/euni-167/
+26｜×｜ハロー ソフトパックティシュ(150組×16個)【ハロー】｜1,280円｜840｜4.72｜https://item.rakuten.co.jp/rakuten24/4582699252152/
+27｜×｜「枚数限定」発売記念クーポンあり【楽天オリジナル】ティッシュペーパー ソフトパックティッシ｜2,530円｜0｜0.00｜https://item.rakuten.co.jp/rakutenoriginal-daily/ro-dl-003/
+28｜×｜【30％OFFクーポン 12/24 1:59迄】 収納力アップハンガー 2本セット ハンガ｜2,680円｜404｜4.52｜https://item.rakuten.co.jp/auc-risecreation/r0861/
+29｜×｜アズマ工業 アズマジック 浴室用 ソフトブラシ BT763｜1,790円｜1｜5.00｜https://item.rakuten.co.jp/cocodecow/r435nr/
+30｜◎｜【マラソン開催中】10%OFF＋ポイント最大 5 倍 12/24 01:59 まで！【FU｜1,040円｜5,630｜4.63｜https://item.rakuten.co.jp/kiroran/dl-xmt/
 
 ## 食品（ランキング）
 
@@ -294,7 +294,6 @@
 14｜×｜＼口臭予防1位／【公式】医薬部外品 メディカルブレス 口臭除去タブレット 口臭ケア サプリ｜2,280円｜753｜4.48｜https://item.rakuten.co.jp/medicalbreathshop/mbtb001/
 15｜×｜《感謝祭期間特典付き》3か月集中セット【公式】 MiiS ミーズ ホワイトルミナドロップ ｜10,400円｜587｜4.26｜https://item.rakuten.co.jp/miis/jel-starter/
 16｜×｜[2個購入で+1個プレゼント25日23:59マデ]【公式】Teaflex ティーフレックス｜7,962円｜93｜3.90｜https://item.rakuten.co.jp/endeavour/tfx001-2buy/
-17｜×｜★即納楽天1位★正規品保証★Crest 3D White Whitening クレスト ホ｜1,180円｜50｜4.84｜https://item.rakuten.co.jp/nandemoaruyasan/yt-2027/
 18｜◎｜[エントリー最大P23倍20日23:59マデ]【公式】Teaflex ティーフレックス グ｜2,376円｜5,355｜4.49｜https://item.rakuten.co.jp/endeavour/tfx001/
 19｜◎｜機能性表示食品 ダイエットコーヒー 楽天ランキング1位獲得!【公式】スリモアコーヒー スリ｜4,968円｜1,399｜4.12｜https://item.rakuten.co.jp/shinnihonseiyaku/slimorecoffee/
 20｜◎｜＼ランキング1位・クーポンで15%OFF／アイマスク 充電式 ホットアイマスク 繰り返し使｜4,280円｜2,819｜4.54｜https://item.rakuten.co.jp/salua-eyemaskstore/10000000/
