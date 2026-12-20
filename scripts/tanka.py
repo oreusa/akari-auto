@@ -1012,7 +1012,7 @@ def main():
     except Exception:
         d0 = None
     nowt = now.strftime("%Y-%m-%d %H:%M")
-    for c in sorted(CATS, key=lambda c: old_at.get(c[0], "")):
+    for c in sorted(CATS, key=lambda c: old_at.get(c[0], "9999")):  # 12/20 前に一度も取れていない種類（語が楽天で通らない等）が毎回先頭で時間を食い、残り77種類が27時間古いままだった → 取れていない種類は最後
         if lib.RAKUTEN_TRIP:
             break
         r = one_cat(c, errs)
