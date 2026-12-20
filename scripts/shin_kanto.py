@@ -209,6 +209,11 @@ def items():
         _oid = hashlib.md5(re.sub(r"\s+", "", name).encode()).hexdigest()[:8]  # 11/20 イルミ・紅葉のカードからも1件ページへ（関西の fin と同じ）
         if "o" not in it and _oid in opages: it["o"] = _oid
         g = None
+        if pl and it.get("a") == it.get("v"):  # 12/20 owner「やって」（カードに市）：住所の欄が会場名だけ → 位置を調べた時の鍵に市があれば「千葉県柏市」の形で入れる（無ければ入れない・推測しない）
+            for gk in geo:
+                if gk.startswith(f"{it['p']}｜{pl} "):
+                    mc = re.search(r"(東京都|神奈川県|千葉県|埼玉県|茨城県|栃木県|群馬県)(.{1,5}?[市区町村])$", gk)
+                    if mc and mc.group(1).startswith(it["p"]): it["a"] = mc.group(1) + mc.group(2); break
         if pl:
             g = geo.get(f"{it['p']}｜{pl} {it['p']}") or next((gv for gk, gv in geo.items() if gk.startswith(f"{it['p']}｜{pl}")), None)
         if g and g[0] is not None:
