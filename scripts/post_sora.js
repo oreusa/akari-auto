@@ -202,4 +202,4 @@ async function render(specs){fs.mkdirSync(OUT,{recursive:true});
 module.exports={render,HTML,SKHTML};
 // 12/20〜 spec に nw（map・dots・data・photo・mosaic）がある行は post_news.js（TOWN NOTE NEWS の形）で描く
 if(require.main===module||process.env.SORA_RUN==='1'){const A=[].concat(JSON.parse(fs.readFileSync(process.argv[2],'utf8')));const nw=A.filter(x=>x.nw),rest=A.filter(x=>!x.nw);
- (async()=>{if(rest.length)await render(rest);if(nw.length)await require('./post_news.js').render(nw)})()}
+ (async()=>{if(rest.length)await render(rest);if(nw.length)await require('./post_news2.js').render(nw)})()}
