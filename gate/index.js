@@ -105,7 +105,7 @@ a.c:hover::after,a.c.on::after{opacity:1}a.c:active{transform:scale(.985)}
 <p class="lead">関西と関東の、おでかけと暮らしのノート</p>
 <a class="c" href="https://kansai.townnote.app/"><div class="t"><small><i style="background:#F2A65A"></i>KANSAI</small><b>関西 TOWN NOTE</b><span>大阪・京都・兵庫・奈良・滋賀・和歌山</span></div><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 9h10M10 5l4 4-4 4"/></svg></a>
 <a class="c" href="https://kanto.townnote.app/"><div class="t"><small><i style="background:#7FA7F0"></i>KANTO</small><b>関東 LIFE NOTE</b><span>東京・神奈川・埼玉・千葉・北関東</span></div><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 9h10M10 5l4 4-4 4"/></svg></a>
-<p class="ft">EVENTS ・ HOMES ・ NEW SHOPS</p>
+
 <!--WK-->
 </div></main>
 <script>
@@ -159,9 +159,9 @@ async function weekly() {
       return '<section class="sec"><div class="sh"><div><small><i style="background:' + dot + '"></i>' + en + '</small><h2>' + name + '</h2></div><a href="' + H + '/">開く →</a></div>' +
         '<div class="st"><div><b>' + od.length + '</b><span>おでかけ・イベント</span></div><div><b>' + kt.length + '</b><span>これから開くお店</span></div></div>' +
         (ph.length ? '<div class="rail">' + ph.map(x => '<a class="pc" href="' + H + '/o/' + esc(x.o) + '"><img src="' + H + '/assets/ph/m/' + esc(x.im) + '" alt="" loading="lazy" decoding="async"><div><em>' + (x.e === td ? 'きょうまで' : md(x.e) + 'まで') + '</em><b>' + esc(x.t) + '</b><span>' + esc(x.v || x.a || x.p) + '</span></div></a>').join('') + '</div>' : '') +
-        (kt.length ? '<div class="gl"><h3>NEW SHOPS · これから開くお店</h3>' + kt.slice(0, 6).map(x => { const m = (x[2] || '').match(/(\d{1,2}\/\d{1,2})/); const c = (x[2] || '').split('・').pop(); return '<a class="r" href="' + H + esc(x[3]) + '"><time>' + (m ? m[1] : '近日') + '</time><span>' + esc(x[1]) + '<small>' + esc(c) + '</small></span></a>'; }).join('') + '</div>' : '') +
+        (kt.length ? '<div class="gl"><h3>NEW SHOPS · これから開くお店</h3>' + kt.slice(0, 6).map(x => { const m = (x[2] || '').match(/(\d{1,2}\/\d{1,2})/); const c = (x[2] || '').split('・').pop(); return '<a class="r" href="' + H + esc(x[3]) + '"><time>' + (m ? (m[1] === md(td) ? 'きょう' : m[1]) : '近日') + '</time><span>' + esc(x[1]) + '<small>' + esc(c) + '</small></span></a>'; }).join('') + '</div>' : '') +
         (mc.length >= 3 ? '<div class="gl"><h3>LAND PRICE · 地価が上がった街（前の年と比べて）</h3><div class="ch">' + mc.slice(0, 3).map(x => '<a href="' + H + esc(x[3]) + '">' + esc(x[1]) + '<b>' + pct(x).toFixed(1).replace(/^(\d)/, '+$1') + '%</b></a>').join('') + '</div></div>' : '') +
-        '<p class="ab" style="margin-top:14px">' + area + '</p></section>';
+        '</section>';
     } catch (e) { return ''; }
   };
   const [a, b] = await Promise.all([part('kansai.townnote.app', MAP['kansai.townnote.app'], '関西 TOWN NOTE', '大阪・京都・兵庫・奈良・滋賀・和歌山', '#F2A65A', 'KANSAI'), part('kanto.townnote.app', MAP['kanto.townnote.app'], '関東 LIFE NOTE', '東京・神奈川・埼玉・千葉・茨城・栃木・群馬', '#7FA7F0', 'KANTO')]);
