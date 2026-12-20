@@ -1027,8 +1027,8 @@ def main():
         order = {c[0]: i for i, c in enumerate(CATS)}
         cats = sorted(cats + rest, key=lambda c: order.get(c["key"], 999))
         print(f"楽天が時間切れ：新しく取れた {len(got)} 種類＋前の結果 {len(rest)} 種類（確かめ直しで外した {_n} 件）")
-    # 12/20 楽天で取れなくなった種類（キュレル ローションなど）が前の結果のまま残り、ページ全体の「値段の時刻」を古くしていた → 36時間より古い種類は出さない
-    _lim = (now - timedelta(hours=36)).strftime("%Y-%m-%d %H:%M")
+    # 12/20 楽天で取れなくなった種類（キュレル ローションなど）が前の結果のまま残り、ページ全体の「値段の時刻」を古くしていた → 24時間より古い種類は出さない（毎時の見張りは26時間で×）
+    _lim = (now - timedelta(hours=24)).strftime("%Y-%m-%d %H:%M")
     _old = [c["key"] for c in cats if (c.get("at") or nowt) < _lim]
     if _old:
         print("古いので外した種類", _old)
