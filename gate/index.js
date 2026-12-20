@@ -108,20 +108,28 @@ async function up5(f, again) {
 // 12/6 AdSense の審査は townnote.app（この入口）で受けている。入口がリンク2つだけ（字が少ない）だと「中身が少ない」と見られやすい
 // → 関西・関東のトップの「今週のまとめ」（HTML の字・毎日更新）を取り込んで入口にも出す。1時間ためておく（Pages への取りに行きは1時間に2回まで）
 async function weekly() {
-  const ck = new Request('https://townnote.app/__wk_v1');
+  const ck = new Request('https://townnote.app/__wk_v2');
   try { const hit = await caches.default.match(ck); if (hit) return await hit.text(); } catch (e) {}
-  const part = async (host, up, name) => {
+  // 12/20 AdSense「有用性の低いコンテンツ」で不合格（owner 21:25）。トップに ix wk の段が無くなり入口がボタン2つだけに戻っていた
+  // → 各サイトの /shin/q.json（毎日の組み立てで作る検索の表）から、開催中のおでかけ・これから開く店・地価の動いた街を字で出す
+  const esc = t => String(t == null ? '' : t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const part = async (host, up, name, area) => {
     try {
-      const r = await fetch('https://' + up + '/', { headers: { 'x-tn-host': host } });
+      const r = await fetch('https://' + up + '/shin/q.json', { headers: { 'x-tn-host': host } });
       if (!r.ok) return '';
-      const t = await r.text();
-      const m = t.match(/<section class="ix wk"[\s\S]*?<\/section>/);
-      if (!m) return '';
-      return '<h2>' + name + '</h2>' + m[0].replace(/href="\//g, 'href="https://' + host + '/').replace('<section class="ix wk"', '<section class="wk"');
+      const d = await r.json(), q = d.q || [];
+      const li = (L, n) => L.slice(0, n).map(x => '<li><a href="https://' + host + esc(x[3]) + '">' + esc(x[1]) + '</a><span>' + esc(x[2]) + '</span></li>').join('');
+      const od = q.filter(x => x[0] === 'o'), kt = q.filter(x => x[0] === 'k' && /これから開く/.test(x[2] || '')), mc = q.filter(x => x[0] === 'm' && /\+\d/.test(x[2] || ''));
+      mc.sort((x, y) => parseFloat((y[2].match(/([+-][\d.]+)%/) || [0, 0])[1]) - parseFloat((x[2].match(/([+-][\d.]+)%/) || [0, 0])[1]));
+      if (!od.length && !kt.length) return '';
+      return '<section class="wk"><h2>' + name + '</h2><p>' + area + '。' + (d.td ? esc(d.td.replace(/^(\d+)-0?(\d+)-0?(\d+)$/, '$1年$2月$3日')) + 'の時点で、' : '') + 'おでかけ・イベント ' + od.length + '件、これから開くお店 ' + kt.length + '件を載せています。</p>' +
+        (od.length ? '<h3>開催中・もうすぐ始まるおでかけ</h3><ul>' + li(od, 12) + '</ul><p><a href="https://' + host + '/odekake">おでかけを全部見る（' + od.length + '件）</a></p>' : '') +
+        (kt.length ? '<h3>これから開くお店</h3><ul>' + li(kt, 8) + '</ul><p><a href="https://' + host + '/kaiten">開店・閉店のニュースを見る</a></p>' : '') +
+        (mc.length ? '<h3>地価が上がった街（前の年と比べて）</h3><ul>' + li(mc, 5) + '</ul>' : '') + '</section>';
     } catch (e) { return ''; }
   };
-  const [a, b] = await Promise.all([part('kansai.townnote.app', MAP['kansai.townnote.app'], '関西 TOWN NOTE'), part('kanto.townnote.app', MAP['kanto.townnote.app'], '関東 LIFE NOTE')]);
-  const html = (a || b) ? '<div class="wk2"><p class="ab">TOWN NOTE は、関西と関東の街を調べて、開催中のおでかけ・イベント、もうすぐ開くお店、街の地価と家の値段、日用品の値段を、公式の発表と数字でまとめているサイトです。毎日更新しています。</p>' + a + b + '</div>' : '';
+  const [a, b] = await Promise.all([part('kansai.townnote.app', MAP['kansai.townnote.app'], '関西 TOWN NOTE', '大阪・京都・兵庫・奈良・滋賀・和歌山'), part('kanto.townnote.app', MAP['kanto.townnote.app'], '関東 LIFE NOTE', '東京・神奈川・埼玉・千葉・茨城・栃木・群馬')]);
+  const html = (a || b) ? '<div class="wk2"><p class="ab">TOWN NOTE は、関西と関東の街を調べて、開催中のおでかけ・イベント、もうすぐ開くお店、街の地価と家の値段、日用品の値段を、公式の発表と数字でまとめているサイトです。毎日更新しています。</p><h2>このサイトの作り方</h2><p>催しやお店は、主催者・施設・自治体・お店の公式の発表を1件ずつ確かめてから載せ、日付・時間・料金・場所を公式と同じ形で書きます。終わった催しは毎日外し、中止や変更が分かった時はすぐ直します。地価は国の地価公示（都府県の発表）、日用品の値段は通販の送料込みの値段を1個・1kg あたりに直して比べています。一部のページには通販の紹介リンク（アフィリエイト）があり、そのページに書いています。</p>' + a + b + '<p class="ab"><a href="https://kansai.townnote.app/about">運営者について</a>・<a href="https://kansai.townnote.app/privacy">プライバシーポリシー</a>・<a href="https://kansai.townnote.app/contact">お問い合わせ</a></p></div>' : '';
   if (html) { try { await caches.default.put(ck, new Response(html, { headers: { 'cache-control': 'public, max-age=3600' } })); } catch (e) {} }
   return html;
 }
