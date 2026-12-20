@@ -64,9 +64,38 @@ a.c:hover::after,a.c.on::after{opacity:1}a.c:active{transform:scale(.985)}
 .tg{position:fixed;z-index:2;top:max(16px,env(safe-area-inset-top));right:16px;display:flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--card);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:var(--sub);font:inherit;font-size:12px;letter-spacing:.1em;border-radius:999px;padding:7px 12px;cursor:pointer}
 .tg svg{width:14px;height:14px}
 .ft{margin-top:34px;text-align:center;font-size:11px;letter-spacing:.2em;color:var(--sub);font-weight:300}
-.wk2{margin:34px 0 0;text-align:left;font-size:14px;line-height:1.75}.wk2 h2{font-size:17px;font-weight:600;margin:26px 0 6px;letter-spacing:.04em}.wk2 .ab{color:var(--sub);margin:0 0 6px}
-.wk2 summary{cursor:pointer;font-weight:600;padding:10px 0;border-top:1px solid var(--line)}.wk2 h3{font-size:15px;margin:16px 0 2px}.wk2 p{margin:0 0 6px;color:var(--sub);font-size:13px}
-.wk2 ul{margin:0;padding:0 0 0 1.1em}.wk2 li{margin:0 0 6px}.wk2 li a{color:var(--ink);font-weight:600}.wk2 li span{display:block;color:var(--sub);font-size:12.5px}
+/* 12/20 23:14 owner「もっとお洒落に」：入口の中身を写真のカードと大きな細い数字に（文字の箇条書きをやめた） */
+.wk2{margin:56px 0 0;text-align:left}
+.ab{margin:0 0 8px;text-align:center;font-size:13px;line-height:1.9;font-weight:300;color:var(--sub);letter-spacing:.04em}
+.sec{margin:56px 0 0}
+.sh{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:0 0 18px}
+.sh small{display:block;font-size:10.5px;font-weight:500;letter-spacing:.28em;color:var(--sub);margin-bottom:8px}.sh small i{display:inline-block;width:6px;height:6px;border-radius:50%;margin-right:8px;vertical-align:1px}
+.sh h2{margin:0;font-weight:300;font-size:24px;letter-spacing:.08em;line-height:1.2}
+.sh a{flex:none;font-size:12px;color:var(--sub);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:7px 12px;letter-spacing:.06em}
+.st{display:flex;gap:10px;margin:0 0 18px}
+.st div{flex:1;padding:14px 16px;border-radius:18px;background:var(--card);border:1px solid var(--edge);box-shadow:var(--sh)}
+.st b{display:block;font-weight:200;font-size:34px;line-height:1;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.st span{display:block;margin-top:6px;font-size:11.5px;color:var(--sub);letter-spacing:.06em}
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;margin:0 -20px;padding:2px 20px 10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}.rail::-webkit-scrollbar{display:none}
+.pc{position:relative;flex:0 0 68%;max-width:280px;aspect-ratio:4/5;border-radius:22px;overflow:hidden;scroll-snap-align:start;color:#fff;text-decoration:none;background:#ccd;box-shadow:0 12px 30px rgba(20,24,40,.14)}
+.pc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pc::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.66),rgba(0,0,0,.08) 55%,transparent)}
+.pc div{position:absolute;left:14px;right:14px;bottom:14px;z-index:1}
+.pc em{display:inline-block;font-style:normal;font-size:11px;font-weight:600;padding:3px 9px;border-radius:999px;background:rgba(255,255,255,.92);color:#1d2433;margin-bottom:8px}
+.pc b{display:block;font-size:16px;font-weight:600;line-height:1.35;letter-spacing:.02em;text-shadow:0 1px 8px rgba(0,0,0,.3)}
+.pc span{display:block;margin-top:4px;font-size:12px;opacity:.85}
+.gl{margin:14px 0 0;border-radius:20px;background:var(--card);border:1px solid var(--edge);box-shadow:var(--sh);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);overflow:hidden}
+.gl h3{margin:0;padding:16px 18px 6px;font-size:11px;font-weight:500;letter-spacing:.24em;color:var(--sub)}
+.gl a.r{display:flex;align-items:center;gap:12px;padding:12px 18px;border-top:1px solid var(--line);color:inherit;text-decoration:none;font-size:14px}
+.gl a.r:first-of-type{border-top:0}
+.gl a.r time{flex:none;min-width:52px;text-align:center;font-size:12px;font-weight:600;padding:4px 0;border-radius:10px;background:rgba(127,167,240,.14);font-variant-numeric:tabular-nums}
+.gl a.r span{flex:1;min-width:0;line-height:1.4}.gl a.r small{display:block;font-size:11.5px;color:var(--sub)}
+.ch{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:6px 14px 16px}
+.ch a{display:block;padding:12px 10px;border-radius:14px;border:1px solid var(--line);text-decoration:none;color:inherit;font-size:11.5px;line-height:1.35}
+.ch a b{display:block;font-weight:200;font-size:22px;color:#E0644A;margin-top:4px;font-variant-numeric:tabular-nums}
+.ed{margin:56px 0 0;padding:20px;border-radius:20px;background:var(--card);border:1px solid var(--edge);font-size:12.5px;line-height:1.9;color:var(--sub)}
+.ed h2{margin:0 0 8px;font-size:11px;font-weight:500;letter-spacing:.24em;color:var(--sub)}
+.ed p{margin:0}.lk{margin:22px 0 0;text-align:center;font-size:12px;letter-spacing:.08em}.lk a{color:var(--sub);text-decoration:none;margin:0 8px}
 </style></head><body>
 <div class="au" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div id="sky" aria-hidden="true"><canvas></canvas></div>
 <button class="tg" type="button" aria-label="昼と夜を切り替える"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M13 9.5A5.5 5.5 0 0 1 6.5 3a5.5 5.5 0 1 0 6.5 6.5z"/></svg><span>夜</span></button>
@@ -108,28 +137,35 @@ async function up5(f, again) {
 // 12/6 AdSense の審査は townnote.app（この入口）で受けている。入口がリンク2つだけ（字が少ない）だと「中身が少ない」と見られやすい
 // → 関西・関東のトップの「今週のまとめ」（HTML の字・毎日更新）を取り込んで入口にも出す。1時間ためておく（Pages への取りに行きは1時間に2回まで）
 async function weekly() {
-  const ck = new Request('https://townnote.app/__wk_v2');
+  const ck = new Request('https://townnote.app/__wk_v3');
   try { const hit = await caches.default.match(ck); if (hit) return await hit.text(); } catch (e) {}
   // 12/20 AdSense「有用性の低いコンテンツ」で不合格（owner 21:25）。トップに ix wk の段が無くなり入口がボタン2つだけに戻っていた
   // → 各サイトの /shin/q.json（毎日の組み立てで作る検索の表）から、開催中のおでかけ・これから開く店・地価の動いた街を字で出す
   const esc = t => String(t == null ? '' : t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const part = async (host, up, name, area) => {
+  const part = async (host, up, name, area, dot, en) => {
     try {
-      const r = await fetch('https://' + up + '/shin/q.json', { headers: { 'x-tn-host': host } });
-      if (!r.ok) return '';
-      const d = await r.json(), q = d.q || [];
-      const li = (L, n) => L.slice(0, n).map(x => '<li><a href="https://' + host + esc(x[3]) + '">' + esc(x[1]) + '</a><span>' + esc(x[2]) + '</span></li>').join('');
+      const td = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+      const md = d => d ? (+d.slice(5, 7)) + '/' + (+d.slice(8, 10)) : '';
+      const [r1, r2] = await Promise.all([fetch('https://' + up + '/shin/q.json', { headers: { 'x-tn-host': host } }), fetch('https://' + up + '/odekake', { headers: { 'x-tn-host': host } })]);
+      const d = r1.ok ? await r1.json() : {}, q = d.q || [];
+      let it = [];
+      if (r2.ok) { const t = await r2.text(); const m = t.match(/<script id="d" type="application\/json">([\s\S]*?)<\/script>/); if (m) try { it = JSON.parse(m[1]).items || []; } catch (e) {} }
       const od = q.filter(x => x[0] === 'o'), kt = q.filter(x => x[0] === 'k' && /これから開く/.test(x[2] || '')), mc = q.filter(x => x[0] === 'm' && /\+\d/.test(x[2] || ''));
-      mc.sort((x, y) => parseFloat((y[2].match(/([+-][\d.]+)%/) || [0, 0])[1]) - parseFloat((x[2].match(/([+-][\d.]+)%/) || [0, 0])[1]));
-      if (!od.length && !kt.length) return '';
-      return '<section class="wk"><h2>' + name + '</h2><p>' + area + '。' + (d.td ? esc(d.td.replace(/^(\d+)-0?(\d+)-0?(\d+)$/, '$1年$2月$3日')) + 'の時点で、' : '') + 'おでかけ・イベント ' + od.length + '件、これから開くお店 ' + kt.length + '件を載せています。</p>' +
-        (od.length ? '<h3>開催中・もうすぐ始まるおでかけ</h3><ul>' + li(od, 12) + '</ul><p><a href="https://' + host + '/odekake">おでかけを全部見る（' + od.length + '件）</a></p>' : '') +
-        (kt.length ? '<h3>これから開くお店</h3><ul>' + li(kt, 8) + '</ul><p><a href="https://' + host + '/kaiten">開店・閉店のニュースを見る</a></p>' : '') +
-        (mc.length ? '<h3>地価が上がった街（前の年と比べて）</h3><ul>' + li(mc, 5) + '</ul>' : '') + '</section>';
+      const pct = x => parseFloat(((x[2] || '').match(/([+-][\d.]+)%/) || [0, 0])[1]);
+      mc.sort((x, y) => pct(y) - pct(x));
+      const ph = it.filter(x => x.im && x.o && x.t && (x.s || '') <= td && td <= (x.e || '')).sort((x, y) => (y.vb || 0) - (x.vb || 0)).slice(0, 10);
+      if (!ph.length && !kt.length) return '';
+      const H = 'https://' + host;
+      return '<section class="sec"><div class="sh"><div><small><i style="background:' + dot + '"></i>' + en + '</small><h2>' + name + '</h2></div><a href="' + H + '/">開く →</a></div>' +
+        '<div class="st"><div><b>' + od.length + '</b><span>おでかけ・イベント</span></div><div><b>' + kt.length + '</b><span>これから開くお店</span></div></div>' +
+        (ph.length ? '<div class="rail">' + ph.map(x => '<a class="pc" href="' + H + '/o/' + esc(x.o) + '"><img src="' + H + '/assets/ph/m/' + esc(x.im) + '" alt="" loading="lazy" decoding="async"><div><em>' + (x.e === td ? 'きょうまで' : md(x.e) + 'まで') + '</em><b>' + esc(x.t) + '</b><span>' + esc(x.v || x.a || x.p) + '</span></div></a>').join('') + '</div>' : '') +
+        (kt.length ? '<div class="gl"><h3>NEW SHOPS · これから開くお店</h3>' + kt.slice(0, 6).map(x => { const m = (x[2] || '').match(/(\d{1,2}\/\d{1,2})/); const c = (x[2] || '').split('・').pop(); return '<a class="r" href="' + H + esc(x[3]) + '"><time>' + (m ? m[1] : '近日') + '</time><span>' + esc(x[1]) + '<small>' + esc(c) + '</small></span></a>'; }).join('') + '</div>' : '') +
+        (mc.length >= 3 ? '<div class="gl"><h3>LAND PRICE · 地価が上がった街（前の年と比べて）</h3><div class="ch">' + mc.slice(0, 3).map(x => '<a href="' + H + esc(x[3]) + '">' + esc(x[1]) + '<b>' + pct(x).toFixed(1).replace(/^(\d)/, '+$1') + '%</b></a>').join('') + '</div></div>' : '') +
+        '<p class="ab" style="margin-top:14px">' + area + '</p></section>';
     } catch (e) { return ''; }
   };
-  const [a, b] = await Promise.all([part('kansai.townnote.app', MAP['kansai.townnote.app'], '関西 TOWN NOTE', '大阪・京都・兵庫・奈良・滋賀・和歌山'), part('kanto.townnote.app', MAP['kanto.townnote.app'], '関東 LIFE NOTE', '東京・神奈川・埼玉・千葉・茨城・栃木・群馬')]);
-  const html = (a || b) ? '<div class="wk2"><p class="ab">TOWN NOTE は、関西と関東の街を調べて、開催中のおでかけ・イベント、もうすぐ開くお店、街の地価と家の値段、日用品の値段を、公式の発表と数字でまとめているサイトです。毎日更新しています。</p><h2>情報の確かめ方（編集方針）</h2><p>催しやお店は、主催者・施設・自治体・お店の公式の発表を1件ずつ確かめてから載せ、日付・時間・料金・場所を公式と同じ形で書きます。終わった催しは毎日外し、中止や変更が分かった時はすぐ直します。地価は国の地価公示（都府県の発表）、日用品の値段は通販の送料込みの値段を1個・1kg あたりに直して比べています。一部のページには通販の紹介リンク（アフィリエイト）があり、そのページに書いています。</p>' + a + b + '<p class="ab"><a href="https://kansai.townnote.app/about">運営者について</a>・<a href="https://kansai.townnote.app/privacy">プライバシーポリシー</a>・<a href="https://kansai.townnote.app/contact">お問い合わせ</a></p></div>' : '';
+  const [a, b] = await Promise.all([part('kansai.townnote.app', MAP['kansai.townnote.app'], '関西 TOWN NOTE', '大阪・京都・兵庫・奈良・滋賀・和歌山', '#F2A65A', 'KANSAI'), part('kanto.townnote.app', MAP['kanto.townnote.app'], '関東 LIFE NOTE', '東京・神奈川・埼玉・千葉・茨城・栃木・群馬', '#7FA7F0', 'KANTO')]);
+  const html = (a || b) ? '<div class="wk2"><p class="ab">関西と関東の街を調べて、開催中のおでかけ・もうすぐ開くお店・街の地価を、公式の発表と数字でまとめています。毎日更新。</p>' + a + b + '<div class="ed"><h2>EDITORIAL POLICY · 情報の確かめ方</h2><p>催しやお店は、主催者・施設・自治体・お店の公式の発表を1件ずつ確かめてから載せ、日付・時間・料金・場所を公式と同じ形で書きます。終わった催しは毎日外し、中止や変更が分かった時はすぐ直します。地価は国の地価公示（都府県の発表）、日用品の値段は通販の送料込みの値段を1個・1kg あたりに直して比べています。一部のページには通販の紹介リンク（アフィリエイト）があり、そのページに書いています。</p></div><p class="lk"><a href="https://kansai.townnote.app/about">運営者</a><a href="https://kansai.townnote.app/privacy">プライバシー</a><a href="https://kansai.townnote.app/contact">お問い合わせ</a></p></div>' : '';
   if (html) { try { await caches.default.put(ck, new Response(html, { headers: { 'cache-control': 'public, max-age=3600' } })); } catch (e) {} }
   return html;
 }
