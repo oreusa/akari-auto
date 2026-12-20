@@ -210,18 +210,33 @@
       "title": "お米",
       "unit": "1kg",
       "seen": 120,
-      "read": 15,
-      "ok": 10,
-      "avg": 525.0,
+      "read": 16,
+      "ok": 11,
+      "avg": 514.5,
       "rmin": 1000,
       "top": [
         {
-          "name": "特別価格 特別栽培米 ゆめぴりか 10kg 送料無料 北海道米 農場直送 令和8年産…",
-          "full": "",
-          "price": 6780,
-          "per": 678.0,
+          "name": "《新米10kg 4,710円 生活応援価格》 お米 まっしぐら 青森県産 令和8年産 白米…",
+          "full": "《新米10kg 4,710円★生活応援価格》 お米 まっしぐら 青森県産 令和8年産 白米 精米 国産 農家直送 一等米 10キロ 送料無料",
+          "price": 4710,
+          "per": 471.0,
           "amt": "10kg",
-          "rc": 1945,
+          "rc": 496,
+          "av": 4.8,
+          "shop": "天間ファーム 楽天市場店",
+          "plain": "https://item.rakuten.co.jp/tenma-farm/10000002/",
+          "bd": "まっしぐら",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00uwhjo.m2lhf1e8.g00uwhjo.m2lhg2a7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftenma-farm%2Fmasshigura-hakumai10%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftenma-farm%2Fi%2F10000002%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/tenma-farm/cabinet/products/hakumai/masshigura-hakumai10.jpg?_ex=300x300",
+          "ship": ""
+        },
+        {
+          "name": "セール特別価格 特別栽培米 ゆめぴりか 10kg 送料無料 北海道米 農場直送 令和8年産…",
+          "full": "セール特別価格【新米】特別栽培米 ゆめぴりか 10kg 送料無料 北海道米 農場直送 令和8年産 北海道旭川産 お米 米 直前精米 ギフト",
+          "price": 6380,
+          "per": 638.0,
+          "amt": "10kg",
+          "rc": 1946,
           "av": 4.84,
           "shop": "市川農場 楽天市場店",
           "plain": "https://item.rakuten.co.jp/yukihikari/10000073/",
@@ -231,25 +246,10 @@
           "ship": ""
         },
         {
-          "name": "新米 令和8年 農薬9割減 特別栽培米 10kg 令和8年産 コシヒカリ 愛知県 お米…",
-          "full": "",
-          "price": 6980,
-          "per": 698.0,
-          "amt": "10kg",
-          "rc": 477,
-          "av": 4.76,
-          "shop": "農家からの贈り物 楽天市場店",
-          "plain": "https://item.rakuten.co.jp/komenouka/10000019/",
-          "bd": "コシヒカリ",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00u5q4o.m2lhfc88.g00u5q4o.m2lhg414/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkomenouka%2Ftsh-10%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkomenouka%2Fi%2F10000019%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/komenouka/cabinet/08699474/sinmaitokukosi10kg9.jpg?_ex=300x300",
-          "ship": ""
-        },
-        {
           "name": "新米 秋田県産 あきたこまち 精米 5kg 令和8年産 古代米30gお試し袋付き",
-          "full": "",
-          "price": 3680,
-          "per": 736.0,
+          "full": "新米 秋田県産 あきたこまち 精米 5kg 令和8年産 古代米30gお試し袋付き",
+          "price": 3312,
+          "per": 662.4,
           "amt": "5kg",
           "rc": 1222,
           "av": 4.73,
@@ -261,8 +261,23 @@
           "ship": ""
         },
         {
+          "name": "新米 令和8年 農薬9割減 特別栽培米 10kg 令和8年産 コシヒカリ 愛知県 お米…",
+          "full": "新米 令和8年 農薬9割減 特別栽培米 10kg 令和8年産 コシヒカリ 愛知県 お米 白米 10キロ 特別栽培 農薬節減 令和年産コシヒカリ こしひかり 愛知 有機 精米 ブランド おこめ こめ お試し",
+          "price": 6980,
+          "per": 698.0,
+          "amt": "10kg",
+          "rc": 479,
+          "av": 4.76,
+          "shop": "農家からの贈り物 楽天市場店",
+          "plain": "https://item.rakuten.co.jp/komenouka/10000019/",
+          "bd": "コシヒカリ",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00u5q4o.m2lhfc88.g00u5q4o.m2lhg414/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkomenouka%2Ftsh-10%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkomenouka%2Fi%2F10000019%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/komenouka/cabinet/08699474/sinmaitokukosi10kg9.jpg?_ex=300x300",
+          "ship": ""
+        },
+        {
           "name": "お米 10kg 送料無料 オリジナルブレンド米 日本の味 10kg1袋 複数原料米",
-          "full": "",
+          "full": "お米　10kg　送料無料　オリジナルブレンド米　日本の味　10kg1袋　複数原料米",
           "price": 3480,
           "per": 348.0,
           "amt": "10kg",
@@ -274,32 +289,17 @@
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00skdro.m2lhfb68.g00skdro.m2lhg2d0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fajiwainoasa%2Fblend_10_b%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fajiwainoasa%2Fi%2F10000028%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
           "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/ajiwainoasa/cabinet/item/brend_10-1.jpg?_ex=300x300",
           "ship": ""
-        },
-        {
-          "name": "生活応援米 エース 米 10kg 送料無料 ブレンド米 エース 激安米 米 10kg…",
-          "full": "",
-          "price": 3630,
-          "per": 363.0,
-          "amt": "10kg",
-          "rc": 1043,
-          "av": 4.49,
-          "shop": "お米専門店あじつかみ",
-          "plain": "https://item.rakuten.co.jp/ajitukami/10000053/",
-          "bd": "",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00rw37o.m2lhf7e4.g00rw37o.m2lhg5fa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fajitukami%2Fe-su10%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fajitukami%2Fi%2F10000053%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/ajitukami/cabinet/e-su/e-su10.jpg?_ex=300x300",
-          "ship": ""
         }
       ],
       "amazon": [],
       "yahoo": [
         {
           "name": "セール 米 10kg 送料無料 白米 安い 訳あり…",
-          "full": "",
+          "full": "期間限定セール 米 10kg 送料無料 白米 安い 訳あり ブレンド米『国内産たんぼだより白米10kg』",
           "price": 3399,
           "per": 339.9,
           "amt": "10kg",
-          "rc": 5971,
+          "rc": 5979,
           "av": 4.25,
           "shop": "まんま屋",
           "bd": "",
@@ -308,11 +308,11 @@
         },
         {
           "name": "ハッピーライス 送料無料 10kg(10kg×1袋) 米 お米 白米 コメ こめ 国内産…",
-          "full": "",
+          "full": "【家計応援米】 ハッピーライス 送料無料 10kg(10kg×1袋) 米 お米 白米 コメ こめ 国内産 ブレン米 コスパ米 訳あり 家庭用 お徳用",
           "price": 3399,
           "per": 339.9,
           "amt": "10kg",
-          "rc": 2320,
+          "rc": 2321,
           "av": 4.21,
           "shop": "会津CROPS",
           "bd": "",
@@ -320,7 +320,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/aizu-crops_4562129938962"
         }
       ],
-      "at": "2026-12-19 18:17"
+      "at": "2026-12-20 14:45"
     },
     {
       "key": "tp",
