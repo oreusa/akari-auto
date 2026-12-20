@@ -9,6 +9,19 @@ page.yml の最後の方（投稿の画像を撮った後・skin_bake の前）�
 import datetime, json, os, re
 # 12/17 夜 C-3：「12/12・13・19・20・24の5日だけ」の催しを、間の日にも「きょう開いている」と出していた → 飛び飛びの日を読んで、その日だけにする
 _TS = None
+
+def _kw(x):
+    """list.js と同じ：「これから」でも開く日（id の頭8けた）が日本時間のきょうより前なら「開いた」。日が未発表の店はそのまま"""
+    import datetime as _d
+    w = x.get("w")
+    if w != "soon" or "日は未発表" in (x.get("d") or ""):
+        return w
+    s8 = str(x.get("id") or "")[:8]
+    if not s8.isdigit():
+        return w
+    today = (_d.datetime.utcnow() + _d.timedelta(hours=9)).strftime("%Y%m%d")
+    return "done" if s8 < today else w
+
 def _tsuika():
     global _TS
     if _TS is None:
@@ -802,7 +815,7 @@ def main():
         kt = _kt_group(kt)
         kt.reverse()
         if kt:
-            cn = {k: sum(1 for x in kt if x["w"] == k) for k in ("soon", "done", "close")}
+            cn = {k: sum(1 for x in kt if _kw(x) == k) for k in ("soon", "done", "close")}  # 12/20 手本：ホームの板とページの「これから」をそろえる（過ぎた店はページと同じに「開いた」）
             c = cfg("/kaiten")
             c["nav"] = [{"t": "これから", "ic": "now", "a": "w=soon"}, {"t": "開いた", "ic": "we", "a": "w=done"}, {"t": "閉まる", "ic": "down", "a": "w=close"}, {"t": "保存", "ic": "star", "a": "fav"}]
             c["menu"] = {"k": "New Shops", "items": [["関東の開店・閉店", "/kaiten", 1]]}
