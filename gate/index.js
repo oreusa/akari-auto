@@ -129,7 +129,7 @@ async function weekly() {
     } catch (e) { return ''; }
   };
   const [a, b] = await Promise.all([part('kansai.townnote.app', MAP['kansai.townnote.app'], '関西 TOWN NOTE', '大阪・京都・兵庫・奈良・滋賀・和歌山'), part('kanto.townnote.app', MAP['kanto.townnote.app'], '関東 LIFE NOTE', '東京・神奈川・埼玉・千葉・茨城・栃木・群馬')]);
-  const html = (a || b) ? '<div class="wk2"><p class="ab">TOWN NOTE は、関西と関東の街を調べて、開催中のおでかけ・イベント、もうすぐ開くお店、街の地価と家の値段、日用品の値段を、公式の発表と数字でまとめているサイトです。毎日更新しています。</p><h2>このサイトの作り方</h2><p>催しやお店は、主催者・施設・自治体・お店の公式の発表を1件ずつ確かめてから載せ、日付・時間・料金・場所を公式と同じ形で書きます。終わった催しは毎日外し、中止や変更が分かった時はすぐ直します。地価は国の地価公示（都府県の発表）、日用品の値段は通販の送料込みの値段を1個・1kg あたりに直して比べています。一部のページには通販の紹介リンク（アフィリエイト）があり、そのページに書いています。</p>' + a + b + '<p class="ab"><a href="https://kansai.townnote.app/about">運営者について</a>・<a href="https://kansai.townnote.app/privacy">プライバシーポリシー</a>・<a href="https://kansai.townnote.app/contact">お問い合わせ</a></p></div>' : '';
+  const html = (a || b) ? '<div class="wk2"><p class="ab">TOWN NOTE は、関西と関東の街を調べて、開催中のおでかけ・イベント、もうすぐ開くお店、街の地価と家の値段、日用品の値段を、公式の発表と数字でまとめているサイトです。毎日更新しています。</p><h2>情報の確かめ方（編集方針）</h2><p>催しやお店は、主催者・施設・自治体・お店の公式の発表を1件ずつ確かめてから載せ、日付・時間・料金・場所を公式と同じ形で書きます。終わった催しは毎日外し、中止や変更が分かった時はすぐ直します。地価は国の地価公示（都府県の発表）、日用品の値段は通販の送料込みの値段を1個・1kg あたりに直して比べています。一部のページには通販の紹介リンク（アフィリエイト）があり、そのページに書いています。</p>' + a + b + '<p class="ab"><a href="https://kansai.townnote.app/about">運営者について</a>・<a href="https://kansai.townnote.app/privacy">プライバシーポリシー</a>・<a href="https://kansai.townnote.app/contact">お問い合わせ</a></p></div>' : '';
   if (html) { try { await caches.default.put(ck, new Response(html, { headers: { 'cache-control': 'public, max-age=3600' } })); } catch (e) {} }
   return html;
 }
