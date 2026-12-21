@@ -662,7 +662,7 @@ def cat_pages(at, cats, head):
         h = h.replace('href="logo.png"', 'href="/logo.png"')
         rows = "".join(
             f'<li><a href="{E(o["url"])}" rel="sponsored noopener" target="_blank" data-k="kp:{E(nm)}{i + 1}位">'
-            f'<span class="no">{i + 1}</span>' + (f'<img src="{E(o["img"])}" alt="" width="62" height="62" loading="lazy" style="border-radius:8px;flex:none">' if o.get("img") else "")
+            f'<span class="no">{i + 1}</span>' + (f'<img src="{E(o["img"])}" alt="" width="62" height="62" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" style="border-radius:8px;flex:none">' if o.get("img") else "")
             + f'<div class="tx"><p class="nm">{E(o["n"])}</p><p class="pz"><b>{_yen(o["u"])}</b>円/{E(unit)}　<span>総額 {o["p"]:,}円</span></p>'
             f'<p class="sh">{E(o["s"][:18])}・{E(o["w"])}' + (f'・★{o["av"]}（{int(o["rc"]):,}件）' if o.get("rc") else "") + '</p></div><span class="go">見る</span></a></li>' for i, o in enumerate(L))
         avg = c.get("avg")
