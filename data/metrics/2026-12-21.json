@@ -1,6 +1,6 @@
 {
   "day": "2026-12-21",
-  "fetchedAt": "2026-12-22T00:45+09:00",
+  "fetchedAt": "2026-12-22T07:44+09:00",
   "posts": [
     {
       "service": "threads",
@@ -28,10 +28,10 @@
       "img": 1,
       "metrics": {
         "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
+        "comments": 1,
+        "engagementRate": 2.94,
         "reposts": 0,
-        "impressions": 0,
+        "impressions": 102,
         "clicks": 0
       }
     },
@@ -44,10 +44,10 @@
       "img": 1,
       "metrics": {
         "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
+        "comments": 1,
+        "engagementRate": 6.78,
         "reposts": 0,
-        "impressions": 0,
+        "impressions": 59,
         "clicks": 0
       }
     },
@@ -94,10 +94,10 @@
       "img": 1,
       "metrics": {
         "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
+        "comments": 1,
+        "engagementRate": 5,
         "reposts": 0,
-        "impressions": 0,
+        "impressions": 20,
         "clicks": 0
       }
     },
@@ -126,11 +126,11 @@
       "url": "https://x.com/1753799832798629888/status/2134805053013643699",
       "img": 1,
       "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
+        "reactions": 1,
+        "comments": 1,
+        "engagementRate": 2.24,
         "reposts": 0,
-        "impressions": 0,
+        "impressions": 134,
         "clicks": 0
       }
     },
@@ -160,10 +160,10 @@
       "img": 1,
       "metrics": {
         "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
+        "comments": 1,
+        "engagementRate": 3.23,
         "reposts": 0,
-        "impressions": 0,
+        "impressions": 31,
         "clicks": 0
       }
     },
@@ -193,10 +193,10 @@
       "img": 1,
       "metrics": {
         "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
+        "comments": 1,
+        "engagementRate": 2.3,
         "reposts": 0,
-        "impressions": 0,
+        "impressions": 87,
         "clicks": 0
       }
     },
@@ -260,10 +260,10 @@
       "img": 1,
       "metrics": {
         "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
+        "comments": 1,
+        "engagementRate": 5.26,
         "reposts": 0,
-        "impressions": 0,
+        "impressions": 19,
         "clicks": 0
       }
     },
@@ -309,11 +309,11 @@
       "url": "https://x.com/1753799832798629888/status/2134940946441584748",
       "img": 1,
       "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
+        "reactions": 1,
+        "comments": 1,
+        "engagementRate": 4.44,
         "reposts": 0,
-        "impressions": 0,
+        "impressions": 135,
         "clicks": 0
       }
     }
