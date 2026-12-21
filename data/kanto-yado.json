@@ -11606,41 +11606,6 @@
       }
     ]
   },
-  "銚子ポートタワー初日の出": {
-    "v": 2,
-    "t": "2026-12-17",
-    "ll": [
-      35.73842,
-      140.85555
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "旅館 あしか荘",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D5704",
-        "km": 2.0,
-        "r": 5.0,
-        "rc": 32,
-        "min": 10500
-      },
-      {
-        "n": "ペンション ヴィラコモンズ",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D78219",
-        "km": 1.4,
-        "r": 4.5,
-        "rc": 172,
-        "min": 5000
-      },
-      {
-        "n": "犬吠埼温泉 黒潮の湯 ホテルルートイン銚子駅西",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184687",
-        "km": 3.0,
-        "r": 4.4,
-        "rc": 771,
-        "min": 5925
-      }
-    ]
-  },
   "新春かるた教室": {
     "v": 2,
     "t": "2026-12-17",
@@ -12777,6 +12742,130 @@
         "r": 3.93,
         "rc": 3466,
         "min": 3100
+      }
+    ]
+  },
+  "冬フェス2026": {
+    "v": 2,
+    "t": "2026-12-21",
+    "ll": [
+      35.24821,
+      139.94151
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "和心村ー古民家とグランピング と自然森山川海",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184655",
+        "km": 3.3,
+        "r": 4.81,
+        "rc": 27,
+        "min": 20890
+      },
+      {
+        "n": "スミスのいえ富津新舞子 房総テラス",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184428",
+        "km": 6.9,
+        "r": 4.36,
+        "rc": 17,
+        "min": 55000
+      }
+    ]
+  },
+  "ほるたま展「THERED」": {
+    "v": 2,
+    "t": "2026-12-21",
+    "ll": [
+      36.12512,
+      139.47568
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "行田天然温泉 ハナホテル行田",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167186",
+        "km": 1.6,
+        "r": 4.48,
+        "rc": 1775,
+        "min": 3570
+      },
+      {
+        "n": "湯本天然温泉ホテル",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D187466",
+        "km": 0.4,
+        "r": 4.44,
+        "rc": 144,
+        "min": 4500
+      }
+    ]
+  },
+  "えこっくる江東クイズラリー（バージョン5）": {
+    "v": 2,
+    "t": "2026-12-21",
+    "ll": [
+      35.65564,
+      139.81168
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "東京イーストサイド ホテル櫂会",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178266",
+        "km": 0.6,
+        "r": 4.62,
+        "rc": 1200,
+        "min": 5448
+      },
+      {
+        "n": "JR東日本ホテルメッツ プレミア 東京ベイ新木場",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D176718",
+        "km": 1.8,
+        "r": 4.61,
+        "rc": 1193,
+        "min": 5950
+      },
+      {
+        "n": "東京ベイ潮見プリンスホテル",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178293",
+        "km": 0.7,
+        "r": 4.55,
+        "rc": 1122,
+        "min": 10633
+      }
+    ]
+  },
+  "松本陽子宵の明星を見た日": {
+    "v": 2,
+    "t": "2026-12-21",
+    "ll": [
+      35.26507,
+      139.5767
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "The Canvas Hayama Park",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183772",
+        "km": 0.9,
+        "r": 5.0,
+        "rc": 15,
+        "min": 8425
+      },
+      {
+        "n": "葉山 うみのホテル",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D176966",
+        "km": 1.8,
+        "r": 4.36,
+        "rc": 229,
+        "min": 7315
+      },
+      {
+        "n": "ホテル葉山館",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D14134",
+        "km": 1.1,
+        "r": 4.35,
+        "rc": 120,
+        "min": 7700
       }
     ]
   }

@@ -2218,6 +2218,12 @@
   "sec": 1.2,
   "why": "404"
  },
+ "https://maruchiba.jp/event/detail_11447.html": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.3,
+  "why": ""
+ },
  "https://maruchiba.jp/event/detail_13412.html": {
   "at": "2026-12-20",
   "ok": true,
@@ -2369,6 +2375,12 @@
   "sec": 1.1,
   "why": ""
  },
+ "https://sakitama-muse.spec.ed.jp/wysiwyg/file/download/1/4516#page=1": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 2.3,
+  "why": ""
+ },
  "https://sayamaski.jp/": {
   "at": "2026-12-21",
   "ok": true,
@@ -2481,7 +2493,7 @@
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-22",
   "ok": false,
-  "sec": 8.2,
+  "sec": 5.9,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
@@ -2782,6 +2794,12 @@
   "at": "2026-12-21",
   "ok": true,
   "sec": 0.5,
+  "why": ""
+ },
+ "https://www.city.koto.lg.jp/380291/ekokkuru/event/r8/4/2026_quizrally_event_ver5.html": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 2.2,
   "why": ""
  },
  "https://www.city.matsudo.chiba.jp/tojo/annai.html": {
@@ -3143,6 +3161,12 @@
   "at": "2026-12-20",
   "ok": true,
   "sec": 1.1,
+  "why": ""
+ },
+ "https://www.moma.pref.kanagawa.jp/exhibition/2026-matsumoto-yoko/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.5,
   "why": ""
  },
  "https://www.motherfarm.co.jp/info/2026-winter-event/": {
