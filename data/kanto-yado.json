@@ -13043,5 +13043,75 @@
         "min": 7425
       }
     ]
+  },
+  "令和9年南区消防出初式": {
+    "v": 2,
+    "t": "2026-12-21",
+    "ll": [
+      35.43421,
+      139.63861
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ホテルコメント横浜関内",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D188179",
+        "km": 0.8,
+        "r": 4.6,
+        "rc": 890,
+        "min": 3400
+      },
+      {
+        "n": "GRAND CAVE MOTOMACHI",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184716",
+        "km": 0.8,
+        "r": 4.36,
+        "rc": 23,
+        "min": 3483
+      },
+      {
+        "n": "東横INNJr.横浜伊勢佐木長者町",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183252",
+        "km": 0.8,
+        "r": 4.27,
+        "rc": 110,
+        "min": 4988
+      }
+    ]
+  },
+  "能楽ことはじめ": {
+    "v": 2,
+    "t": "2026-12-21",
+    "ll": [
+      35.70674,
+      139.86806
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "サイプレスイン東京",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D78182",
+        "km": 1.5,
+        "r": 4.25,
+        "rc": 525,
+        "min": 3550
+      },
+      {
+        "n": "カプセルホテル レインボー総武線・葛飾区・新小岩店",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D75300",
+        "km": 1.2,
+        "r": 4.23,
+        "rc": 896,
+        "min": 3700
+      },
+      {
+        "n": "スマイルホテル東京新小岩",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D18938",
+        "km": 1.5,
+        "r": 3.93,
+        "rc": 3466,
+        "min": 3100
+      }
+    ]
   }
 }
