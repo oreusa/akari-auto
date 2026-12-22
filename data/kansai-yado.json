@@ -1,31 +1,4 @@
 {
-  "奥大和 謎解きラリー": {
-    "v": 2,
-    "t": "2026-12-19",
-    "ll": [
-      34.44944,
-      135.79306
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ブランシエラ石舞台テラス",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D196528",
-        "km": 3.5,
-        "r": 4.57,
-        "rc": 28,
-        "min": 13860
-      },
-      {
-        "n": "カフェ&ペンション 飛鳥",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D162833",
-        "km": 1.6,
-        "r": 4.05,
-        "rc": 87,
-        "min": 6200
-      }
-    ]
-  },
   "木下大サーカス 橿原公演": {
     "v": 2,
     "t": "2026-12-19",
@@ -384,111 +357,6 @@
         "r": 4.2,
         "rc": 27,
         "min": 4950
-      }
-    ]
-  },
-  "岸和田場外魚市場 みなとマルシェ": {
-    "v": 2,
-    "t": "2026-12-19",
-    "ll": [
-      34.46059,
-      135.37088
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ホテルルートイン大阪岸和田ー東岸和田駅前/関西空港ー",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177129",
-        "km": 1.8,
-        "r": 4.37,
-        "rc": 607,
-        "min": 4200
-      },
-      {
-        "n": "アパホテル〈関空岸和田〉(関西国際空港/KIX)",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D12668",
-        "km": 0.6,
-        "r": 3.97,
-        "rc": 1286,
-        "min": 4000
-      },
-      {
-        "n": "ホテルサンライズイン",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D4953",
-        "km": 1.9,
-        "r": 3.94,
-        "rc": 398,
-        "min": 3900
-      }
-    ]
-  },
-  "大和工業アリーナ姫路": {
-    "v": 2,
-    "t": "2026-12-19",
-    "ll": [
-      34.81528,
-      134.68556
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "リッチモンドホテル姫路",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D166197",
-        "km": 1.0,
-        "r": 4.48,
-        "rc": 1902,
-        "min": 3619
-      },
-      {
-        "n": "ホテルモントレ姫路",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163181",
-        "km": 1.5,
-        "r": 4.46,
-        "rc": 3044,
-        "min": 5517
-      },
-      {
-        "n": "天然温泉 白鷺の湯 ドーミーイン姫路(ドーミーイン・御宿野乃 ホテルズグループ)",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D129607",
-        "km": 1.1,
-        "r": 4.43,
-        "rc": 3261,
-        "min": 5000
-      }
-    ]
-  },
-  "奈良監獄ミュージアム": {
-    "v": 2,
-    "t": "2026-12-19",
-    "ll": [
-      34.685,
-      135.80472
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "Ferie奈良",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D161089",
-        "km": 1.4,
-        "r": 5.0,
-        "rc": 16,
-        "min": 5500
-      },
-      {
-        "n": "レジデンスFerie奈良駅前",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184854",
-        "km": 1.5,
-        "r": 4.89,
-        "rc": 12,
-        "min": 11000
-      },
-      {
-        "n": "天然温泉 飛鳥の湯 スーパーホテルPremierJR奈良駅",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D76939",
-        "km": 1.4,
-        "r": 4.54,
-        "rc": 7590,
-        "min": 4460
       }
     ]
   },
@@ -1090,41 +958,6 @@
       }
     ]
   },
-  "南大阪リアル謎解きゲーム きくなーれのなぞとき大冒険": {
-    "v": 2,
-    "t": "2026-12-21",
-    "ll": [
-      34.48315,
-      135.42325
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ビジネス旅館 新若松",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D130463",
-        "km": 3.0,
-        "r": 4.6,
-        "rc": 23,
-        "min": 4300
-      },
-      {
-        "n": "みまつ旅館",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D106135",
-        "km": 1.7,
-        "r": 4.57,
-        "rc": 62,
-        "min": 4900
-      },
-      {
-        "n": "天然温泉「旅人の湯」ホテルルートイン大阪和泉府中",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184527",
-        "km": 0.4,
-        "r": 4.36,
-        "rc": 545,
-        "min": 5700
-      }
-    ]
-  },
   "日本遺産認定10周年記念「鯨とともに生きる」周遊スタンプラリー": {
     "v": 2,
     "t": "2026-12-22",
@@ -1239,41 +1072,6 @@
     ],
     "w": 1,
     "h": []
-  },
-  "たかのはらイルミネーション": {
-    "v": 2,
-    "t": "2026-12-21",
-    "ll": [
-      34.685,
-      135.80472
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "Ferie奈良",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D161089",
-        "km": 1.4,
-        "r": 5.0,
-        "rc": 16,
-        "min": 5500
-      },
-      {
-        "n": "レジデンスFerie奈良駅前",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184854",
-        "km": 1.5,
-        "r": 4.88,
-        "rc": 12,
-        "min": 11000
-      },
-      {
-        "n": "天然温泉 飛鳥の湯 スーパーホテルPremierJR奈良駅",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D76939",
-        "km": 1.4,
-        "r": 4.53,
-        "rc": 7627,
-        "min": 4460
-      }
-    ]
   },
   "トナリマチドライブスタンプラリー": {
     "v": 2,
@@ -1466,41 +1264,6 @@
         "r": 4.69,
         "rc": 225,
         "min": 11165
-      }
-    ]
-  },
-  "魯山人の宇宙 魂を刳る美がほしい": {
-    "v": 2,
-    "t": "2026-12-19",
-    "ll": [
-      34.98761,
-      135.75548
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "京都駅前町家・嘉右衛門",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D165219",
-        "km": 0.3,
-        "r": 5.0,
-        "rc": 17,
-        "min": 15750
-      },
-      {
-        "n": "Rinn Kyoto Station",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178333",
-        "km": 0.1,
-        "r": 4.83,
-        "rc": 16,
-        "min": 4980
-      },
-      {
-        "n": "旅館 若みや",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D31197",
-        "km": 0.2,
-        "r": 4.8,
-        "rc": 81,
-        "min": 3960
       }
     ]
   },
@@ -1846,41 +1609,6 @@
       }
     ]
   },
-  "南海旅なぞTRAIN2026 ～謎解きは旅の途中で～": {
-    "v": 2,
-    "t": "2026-12-19",
-    "ll": [
-      34.68111,
-      135.50972
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "コートヤード・バイ・マリオット大阪本町",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177112",
-        "km": 0.4,
-        "r": 4.79,
-        "rc": 89,
-        "min": 11979
-      },
-      {
-        "n": "都シティ 大阪本町",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178483",
-        "km": 0.3,
-        "r": 4.69,
-        "rc": 677,
-        "min": 7650
-      },
-      {
-        "n": "天然温泉 浪華の湯 ドーミーイン大阪谷町(ドーミーイン・御宿野乃 ホテルズグループ)",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167091",
-        "km": 0.5,
-        "r": 4.48,
-        "rc": 2030,
-        "min": 6050
-      }
-    ]
-  },
   "ドーンセンター周遊謎解き「キラリ町と不思議なつぼみ」": {
     "v": 2,
     "t": "2026-12-19",
@@ -2145,33 +1873,6 @@
       }
     ]
   },
-  "ナッツベリーリゾート大阪": {
-    "v": 2,
-    "t": "2026-12-19",
-    "ll": [
-      34.81639,
-      135.5686
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "茨木セントラルホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D15297",
-        "km": 0.9,
-        "r": 3.6,
-        "rc": 1197,
-        "min": 7680
-      },
-      {
-        "n": "ホテルクレスト いばらき",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D8176",
-        "km": 0.8,
-        "r": 3.5,
-        "rc": 2108,
-        "min": 6500
-      }
-    ]
-  },
   "うめきたの森（グラングリーン大阪）": {
     "v": 2,
     "t": "2026-12-19",
@@ -2242,103 +1943,6 @@
       }
     ]
   },
-  "アニタッチ OSAKA なんば": {
-    "v": 2,
-    "t": "2026-12-19",
-    "ll": [
-      34.68111,
-      135.50972
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "コートヤード・バイ・マリオット大阪本町",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177112",
-        "km": 0.4,
-        "r": 4.79,
-        "rc": 89,
-        "min": 11979
-      },
-      {
-        "n": "都シティ 大阪本町",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178483",
-        "km": 0.3,
-        "r": 4.69,
-        "rc": 677,
-        "min": 7650
-      },
-      {
-        "n": "天然温泉 浪華の湯 ドーミーイン大阪谷町(ドーミーイン・御宿野乃 ホテルズグループ)",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167091",
-        "km": 0.5,
-        "r": 4.48,
-        "rc": 2030,
-        "min": 6050
-      }
-    ]
-  },
-  "イマーシブジャーニー 大阪": {
-    "v": 2,
-    "t": "2026-12-19",
-    "ll": [
-      34.70555,
-      135.51
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ゲストハウス テンロク (女性専用)",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167208",
-        "km": 0.7,
-        "r": 4.71,
-        "rc": 30,
-        "min": 2900
-      },
-      {
-        "n": "ホテル ダイキ",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D29313",
-        "km": 0.1,
-        "r": 4.48,
-        "rc": 812,
-        "min": 2100
-      },
-      {
-        "n": "カプセルホテル 大東洋",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D49382",
-        "km": 0.7,
-        "r": 4.37,
-        "rc": 3873,
-        "min": 3900
-      }
-    ]
-  },
-  "Superblue Kyoto": {
-    "v": 2,
-    "t": "2026-12-19",
-    "ll": [
-      34.97665,
-      135.74643
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "Sunrise Suites(サンライズ スイーツ)",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D164555",
-        "km": 0.3,
-        "r": 4.75,
-        "rc": 10,
-        "min": 6667
-      },
-      {
-        "n": "京都プラザホテル近鉄十条",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D188184",
-        "km": 0.4,
-        "r": 4.3,
-        "rc": 538,
-        "min": 2934
-      }
-    ]
-  },
   "高槻城公園 北エリア": {
     "v": 2,
     "t": "2026-12-19",
@@ -2371,76 +1975,6 @@
         "r": 4.32,
         "rc": 958,
         "min": 6000
-      }
-    ]
-  },
-  "新しい琵琶湖文化館": {
-    "v": 2,
-    "t": "2026-12-19",
-    "ll": [
-      35.01778,
-      135.85472
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "大津町家の宿 粋世",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D162987",
-        "km": 0.9,
-        "r": 4.73,
-        "rc": 49,
-        "min": 8000
-      },
-      {
-        "n": "琵琶湖ホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D4843",
-        "km": 1.5,
-        "r": 4.52,
-        "rc": 2847,
-        "min": 6800
-      },
-      {
-        "n": "HOTEL 講 大津百町",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D176623",
-        "km": 1.4,
-        "r": 4.33,
-        "rc": 15,
-        "min": 14210
-      }
-    ]
-  },
-  "びわ湖テラス Sky Bridge": {
-    "v": 2,
-    "t": "2026-12-19",
-    "ll": [
-      35.01778,
-      135.85472
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "大津町家の宿 粋世",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D162987",
-        "km": 0.9,
-        "r": 4.73,
-        "rc": 49,
-        "min": 8000
-      },
-      {
-        "n": "琵琶湖ホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D4843",
-        "km": 1.5,
-        "r": 4.52,
-        "rc": 2847,
-        "min": 6800
-      },
-      {
-        "n": "HOTEL 講 大津百町",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D176623",
-        "km": 1.4,
-        "r": 4.33,
-        "rc": 15,
-        "min": 14210
       }
     ]
   },
@@ -2743,41 +2277,6 @@
       }
     ]
   },
-  "大阪ステーションシティ Twilight Fantasy 2026 MIRACLE CHRISTMAS": {
-    "v": 2,
-    "t": "2026-12-19",
-    "ll": [
-      34.70555,
-      135.51
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ゲストハウス テンロク (女性専用)",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167208",
-        "km": 0.7,
-        "r": 4.71,
-        "rc": 30,
-        "min": 2900
-      },
-      {
-        "n": "ホテル ダイキ",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D29313",
-        "km": 0.1,
-        "r": 4.48,
-        "rc": 812,
-        "min": 2100
-      },
-      {
-        "n": "カプセルホテル 大東洋",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D49382",
-        "km": 0.7,
-        "r": 4.37,
-        "rc": 3873,
-        "min": 3900
-      }
-    ]
-  },
   "あべのハルカス 天空のイルミネーション2026": {
     "v": 2,
     "t": "2026-12-19",
@@ -2988,41 +2487,6 @@
       }
     ]
   },
-  "なんば光旅": {
-    "v": 2,
-    "t": "2026-12-19",
-    "ll": [
-      34.68111,
-      135.50972
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "コートヤード・バイ・マリオット大阪本町",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177112",
-        "km": 0.4,
-        "r": 4.79,
-        "rc": 89,
-        "min": 11979
-      },
-      {
-        "n": "都シティ 大阪本町",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178483",
-        "km": 0.3,
-        "r": 4.69,
-        "rc": 677,
-        "min": 7650
-      },
-      {
-        "n": "天然温泉 浪華の湯 ドーミーイン大阪谷町(ドーミーイン・御宿野乃 ホテルズグループ)",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167091",
-        "km": 0.5,
-        "r": 4.48,
-        "rc": 2030,
-        "min": 6050
-      }
-    ]
-  },
   "HERBIS CHRISTMAS": {
     "v": 2,
     "t": "2026-12-19",
@@ -3195,68 +2659,6 @@
         "r": 3.5,
         "rc": 2108,
         "min": 6500
-      }
-    ]
-  },
-  "いばらきイルミフェスタ灯": {
-    "v": 2,
-    "t": "2026-12-19",
-    "ll": [
-      34.81639,
-      135.5686
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "茨木セントラルホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D15297",
-        "km": 0.9,
-        "r": 3.6,
-        "rc": 1197,
-        "min": 7680
-      },
-      {
-        "n": "ホテルクレスト いばらき",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D8176",
-        "km": 0.8,
-        "r": 3.5,
-        "rc": 2108,
-        "min": 6500
-      }
-    ]
-  },
-  "堺イルミネーション2026": {
-    "v": 2,
-    "t": "2026-12-19",
-    "ll": [
-      34.57333,
-      135.48306
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ゲストハウス堺東ニコニコ",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D164601",
-        "km": 0.4,
-        "r": 4.8,
-        "rc": 14,
-        "min": 3500
-      },
-      {
-        "n": "コンドミニオ百舌鳥102",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D158412",
-        "km": 1.6,
-        "r": 4.8,
-        "rc": 22,
-        "min": 3000
-      },
-      {
-        "n": "ダイワロイネットホテル堺東",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D111247",
-        "km": 0.1,
-        "r": 4.35,
-        "rc": 2629,
-        "min": 4892
       }
     ]
   },
@@ -3470,60 +2872,6 @@
       }
     ]
   },
-  "UMEDA MEETS HEART": {
-    "v": 2,
-    "t": "2026-12-19",
-    "ll": [
-      34.70555,
-      135.51
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ゲストハウス テンロク (女性専用)",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167208",
-        "km": 0.7,
-        "r": 4.71,
-        "rc": 30,
-        "min": 2900
-      },
-      {
-        "n": "ホテル ダイキ",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D29313",
-        "km": 0.1,
-        "r": 4.48,
-        "rc": 812,
-        "min": 2100
-      },
-      {
-        "n": "カプセルホテル 大東洋",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D49382",
-        "km": 0.7,
-        "r": 4.37,
-        "rc": 3873,
-        "min": 3900
-      }
-    ]
-  },
-  "大東市スマイルミネーション": {
-    "v": 2,
-    "t": "2026-12-19",
-    "ll": [
-      34.71195,
-      135.62334
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ホテル サンマルコ",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D146861",
-        "km": 2.4,
-        "r": 3.91,
-        "rc": 604,
-        "min": 4900
-      }
-    ]
-  },
   "空中庭園 Xmas": {
     "v": 2,
     "t": "2026-12-19",
@@ -3726,41 +3074,6 @@
       }
     ]
   },
-  "平安神宮×NAKED 冬のライトアップ（ヨルマイリ）": {
-    "v": 2,
-    "t": "2026-12-19",
-    "ll": [
-      35.0486,
-      135.77853
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "リヴェルト京都鴨川",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177841",
-        "km": 2.1,
-        "r": 4.88,
-        "rc": 58,
-        "min": 13100
-      },
-      {
-        "n": "yadoya-lodge",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D165798",
-        "km": 1.2,
-        "r": 4.67,
-        "rc": 12,
-        "min": 8375
-      },
-      {
-        "n": "ザ・プリンス 京都宝ヶ池、オートグラフコレクション",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1471",
-        "km": 1.6,
-        "r": 4.49,
-        "rc": 2330,
-        "min": 7836
-      }
-    ]
-  },
   "光のページェント TWINKLE JOYO": {
     "v": 2,
     "t": "2026-12-19",
@@ -3820,41 +3133,6 @@
         "r": 4.41,
         "rc": 64,
         "min": 1904
-      }
-    ]
-  },
-  "八瀬比叡山口駅 Illumi-station": {
-    "v": 2,
-    "t": "2026-12-19",
-    "ll": [
-      35.0486,
-      135.77853
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "リヴェルト京都鴨川",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177841",
-        "km": 2.1,
-        "r": 4.88,
-        "rc": 58,
-        "min": 13100
-      },
-      {
-        "n": "yadoya-lodge",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D165798",
-        "km": 1.2,
-        "r": 4.67,
-        "rc": 12,
-        "min": 8375
-      },
-      {
-        "n": "ザ・プリンス 京都宝ヶ池、オートグラフコレクション",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1471",
-        "km": 1.6,
-        "r": 4.49,
-        "rc": 2330,
-        "min": 7836
       }
     ]
   },
@@ -4200,41 +3478,6 @@
       }
     ]
   },
-  "神戸メリケンクリスマス": {
-    "v": 2,
-    "t": "2026-12-19",
-    "ll": [
-      34.6897,
-      135.19485
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "THE ORIENT(旧:ORIENTAL HOTEL(オリエンタルホテル))",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D104691",
-        "km": 0.3,
-        "r": 4.72,
-        "rc": 1297,
-        "min": 11808
-      },
-      {
-        "n": "神戸みなと温泉 蓮",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D149298",
-        "km": 0.7,
-        "r": 4.66,
-        "rc": 1261,
-        "min": 14410
-      },
-      {
-        "n": "天然温泉 浪漫湯 ドーミーイン神戸元町(ドーミーイン・野乃グループ)",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D179274",
-        "km": 0.7,
-        "r": 4.51,
-        "rc": 2101,
-        "min": 5750
-      }
-    ]
-  },
   "神戸ルミナリエ": {
     "v": 2,
     "t": "2026-12-19",
@@ -4270,41 +3513,6 @@
       }
     ]
   },
-  "つかしん ウィンターイルミネーション": {
-    "v": 2,
-    "t": "2026-12-19",
-    "ll": [
-      34.73333,
-      135.40639
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ホテルヴィスキオ尼崎byGRANVIA",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1607",
-        "km": 2.4,
-        "r": 4.42,
-        "rc": 2409,
-        "min": 4025
-      },
-      {
-        "n": "東横INN阪神尼崎駅前",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D108399",
-        "km": 1.9,
-        "r": 4.29,
-        "rc": 453,
-        "min": 5077
-      },
-      {
-        "n": "RakutenSTAY x Shamaison 大阪出来島駅前",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D171065",
-        "km": 4.0,
-        "r": 4.22,
-        "rc": 126,
-        "min": 1624
-      }
-    ]
-  },
   "SOL's Christmas": {
     "v": 2,
     "t": "2026-12-19",
@@ -4337,41 +3545,6 @@
         "r": 4.48,
         "rc": 954,
         "min": 7120
-      }
-    ]
-  },
-  "みんなdeつなご 草津まちイルミ": {
-    "v": 2,
-    "t": "2026-12-19",
-    "ll": [
-      35.01318,
-      135.95999
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ホテルボストンプラザ草津 びわ湖",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D3045",
-        "km": 1.1,
-        "r": 4.37,
-        "rc": 3480,
-        "min": 5650
-      },
-      {
-        "n": "クサツエストピアホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D719",
-        "km": 1.2,
-        "r": 4.35,
-        "rc": 2662,
-        "min": 3400
-      },
-      {
-        "n": "アートリッツホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D69328",
-        "km": 3.4,
-        "r": 4.26,
-        "rc": 841,
-        "min": 5320
       }
     ]
   },
@@ -4596,41 +3769,6 @@
       }
     ]
   },
-  "御坊駅ライトアップ": {
-    "v": 2,
-    "t": "2026-12-22",
-    "ll": [
-      33.89106,
-      135.15228
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "旅館あやめ",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D14802",
-        "km": 0.4,
-        "r": 4.8,
-        "rc": 64,
-        "min": 5300
-      },
-      {
-        "n": "ゲストハウスガーデンズMIHAMA",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D181514",
-        "km": 2.2,
-        "r": 4.8,
-        "rc": 14,
-        "min": 18000
-      },
-      {
-        "n": "ホテル グリーンヒル美浜",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D18479",
-        "km": 1.6,
-        "r": 4.4,
-        "rc": 463,
-        "min": 5035
-      }
-    ]
-  },
   "新宮市タウンガーデン イルミネーション": {
     "v": 2,
     "t": "2026-12-22",
@@ -4736,41 +3874,6 @@
       }
     ]
   },
-  "びわ湖大津館2026イルミネーション「光が織りなす世界旅行」": {
-    "v": 2,
-    "t": "2026-12-22",
-    "ll": [
-      35.01778,
-      135.85472
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "大津町家の宿 粋世",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D162987",
-        "km": 0.9,
-        "r": 4.73,
-        "rc": 49,
-        "min": 8000
-      },
-      {
-        "n": "琵琶湖ホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D4843",
-        "km": 1.5,
-        "r": 4.51,
-        "rc": 2862,
-        "min": 6800
-      },
-      {
-        "n": "HOTEL 講 大津百町",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D176623",
-        "km": 1.4,
-        "r": 4.33,
-        "rc": 15,
-        "min": 14210
-      }
-    ]
-  },
   "御燈祭り": {
     "v": 2,
     "t": "2026-12-16",
@@ -4815,41 +3918,6 @@
     ],
     "w": 1,
     "h": []
-  },
-  "泉都めぐりスカイバス白浜": {
-    "v": 2,
-    "t": "2026-12-16",
-    "ll": [
-      33.67817,
-      135.34794
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "コンテナホテル ハコネル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D192411",
-        "km": 0.1,
-        "r": 4.92,
-        "rc": 40,
-        "min": 25300
-      },
-      {
-        "n": "沖縄民宿かりゆし 本館",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D143241",
-        "km": 0.5,
-        "r": 4.64,
-        "rc": 102,
-        "min": 2232
-      },
-      {
-        "n": "白浜温泉 ホテル三楽荘",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D8226",
-        "km": 0.3,
-        "r": 4.52,
-        "rc": 2684,
-        "min": 11000
-      }
-    ]
   },
   "南部梅林": {
     "v": 2,
@@ -4928,76 +3996,6 @@
         "r": 4.62,
         "rc": 85,
         "min": 16500
-      }
-    ]
-  },
-  "びわこ箱館山スキー場 冬季営業": {
-    "v": 2,
-    "t": "2026-12-16",
-    "ll": [
-      35.35305,
-      136.0358
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "びわ湖レイクサイドヴィレッジ 3G-1B号棟",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167099",
-        "km": 1.9,
-        "r": 4.4,
-        "rc": 12,
-        "min": 7125
-      },
-      {
-        "n": "Racine home 針江",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D151099",
-        "km": 1.2,
-        "r": 4.0,
-        "rc": 116,
-        "min": 2100
-      },
-      {
-        "n": "丸三旅館",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D31544",
-        "km": 2.4,
-        "r": 4.0,
-        "rc": 148,
-        "min": 6500
-      }
-    ]
-  },
-  "サンタ列車2026": {
-    "v": 2,
-    "t": "2026-12-16",
-    "ll": [
-      34.96609,
-      136.16628
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ホテル ニューミフク",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D13858",
-        "km": 1.1,
-        "r": 4.39,
-        "rc": 553,
-        "min": 6200
-      },
-      {
-        "n": "ホテルルートイン甲賀水口 -国道1号-",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D166236",
-        "km": 1.6,
-        "r": 4.24,
-        "rc": 526,
-        "min": 5900
-      },
-      {
-        "n": "水口センチュリーホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D5526",
-        "km": 1.4,
-        "r": 4.2,
-        "rc": 1521,
-        "min": 3600
       }
     ]
   },
@@ -5106,44 +4104,6 @@
       }
     ]
   },
-  "第16回 大和な雛まつり": {
-    "v": 2,
-    "t": "2026-12-16",
-    "ll": [
-      34.64962,
-      135.78271
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "天然温泉 湯元・大納言「秀長」の湯 スーパーホテル奈良・大和郡山",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D84618",
-        "km": 1.9,
-        "r": 4.3,
-        "rc": 1533,
-        "min": 3250
-      }
-    ]
-  },
-  "第66回 大和郡山お城まつり": {
-    "v": 2,
-    "t": "2026-12-16",
-    "ll": [
-      34.64962,
-      135.78271
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "天然温泉 湯元・大納言「秀長」の湯 スーパーホテル奈良・大和郡山",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D84618",
-        "km": 1.9,
-        "r": 4.3,
-        "rc": 1533,
-        "min": 3250
-      }
-    ]
-  },
   "西大寺 新春初釜大茶盛式": {
     "v": 2,
     "t": "2026-12-16",
@@ -5211,41 +4171,6 @@
         "r": 4.71,
         "rc": 55,
         "min": 3742
-      }
-    ]
-  },
-  "春日の大とんど": {
-    "v": 2,
-    "t": "2026-12-16",
-    "ll": [
-      34.685,
-      135.80472
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "Ferie奈良",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D161089",
-        "km": 1.4,
-        "r": 5.0,
-        "rc": 16,
-        "min": 5500
-      },
-      {
-        "n": "レジデンスFerie奈良駅前",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184854",
-        "km": 1.5,
-        "r": 4.89,
-        "rc": 12,
-        "min": 11000
-      },
-      {
-        "n": "天然温泉 飛鳥の湯 スーパーホテルPremierJR奈良駅",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D76939",
-        "km": 1.4,
-        "r": 4.54,
-        "rc": 7590,
-        "min": 4460
       }
     ]
   },
@@ -5505,41 +4430,6 @@
       }
     ]
   },
-  "月ヶ瀬梅渓梅まつり": {
-    "v": 2,
-    "t": "2026-12-16",
-    "ll": [
-      34.685,
-      135.80472
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "Ferie奈良",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D161089",
-        "km": 1.4,
-        "r": 5.0,
-        "rc": 16,
-        "min": 5500
-      },
-      {
-        "n": "レジデンスFerie奈良駅前",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184854",
-        "km": 1.5,
-        "r": 4.89,
-        "rc": 12,
-        "min": 11000
-      },
-      {
-        "n": "天然温泉 飛鳥の湯 スーパーホテルPremierJR奈良駅",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D76939",
-        "km": 1.4,
-        "r": 4.54,
-        "rc": 7590,
-        "min": 4460
-      }
-    ]
-  },
   "若草山焼き2027": {
     "v": 2,
     "t": "2026-12-16",
@@ -5742,51 +4632,6 @@
       }
     ]
   },
-  "美山かやぶきの里 冬灯廊": {
-    "v": 2,
-    "t": "2026-12-16",
-    "ll": [
-      35.10729,
-      135.4707
-    ],
-    "w": 1,
-    "h": []
-  },
-  "あわじグリーン館 特別展ウィンターガーデン": {
-    "v": 2,
-    "t": "2026-12-16",
-    "ll": [
-      34.43973,
-      134.91496
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "古民家ハウスーOLUOLUー",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D172492",
-        "km": 1.7,
-        "r": 4.75,
-        "rc": 19,
-        "min": 8800
-      },
-      {
-        "n": "わんずビレッジモンモラーテ",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D187473",
-        "km": 1.8,
-        "r": 4.46,
-        "rc": 36,
-        "min": 16720
-      },
-      {
-        "n": "淡路島リゾートホテル Dios Hotel",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D188145",
-        "km": 1.5,
-        "r": 4.44,
-        "rc": 15,
-        "min": 9900
-      }
-    ]
-  },
   "鉢伏雪まつり": {
     "v": 2,
     "t": "2026-12-16",
@@ -5819,41 +4664,6 @@
         "r": 4.75,
         "rc": 30,
         "min": 11300
-      }
-    ]
-  },
-  "びわ湖クルーズ 冬季ダイヤ": {
-    "v": 2,
-    "t": "2026-12-16",
-    "ll": [
-      35.01778,
-      135.85472
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "大津町家の宿 粋世",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D162987",
-        "km": 0.9,
-        "r": 4.73,
-        "rc": 49,
-        "min": 8000
-      },
-      {
-        "n": "琵琶湖ホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D4843",
-        "km": 1.5,
-        "r": 4.52,
-        "rc": 2847,
-        "min": 7012
-      },
-      {
-        "n": "HOTEL 講 大津百町",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D176623",
-        "km": 1.4,
-        "r": 4.33,
-        "rc": 15,
-        "min": 13950
       }
     ]
   },
@@ -5959,41 +4769,6 @@
         "r": 4.7,
         "rc": 2316,
         "min": 10395
-      }
-    ]
-  },
-  "京都 日本画新展 2027": {
-    "v": 2,
-    "t": "2026-12-16",
-    "ll": [
-      34.98761,
-      135.75548
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "京都駅前町家・嘉右衛門",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D165219",
-        "km": 0.3,
-        "r": 5.0,
-        "rc": 17,
-        "min": 15750
-      },
-      {
-        "n": "Rinn Kyoto Station",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178333",
-        "km": 0.1,
-        "r": 4.83,
-        "rc": 16,
-        "min": 4980
-      },
-      {
-        "n": "旅館 若みや",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D31197",
-        "km": 0.2,
-        "r": 4.8,
-        "rc": 81,
-        "min": 3960
       }
     ]
   },
@@ -6382,76 +5157,6 @@
       }
     ]
   },
-  "ハルカス300 初日の出鑑賞 特別営業": {
-    "v": 2,
-    "t": "2026-12-16",
-    "ll": [
-      34.63873,
-      135.51849
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "大阪マリオット都ホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D144947",
-        "km": 0.9,
-        "r": 4.7,
-        "rc": 1235,
-        "min": 20380
-      },
-      {
-        "n": "旅の宿 葆光荘",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D39317",
-        "km": 1.2,
-        "r": 4.67,
-        "rc": 555,
-        "min": 5500
-      },
-      {
-        "n": "アンダの森 大阪天王寺タワー",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D146107",
-        "km": 1.1,
-        "r": 4.63,
-        "rc": 2553,
-        "min": 6900
-      }
-    ]
-  },
-  "Applause Tower Christmas Tree 2026「Secret dinner party」": {
-    "v": 2,
-    "t": "2026-12-16",
-    "ll": [
-      34.70555,
-      135.51
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ゲストハウス テンロク (女性専用)",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167208",
-        "km": 0.7,
-        "r": 4.71,
-        "rc": 30,
-        "min": 2900
-      },
-      {
-        "n": "ホテル ダイキ",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D29313",
-        "km": 0.1,
-        "r": 4.48,
-        "rc": 812,
-        "min": 2100
-      },
-      {
-        "n": "カプセルホテル 大東洋",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D49382",
-        "km": 0.7,
-        "r": 4.37,
-        "rc": 3873,
-        "min": 3900
-      }
-    ]
-  },
   "イルミネーション in 淡路夢舞台": {
     "v": 2,
     "t": "2026-12-19",
@@ -6484,41 +5189,6 @@
         "r": 4.75,
         "rc": 14,
         "min": 50000
-      }
-    ]
-  },
-  "アマイルミ2026": {
-    "v": 2,
-    "t": "2026-12-19",
-    "ll": [
-      34.73333,
-      135.40639
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ホテルヴィスキオ尼崎byGRANVIA",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1607",
-        "km": 2.4,
-        "r": 4.42,
-        "rc": 2409,
-        "min": 4025
-      },
-      {
-        "n": "東横INN阪神尼崎駅前",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D108399",
-        "km": 1.9,
-        "r": 4.29,
-        "rc": 453,
-        "min": 5077
-      },
-      {
-        "n": "RakutenSTAY x Shamaison 大阪出来島駅前",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D171065",
-        "km": 4.0,
-        "r": 4.22,
-        "rc": 126,
-        "min": 1624
       }
     ]
   },
@@ -6585,60 +5255,6 @@
     ],
     "w": 1,
     "h": []
-  },
-  "たき火で焼き芋を焼こう": {
-    "v": 2,
-    "t": "2026-12-21",
-    "ll": [
-      34.76087,
-      135.78576
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "AbbeyRoad Inn Seika",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177794",
-        "km": 0.4,
-        "r": 4.7,
-        "rc": 35,
-        "min": 9000
-      },
-      {
-        "n": "けいはんなプラザホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D4768",
-        "km": 2.6,
-        "r": 4.28,
-        "rc": 606,
-        "min": 7900
-      }
-    ]
-  },
-  "押し絵の雪だるまを作ろう！": {
-    "v": 2,
-    "t": "2026-12-21",
-    "ll": [
-      35.00428,
-      134.3559
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "コバコWork&Camp",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D168591",
-        "km": 0.1,
-        "r": 4.33,
-        "rc": 18,
-        "min": 2904
-      },
-      {
-        "n": "ホテルG‐style",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167915",
-        "km": 2.1,
-        "r": 4.0,
-        "rc": 14,
-        "min": 3300
-      }
-    ]
   },
   "Wonder Night Hill 2026–2027": {
     "v": 2,
@@ -6850,41 +5466,6 @@
       }
     ]
   },
-  "親子雪遊び体験ツアー": {
-    "v": 2,
-    "t": "2026-12-17",
-    "ll": [
-      35.00444,
-      134.54944
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "山崎旅館Q 中門前屋(Yamasaki Ryokan Q)",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177083",
-        "km": 1.1,
-        "r": 4.73,
-        "rc": 24,
-        "min": 6600
-      },
-      {
-        "n": "伊沢の里",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D40879",
-        "km": 1.5,
-        "r": 4.03,
-        "rc": 208,
-        "min": 3730
-      },
-      {
-        "n": "川辺の宿 菊水",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D128417",
-        "km": 0.9,
-        "r": 3.65,
-        "rc": 166,
-        "min": 5900
-      }
-    ]
-  },
   "本陣四季彩々 冬の段「本陣で楽しい年越しを！」": {
     "v": 2,
     "t": "2026-12-17",
@@ -6990,33 +5571,6 @@
       }
     ]
   },
-  "考古博DEお正月": {
-    "v": 2,
-    "t": "2026-12-18",
-    "ll": [
-      34.71525,
-      134.86785
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "黒松の湯 たびのホテル加古川別府駅前",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D196260",
-        "km": 2.3,
-        "r": 4.6,
-        "rc": 819,
-        "min": 5280
-      },
-      {
-        "n": "エバーホテルはりま加古川",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D84881",
-        "km": 0.4,
-        "r": 4.1,
-        "rc": 911,
-        "min": 3800
-      }
-    ]
-  },
   "さくらであい館 でんしゃまつり": {
     "v": 2,
     "t": "2026-12-18",
@@ -7041,41 +5595,6 @@
         "r": 3.73,
         "rc": 147,
         "min": 7500
-      }
-    ]
-  },
-  "本気の節分2027": {
-    "v": 2,
-    "t": "2026-12-18",
-    "ll": [
-      34.6897,
-      135.19485
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "THE ORIENT(旧:ORIENTAL HOTEL(オリエンタルホテル))",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D104691",
-        "km": 0.3,
-        "r": 4.72,
-        "rc": 1297,
-        "min": 11808
-      },
-      {
-        "n": "神戸みなと温泉 蓮",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D149298",
-        "km": 0.7,
-        "r": 4.66,
-        "rc": 1261,
-        "min": 12540
-      },
-      {
-        "n": "天然温泉 浪漫湯 ドーミーイン神戸元町(ドーミーイン・野乃グループ)",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D179274",
-        "km": 0.7,
-        "r": 4.51,
-        "rc": 2101,
-        "min": 6612
       }
     ]
   },
@@ -7235,41 +5754,6 @@
         "r": 4.31,
         "rc": 5523,
         "min": 4370
-      }
-    ]
-  },
-  "作ろう、あめ細工！": {
-    "v": 2,
-    "t": "2026-12-20",
-    "ll": [
-      35.02955,
-      135.75671
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "西陣 ならひ庵",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D160867",
-        "km": 0.7,
-        "r": 4.93,
-        "rc": 38,
-        "min": 13700
-      },
-      {
-        "n": "お宿 梅夜",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D160914",
-        "km": 0.9,
-        "r": 4.75,
-        "rc": 21,
-        "min": 3750
-      },
-      {
-        "n": "K-style御所西",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184793",
-        "km": 0.5,
-        "r": 4.43,
-        "rc": 65,
-        "min": 1792
       }
     ]
   },
@@ -7467,41 +5951,6 @@
       }
     ]
   },
-  "日本各地の凧展": {
-    "v": 2,
-    "t": "2026-12-20",
-    "ll": [
-      35.29666,
-      135.12639
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ホテルロイヤルヒル福知山&スパ",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D28132",
-        "km": 2.5,
-        "r": 4.29,
-        "rc": 1445,
-        "min": 5350
-      },
-      {
-        "n": "ビジネスホテル松代屋",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D70726",
-        "km": 0.6,
-        "r": 4.27,
-        "rc": 370,
-        "min": 5900
-      },
-      {
-        "n": "セイワ・ホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D138018",
-        "km": 0.9,
-        "r": 4.17,
-        "rc": 104,
-        "min": 5400
-      }
-    ]
-  },
   "波乗亭ニューイヤーコンサート2027": {
     "v": 2,
     "t": "2026-12-20",
@@ -7680,41 +6129,6 @@
       }
     ]
   },
-  "冬の野鳥観察会": {
-    "v": 2,
-    "t": "2026-12-20",
-    "ll": [
-      34.49947,
-      135.59723
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ビジネスinn翠月",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D43736",
-        "km": 2.5,
-        "r": 4.57,
-        "rc": 60,
-        "min": 5200
-      },
-      {
-        "n": "ふたば別館",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D151151",
-        "km": 2.6,
-        "r": 4.5,
-        "rc": 62,
-        "min": 3700
-      },
-      {
-        "n": "グランドホテル 二葉",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D80648",
-        "km": 2.6,
-        "r": 4.26,
-        "rc": 167,
-        "min": 6900
-      }
-    ]
-  },
   "ちこあそ・2月（ちっちゃな子どもの自然遊び）": {
     "v": 2,
     "t": "2026-12-20",
@@ -7747,114 +6161,6 @@
         "r": 4.6,
         "rc": 737,
         "min": 21780
-      }
-    ]
-  },
-  "第4回左京区民親子ふれあいセミナー": {
-    "v": 2,
-    "t": "2026-12-20",
-    "ll": [
-      35.0486,
-      135.77853
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "リヴェルト京都鴨川",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177841",
-        "km": 2.1,
-        "r": 4.88,
-        "rc": 58,
-        "min": 13100
-      },
-      {
-        "n": "yadoya-lodge",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D165798",
-        "km": 1.2,
-        "r": 4.67,
-        "rc": 12,
-        "min": 8375
-      },
-      {
-        "n": "ザ・プリンス 京都宝ヶ池、オートグラフコレクション",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1471",
-        "km": 1.6,
-        "r": 4.51,
-        "rc": 2332,
-        "min": 7836
-      }
-    ]
-  },
-  "神戸フィルハーモニック ニューイヤーコンサート2027": {
-    "v": 2,
-    "t": "2026-12-20",
-    "ll": [
-      34.6897,
-      135.19485
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "THE ORIENT(旧:ORIENTAL HOTEL(オリエンタルホテル))",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D104691",
-        "km": 0.3,
-        "r": 4.73,
-        "rc": 1298,
-        "min": 11808
-      },
-      {
-        "n": "神戸みなと温泉 蓮",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D149298",
-        "km": 0.7,
-        "r": 4.64,
-        "rc": 1266,
-        "min": 13530
-      },
-      {
-        "n": "天然温泉 浪漫湯 ドーミーイン神戸元町(ドーミーイン・野乃グループ)",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D179274",
-        "km": 0.7,
-        "r": 4.51,
-        "rc": 2113,
-        "min": 5750
-      }
-    ]
-  },
-  "2027ニューイヤーピアノコンサート": {
-    "v": 2,
-    "t": "2026-12-20",
-    "ll": [
-      34.72091,
-      135.01933
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "神戸 西神オリエンタルホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1214",
-        "km": 0.2,
-        "r": 4.36,
-        "rc": 3315,
-        "min": 7400
-      }
-    ]
-  },
-  "第50回「むかしのくらし－むかしのことは今につながる・未来へつながる－」展": {
-    "v": 2,
-    "t": "2026-12-20",
-    "ll": [
-      34.78446,
-      135.40037
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ホテル伊丹",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D141953",
-        "km": 2.2,
-        "r": 4.0,
-        "rc": 435,
-        "min": 5750
       }
     ]
   },
@@ -7928,41 +6234,6 @@
       }
     ]
   },
-  "ユニバーで走り初め2027・かけっこ教室": {
-    "v": 2,
-    "t": "2026-12-20",
-    "ll": [
-      34.65864,
-      135.13367
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "神戸須磨シーワールドホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D188973",
-        "km": 1.6,
-        "r": 4.78,
-        "rc": 922,
-        "min": 14300
-      },
-      {
-        "n": "KOKO HOTEL 神戸新長田",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D168741",
-        "km": 1.1,
-        "r": 4.34,
-        "rc": 1147,
-        "min": 2565
-      },
-      {
-        "n": "ファミリーロッジ旅籠屋・神戸須磨店",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D180668",
-        "km": 1.8,
-        "r": 4.25,
-        "rc": 52,
-        "min": 4235
-      }
-    ]
-  },
   "昔の遊び・道具を体験してみよう": {
     "v": 2,
     "t": "2026-12-20",
@@ -7995,76 +6266,6 @@
         "r": 4.35,
         "rc": 2644,
         "min": 4987
-      }
-    ]
-  },
-  "今城塚古代歴史館ハニワづくり教室（1月・2月）": {
-    "v": 2,
-    "t": "2026-12-20",
-    "ll": [
-      34.84602,
-      135.61732
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ホテルアベストグランデ高槻 なごみの湯",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D179156",
-        "km": 0.8,
-        "r": 4.36,
-        "rc": 1010,
-        "min": 4710
-      },
-      {
-        "n": "ワークホテルアネックス 高槻天然温泉 天神の湯",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D140792",
-        "km": 0.5,
-        "r": 4.31,
-        "rc": 960,
-        "min": 6000
-      },
-      {
-        "n": "ワークホテル高槻",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D56832",
-        "km": 0.4,
-        "r": 4.05,
-        "rc": 914,
-        "min": 6000
-      }
-    ]
-  },
-  "第33回企画展「ハニワのふるさと－新池遺跡－」": {
-    "v": 2,
-    "t": "2026-12-20",
-    "ll": [
-      34.84602,
-      135.61732
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ホテルアベストグランデ高槻 なごみの湯",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D179156",
-        "km": 0.8,
-        "r": 4.36,
-        "rc": 1010,
-        "min": 4710
-      },
-      {
-        "n": "ワークホテルアネックス 高槻天然温泉 天神の湯",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D140792",
-        "km": 0.5,
-        "r": 4.31,
-        "rc": 960,
-        "min": 6000
-      },
-      {
-        "n": "ワークホテル高槻",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D56832",
-        "km": 0.4,
-        "r": 4.05,
-        "rc": 914,
-        "min": 6000
       }
     ]
   },
@@ -8313,130 +6514,6 @@
       }
     ]
   },
-  "初心者大歓迎！鴨川探鳥会": {
-    "v": 2,
-    "t": "2026-12-20",
-    "ll": [
-      35.29946,
-      135.13032
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ホテルロイヤルヒル福知山&スパ",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D28132",
-        "km": 2.4,
-        "r": 4.29,
-        "rc": 1445,
-        "min": 5350
-      },
-      {
-        "n": "ビジネスホテル松代屋",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D70726",
-        "km": 1.0,
-        "r": 4.27,
-        "rc": 370,
-        "min": 5900
-      },
-      {
-        "n": "セイワ・ホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D138018",
-        "km": 1.1,
-        "r": 4.17,
-        "rc": 104,
-        "min": 5400
-      }
-    ]
-  },
-  "企画展「伊藤家の家計簿－小野藩家老家のくらし－」": {
-    "v": 2,
-    "t": "2026-12-20",
-    "ll": [
-      34.85788,
-      134.93988
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ホテル ルートイン小野",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D147164",
-        "km": 0.2,
-        "r": 4.09,
-        "rc": 635,
-        "min": 6475
-      }
-    ]
-  },
-  "ネイチャーツアー「ため池編」": {
-    "v": 2,
-    "t": "2026-12-20",
-    "ll": [
-      34.45959,
-      134.82208
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "まほろばの家",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178177",
-        "km": 1.2,
-        "r": 5.0,
-        "rc": 83,
-        "min": 14300
-      },
-      {
-        "n": "Breezy Blue",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183260",
-        "km": 2.2,
-        "r": 5.0,
-        "rc": 43,
-        "min": 12700
-      },
-      {
-        "n": "Cocolo GARDEN",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184055",
-        "km": 2.5,
-        "r": 4.4,
-        "rc": 12,
-        "min": 17000
-      }
-    ]
-  },
-  "新春のつどい～つながる・楽しむ・元気になる～": {
-    "v": 2,
-    "t": "2026-12-20",
-    "ll": [
-      34.75692,
-      134.84129
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "スーパーホテル加古川駅前",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177565",
-        "km": 0.9,
-        "r": 4.34,
-        "rc": 770,
-        "min": 3930
-      },
-      {
-        "n": "NKホテル加古川",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D179872",
-        "km": 2.6,
-        "r": 4.17,
-        "rc": 261,
-        "min": 6700
-      },
-      {
-        "n": "加古川プラザホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D3147",
-        "km": 0.9,
-        "r": 3.98,
-        "rc": 1405,
-        "min": 5500
-      }
-    ]
-  },
   "茶の湯の美－千利休が開いた世界－": {
     "v": 2,
     "t": "2026-12-20",
@@ -8491,103 +6568,6 @@
       }
     ]
   },
-  "お正月の2日間 スポーツ施設無料開放": {
-    "v": 2,
-    "t": "2026-12-22",
-    "ll": [
-      35.01011,
-      135.71625
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "京の小宿 KANA町家",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D136899",
-        "km": 1.5,
-        "r": 5.0,
-        "rc": 132,
-        "min": 6500
-      },
-      {
-        "n": "ゲストハウス ちはやふる",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D166923",
-        "km": 1.0,
-        "r": 4.96,
-        "rc": 101,
-        "min": 6435
-      },
-      {
-        "n": "BASE IN KYOTO 花園",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183224",
-        "km": 1.0,
-        "r": 4.8,
-        "rc": 18,
-        "min": 1968
-      }
-    ]
-  },
-  "学びでつながる居場所づくり講座～地域でこどもを育てよう～": {
-    "v": 2,
-    "t": "2026-12-20",
-    "ll": [
-      34.81443,
-      135.76772
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "AbbeyRoad Inn Seika",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177794",
-        "km": 6.2,
-        "r": 4.7,
-        "rc": 35,
-        "min": 9000
-      },
-      {
-        "n": "SPA&HOTEL水春 松井山手",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D172623",
-        "km": 4.6,
-        "r": 4.37,
-        "rc": 468,
-        "min": 7811
-      }
-    ]
-  },
-  "新春京都御苑探鳥会": {
-    "v": 2,
-    "t": "2026-12-20",
-    "ll": [
-      35.0234,
-      135.7632
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ノク京都",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D166956",
-        "km": 0.8,
-        "r": 4.64,
-        "rc": 71,
-        "min": 5750
-      },
-      {
-        "n": "Stay SAKURA Kyoto 御苑東",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D168624",
-        "km": 0.6,
-        "r": 4.53,
-        "rc": 41,
-        "min": 2243
-      },
-      {
-        "n": "K-style御所西",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184793",
-        "km": 0.5,
-        "r": 4.43,
-        "rc": 65,
-        "min": 1792
-      }
-    ]
-  },
   "新米ママ・パパのふれあいタイム（2回連続講座）": {
     "v": 2,
     "t": "2026-12-20",
@@ -8620,122 +6600,6 @@
         "r": 4.31,
         "rc": 55,
         "min": 3400
-      }
-    ]
-  },
-  "健康リズムダンス体験会": {
-    "v": 2,
-    "t": "2026-12-20",
-    "ll": [
-      34.67477,
-      135.64857
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "大阪の絶景温泉旅館 ホテルセイリュウ",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D8733",
-        "km": 0.8,
-        "r": 3.89,
-        "rc": 422,
-        "min": 5500
-      }
-    ]
-  },
-  "しめ縄飾りを作ろう": {
-    "v": 2,
-    "t": "2026-12-20",
-    "ll": [
-      34.82232,
-      135.69084
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ファミリーロッジ旅籠屋・大阪枚方店",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177068",
-        "km": 2.8,
-        "r": 4.37,
-        "rc": 41,
-        "min": 4235
-      },
-      {
-        "n": "SPA&HOTEL水春 松井山手",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D172623",
-        "km": 3.3,
-        "r": 4.37,
-        "rc": 468,
-        "min": 7811
-      }
-    ]
-  },
-  "ビブリオトーク": {
-    "v": 2,
-    "t": "2026-12-20",
-    "ll": [
-      34.62694,
-      135.60083
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "山清荘",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D189155",
-        "km": 1.4,
-        "r": 4.57,
-        "rc": 20,
-        "min": 5747
-      },
-      {
-        "n": "Gallery NICO",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178000",
-        "km": 0.7,
-        "r": 4.5,
-        "rc": 12,
-        "min": 4600
-      },
-      {
-        "n": "八尾天然温泉 八尾グランドホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D141303",
-        "km": 2.0,
-        "r": 4.05,
-        "rc": 420,
-        "min": 9900
-      }
-    ]
-  },
-  "学芸講座① くらしをくらべる－明治から平成、時々古墳時代": {
-    "v": 2,
-    "t": "2026-12-20",
-    "ll": [
-      34.57333,
-      135.48306
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ゲストハウス堺東ニコニコ",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D164601",
-        "km": 0.4,
-        "r": 4.8,
-        "rc": 14,
-        "min": 3500
-      },
-      {
-        "n": "コンドミニオ百舌鳥102",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D158412",
-        "km": 1.6,
-        "r": 4.8,
-        "rc": 22,
-        "min": 3000
-      },
-      {
-        "n": "ダイワロイネットホテル堺東",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D111247",
-        "km": 0.1,
-        "r": 4.35,
-        "rc": 2644,
-        "min": 4987
       }
     ]
   },
@@ -8806,41 +6670,6 @@
         "r": 4.67,
         "rc": 84,
         "min": 19576
-      }
-    ]
-  },
-  "Kyoto Art for Tomorrow 2027 京都府新鋭選抜展": {
-    "v": 2,
-    "t": "2026-12-22",
-    "ll": [
-      35.01167,
-      135.76811
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ザ・リッツ・カールトン京都",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178413",
-        "km": 0.4,
-        "r": 4.86,
-        "rc": 26,
-        "min": 60299
-      },
-      {
-        "n": "四季々々 御幸町",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D181298",
-        "km": 0.2,
-        "r": 4.81,
-        "rc": 27,
-        "min": 12400
-      },
-      {
-        "n": "ホテルオークラ京都",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1754",
-        "km": 0.1,
-        "r": 4.7,
-        "rc": 2320,
-        "min": 10395
       }
     ]
   },
