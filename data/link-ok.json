@@ -2493,7 +2493,7 @@
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-22",
   "ok": false,
-  "sec": 8.1,
+  "sec": 9.1,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
@@ -3508,7 +3508,7 @@
  "https://www.tokyo-park.or.jp/special/shogatsu/hamarikyu.html": {
   "at": "2026-12-22",
   "ok": true,
-  "sec": 1.6,
+  "sec": 1.0,
   "why": ""
  },
  "https://www.tokyo-park.or.jp/special/shogatsu/iwasaki.html": {
