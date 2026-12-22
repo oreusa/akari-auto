@@ -696,14 +696,17 @@ def _bkey(b):
 
 def quick_next(x, sb, sc, nb, pages, items):
     pick = [y for y in (sb + sc) if slug(y) in pages and y["d"] >= TODAY.isoformat()][:3]
-    hd = "近くで新しく開くお店" if pick else f'{x["p"]}で新しく開くお店'
+    # 12/22 同じ市・区というだけで「近く」と呼び、都県の遠い店も足していた → 同じ建物か、市・区の名前で言う。市・区の店がある時は都県の店を混ぜない
+    _ct = where_parts(x)[3]
+    hd = "同じ建物で新しく開くお店" if pick and all(any(y is z for z in sb) for y in pick) else f'{(_ct if pick else "") or x["p"]}で新しく開くお店'
+    if pick: nb = []
     for y in nb:
         if len(pick) >= 3: break
         if slug(y) in pages and y not in pick and y["d"] >= TODAY.isoformat(): pick.append(y)
     pick = [y for y in pick if y["d"] >= TODAY.isoformat()]   # 12/17 夜 C-2：「近くで新しく開く」に、もう開いた 12/1・12/16 が混ざっていた → きょう以降だけ
     if not pick: return ""
     if any(y.get("k") == "close" for y in pick):   # 12/11 夜：閉店の店が並ぶのに見出しが「新しく開くお店」だった
-        hd = "近くのお店の開店・閉店" if hd.startswith("近く") else f'{x["p"]}のお店の開店・閉店'
+        hd = hd.replace("で新しく開くお店", "のお店の開店・閉店")
     li = ""
     for y in pick:
         dy = datetime.date.fromisoformat(y["d"])
