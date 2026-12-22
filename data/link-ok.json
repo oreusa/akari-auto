@@ -2363,6 +2363,12 @@
   "sec": 2.1,
   "why": ""
  },
+ "https://realdgame.jp/s/christmas2026/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 0.1,
+  "why": ""
+ },
  "https://resemom.jp/release/prtimes/20261027/223401.html": {
   "at": "2026-12-14",
   "ok": true,
@@ -2493,7 +2499,7 @@
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-22",
   "ok": false,
-  "sec": 9.1,
+  "sec": 8.1,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
@@ -2554,6 +2560,18 @@
   "at": "2026-12-20",
   "ok": true,
   "sec": 1.0,
+  "why": ""
+ },
+ "https://wahhhp.com/titanic": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.0,
+  "why": ""
+ },
+ "https://wonderia.jp/news/261104/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 0.6,
   "why": ""
  },
  "https://www.aeon.com/store/lp/592760/": {
@@ -2987,6 +3005,12 @@
   "ok": true,
   "sec": 1.7,
   "why": ""
+ },
+ "https://www.gsi.go.jp/MUSEUM/": {
+  "at": "2026-12-22",
+  "ok": false,
+  "sec": 0.8,
+  "why": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] u"
  },
  "https://www.gsj.jp/Muse/event/archives/20261027_event.html": {
   "at": "2026-12-21",
@@ -3508,7 +3532,7 @@
  "https://www.tokyo-park.or.jp/special/shogatsu/hamarikyu.html": {
   "at": "2026-12-22",
   "ok": true,
-  "sec": 1.0,
+  "sec": 1.6,
   "why": ""
  },
  "https://www.tokyo-park.or.jp/special/shogatsu/iwasaki.html": {
@@ -3695,6 +3719,12 @@
   "at": "2026-12-21",
   "ok": true,
   "sec": 0.8,
+  "why": ""
+ },
+ "https://yamasta.yamakei.co.jp/info/tsukuba.html": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.0,
   "why": ""
  },
  "https://yayoikusamamuseum.jp/en/exhibition/": {
