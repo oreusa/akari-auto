@@ -7452,6 +7452,138 @@
       "note": "所沢市｜西武球場前駅の改札に集まり、狭山丘陵の林と狭山湖を歩いて冬の鳥を探します。",
       "url": "https://saitama-greenerytrust.com/event/2572",
       "checked": "2026-12-23"
+    },
+    {
+      "title": "花のお江戸の伝統芸能祭",
+      "pref": "東京",
+      "place": "日本橋三越本店 本館1階 中央ホール 東京都中央区",
+      "when": "1/2〜1/3",
+      "start": "2027-01-02",
+      "ends": "2027-01-03T17:00",
+      "free": true,
+      "note": "中央区｜お正月の伝統芸能を1つだけでも見られる無料の催しです。",
+      "url": "https://edotokyo-dentogeinosai.jp/program/hananooedonodentogeinosai2027/",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "水のふしぎ実験「表面張力を体験しよう」",
+      "pref": "東京",
+      "place": "東京都水道歴史館 東京都文京区",
+      "when": "1/17",
+      "start": "2027-01-17",
+      "ends": "2027-01-17T17:00",
+      "free": false,
+      "note": "文京区｜水が引っぱり合う力を、親子で実験して確かめます。",
+      "url": "https://www.mizunokagaku.jp/event/270117_kids_science_rekishi/",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "深川江戸資料館 正月特別開館",
+      "pref": "東京",
+      "place": "深川江戸資料館 東京都江東区",
+      "when": "1/2〜1/3",
+      "start": "2027-01-02",
+      "ends": "2027-01-03T17:00",
+      "free": false,
+      "note": "江東区｜江戸の町の正月飾りを見られます。",
+      "url": "https://www.kcf.or.jp//fukagawa/event/detail/?id=9891",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "小山の初市",
+      "pref": "栃木",
+      "place": "小山駅西口 祇園城通りほか 栃木県小山市",
+      "when": "1/11",
+      "start": "2027-01-11",
+      "ends": "2027-01-11T17:00",
+      "free": false,
+      "note": "小山市｜獅子舞やお囃子、餅つき、ジャンボだるま落としがあり、縁起物のだるま市が並びます。",
+      "url": "https://oyama-kankou.info/event/%E5%B0%8F%E5%B1%B1%E3%81%AE%E5%88%9D%E5%B8%82/",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "日本画家たちの留学",
+      "pref": "茨城",
+      "place": "茨城県天心記念五浦美術館 茨城県北茨城市",
+      "when": "1/26〜4/2",
+      "start": "2027-01-26",
+      "ends": "2027-04-02T17:00",
+      "free": false,
+      "note": "北茨城市｜外国で学んだことを日本画家がどう絵に生かしたか、明治から今までの作品で見られます。",
+      "url": "https://www.tenshin.museum.ibk.ed.jp/viewer/info.html?id=321",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "やきものができるまで バックヤードツアー",
+      "pref": "茨城",
+      "place": "茨城県陶芸美術館 1階ロビー 茨城県笠間市",
+      "when": "2/20",
+      "start": "2027-02-20",
+      "ends": "2027-02-20T17:00",
+      "free": true,
+      "note": "笠間市｜笠間焼の土を整える工場と、陶芸を学ぶ学校を、専門のスタッフと歩いて回ります。",
+      "url": "https://www.tougei.museum.ibk.ed.jp/viewer/info.html?g=146&id=639",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "笠間陶芸大学校の10年と現代陶芸",
+      "pref": "茨城",
+      "place": "茨城県陶芸美術館 茨城県笠間市",
+      "when": "1/2〜3/7",
+      "start": "2027-01-02",
+      "ends": "2027-03-07T17:00",
+      "free": false,
+      "note": "笠間市｜笠間陶芸大学校の卒業生と、今の作家の焼き物が並ぶ展覧会です。",
+      "url": "https://www.tougei.museum.ibk.ed.jp/viewer/info.html?id=623",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "房総のむら「むらのお正月」",
+      "pref": "千葉",
+      "place": "千葉県立房総のむら 千葉県栄町龍角寺1028",
+      "when": "1/3〜1/4",
+      "start": "2027-01-03",
+      "ends": "2027-01-04T17:00",
+      "free": false,
+      "note": "栄町｜昔の家並みで、房総の各地の門松やしめ飾りを見られます。",
+      "url": "https://www.pref.chiba.lg.jp/bunshin/press/2026/20261218shogatsu.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "新春かるた会2027",
+      "pref": "埼玉",
+      "place": "北本市立こども図書館 埼玉県北本市本町1-111",
+      "when": "1/4",
+      "start": "2027-01-04",
+      "ends": "2027-01-04T17:00",
+      "free": true,
+      "note": "北本市｜絵を見て取れる「だじゃれかるた」で遊びます。",
+      "url": "https://www.library.kitamoto.saitama.jp/event/?id=377",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "民家園に親しむ 元日開園",
+      "pref": "東京",
+      "place": "岡本公園民家園・次大夫堀公園民家園 東京都世田谷区",
+      "when": "1/1",
+      "start": "2027-01-01",
+      "ends": "2027-01-01T17:00",
+      "free": false,
+      "note": "世田谷区｜元日に2つの民家園が開きます。",
+      "url": "https://www.city.setagaya.lg.jp/02059/37210.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "民家園で福招き",
+      "pref": "神奈川",
+      "place": "川崎市立日本民家園 神奈川県川崎市多摩区",
+      "when": "1/9",
+      "start": "2027-01-09",
+      "ends": "2027-01-09T17:00",
+      "free": false,
+      "note": "川崎市｜古い民家で、けん玉・だるま落とし・福笑い・独楽・羽根つきを楽しめます。",
+      "url": "https://www.nihonminkaen.jp/event/oshogatsu",
+      "checked": "2026-12-23"
     }
   ]
 }
