@@ -111,7 +111,8 @@ def main(region="kansai"):
         geo = json.loads(txt)
     else:
         geo = load_json(R["geo"], {}) or {}
-    geo = {k: v for k, v in geo.items() if v and v[0] is not None}
+    # 12/22：会場が分からず役所あたりにした物（town・city・pref）は、宿までの距離がうそになるので出さない
+    geo = {k: v for k, v in geo.items() if v and v[0] is not None and (v + [''])[2] not in ('town', 'city', 'pref')}
     memo = load_json(MEMO, {}) or {}
     today = date.today()
     calls = 0

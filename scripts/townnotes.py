@@ -64,6 +64,25 @@ def chou(ll, q=''):
     return '庁' not in (q or '') and any(abs(ll[0] - a) < 0.0004 and abs(ll[1] - b) < 0.0004 for a, b in CHOU)
 
 
+# 12/22 月：箱根園の「近くの宿 0.4km」が9km離れた箱根湯本の宿だった。国土地理院は知らない施設名を引くと市役所・町役場の点を返す
+# （関東54か所：さいたま水族館・草津温泉湯畑・箱根の美術館など）→ 市区町村だけで引いた点（data/muni_center.json）と同じ答えは、役所の催しでなければ使わない
+try:
+    CENTER = list(json.load(open('data/muni_center.json', encoding='utf-8')).values())
+except Exception as e:
+    print('muni_center err', e)
+    CENTER = []
+
+
+def yakusho(ll, q=''):
+    return not re.search('役所|役場|庁舎', q or '') and any(abs(ll[0] - a) < 0.0003 and abs(ll[1] - b) < 0.0003 for a, b in CENTER)
+
+
+def addr(place, pref):
+    """場所の言葉に番地まで書いてあれば、その住所だけを返す（施設名と一緒に引くと役所の点に落ちるため、先に番地で引く）"""
+    m = re.search(r'(?:%s)?([^\s｜（(]*?[市区町村][^\s｜（()）]*?\d+(?:[-−‐ー丁目番地号\d]*\d+)?)' % FULL.get(pref, '@@'), place or '')
+    return FULL.get(pref, '') + m.group(1) if m and not re.search(r'\d+(?:階|F)', m.group(1)) else ''
+
+
 def inside(p, ll):
     b = BOX.get(p)
     return b and b[0] <= ll[0] <= b[1] and b[2] <= ll[1] <= b[3]
@@ -182,6 +201,45 @@ def all_cards():
         yield from illumi_cards(open(KOYO, encoding='utf-8').read())
 
 
+def lookup(pref, place, name):
+    """場所を1つ調べる → [緯度, 経度, どれで取れたか] か None（town＝会場は分からず市区町村の役所あたり。宿までの距離には使わない）"""
+    got = None
+    full = FULL.get(pref, '')
+    # 12/22：前は「 東京」をただ消していたので「オリナス 東京都墨田区」が「オリナス都墨田区」になり、鉄道博物館や上野東照宮まで見つからず区役所の点になっていた → 言葉の区切りで外す
+    ws = [w for w in (place or '').split() if w not in (pref, full)]
+    base = ' '.join(ws)
+    towns = [w for w in ws if re.sub('^' + full, '', w) in town_of(w, pref)]
+    core = ' '.join(w for w in ws if w not in towns)  # 施設の名前だけ
+    core = re.sub(r'^(?:東京都|神奈川県|埼玉県|千葉県|茨城県|栃木県|群馬県)立\s*', '', re.sub(r'\s*(?:地下)?\d+階.*$', '', core))  # 12/17「県立」と「2階…入口」を外した名前でも引く
+    c1 = re.split(r'[・、,（(]|(?<=.)(?:敷地内|周辺|ほか|前広場|のまわり)', core)[0].strip()  # 「A・B・Cほか」は最初の1つ
+    c2 = re.sub(r'(?<=駅)(?:前|東口|西口|南口|北口).*$', '', c1)
+    c3 = core.split(' ')[0]
+    t0 = re.sub('^' + full, '', towns[0]) if towns else ''
+    tries = [('place', gsi, addr(place, pref)), ('place', nomi, core), ('place', nomi, (core + ' ' + t0) if t0 else '')]
+    tries += [('place', nomi, c) for c in dict.fromkeys((c1, c2, c3)) if len(c) >= 3 and c != core]
+    tries += [('place', gsi, base), ('name', nomi, (name + ' ' + full).strip()), ('place', photon, core), ('place', photon, c1)]
+    seen = set()
+    for kind, fn, q in tries:
+        if not q or (fn, q) in seen:
+            continue
+        seen.add((fn, q))
+        rs = fn(q)
+        if fn is gsi and rs and yakusho(rs[0], place or name):
+            continue  # 施設名を知らない時の答え。2つ目からも名前の似た別の場所なので全部使わない
+        ll = next((x for x in rs if inside(pref, x) and not chou(x, q) and not yakusho(x, place or name) and verify(pref, place or name, x) is not False), None)
+        if ll:
+            got = [round(ll[0], 5), round(ll[1], 5), kind]
+            break
+    # 11/12 燈：施設の名前つきでは3つの地図のどれにも出ない物が43件残った（JR上尾駅・北上尾駅周辺 上尾市 など）
+    # → 最後に、場所に書いた市区町村だけで国土地理院を引き、その市区町村の役所あたりにピンを立てる（kind は 'town'）
+    if not got and muni():
+        for t in town_of(place or name, pref)[:1]:
+            ll = next((x for x in gsi(FULL.get(pref, '') + t) if inside(pref, x)), None)
+            if ll and verify(pref, place or name, ll) is not False:
+                got = [round(ll[0], 5), round(ll[1], 5), 'town']
+    return got
+
+
 def main():
     cache = json.load(open(CACHE, encoding='utf-8')) if os.path.exists(CACHE) else {}
     out, new = {}, 0
@@ -199,6 +257,8 @@ def main():
         c0 = cache.get(ck)
         if c0 and c0[0] is not None and c0[2] != 'manual' and chou(c0, ck):
             print('都県庁の場所に落ちていた→調べ直す', ck, c0); del cache[ck]; checked.pop(ck, None); c0 = None
+        if c0 and c0[0] is not None and c0[2] not in ('manual', 'town') and yakusho(c0, ck) and time.time() < stop:
+            print('役所の場所に落ちていた→調べ直す', ck, c0); del cache[ck]; checked.pop(ck, None); c0 = None
         if c0 and c0[0] is not None and c0[2] != 'manual' and checked.get(ck) != '%s,%s' % (c0[0], c0[1]) and time.time() < stop:
             v = verify(pref, place or name, c0)
             if v is False:
@@ -210,25 +270,7 @@ def main():
             out[k] = [None, None, 'later']
             continue
         if ck not in cache:
-            got = None
-            base = place.replace(' ' + pref, '').strip() if place else ''
-            b2 = re.sub(r'^(?:東京都|神奈川県|埼玉県|千葉県|茨城県|栃木県|群馬県)立\s*', '', re.sub(r'\s*\d+階.*$', '', base))  # 12/17「県立」と「2階…入口」を外した名前でも引く
-            tries = [('place', gsi, b2 if b2 != base else ''), ('place', nomi, b2 if b2 != base else ''),('place', nomi, place), ('place', gsi, base), ('place', photon, base), ('name', nomi, (name + ' ' + FULL.get(pref, '')).strip()),
-                     ('place', nomi, (base + ' ' + FULL.get(pref, '')).strip() if base else ''), ('place', photon, base.split(' ')[0] if base else '')]
-            for kind, fn, q in tries:
-                if not q:
-                    continue
-                ll = next((x for x in fn(q) if inside(pref, x) and not chou(x, q) and verify(pref, place or name, x) is not False), None)
-                if ll:
-                    got = [round(ll[0], 5), round(ll[1], 5), kind]
-                    break
-            # 11/12 燈：施設の名前つきでは3つの地図のどれにも出ない物が43件残った（JR上尾駅・北上尾駅周辺 上尾市 など）
-            # → 最後に、場所に書いた市区町村だけで国土地理院を引き、その市区町村の役所あたりにピンを立てる（kind は 'town'）
-            if not got and muni():
-                for t in town_of(place or name, pref)[:1]:
-                    ll = next((x for x in gsi(FULL.get(pref, '') + t) if inside(pref, x)), None)
-                    if ll and verify(pref, place or name, ll) is not False:
-                        got = [round(ll[0], 5), round(ll[1], 5), 'town']
+            got = lookup(pref, place, name)
             cache[ck] = got or [None, None, 'none', today]
             new += 1
             print(ck, cache[ck])
