@@ -3874,6 +3874,12 @@
   "sec": 1.1,
   "why": ""
  },
+ "https://www.enosui.com/experienceentry.php?eid=01278": {
+  "at": "2026-12-23",
+  "ok": true,
+  "sec": 1.0,
+  "why": ""
+ },
  "https://www.expocenter.or.jp/planetarium/program/detail/id=5049": {
   "at": "2026-12-20",
   "ok": true,
@@ -3992,7 +3998,7 @@
  "https://www.haramuseum.or.jp/jp/arc/exhibition/2275/": {
   "at": "2026-12-23",
   "ok": false,
-  "sec": 0.6,
+  "sec": 0.8,
   "why": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
  },
  "https://www.hgp.co.jp/karuizawa/plan/winter/": {
