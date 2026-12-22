@@ -355,11 +355,11 @@ def machi_of(city):
 def time_only(t, st, en):
     """12/23 「時間」の欄の頭に、日程の欄と同じ期間（「12/5～2027/1/29 17:00～21:00」）が二重に出ていた約90枚 → 期間が日程と同じ時だけ外す。違う期間（会期の一部だけの時刻）は残す"""
     D = r"(?:20\d\d[/年])?(\d{1,2})[/月](\d{1,2})日?(?:[（(][^）)]*[）)])?"
-    m = re.match(rf"(?:{D}\s*[〜～]\s*)?{D}(まで)?[、,\s]+(?=\d{{1,2}}[:：時]|各|開園|平日)", t or "")
+    m = re.match(rf"(?:{D}\s*[〜～]\s*)?{D}(まで)?[、,\s]+(?=\S)", t or "")
     if not m or not (m.group(1) or m.group(5)): return t
     md = lambda d: (int(d[5:7]), int(d[8:10])) if re.fullmatch(r"\d{4}-\d\d-\d\d", d or "") else None
     if md(en) != (int(m.group(3)), int(m.group(4))) or (m.group(1) and md(st) != (int(m.group(1)), int(m.group(2)))): return t
-    return t[m.end():] if not re.search(r"\d/\d", t[m.end():]) else t
+    return t[m.end():]
 def city_of(sp):
     m = re.search(r"\s+(?:" + re.escape(FU[sp["pref"]]) + r")?(\S+[市区町村])$", sp["place"] or "")
     return m.group(1) if m else (adr_of(sp) or ("", note_city(sp)))[1]
