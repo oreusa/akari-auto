@@ -354,7 +354,19 @@ def machi_of(city):
     return k, _MACHI[k]
 def city_of(sp):
     m = re.search(r"\s+(?:" + re.escape(FU[sp["pref"]]) + r")?(\S+[市区町村])$", sp["place"] or "")
-    return m.group(1) if m else ""
+    return m.group(1) if m else (adr_of(sp) or ("", note_city(sp)))[1]
+def adr_of(sp):
+    """「玉光神社 東京都三鷹市井の頭4-11-1」→ (玉光神社, 三鷹市, 井の頭4-11-1)。市区町村の名は街の表（mine.json）にある物だけ"""
+    m = re.match(r"(.+?)\s+" + re.escape(FU[sp["pref"]]) + r"((?:[^\s市区町村]{1,4}郡)?)(\S+)$", sp["place"] or "")
+    if not m: return None
+    c = max((x for x in _MINE if m.group(3).startswith(x)), key=len, default="")
+    if not c: return None
+    r = re.match(re.escape(c) + (r"(\S{1,4}?区)?" if c.endswith("市") else r"()") + r"(.*)$", m.group(3))
+    return m.group(1).strip(), c + (r.group(1) or ""), r.group(2)
+def note_city(sp):
+    """場所の欄に市区町村が無い催し（六本木ヒルズ・大山千枚田など約220件）は、紹介文の頭の「港区｜」から取る。2つ以上の街にまたがる物は取らない"""
+    m = re.match(r"([^｜・〜、\s]{1,8}[市区町村])｜", (PSD.get(sp["key"]) or {}).get("note") or "")
+    return m.group(1) if m and (not _MINE or any(m.group(1).startswith(x) for x in _MINE)) else ""
 def overlap(a, b):
     """日程が重なるか（日の分からない物は外す）"""
     if not (a["st"] and b["st"]): return False
@@ -388,9 +400,11 @@ for sp in spots:
         _t = KY.tsugi(KAISAI.get(re.sub(r"\s+", "", nm)), D0, sp["en"])
         if _t: stat = "きょうはお休み・次は " + ("あした " if (_t - D0).days == 1 else "") + jd(_t.isoformat())
     # 11/20 「千葉県のマザー牧場 千葉県富津市」のように県名が2回出ていた → 「千葉県富津市のマザー牧場」
-    _pl = sp["place"]; _ct = ""
+    _pl = sp["place"]; _ct = _ad = ""
     _mm = re.search(r"\s+(?:" + re.escape(fu) + r")?(\S+[市区町村])$", _pl)
     if _mm: _ct, _pl = _mm.group(1), _pl[:_mm.start()].strip()
+    elif adr_of(sp): _pl, _ct, _ad = adr_of(sp)
+    elif _pl and re.sub(r"[市区町村]$", "", note_city(sp)) not in _pl: _ct = note_city(sp)   # 12/23 「東京都の六本木ヒルズ」→「東京都港区の六本木ヒルズ」
     where = fu + _ct + ("の" + _pl if _pl else "")
     _ds = [d for d in ((_ps or {}).get("days") or "").split(",") if re.fullmatch(r"\d{4}-\d\d-\d\d", d)]
     if not _ds: _ds = sorted((KAISAI.get(re.sub(r"\s+", "", nm)) or {}).get("days") or [])   # 12/23 開催日の表の日付も使う（関西と同じ・4日だけの催しを「12/23〜1/28」と書いていた）
@@ -408,14 +422,14 @@ for sp in spots:
     has = [x for x, k in (("時間", "time"), ("料金", "price"), ("駐車場", "park")) if mo.get(k)]
     if mo.get("time"): lead += f"時間は{mo['time'].rstrip('。')}です。"
     if mo.get("price"): lead += f"料金は{mo['price'].rstrip('。')}です。"
-    if mo.get("park"): lead += f"駐車場は{mo['park'].rstrip('。')}です。"
+    if mo.get("park"): lead += f"駐車場は{mo['park'].rstrip('。')}" + ("。" if re.search(r"(?:ません|です|ます)。?$", mo["park"]) else "です。")
     if mo.get("note"): mo["note"] = _memo_clean(mo["note"])
     if mo.get("note"): lead += mo["note"]
     title = f"{nm if yr in nm else nm + " " + yr}｜{'・'.join(has) + '・' if has else ''}日程・場所{'' if len(has) > 1 else ('・入場無料' if sp['free'] else '・アクセス')}（{fu}）｜LIFE NOTE"
     desc = f"{nm}（{where}）の{yr}年の日程は{when}。{'入場無料。' if sp['free'] else ''}{('時間は' + mo['time'] + '。') if mo.get('time') else ''}{('料金は' + mo['price'] + '。') if mo.get('price') else ''}公式ページ、地図、近くの宿をまとめました。{UPD}確認。"
     canon = f"{BASE}/o/{SAME.get(sp['id'], sp['id'])}"
     ev = {"@type": "Event", "name": nm, "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled",
-          "location": {"@type": "Place", "name": sp["place"] or fu, "address": {"@type": "PostalAddress", "addressRegion": fu, "addressCountry": "JP"}}, "url": sp["url"]}
+          "location": {"@type": "Place", "name": sp["place"] or fu, "address": {"@type": "PostalAddress", "addressRegion": fu, **({"addressLocality": city_of(sp)} if city_of(sp) else {}), "addressCountry": "JP"}}, "url": sp["url"]}
     if sp["st"]: ev["startDate"] = sp["st"]
     if sp["en"] and not _mt: ev["endDate"] = sp["en"]
     if sp["free"]: ev["isAccessibleForFree"] = True
@@ -446,7 +460,7 @@ for sp in spots:
     _pr, _pr2 = _wake(mo.get("price"), r"(要予約|予約|事前予約|申込|申し込み|整理券|抽選|先着)")
     for lb, v in (("時間", _t), ("最終・受付", _t2), ("料金", _pr), ("予約・申込", _pr2), ("駐車場", mo.get("park"))):
         if v: big += f'<div class="w"><span>{lb}</span><b style="font-size:15px;font-family:\'Zen Kaku Gothic New\';font-weight:700;line-height:1.7">{e(v)}</b></div>'
-    big += f'<div class="w"><span>場所</span><b>{e(where)}</b></div>'
+    big += f'<div class="w"><span>場所</span><b>{e(where + (f"（{_ad}）" if _ad else ""))}</b></div>'
     act = f'<a class="o" href="{e(sp["url"])}" target="_blank" rel="noopener">公式ページで最新の情報を見る</a>'
     for _lb, _u in mo.get("links", []): act += f'<a class="g" href="{e(_u)}" target="_blank" rel="noopener">{e(_lb)}</a>'  # 11/27 夜の文書：秩父夜祭の市の案内・臨時電車など
     if sp["q"] and not re.search(r"内\d+か所", sp["q"]): act += f'<a class="g" href="https://www.google.com/maps/search/?api=1&amp;query={e(urllib.parse.quote(sp["q"]))}" target="_blank" rel="noopener">地図で場所を見る</a>'
@@ -492,7 +506,7 @@ for sp in spots:
     if sp["free"]: faq.append((f"{nm}の入場料は？", "入場は無料です。" + (f"ほかに、{mo['price'].rstrip('。')}。" if mo.get("price") else "")))
     elif mo.get("price"): faq.append((f"{nm}の料金は？", f"{mo['price'].rstrip('。')}です。"))
     if mo.get("time"): faq.append((f"{nm}の時間は？", f"{mo['time'].rstrip('。')}です。"))
-    if mo.get("park"): faq.append((f"{nm}に駐車場はありますか？", f"駐車場は{mo['park'].rstrip('。')}です。"))
+    if mo.get("park"): faq.append((f"{nm}に駐車場はありますか？", f"駐車場は{mo['park'].rstrip('。')}" + ("。" if re.search(r"(?:ません|です|ます)。?$", mo["park"]) else "です。")))
     faq = [(q_, a_) for q_, a_ in faq if ng_ok(q_ + a_)]
     xs = ""
     if intro: xs += f'<h2>どんなおでかけ？</h2><p class="lead">{e(intro)}</p><p class="cap">集めた時に公式ページで確かめた内容です。</p>'
