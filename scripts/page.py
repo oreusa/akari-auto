@@ -92,6 +92,8 @@ def _open_ok(url):
     elif "px.a8.net" in u.netloc:
         return {"ok": True, "why": "", "sec": 0.0}
     try:
+        # 日本語の入ったURLは％の形にする（12/22 「いちご狩り」入りのURLが必ず×になり、ページごと消えていた）
+        url = urllib.parse.quote(url, safe=":/?&=%#~-_.,+@!$'()*;[]")
         req = urllib.request.Request(url, headers={"User-Agent": UA_PHONE, "Accept-Language": "ja"})
         with urllib.request.urlopen(req, timeout=15) as r:
             r.read(200000)
