@@ -3930,7 +3930,7 @@
     {
       "title": "大人のための野鳥観察会",
       "pref": "埼玉",
-      "place": "みぬま見聞館〜芝川沿い",
+      "place": "みぬま見聞館 さいたま市見沼区",
       "when": "1/15（金）・1/29（金）",
       "start": "2027-01-15",
       "ends": "2027-01-29T11:30",
@@ -5704,6 +5704,102 @@
       "free": false,
       "note": "浜離宮恩賜庭園 内堀広場。参加無料、入園料別途",
       "url": "https://www.tokyo-park.or.jp/special/shogatsu/hamarikyu.html",
+      "checked": "2026-12-22"
+    },
+    {
+      "title": "タイタニック 〜時を越えた残響〜",
+      "pref": "東京",
+      "place": "Storydive Theater WAHHHP 新宿",
+      "when": "10/23〜2/28",
+      "start": "2026-10-23",
+      "ends": "2027-02-28T20:00",
+      "free": false,
+      "note": "新宿区｜タイタニック号を深海から初航海までたどるVR。一般3,300円（土日祝3,800円）",
+      "url": "https://wahhhp.com/titanic",
+      "checked": "2026-12-22"
+    },
+    {
+      "title": "ウインターワンダリア2026",
+      "pref": "神奈川",
+      "place": "ワンダリア横浜 BASEGATE横浜関内",
+      "when": "11/20〜3/1",
+      "start": "2026-11-20",
+      "ends": "2027-03-01T23:00",
+      "free": false,
+      "note": "横浜市中区｜オーロラがテーマの没入型体験。1/1休み",
+      "url": "https://wonderia.jp/news/261104/",
+      "checked": "2026-12-22"
+    },
+    {
+      "title": "終わらないクリスマスからの脱出",
+      "pref": "神奈川",
+      "place": "パシフィコ横浜",
+      "when": "12/26〜12/27",
+      "start": "2026-12-26",
+      "ends": "2026-12-27T20:00",
+      "free": false,
+      "note": "横浜市西区｜最大4,000人で挑むリアル脱出ゲーム。キッズ（6〜12歳）3,100円〜",
+      "url": "https://realdgame.jp/s/christmas2026/",
+      "checked": "2026-12-22"
+    },
+    {
+      "title": "筑波山スタンプラリー",
+      "pref": "茨城",
+      "place": "筑波山",
+      "when": "12/1〜5/31",
+      "start": "2026-12-01",
+      "ends": "2027-05-31T23:00",
+      "free": true,
+      "note": "つくば市｜アプリ「YAMASTA」で2コースを巡るデジタルスタンプラリー",
+      "url": "https://yamasta.yamakei.co.jp/info/tsukuba.html",
+      "checked": "2026-12-22"
+    },
+    {
+      "title": "地図と測量の科学館 冬休みイベント",
+      "pref": "茨城",
+      "place": "国土地理院 地図と測量の科学館",
+      "when": "12/25",
+      "start": "2026-12-25",
+      "ends": "2026-12-25T16:00",
+      "free": false,
+      "note": "つくば市｜地図かるた。9:30〜16:00（12:00〜13:00除く）",
+      "url": "https://www.gsi.go.jp/MUSEUM/",
+      "checked": "2026-12-22"
+    },
+    {
+      "title": "春渡祭（おたりや）",
+      "pref": "栃木",
+      "place": "宇都宮二荒山神社",
+      "when": "1/15",
+      "start": "2027-01-15",
+      "ends": "2027-01-15T20:00",
+      "free": true,
+      "note": "宇都宮市｜正月飾りのお焚き上げと田楽舞・市内渡御。8:00〜",
+      "url": "https://www.utsunomiya-cvb.org/event/detail_20012.html",
+      "checked": "2026-12-22"
+    },
+    {
+      "title": "草津温泉 湯畑ツリー＆イルミネーション",
+      "pref": "群馬",
+      "place": "草津温泉 湯畑 湯路広場",
+      "when": "11/21〜2/23",
+      "start": "2026-11-21",
+      "ends": "2027-02-23T23:59",
+      "free": true,
+      "note": "草津町｜湯けむりとツリーの光。17:00〜24:00",
+      "url": "https://www.kusatsu-onsen.ne.jp/event/2029.php",
+      "checked": "2026-12-22"
+    },
+    {
+      "title": "上野スカイブリッジ イルミネーション",
+      "pref": "群馬",
+      "place": "天空回廊 上野スカイブリッジ",
+      "when": "12/1〜2/28",
+      "start": "2026-12-01",
+      "ends": "2027-02-28T21:00",
+      "free": false,
+      "note": "上野村｜95万球の吊り橋イルミ。中学生以上1,000円・小学生500円",
+      "url": "https://tenkukairou.com/events/99/",
       "checked": "2026-12-22"
     }
   ]
