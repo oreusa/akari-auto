@@ -738,7 +738,7 @@ def main():
               f"関東の紅葉の名所と夜のライトアップ{len(ky)}か所を、見頃の時期・料金・時間つきでまとめています。地図と写真で探せて、毎日更新しています。")
 
     # ---------- いまから行ける（関西 /ima と同じ形：いる場所から近い順・きょう開いている所） ----------
-    im, seen = [], set()
+    im, seen, dup = [], set(), []
     for src in (IT, il, ky):
         for x in src:
             if not x.get("xy") or x["s"] > TD or x["e"] < TD: continue
@@ -746,7 +746,10 @@ def main():
             if (_kaisaibi().get(re.sub(r'\s+', '', x.get('t', ''))) or {}).get('ima') is False: continue  # 完全予約制など「いまから」行けない
             k = re.sub(r"\s+", "", x["t"])
             if k in seen: continue
-            seen.add(k)
+            # 12/22 公式URL・会期・場所（500m以内）が同じで名前も似ている物は、名前違いの同じ催し（よみうりランド・草津・春節燈花などが2回並んでいた）。同じURLでも会場が違う物は残す
+            g = re.sub(r"イルミネーション|202\d(?:-202\d)?|第\d+回|[\s・（）()＆&～〜~-]", "", x["t"]); g = {g[q:q + 2] for q in range(len(g) - 1)}
+            if x.get("u") and any(o[0] == (x["u"], x["s"], x["e"]) and abs(o[1][0] - x["xy"][0]) + abs(o[1][1] - x["xy"][1]) < .5 and len(g & o[2]) >= .5 * max(1, min(len(g), len(o[2]))) for o in dup): continue
+            dup.append(((x.get("u"), x["s"], x["e"]), x["xy"], g)); seen.add(k)
             it = dict(x); it["ll"] = [round(37.15 - (x["xy"][1] - 27) / 100, 4), round((x["xy"][0] - 10) / 81 + 138.4, 4)]
             c = shimari(x['t'])
             if c and not it.get('h'): it['c'] = c
