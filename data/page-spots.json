@@ -2273,7 +2273,7 @@
       "free": true,
       "note": "日光市｜川原のミニかまくらの灯り（沢口河川敷）は金・土・日だけ。17:30〜21:00。河川敷は無料。平家の里は大人700円・小中学生300円",
       "url": "https://www.nikko-kankou.org/public/event/1210",
-      "checked": "2026-11-26",
+      "checked": "2026-12-22",
       "days": "wd:056"
     },
     {
@@ -2513,7 +2513,7 @@
       "free": false,
       "note": "遠山記念館。10:00〜16:30、最終16:00、月曜休・3/22は開館。一般800円、中学生以下無料",
       "url": "https://e-kinenkan.com/next/index.html",
-      "checked": "2026-12-02"
+      "checked": "2026-12-22"
     },
     {
       "title": "日光街道今市宿 牡丹室内庭園",
@@ -2525,7 +2525,7 @@
       "free": false,
       "note": "今市宿二丁目本町。9:30〜17:00、最終16:00。入園無料",
       "url": "https://www.nikko-kankou.org/event/557",
-      "checked": "2026-12-02"
+      "checked": "2026-12-22"
     },
     {
       "title": "LAZONA SPARKLE JOURNEY",
@@ -2621,7 +2621,7 @@
       "free": false,
       "note": "皇居三の丸尚蔵館。月曜と2/23休・日時指定、会場販売なし。一般3,000円",
       "url": "https://shozokan.nich.go.jp/exhibitions/grand-opening-2",
-      "checked": "2026-12-02"
+      "checked": "2026-12-22"
     },
     {
       "title": "おひなさまと浮世絵の源氏絵",
@@ -2705,7 +2705,7 @@
       "free": false,
       "note": "青梅市内",
       "url": "https://www.ohme-marathon.jp/about/",
-      "checked": "2026-12-02"
+      "checked": "2026-12-22"
     },
     {
       "title": "ARTIZON NOW ひろがる、つながる、コレクション",
@@ -2789,19 +2789,7 @@
       "free": false,
       "note": "三浦海岸駅周辺",
       "url": "https://miura-info.ne.jp/23rd-sakura-festival/",
-      "checked": "2026-12-02"
-    },
-    {
-      "title": "日光湯元温泉 冬の花火",
-      "pref": "栃木",
-      "place": "湯ノ湖畔",
-      "when": "2/6",
-      "start": "2027-02-06",
-      "ends": "2027-02-06T23:00",
-      "free": false,
-      "note": "湯ノ湖畔。19:30〜・約10分",
-      "url": "https://www.nikko-kankou.org/event/list?areaIds=2%2Flist&sort=access",
-      "checked": "2026-12-02"
+      "checked": "2026-12-22"
     },
     {
       "title": "菜な畑ロード2027",
@@ -2813,19 +2801,19 @@
       "free": false,
       "note": "鴨川市役所近く。花摘み9:30〜15:00",
       "url": "https://kamotabi.jp/news/detail/389",
-      "checked": "2026-12-02"
+      "checked": "2026-12-22"
     },
     {
       "title": "いちごの里 とちあいか狩り",
       "pref": "栃木",
       "place": "いちごの里",
-      "when": "1/9〜3/28",
-      "start": "2027-01-09",
-      "ends": "2027-03-28T23:00",
+      "when": "1/1〜5/5",
+      "start": "2027-01-01",
+      "ends": "2027-05-05T17:00",
       "free": false,
       "note": "いちごの里。40分・予約枠別",
       "url": "https://www.itigo.co.jp/eventplus/ichigogari/",
-      "checked": "2026-12-02",
+      "checked": "2026-12-22",
       "opennote": "2027年 1/9〜3/28予定、土日限定"
     },
     {
@@ -2886,7 +2874,7 @@
       "free": false,
       "note": "偕楽園・弘道館",
       "url": "https://mitokoumon.com/ume/",
-      "checked": "2026-12-02"
+      "checked": "2026-12-22"
     },
     {
       "title": "湯河原梅林 梅の宴",
@@ -2898,7 +2886,7 @@
       "free": false,
       "note": "湯河原梅林",
       "url": "https://www.yugawara.or.jp/event/953/",
-      "checked": "2026-12-02"
+      "checked": "2026-12-22"
     },
     {
       "title": "かつうらビッグひな祭り2027",
@@ -2922,7 +2910,7 @@
       "free": false,
       "note": "",
       "url": "https://onjuku-kankou.com/event/turuhina/",
-      "checked": "2026-12-02"
+      "checked": "2026-12-22"
     },
     {
       "title": "三十槌の氷柱2027",
@@ -2934,7 +2922,7 @@
       "free": false,
       "note": "荒川・大滝 三十槌。通常8:30〜17:00、点灯実施日は平日19:00・土日祝20:00まで。中学生以上300円・小学生200円・未就学無料、駐車別",
       "url": "https://icicles.woodroof.jp/guide/",
-      "checked": "2026-12-02"
+      "checked": "2026-12-22"
     },
     {
       "title": "あしがくぼの氷柱2027",
@@ -2946,7 +2934,7 @@
       "free": false,
       "note": "芦ヶ久保駅近く。日中・ライトアップ別。日中中学生以上600円・小学生400円。夜は曜日で異なる",
       "url": "https://www.yokoze.org/hyouchuu/",
-      "checked": "2026-12-02"
+      "checked": "2026-12-22"
     },
     {
       "title": "三井家のおひなさま",
@@ -2989,13 +2977,13 @@
       "title": "尾ノ内氷柱2027",
       "pref": "埼玉",
       "place": "尾ノ内渓谷",
-      "when": "1/10",
+      "when": "1/10〜2/26",
       "start": "2027-01-10",
-      "ends": "2027-01-10T23:00",
+      "ends": "2027-02-26T16:00",
       "free": false,
       "note": "尾ノ内渓谷。中学生以上500円の環境整備協力金",
       "url": "https://www.nishichichibu.or.jp/information/2026/11/8299/",
-      "checked": "2026-12-02"
+      "checked": "2026-12-22"
     },
     {
       "title": "藤原スキー場 ソリリンピック",
@@ -3790,7 +3778,7 @@
       "free": false,
       "note": "墨田区。9:00〜17:00",
       "url": "https://www.tokyo-park.or.jp/park/mukojima-hyakkaen/news/2026/umematsuri.html",
-      "checked": "2026-12-10",
+      "checked": "2026-12-22",
       "opennote": "2027/2/6〜2/28、9:00〜17:00、最終入園16:30。大道芸は2/6・28で雨天中止、茶会は2/13・14に1席1,500円・当日先着（入園料別）"
     },
     {
@@ -3803,7 +3791,7 @@
       "free": false,
       "note": "さいたま市大宮区。9:30〜17:00",
       "url": "https://dai-toukiichi.com/event/2027omiya",
-      "checked": "2026-12-10",
+      "checked": "2026-12-22",
       "opennote": "2027/2/5〜2/19 9:30〜17:00、最終日16:00まで"
     },
     {
@@ -5315,7 +5303,7 @@
       "free": false,
       "note": "港区｜パナソニック汐留美術館。一般1,200円・65歳以上1,100円、高大700円、中学生以下無料。水曜休",
       "url": "https://panasonic.co.jp/ew/museum/exhibition/27/270116/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "opennote": "2027/1/16〜3/22、水曜休（3/17除く）"
     },
     {
@@ -5328,7 +5316,7 @@
       "free": false,
       "note": "港区｜東京都庭園美術館。一般1,400円、大学1,120円、高校・65歳以上700円、中学生以下無料",
       "url": "https://www.teien-art-museum.ne.jp/exhibition/270116-0328_lithuania/",
-      "checked": "2026-12-15"
+      "checked": "2026-12-22"
     },
     {
       "title": "企画展「首都圏ラッシュ大作戦」",
