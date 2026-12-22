@@ -327,36 +327,28 @@
   },
   "有田みかんスタンプラリー": {
     "v": 2,
-    "t": "2026-12-19",
+    "t": "2026-12-22",
     "ll": [
-      34.0324,
-      135.17874
+      34.08372,
+      135.12679
     ],
     "w": 1,
     "h": [
       {
-        "n": "割烹旅館 美よし荘",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D41962",
-        "km": 0.5,
-        "r": 5.0,
-        "rc": 13,
-        "min": 10450
+        "n": "観光旅館 喜久家",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D8833",
+        "km": 3.4,
+        "r": 4.69,
+        "rc": 46,
+        "min": 8900
       },
       {
-        "n": "マリンハウス貴望",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D72790",
-        "km": 3.6,
-        "r": 4.74,
-        "rc": 69,
-        "min": 4400
-      },
-      {
-        "n": "民宿タムラ",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D172250",
-        "km": 3.7,
-        "r": 4.2,
-        "rc": 27,
-        "min": 4950
+        "n": "紀州地魚料理 民宿 松林",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D8409",
+        "km": 2.2,
+        "r": 4.37,
+        "rc": 130,
+        "min": 16200
       }
     ]
   },
