@@ -16441,5 +16441,59 @@
         "min": 17020
       }
     ]
+  },
+  "ネーブルパークイルミネーション": {
+    "v": 2,
+    "t": "2026-12-22",
+    "ll": [
+      36.16684,
+      139.75423
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "HOTEL R9 The Yard 古河",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D182810",
+        "km": 2.7,
+        "r": 3.99,
+        "rc": 263,
+        "min": 3600
+      }
+    ]
+  },
+  "八千代町役場庁舎前イルミネーション": {
+    "v": 2,
+    "t": "2026-12-22",
+    "ll": [
+      36.18165,
+      139.89117
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "大谷旅館",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D41724",
+        "km": 5.1,
+        "r": 5.0,
+        "rc": 11,
+        "min": 4730
+      },
+      {
+        "n": "ホテルルートイン下妻",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D197085",
+        "km": 7.1,
+        "r": 4.44,
+        "rc": 183,
+        "min": 6725
+      },
+      {
+        "n": "しもつま温泉 ビアスパークしもつま",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D147895",
+        "km": 4.8,
+        "r": 4.08,
+        "rc": 237,
+        "min": 5600
+      }
+    ]
   }
 }
