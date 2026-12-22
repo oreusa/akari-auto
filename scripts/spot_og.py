@@ -45,6 +45,9 @@ n = 0
 for f in sorted(glob.glob(os.path.join(D, "site/o/*.html"))):
     h = open(f, encoding="utf-8").read()
     sid = os.path.basename(f)[:-5]
+    # 12/22 形の違う1枚で止まり、そこから後ろの貼り付け用の絵が作られていなかった → その1枚だけ飛ばす（前の絵は残す）
+    if not (re.search(r'<div class="en">[A-Z]+ ─', h) and re.search(r"<h1>.*?<span>", h, re.S) and re.search(r'--pc:#[0-9A-Fa-f]{6}', h) and re.search(r'<p class="sub">', h)):
+        keep.add(sid + ".jpg"); print("spot_og: 飛ばした", sid); continue
     m = re.search(r'<div class="tmap">(<svg.*?</svg>)', h, re.S)
     name = html.unescape(re.search(r"<h1>(.*?)<span>", h, re.S).group(1))
     en = re.search(r'<div class="en">([A-Z]+) ─', h).group(1)

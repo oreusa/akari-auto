@@ -49,7 +49,9 @@ rep('"片付け・遺品整理の見積り":"片付けの見積りを頼む"', '
 rep("1社に決めていない窓口です。内容に合わせて複数の会社をご紹介でき、見積りをくらべてから決められます。", "どれも無料です。見積りや査定をくらべてから決められます。")
 rep("<h1>実家・空き家の3問診断</h1>", "<h1>実家・空き家の3問診断</h1><p style='font-size:11px;color:#8C7B6E;margin:4px 0 0'>このページには広告（PR）を含みます</p>")
 rep("<p class='nt'>この診断は、", "<p class='nt'>このページのリンクの一部は広告（PR）です。この診断は、")
-assert "売れた" not in h and "関西" not in h and "townnote" not in h and "レインズ" not in h, "関西の言葉が残っている"
+_h = h.replace(BASE, "")  # 12/22 自分のアドレスが kanto.townnote.app になってから、毎回ここで止まって診断のページが古いままだった
+_ng = [w for w in ("売れた", "関西", "townnote", "レインズ") if w in _h]
+assert not _ng, f"関西の言葉が残っている {_ng}"
 h = h.replace("__DATA__", json.dumps(D, ensure_ascii=False, separators=(",", ":")))
 os.makedirs(os.path.join(S, "jikka", "shindan"), exist_ok=True)
 open(os.path.join(S, "jikka", "shindan", "index.html"), "w", encoding="utf-8").write(h)
