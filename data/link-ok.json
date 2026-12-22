@@ -2822,13 +2822,13 @@
  "https://tminkaen.org/events/event_6722?cid=mc_mini_widget-2&dy=&mc_id=4276&month=9&yr=2026": {
   "at": "2026-12-22",
   "ok": false,
-  "sec": 0.8,
+  "sec": 0.7,
   "why": "404"
  },
  "https://tminkaen.org/events/event_6728?mc_id=4280": {
   "at": "2026-12-22",
   "ok": false,
-  "sec": 0.8,
+  "sec": 0.7,
   "why": "404"
  },
  "https://tminkaen.org/recommended-events": {
@@ -2865,7 +2865,7 @@
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-22",
   "ok": false,
-  "sec": 9.5,
+  "sec": 9.4,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
@@ -3693,7 +3693,7 @@
  "https://www.gsi.go.jp/MUSEUM/": {
   "at": "2026-12-22",
   "ok": false,
-  "sec": 1.3,
+  "sec": 0.4,
   "why": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] u"
  },
  "https://www.gsj.jp/Muse/event/archives/20261027_event.html": {
