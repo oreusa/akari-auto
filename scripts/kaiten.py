@@ -100,6 +100,9 @@ def genre(x):
     for nm, ic, w in STRONG:
         if re.search(w, x["n"]): return nm, ic
     t = x["n"] + " " + x.get("pt", "")
+    # 12/22 夜：ピラティス（ウェア無料の字）・個室ゴルフ（「ブランド」の字）が「服・雑貨」に入っていた
+    if re.search(r"ピラティス|Pilates|ヨガ|ボディメイク", t): return "美容・からだ", "spark"
+    if re.search(r"ゴルフ|(?<![A-Za-z])GOLF", t) and not re.search(r"ゴルフ(?:ウェア|用品|ショップ|パートナー|５|5)", t): return "遊び・体験", "star"
     # 12/13 夜の Google調べ：「フレンチ系メンズ」の服の店が「ごはん」（フレンチ）になっていた → 服の言葉が先
     if re.search(r"メンズ|レディース|アパレル|セレクトショップ|ファッション|セットアップ|ウェア|シューズ|ジュエリー", t) and not re.search(r"レストラン|料理|カフェ|ベーカリー", t):
         return "服・雑貨", "bag"

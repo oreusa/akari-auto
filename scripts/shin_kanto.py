@@ -754,6 +754,8 @@ def main():
             if x.get("u") and any(o[0] == (x["u"], x["s"], x["e"]) and abs(o[1][0] - x["xy"][0]) + abs(o[1][1] - x["xy"][1]) < .5 and len(g & o[2]) >= .5 * max(1, min(len(g), len(o[2]))) for o in dup): continue
             dup.append(((x.get("u"), x["s"], x["e"]), x["xy"], g)); seen.add(k)
             it = dict(x); it["ll"] = [round(37.15 - (x["xy"][1] - 27) / 100, 4), round((x["xy"][0] - 10) / 81 + 138.4, 4)]
+            _tm = (datetime.date.fromisoformat(TD) + datetime.timedelta(days=1)).isoformat()
+            if tobi(x, _tm) is False: it["no"] = [_tm]  # 12/22 21時からは「あした開いている所」になる → あした休みの所を list.js が外す
             c = shimari(x['t'])
             if c and not it.get('h'): it['c'] = c
             im.append(it)
