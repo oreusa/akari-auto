@@ -2592,13 +2592,13 @@
       "title": "ホテルグリーンプラザ軽井沢 あそぼっ!ランド",
       "pref": "群馬",
       "place": "ホテルグリーンプラザ軽井沢 群馬県吾妻郡嬬恋村",
-      "when": "12/19〜3/31",
+      "when": "12/19〜3/30",
       "start": "2026-12-19",
-      "ends": "2027-03-31T23:00",
+      "ends": "2027-03-30T20:00",
       "free": false,
-      "note": "ホテル内イベント会場。休業日・時間は日別。おもちゃ王国本園は冬季休園",
-      "url": "https://www.omochaoukoku.com/karuizawa/",
-      "checked": "2026-12-02"
+      "note": "嬬恋村｜ホテルに泊まる人だけが使える、屋内の遊び場。入場無料",
+      "url": "https://www.hgp.co.jp/karuizawa/plan/winter/",
+      "checked": "2026-12-23"
     },
     {
       "title": "TOKYO TOWER CITY LIGHT FANTASIA 2026 Winter",
@@ -3035,7 +3035,7 @@
       "note": "邑楽町シンボルタワー周辺。17:00〜21:00",
       "url": "https://www.town.ora.gunma.jp/orabiyori/050/040/2026HiKARiMiRAi.html",
       "checked": "2026-12-02",
-      "opennote": "2026/11/20〜2027/1/24、休館日除く"
+      "opennote": "2026/11/20〜2027/1/24。屋外は毎日、タワーの中は月・火（祝日は開館）と12/28〜1/5が休み"
     },
     {
       "title": "ところざわサクラタウン「クリスマスマルシェ」",
@@ -3298,9 +3298,9 @@
       "start": "2026-12-01",
       "ends": "2027-01-15T21:00",
       "free": true,
-      "note": "富岡市｜道の駅みょうぎ周辺。17:00〜21:00（大みそかは翌2:00まで）",
+      "note": "富岡市｜道の駅みょうぎ周辺。17:00〜21:00（大みそかは翌2:00まで）。雨の日は点灯なし",
       "url": "https://www.tomioka-silk.jp/_event/detail/id=2314",
-      "checked": "2026-12-05"
+      "checked": "2026-12-23"
     },
     {
       "title": "けやきひろば クリスマスマーケット2026",
@@ -3486,7 +3486,7 @@
     {
       "title": "宇宙の不思議2026 コスモイルミネーション",
       "pref": "埼玉",
-      "place": "東松山ぼたん園",
+      "place": "東松山ぼたん園 埼玉県東松山市",
       "when": "12/5〜12/27",
       "start": "2026-12-05",
       "ends": "2026-12-27T20:00",
@@ -3817,9 +3817,9 @@
       "start": "2026-12-11",
       "ends": "2027-03-10T11:00",
       "free": false,
-      "note": "中之条町｜小学1年生から。大人7,700円・小学生6,600円、9:00〜（12/31〜1/2休み）",
+      "note": "中之条町｜小学1年生から。大人7,700円・小学生6,600円（保険300円は別）、9:00〜（12/31〜1/2休み）",
       "url": "https://outdoor-earth.com/ikaho_haruna_shima.html",
-      "checked": "2026-12-10"
+      "checked": "2026-12-23"
     },
     {
       "title": "山あげ会館イルミネーション2026",
@@ -7127,6 +7127,78 @@
       "free": false,
       "note": "横浜市｜横浜市緑区十日市場町1865の大学敷地にある梅園では、200品種以上の梅を育てています。",
       "url": "https://www.showa-u.ac.jp/about_us/campus/nature/",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "船橋沖 元旦初日の出クルーズ",
+      "pref": "千葉",
+      "place": "船橋港 千葉県船橋市",
+      "when": "1/1",
+      "start": "2027-01-01",
+      "ends": "2027-01-01T17:00",
+      "free": false,
+      "note": "船橋市｜船橋の元旦は、海辺からではなく船の上で日の出を待つ選択肢があります。",
+      "url": "https://npo-bpa.org/event/2033/",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "高道祖地区どんど焼き",
+      "pref": "茨城",
+      "place": "小貝川 祝橋東岸 茨城県下妻市",
+      "when": "1/16",
+      "start": "2027-01-16",
+      "ends": "2027-01-16T17:00",
+      "free": false,
+      "note": "下妻市｜小貝川の祝橋のそばで16:00点火。お餅と豚汁、親子の○×クイズもあります。",
+      "url": "https://www.city.shimotsuma.lg.jp/shogaigakushu-bunka-sports/shogaigakushu-bunka-sports-news/page009430.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "押立どんど焼きの集い",
+      "pref": "東京",
+      "place": "多摩川緑地 押立地区 東京都府中市",
+      "when": "1/9〜1/11",
+      "start": "2027-01-09",
+      "ends": "2027-01-11T17:00",
+      "free": false,
+      "note": "府中市｜1/10に竹と藁のやぐらを公開、1/11の朝8:00に点火。駐車場はありません。",
+      "url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/oshitate/donndoyakinotudoi.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "筑波山 コマ展望台 初日の出の屋上開放",
+      "pref": "茨城",
+      "place": "筑波山 コマ展望台 茨城県つくば市",
+      "when": "1/1",
+      "start": "2027-01-01",
+      "ends": "2027-01-01T17:00",
+      "free": false,
+      "note": "つくば市｜屋上で見る券は4:50から先着100人、1人1,000円。",
+      "url": "https://mt-tsukuba.com/２０２７年【元旦】早朝、コマ展望台店屋上の開/",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "鋸山ロープウェー初日の出早朝運転",
+      "pref": "千葉",
+      "place": "鋸山ロープウェー 山頂駅 千葉県富津市",
+      "when": "1/1",
+      "start": "2027-01-01",
+      "ends": "2027-01-01T17:00",
+      "free": false,
+      "note": "富津市｜元日は5:30から5分おきに運転。山頂の日の出は6:50ごろ。",
+      "url": "https://maruchiba.jp/event/detail_16189.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "銚子海洋研究所 初日の出クルーズ",
+      "pref": "千葉",
+      "place": "銚子海洋研究所 千葉県銚子市",
+      "when": "1/1",
+      "start": "2027-01-01",
+      "ends": "2027-01-01T17:00",
+      "free": false,
+      "note": "銚子市｜6:15出航・約90分",
+      "url": "https://choshi-iruka-watching.co.jp/2026/11/01/【２０２７年初日の出クルーズ】予約受付開始！/",
       "checked": "2026-12-23"
     }
   ]
