@@ -117,6 +117,10 @@
 "site": "厄除開運・八方除の妙見様の御本宮 千葉神社",
 "tried": "2026-12-22"
 },
+"https://choshi-iruka-watching.co.jp/2026/11/01/【２０２７年初日の出クルーズ】予約受付開始！/": {
+"err": "'ascii' codec can't encode characters in position 16-37: ordinal not in range(12",
+"tried": "2026-12-22"
+},
 "https://christmasmarket.jp/202611-cocooncity/": {
 "desc": "イルミネーションを観るクリスマスから、“過ごすクリスマス”へ。2026年11月7日(土)〜12月25日(金)、コクーンシティにて開催。入場無料。",
 "img": "https://christmasmarket.jp/202611-cocooncity/img/kv.jpg?v=20261007",
@@ -593,6 +597,12 @@
 "site": "ちば観光ナビ",
 "tried": "2026-12-05"
 },
+"https://maruchiba.jp/event/detail_16189.html": {
+"desc": "京成グループの鋸山ロープウェー（本社：千葉県富津市、社長：倉形 大祐）では、2027年1月1日（金・祝（元日））に初日の出 早朝運転を行います。年末年始は大変空気が澄んでおり、鋸山山頂からは房総半島の山々や、三浦半島、富士山、伊豆天城山、大島、眼…",
+"img": "https://maruchiba.jp/lsc/upfile/spot/0001/6189/16189_1_l.jpg",
+"site": "ちば観光ナビ",
+"tried": "2026-12-22"
+},
 "https://maruchiba.jp/feature/detail_17.html": {
 "desc": "新しい年の始まりは千葉県で。令和9年度のお参りは定番どころ？それとも旅先で？個性豊かで、歴史ある千葉県の初詣スポットをお参りしませんか。情報が変更されている場合もございますので、事前確認のうえ、お出かけください。",
 "img": "https://maruchiba.jp/lsc/upfile/article/0000/0017/17_1_l.jpg",
@@ -719,6 +729,10 @@
 "site": "筑波山ケーブルカー&ロープウェイ |",
 "tried": "2026-12-22"
 },
+"https://mt-tsukuba.com/２０２７年【元旦】早朝、コマ展望台店屋上の開/": {
+"err": "'ascii' codec can't encode characters in position 5-26: ordinal not in range(128",
+"tried": "2026-12-22"
+},
 "https://musashinoreiwa.jp/saiten.html": {
 "desc": "",
 "img": "",
@@ -778,6 +792,12 @@
 "img": "https://norn.co.jp/winter/wp-content/uploads/2019/08/top_slide1.jpg",
 "site": "ノルンみなかみスキー場（ノルン水上スキー場） | 都心からと",
 "tried": "2026-12-05"
+},
+"https://npo-bpa.org/event/2033/": {
+"desc": "2027年の初めに、今年も船橋沖で初日の出を見るクルーズを実施いたします。 チラシ＆申込書ＰＤＦダウンロード",
+"img": "",
+"site": "NPO　ベイプラン・アソシエイツ",
+"tried": "2026-12-22"
 },
 "https://odasho.org/20270116_dondoyaki/": {
 "err": "<urlopen error [Errno 111] Connection refused>",
@@ -1460,13 +1480,22 @@
 },
 "https://www.city.fuchu.tokyo.jp/art/tenrankai/kikakuten/2026_Postal-Art.html": {
 "desc": "",
-"img": "https://www.city.fuchu.tokyo.jp/images/ogp.png",
+"img": "",
+"shared": 1,
 "site": "city.fuchu.tokyo.jp",
 "tried": "2026-12-09"
 },
+"https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/oshitate/donndoyakinotudoi.html": {
+"desc": "",
+"img": "",
+"shared": 1,
+"site": "city.fuchu.tokyo.jp",
+"tried": "2026-12-22"
+},
 "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/yotuya/setubunnotudoi.html": {
 "desc": "",
-"img": "https://www.city.fuchu.tokyo.jp/images/ogp.png",
+"img": "",
+"shared": 1,
 "site": "city.fuchu.tokyo.jp",
 "tried": "2026-12-22"
 },
@@ -1901,6 +1930,12 @@
 "site": "世田谷区",
 "tried": "2026-12-07"
 },
+"https://www.city.shimotsuma.lg.jp/shogaigakushu-bunka-sports/shogaigakushu-bunka-sports-news/page009430.html": {
+"desc": "高道祖地区「どんど焼き」は、1986年の台風10号による大雨被害の厄払いとして、翌1987年から始められました。お正月に使った門松・しめ縄・お守り・破魔弓などの縁起物を持ち寄り...",
+"img": "https://www.city.shimotsuma.lg.jp/data/img/1793077007_503.jpg",
+"site": "city.shimotsuma.lg.jp",
+"tried": "2026-12-22"
+},
 "https://www.city.sumida.lg.jp/eventcalendar/kankyo_chiiki/hosizorakansatsu.html": {
 "desc": "",
 "img": "",
@@ -2200,6 +2235,12 @@
 "img": "https://www.heirinji.or.jp/common/images/ogp.png",
 "site": "野火止 平林寺 公式サイト",
 "tried": "2026-12-05"
+},
+"https://www.hgp.co.jp/karuizawa/plan/winter/": {
+"desc": "description",
+"img": "",
+"site": "ホテルグリーンプラザ",
+"tried": "2026-12-22"
 },
 "https://www.hibiya.tokyo-midtown.com/jp/event/7587/": {
 "desc": "東京ミッドタウン日比谷のイベント「HIBIYA Magic Time Illumination 2026」をご紹介します。開催期間は2026/11/12(木)～2027/2/28(日)。「HIBIYA Magic Time Illumination」は、“魔法のよう…。上質な時間と、未来志向の新たな体験を東京ミッドタウン日比谷で。",
