@@ -12017,5 +12017,196 @@
         "min": 8000
       }
     ]
+  },
+  "小谷野果樹園いちご狩り": {
+    "v": 2,
+    "t": "2026-12-22",
+    "ll": [
+      35.86421,
+      139.36661
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "新狭山ホテル",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D11329",
+        "km": 6.2,
+        "r": 4.24,
+        "rc": 1786,
+        "min": 4750
+      },
+      {
+        "n": "新狭山第一ホテル",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D4839",
+        "km": 6.1,
+        "r": 4.1,
+        "rc": 1721,
+        "min": 4850
+      },
+      {
+        "n": "ホテル・ヘリテイジ飯能sta.",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D139833",
+        "km": 4.5,
+        "r": 4.0,
+        "rc": 1008,
+        "min": 4750
+      }
+    ]
+  },
+  "グランベリー大地いちご狩り": {
+    "v": 2,
+    "t": "2026-12-22",
+    "ll": [
+      36.0741,
+      139.99086
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "つくばタウンホテル",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D19716",
+        "km": 5.0,
+        "r": 4.28,
+        "rc": 463,
+        "min": 5600
+      },
+      {
+        "n": "アパホテル〈つくば万博記念公園駅前〉",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178925",
+        "km": 6.5,
+        "r": 4.19,
+        "rc": 756,
+        "min": 4150
+      },
+      {
+        "n": "かま仙旅館(釜仙旅館)",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D29899",
+        "km": 5.1,
+        "r": 4.08,
+        "rc": 71,
+        "min": 5050
+      }
+    ]
+  },
+  "ベリーズファン食べ比べいちご狩り": {
+    "v": 2,
+    "t": "2026-12-22",
+    "ll": [
+      36.47652,
+      139.75362
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "東横INNホスピタルイン獨協医科大学",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D179130",
+        "km": 6.6,
+        "r": 4.03,
+        "rc": 618,
+        "min": 4725
+      },
+      {
+        "n": "ビジネスホテルいしむら",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167378",
+        "km": 6.7,
+        "r": 3.86,
+        "rc": 59,
+        "min": 3900
+      }
+    ]
+  },
+  "井頭観光いちご園いちご狩り": {
+    "v": 2,
+    "t": "2026-12-22",
+    "ll": [
+      36.48789,
+      140.00461
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "井頭温泉チャットパレス",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D135583",
+        "km": 0.3,
+        "r": 4.45,
+        "rc": 287,
+        "min": 4357
+      }
+    ]
+  },
+  "緑川苺園お正月いちご狩り": {
+    "v": 2,
+    "t": "2026-12-22",
+    "ll": [
+      35.60972,
+      140.4164
+    ],
+    "w": 1,
+    "h": []
+  },
+  "モリズファームいちご狩り": {
+    "v": 2,
+    "t": "2026-12-22",
+    "ll": [
+      36.11303,
+      140.06358
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "つくばの湯 アーバンホテル",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D20684",
+        "km": 2.7,
+        "r": 4.21,
+        "rc": 1117,
+        "min": 4280
+      }
+    ]
+  },
+  "天空のいちご狩り（theBERRYYOKOHAMA）": {
+    "v": 2,
+    "t": "2026-12-22",
+    "ll": [
+      35.39318,
+      139.50624
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "相鉄フレッサイン 横浜戸塚",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D104635",
+        "km": 2.5,
+        "r": 4.35,
+        "rc": 1832,
+        "min": 4950
+      },
+      {
+        "n": "天然温泉 戸塚宿 大橋の湯 スーパーホテル戸塚駅東口",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D153223",
+        "km": 2.7,
+        "r": 4.31,
+        "rc": 942,
+        "min": 4080
+      }
+    ]
+  },
+  "越谷いちごタウンいちご狩り": {
+    "v": 2,
+    "t": "2026-12-22",
+    "ll": [
+      35.90128,
+      139.82327
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ホテル サンオーク",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D5565",
+        "km": 3.9,
+        "r": 4.14,
+        "rc": 891,
+        "min": 6400
+      }
+    ]
   }
 }
