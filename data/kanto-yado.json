@@ -16239,5 +16239,40 @@
         "min": 2300
       }
     ]
+  },
+  "テンジシツプロジェクト展見えないところでも、いつも何かは起こっている（ナカ）": {
+    "v": 2,
+    "t": "2026-12-22",
+    "ll": [
+      35.651,
+      139.54127
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ステーションホテル ちゃぼ",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D130044",
+        "km": 2.1,
+        "r": 4.54,
+        "rc": 225,
+        "min": 7500
+      },
+      {
+        "n": "東横INN調布京王線布田駅",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D176978",
+        "km": 0.9,
+        "r": 4.13,
+        "rc": 290,
+        "min": 5775
+      },
+      {
+        "n": "ホテルノービス調布",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D70906",
+        "km": 0.3,
+        "r": 4.12,
+        "rc": 402,
+        "min": 7150
+      }
+    ]
   }
 }
