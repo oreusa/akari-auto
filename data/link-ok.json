@@ -176,7 +176,7 @@
  "https://granberry-joso.jp/12%E6%9C%88%E5%96%B6%E6%A5%AD%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-2/": {
   "at": "2026-12-22",
   "ok": true,
-  "sec": 1.1,
+  "sec": 0.9,
   "why": ""
  },
  "https://gunma-kodomonokuni.jp/xo_event/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%84%E3%83%AA%E3%83%BC%E3%82%92%E4%BD%9C%E3%82%8D%E3%81%86%E2%99%AA-17/": {
@@ -2142,7 +2142,7 @@
  "https://ichigo-town.com/ichigogari/": {
   "at": "2026-12-22",
   "ok": true,
-  "sec": 0.9,
+  "sec": 0.7,
   "why": ""
  },
  "https://kadcul.com/event/276": {
@@ -2196,7 +2196,7 @@
  "https://koyano.to/": {
   "at": "2026-12-22",
   "ok": true,
-  "sec": 2.6,
+  "sec": 2.4,
   "why": ""
  },
  "https://livepocket.jp/e/1l5af": {
@@ -2330,7 +2330,7 @@
  "https://midorikawa15.jp/announcement/2026-12-19-reservation": {
   "at": "2026-12-22",
   "ok": true,
-  "sec": 0.2,
+  "sec": 0.3,
   "why": ""
  },
  "https://midorinoportal.pref.saitama.lg.jp/event/kitmoto_syashinten_202701/": {
@@ -2348,7 +2348,7 @@
  "https://morisfarm15.com/": {
   "at": "2026-12-22",
   "ok": true,
-  "sec": 1.2,
+  "sec": 0.9,
   "why": ""
  },
  "https://mt-tsukuba.com/2027%e5%b9%b4%e3%80%90%e5%85%83%e6%97%a6%e3%80%91%e5%88%9d%e6%97%a5%e3%81%ae%e5%87%ba%e6%97%a9%e6%9c%9d%e9%81%8b%e8%bb%a2/": {
@@ -2571,7 +2571,7 @@
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-22",
   "ok": false,
-  "sec": 8.4,
+  "sec": 6.5,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
@@ -2607,7 +2607,7 @@
  "https://tomioka-ichigo.com/": {
   "at": "2026-12-22",
   "ok": true,
-  "sec": 1.1,
+  "sec": 0.9,
   "why": ""
  },
  "https://uenobotanen.com/schedule/winter/": {
@@ -2691,7 +2691,7 @@
  "https://www.berryzfun.jp/": {
   "at": "2026-12-22",
   "ok": true,
-  "sec": 0.5,
+  "sec": 0.6,
   "why": ""
  },
  "https://www.bunkajoho.pref.ibaraki.jp/event-info/14013.html": {
@@ -3099,7 +3099,7 @@
  "https://www.gsi.go.jp/MUSEUM/": {
   "at": "2026-12-22",
   "ok": false,
-  "sec": 0.8,
+  "sec": 0.4,
   "why": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] u"
  },
  "https://www.gsj.jp/Muse/event/archives/20261027_event.html": {
@@ -3195,9 +3195,9 @@
  },
  "https://www.ja-hagano.or.jp/product/ichigogari": {
   "at": "2026-12-22",
-  "ok": true,
-  "sec": 2.2,
-  "why": ""
+  "ok": false,
+  "sec": 15.2,
+  "why": "<urlopen error timed out>"
  },
  "https://www.kamakura-arts.or.jp/kaburaki/exhibition/r08_kikaku3.html": {
   "at": "2026-12-22",
@@ -3220,7 +3220,7 @@
  "https://www.kanagawa-kankou.or.jp/plan/7932": {
   "at": "2026-12-22",
   "ok": true,
-  "sec": 1.6,
+  "sec": 1.7,
   "why": ""
  },
  "https://www.kanagawa-park.or.jp/tujidou/eventschedule.pdf": {
