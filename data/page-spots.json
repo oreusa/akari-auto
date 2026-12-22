@@ -904,7 +904,7 @@
       "free": false,
       "note": "袖ケ浦市｜入園 大人1,500円・4歳〜小学生800円・3歳以下無料。ラリーは各コース600円。駐車は乗用車1台1,500円（12/31まで、1月は1,000円）",
       "url": "https://kobito-2610.sync-innovation.co.jp/",
-      "checked": "2026-11-28"
+      "checked": "2026-12-23"
     },
     {
       "title": "東京スクエアガーデン ウィンターイルミネーション",
@@ -2388,9 +2388,9 @@
       "start": "2026-11-13",
       "ends": "2027-05-09T20:00",
       "free": false,
-      "note": "千葉市美浜区｜イオンモール・幕張メッセ・アウトレットを歩く謎解き。キット2,200円（前売り）",
+      "note": "千葉市美浜区｜イオンモール・幕張メッセ・アウトレットを歩く謎解き。キット1つ2,200円、制限時間なし。",
       "url": "https://www.city.chiba.jp/keizainosei/keizai/kanko/makuharinazotokimeikyu.html",
-      "checked": "2026-11-29"
+      "checked": "2026-12-23"
     },
     {
       "title": "ACMファミリーシアター『スーホの白い馬』",
@@ -3346,9 +3346,9 @@
       "start": "2026-12-15",
       "ends": "2026-12-25T21:00",
       "free": true,
-      "note": "船橋市｜入場無料。12/19・25はポニーのふれあい（先着40組）",
+      "note": "船橋市｜入場無料。12/25はポニーのふれあい（14時・16時・18時、各回先着40組）",
       "url": "https://www.f-keibaevent.com/events/601/",
-      "checked": "2026-12-05"
+      "checked": "2026-12-23"
     },
     {
       "title": "安食駅前イルミネーション 希望のひかり",
@@ -4092,14 +4092,14 @@
     {
       "title": "つくってあそぼう「たこたこ上がれ」",
       "pref": "千葉",
-      "place": "永楽台児童センター（永楽台近隣センター会議室A）",
-      "when": "12/3〜1/11",
-      "start": "2026-12-03",
-      "ends": "2027-01-11T23:00",
-      "free": false,
-      "note": "永楽台児童センター（永楽台近隣センター会議室A）。無料",
+      "place": "永楽台児童センター 会議室A 千葉県柏市",
+      "when": "1/11",
+      "start": "2027-01-11",
+      "ends": "2027-01-11T16:00",
+      "free": true,
+      "note": "柏市｜和紙の凧を作って揚げる会。無料・先着20人・電話で申し込み。",
       "url": "https://www.city.kashiwa.lg.jp/kosodateshien/haguhagu/event/jc/eirakudai/r8/01tako.html",
-      "checked": "2026-12-13"
+      "checked": "2026-12-23"
     },
     {
       "title": "子ども館合同 たこあげ大会 北会場",
@@ -6321,7 +6321,7 @@
       "free": true,
       "note": "鋸南町｜江月水仙ロードでは、約3kmの町道の両側に日本水仙が咲き、例年12月中旬から1月末に見頃を迎えます。",
       "url": "https://www.town.kyonan.chiba.jp/soshiki/10/2452.html",
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
     },
     {
       "title": "大悲願寺 節分会",
@@ -7046,18 +7046,6 @@
       "checked": "2026-12-23"
     },
     {
-      "title": "小田のどんど焼き",
-      "pref": "茨城",
-      "place": "小田城跡歴史ひろば遺構復元広場 茨城県つくば市",
-      "when": "1/16",
-      "start": "2027-01-16",
-      "ends": "2027-01-16T17:00",
-      "free": true,
-      "note": "つくば市｜夕方に火が入るどんど焼きです。",
-      "url": "https://odasho.org/20270116_dondoyaki/",
-      "checked": "2026-12-23"
-    },
-    {
       "title": "四谷文化センター 節分の集い",
       "pref": "東京",
       "place": "四谷公会堂 東京都府中市四谷4-6-2",
@@ -7178,18 +7166,6 @@
       "checked": "2026-12-23"
     },
     {
-      "title": "鋸山ロープウェー初日の出早朝運転",
-      "pref": "千葉",
-      "place": "鋸山ロープウェー 山頂駅 千葉県富津市",
-      "when": "1/1",
-      "start": "2027-01-01",
-      "ends": "2027-01-01T17:00",
-      "free": false,
-      "note": "富津市｜元日は5:30から5分おきに運転。山頂の日の出は6:50ごろ。",
-      "url": "https://maruchiba.jp/event/detail_16189.html",
-      "checked": "2026-12-23"
-    },
-    {
       "title": "銚子海洋研究所 初日の出クルーズ",
       "pref": "千葉",
       "place": "銚子海洋研究所 千葉県銚子市",
@@ -7199,6 +7175,186 @@
       "free": false,
       "note": "銚子市｜6:15出航・約90分",
       "url": "https://choshi-iruka-watching.co.jp/2026/11/01/【２０２７年初日の出クルーズ】予約受付開始！/",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "瀬戸屋敷ひなまつり",
+      "pref": "神奈川",
+      "place": "あしがり郷 瀬戸屋敷 神奈川県開成町",
+      "when": "2/20〜3/7",
+      "start": "2027-02-20",
+      "ends": "2027-03-07T17:00",
+      "free": false,
+      "note": "開成町｜江戸時代の古民家に、約300年前の享保雛、地元の人が作った1万個以上のつるし飾り、高さ2.4mの大つるし雛が並びます。",
+      "url": "https://setoyashiki.ashigarigo.com/event/2845",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "伊東深水と関根正二 深川遙想",
+      "pref": "神奈川",
+      "place": "神奈川県立近代美術館 鎌倉別館 神奈川県鎌倉市",
+      "when": "2/13〜5/23",
+      "start": "2027-02-13",
+      "ends": "2027-05-23T17:00",
+      "free": false,
+      "note": "鎌倉市｜深川で育った幼なじみの2人が、日本画と油彩に進んだ歩みをたどる展覧会です。",
+      "url": "https://www.moma.pref.kanagawa.jp/exhibition/2026-ito-shinsui-and-sekine-shoji/",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "茅ヶ崎・寒川地区高校生アート展 芸術魂2027",
+      "pref": "神奈川",
+      "place": "茅ヶ崎市民文化会館 展示室 神奈川県茅ヶ崎市",
+      "when": "1/12〜1/21",
+      "start": "2027-01-12",
+      "ends": "2027-01-21T15:00",
+      "free": true,
+      "note": "茅ヶ崎市｜茅ヶ崎・寒川の高校と支援学校の生徒が作った美術作品を無料で見られます。",
+      "url": "https://www.chigasaki-museum.jp/exhibition/11052/",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "葉祥明美術館 猫の新作絵本原画展",
+      "pref": "神奈川",
+      "place": "葉祥明美術館 神奈川県鎌倉市",
+      "when": "1/30〜3/26",
+      "start": "2027-01-30",
+      "ends": "2027-03-26T17:00",
+      "free": false,
+      "note": "鎌倉市｜新作絵本『わたしは、わたしーねこがおしえてくれること』の原画展です。",
+      "url": "https://www.yohshomei.com/exhibition/kikaku20260926.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "江戸東京たてもの園でお正月",
+      "pref": "東京",
+      "place": "江戸東京たてもの園 東京都小金井市",
+      "when": "1/2〜1/3",
+      "start": "2027-01-02",
+      "ends": "2027-01-03T17:00",
+      "free": true,
+      "note": "小金井市｜門松やしめ縄を飾った園内で、2日は太神楽と小金井囃子、3日は江戸曲独楽と餅つきを見られます。",
+      "url": "https://www.tatemonoen.jp/event/page/2027_newyear.php",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "都立中央図書館の謎解き",
+      "pref": "東京",
+      "place": "東京都立中央図書館 東京都港区",
+      "when": "1/16〜3/31",
+      "start": "2027-01-16",
+      "ends": "2027-03-31T20:00",
+      "free": true,
+      "note": "港区｜図書館の中を歩きながら、自分のペースで解く謎解きです。",
+      "url": "https://www.library.metro.tokyo.lg.jp/guide/event/various/7669_20261111.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "荏原 畠山美術館 冬の2つの展覧会",
+      "pref": "東京",
+      "place": "荏原 畠山美術館 東京都港区",
+      "when": "1/16〜3/22",
+      "start": "2027-01-16",
+      "ends": "2027-03-22T17:00",
+      "free": false,
+      "note": "港区｜本館2階で新春の茶道具や吉祥文様の品、新館で絵画の展覧会を同時に見られます。",
+      "url": "https://hatakeyama-museum.org/exhibition/000326.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "生命の惑星 セタビの森のわたしたち",
+      "pref": "東京",
+      "place": "世田谷美術館 東京都世田谷区",
+      "when": "2/13〜3/31",
+      "start": "2027-02-13",
+      "ends": "2027-03-31T18:00",
+      "free": false,
+      "note": "世田谷区｜1階展示室の収蔵品展です。",
+      "url": "https://www.setagayaartmuseum.or.jp/exhibition/special/detail.php?id=sp00232",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "横須賀美術館 第79回児童生徒造形作品展",
+      "pref": "神奈川",
+      "place": "横須賀美術館 神奈川県横須賀市",
+      "when": "1/9〜1/25",
+      "start": "2027-01-09",
+      "ends": "2027-01-25T18:00",
+      "free": true,
+      "note": "横須賀市｜横須賀市立の小・中・高校、ろう学校、養護学校の子どもたちが授業で作った絵や立体など約3,000点が並びます。",
+      "url": "https://www.yokosuka-moa.jp/archive/exhibition/2027/20270109-1005.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "横須賀美術館 谷内六郎館「雨の日の夢」",
+      "pref": "神奈川",
+      "place": "横須賀美術館 谷内六郎館 神奈川県横須賀市",
+      "when": "1/23〜5/9",
+      "start": "2027-01-23",
+      "ends": "2027-05-09T18:00",
+      "free": false,
+      "note": "横須賀市｜雨を描いた週刊誌の表紙絵と、絵本『ぎんのわっか』の原画を見られます。",
+      "url": "https://www.yokosuka-moa.jp/archive/exhibition/2027/20270123-1020.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "横須賀美術館 ジブリパーク展",
+      "pref": "神奈川",
+      "place": "横須賀美術館 神奈川県横須賀市",
+      "when": "2/11〜5/14",
+      "start": "2027-02-11",
+      "ends": "2027-05-14T18:00",
+      "free": false,
+      "note": "横須賀市｜愛知県のジブリパークを紹介する展覧会で、地階の展示室で開かれます。",
+      "url": "https://www.yokosuka-moa.jp/archive/exhibition/2027/20270211-1026.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "湯西川水の郷スノーパーク",
+      "pref": "栃木",
+      "place": "湯西川水の郷 栃木県日光市",
+      "when": "1/29〜2/28",
+      "start": "2027-01-29",
+      "ends": "2027-02-28T15:00",
+      "free": false,
+      "note": "日光市｜大つり橋を渡った先の広場で、ソリ遊びができます。",
+      "url": "https://yunishigawa-mizunosato.jp/archives/1812",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "中禅寺湖畔・気ままな冬散歩",
+      "pref": "栃木",
+      "place": "歌ヶ浜第一駐車場 栃木県日光市",
+      "when": "2/6",
+      "start": "2027-02-06",
+      "ends": "2027-02-06T12:00",
+      "free": false,
+      "note": "日光市｜日光自然博物館のガイドと、冬の中禅寺湖の南岸を歩きます。",
+      "url": "https://www.nikko-nsm.co.jp/tourlist_d.html?0:799=",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "子安神社 節分祭・神楽殿豆まき体験",
+      "pref": "東京",
+      "place": "子安神社 東京都八王子市",
+      "when": "2/3",
+      "start": "2027-02-03",
+      "ends": "2027-02-03T17:00",
+      "free": false,
+      "note": "八王子市｜衣装に着替えてご祈祷を受けたあと、神楽殿の舞台から豆をまく体験です。",
+      "url": "https://koyasujinja.or.jp/setubun.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "OGGI・パステル新橋バレンタイン合同催事",
+      "pref": "東京",
+      "place": "エキュートエディション新橋 東京都港区",
+      "when": "2/2〜2/15",
+      "start": "2027-02-02",
+      "ends": "2027-02-15T21:00",
+      "free": false,
+      "note": "港区｜新橋駅の改札を出てすぐの駅ビル地下1階に、オッジとパステルのバレンタイン菓子が並びます。",
+      "url": "https://www.cucina-oggi.com/news/2027%E5%B9%B4oggi%E3%83%90%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%A4%E3%83%B3%E5%82%AC%E4%BA%8B%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/",
       "checked": "2026-12-23"
     }
   ]
