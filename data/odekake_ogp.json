@@ -2013,6 +2013,10 @@
 "site": "grimm-no.net",
 "tried": "2026-12-22"
 },
+"https://www.gsi.go.jp/MUSEUM/": {
+"err": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegot",
+"tried": "2026-12-22"
+},
 "https://www.gsj.jp/Muse/event/archives/20261027_event.html": {
 "desc": "地質標本館が主催・共催・後援するイベントなどのご案内です。",
 "img": "",
@@ -2321,6 +2325,14 @@
 "desc": "再生可能エネルギーで咲く冬の桜®︎。「目黒川みんなのイルミネーション」は、地域の使用済み食用油から生まれた灯りが、大崎・五反田の街をやさしく包みます。開催情報はこちら。",
 "img": "https://static.wixstatic.com/media/210de3_1f550a3e96af4ec7af77b32c3921d096~mv2.png/v1/fill/w_2500,h_1312,al_c/210de3_1f550a3e96af4ec7af77b32c3921d096~mv2.png",
 "site": "目黒川みんなのイルミネーション",
+"tried": "2026-12-22"
+},
+"https://www.mistore.jp/shopping/event/ginza_e/sweets_collection_51": {
+"err": "The read operation timed out",
+"tried": "2026-12-22"
+},
+"https://www.mistore.jp/shopping/feature/foods_f3/salon_du_chocolat_f_1": {
+"err": "The read operation timed out",
 "tried": "2026-12-22"
 },
 "https://www.mitsui-museum.jp/exhibition/schedule.html": {
