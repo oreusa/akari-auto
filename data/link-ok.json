@@ -2796,6 +2796,12 @@
   "sec": 1.8,
   "why": ""
  },
+ "https://saitama-greenerytrust.com/event/2572": {
+  "at": "2026-12-23",
+  "ok": true,
+  "sec": 0.8,
+  "why": ""
+ },
  "https://sajin.meikyu.net/": {
   "at": "2026-12-21",
   "ok": true,
@@ -3158,6 +3164,18 @@
   "at": "2026-12-22",
   "ok": true,
   "sec": 1.9,
+  "why": ""
+ },
+ "https://www.chiba-muse.or.jp/NATURAL/event/events/event-18115/": {
+  "at": "2026-12-23",
+  "ok": true,
+  "sec": 2.5,
+  "why": ""
+ },
+ "https://www.chiba-muse.or.jp/NATURAL/pickup/page-1519752950315/page-1582349632895/": {
+  "at": "2026-12-23",
+  "ok": true,
+  "sec": 3.1,
   "why": ""
  },
  "https://www.chiba-muse.or.jp/SCIENCE/visit/": {
@@ -3956,7 +3974,7 @@
  "https://www.haramuseum.or.jp/jp/arc/exhibition/2275/": {
   "at": "2026-12-23",
   "ok": false,
-  "sec": 0.7,
+  "sec": 0.6,
   "why": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
  },
  "https://www.hgp.co.jp/karuizawa/plan/winter/": {
@@ -4435,10 +4453,28 @@
   "sec": 0.8,
   "why": ""
  },
+ "https://www.pref.chiba.lg.jp/bunshin/press/2026/20261216hitsuji.html": {
+  "at": "2026-12-23",
+  "ok": true,
+  "sec": 0.5,
+  "why": ""
+ },
+ "https://www.pref.saitama.lg.jp/a0508/library-info/hureai0811-7-2.html": {
+  "at": "2026-12-23",
+  "ok": true,
+  "sec": 1.1,
+  "why": ""
+ },
  "https://www.pref.saitama.lg.jp/a0508/library-info/hureai0901-2.html": {
   "at": "2026-12-22",
   "ok": true,
   "sec": 0.4,
+  "why": ""
+ },
+ "https://www.pref.saitama.lg.jp/a0508/library-info/hureai0901-3.html": {
+  "at": "2026-12-23",
+  "ok": true,
+  "sec": 1.2,
   "why": ""
  },
  "https://www.pref.saitama.lg.jp/f2216/library-info/r0901kawahaku03.html": {
