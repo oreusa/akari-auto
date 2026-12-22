@@ -3919,13 +3919,13 @@
       "title": "体験型防災フェスタ",
       "pref": "東京",
       "place": "神代植物公園 植物会館1階展示室・会館前",
-      "when": "1/16",
+      "when": "1/16〜1/17",
       "start": "2027-01-16",
-      "ends": "2027-01-16T23:00",
+      "ends": "2027-01-17T23:00",
       "free": false,
       "note": "神代植物公園 植物会館1階展示室・会館前。参加無料・入園料別途",
       "url": "https://www.tokyo-park.or.jp/park/jindai/news/2026/1_16_1_17.html",
-      "checked": "2026-12-11"
+      "checked": "2026-12-22"
     },
     {
       "title": "大人のための野鳥観察会",
@@ -4006,13 +4006,13 @@
       "title": "みんなの理科フェスティバル",
       "pref": "神奈川",
       "place": "横須賀市自然・人文博物館 本館・文化会館",
-      "when": "1/23",
+      "when": "1/23〜1/24",
       "start": "2027-01-23",
-      "ends": "2027-01-23T23:00",
+      "ends": "2027-01-24T23:00",
       "free": false,
       "note": "横須賀市自然・人文博物館 本館・文化会館。入場無料",
       "url": "https://www.museum.yokosuka.kanagawa.jp/archives/event/106836",
-      "checked": "2026-12-11"
+      "checked": "2026-12-22"
     },
     {
       "title": "親子料理教室 肉まんづくり",
@@ -4723,7 +4723,7 @@
       "when": "12/25",
       "start": "2026-12-25",
       "ends": "2026-12-25T23:00",
-      "free": false,
+      "free": true,
       "note": "ぐんまこどもの国 エントランス広場。無料",
       "url": "https://gunma-kodomonokuni.jp/xo_event/%E3%83%9F%E3%83%8B%E9%96%80%E6%9D%BE%E3%81%A5%E3%81%8F%E3%82%8A-3/",
       "checked": "2026-12-13"
@@ -4792,73 +4792,73 @@
       "title": "おめでた植物の箱庭と記念撮影コーナー",
       "pref": "東京",
       "place": "殿ヶ谷戸庭園 主屋前芝生地",
-      "when": "1/2",
+      "when": "1/2〜1/3",
       "start": "2027-01-02",
-      "ends": "2027-01-02T23:00",
+      "ends": "2027-01-03T23:00",
       "free": false,
       "note": "殿ヶ谷戸庭園 主屋前芝生地。参加無料、入園料別途（一般150円、65歳以上70円、小学生以下と都内在住・在学の中学生無料）",
       "url": "https://www.tokyo-park.or.jp/special/shogatsu/tonogayato.html",
-      "checked": "2026-12-13"
+      "checked": "2026-12-22"
     },
     {
       "title": "旧岩崎邸の華・正月ミニこども広場",
       "pref": "東京",
       "place": "旧岩崎邸庭園 芝庭・洋館前車回し周辺",
-      "when": "1/2",
+      "when": "1/2〜1/3",
       "start": "2027-01-02",
-      "ends": "2027-01-02T23:00",
+      "ends": "2027-01-03T23:00",
       "free": false,
       "note": "旧岩崎邸庭園 芝庭・洋館前車回し周辺。参加無料、入園料別途（一般400円、65歳以上200円、小学生以下と都内在住・在学の中学生無料）",
       "url": "https://www.tokyo-park.or.jp/special/shogatsu/iwasaki.html",
-      "checked": "2026-12-13"
+      "checked": "2026-12-22"
     },
     {
       "title": "大正ロマンの庭園でお正月・羽根つきと独楽広場",
       "pref": "東京",
       "place": "旧古河庭園 芝生広場",
-      "when": "1/2",
+      "when": "1/2〜1/3",
       "start": "2027-01-02",
-      "ends": "2027-01-02T23:00",
+      "ends": "2027-01-03T23:00",
       "free": false,
       "note": "旧古河庭園 芝生広場。参加無料、入園料別途（一般150円、65歳以上70円、小学生以下と都内在住・在学の中学生無料）",
       "url": "https://www.tokyo-park.or.jp/special/shogatsu/furukawa.html",
-      "checked": "2026-12-13"
+      "checked": "2026-12-22"
     },
     {
       "title": "下町気分でお正月・涼亭でお正月遊び",
       "pref": "東京",
       "place": "清澄庭園 涼亭",
-      "when": "1/2",
+      "when": "1/2〜1/3",
       "start": "2027-01-02",
-      "ends": "2027-01-02T23:00",
+      "ends": "2027-01-03T23:00",
       "free": false,
       "note": "清澄庭園 涼亭。参加無料、入園料別途（一般150円、65歳以上70円、小学生以下と都内在住・在学の中学生無料）",
       "url": "https://www.tokyo-park.or.jp/special/shogatsu/kiyosumi.html",
-      "checked": "2026-12-13"
+      "checked": "2026-12-22"
     },
     {
       "title": "旧芝離宮で祝うお正月・むかし遊び",
       "pref": "東京",
       "place": "旧芝離宮恩賜庭園 藤棚前",
-      "when": "1/2",
+      "when": "1/2〜1/3",
       "start": "2027-01-02",
-      "ends": "2027-01-02T23:00",
+      "ends": "2027-01-03T23:00",
       "free": false,
       "note": "旧芝離宮恩賜庭園 藤棚前。参加無料、入園料別途（一般150円、65歳以上70円、小学生以下と都内在住・在学の中学生無料）",
       "url": "https://www.tokyo-park.or.jp/special/shogatsu/sibarikyu.html",
-      "checked": "2026-12-13"
+      "checked": "2026-12-22"
     },
     {
       "title": "大名庭園でお正月・懐かしい正月遊び",
       "pref": "東京",
       "place": "小石川後楽園 松原",
-      "when": "1/2",
+      "when": "1/2〜1/3",
       "start": "2027-01-02",
-      "ends": "2027-01-02T23:00",
+      "ends": "2027-01-03T23:00",
       "free": false,
       "note": "小石川後楽園 松原。参加無料、入園料別途（一般300円、65歳以上150円、小学生以下と都内在住・在学の中学生無料）",
       "url": "https://www.tokyo-park.or.jp/special/shogatsu/koishikawa.html",
-      "checked": "2026-12-13"
+      "checked": "2026-12-22"
     },
     {
       "title": "いちにちふれあい動物村",
@@ -5693,6 +5693,18 @@
       "url": "https://sakitama-muse.spec.ed.jp/wysiwyg/file/download/1/4516#page=1",
       "checked": "2026-12-21",
       "opennote": "2026/12/12〜2027/1/31、9:00〜16:30（入館16:00まで）、月曜（1/11除く）・12/29〜1/3休館"
+    },
+    {
+      "title": "浜離宮のお正月 放鷹術と獅子舞",
+      "pref": "東京",
+      "place": "浜離宮恩賜庭園 内堀広場",
+      "when": "1/2〜1/3",
+      "start": "2027-01-02",
+      "ends": "2027-01-03T23:00",
+      "free": false,
+      "note": "浜離宮恩賜庭園 内堀広場。参加無料、入園料別途",
+      "url": "https://www.tokyo-park.or.jp/special/shogatsu/hamarikyu.html",
+      "checked": "2026-12-22"
     }
   ]
 }
