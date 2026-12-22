@@ -80,7 +80,7 @@
  "https://asobimare.jp/tokyo/pdf/clender202612.pdf": {
   "at": "2026-12-22",
   "ok": true,
-  "sec": 0.9,
+  "sec": 1.2,
   "why": ""
  },
  "https://attaka-gourmet-fes.com/sumida2026": {
@@ -2166,7 +2166,7 @@
  "https://ibaraki-kairakuen.jp/news/detail?id=6244": {
   "at": "2026-12-22",
   "ok": true,
-  "sec": 0.7,
+  "sec": 1.1,
   "why": ""
  },
  "https://ichigo-gari.jp/2026/12/15/2027ichigo-gari/": {
@@ -2280,7 +2280,7 @@
  "https://lococo-farm.com/pages/%E3%81%84%E3%81%A1%E3%81%94%E7%8B%A9%E3%82%8A?view=ichigo": {
   "at": "2026-12-22",
   "ok": true,
-  "sec": 0.3,
+  "sec": 0.5,
   "why": ""
  },
  "https://lococo-farm.com/pages/いちご狩り?view=ichigo": {
@@ -2348,7 +2348,7 @@
  "https://maruchiba.jp/event/detail_15191.html": {
   "at": "2026-12-22",
   "ok": true,
-  "sec": 0.9,
+  "sec": 1.4,
   "why": ""
  },
  "https://maruchiba.jp/event/detail_16063.html": {
@@ -2600,7 +2600,7 @@
  "https://shonan-city.com/shopnews/24218.html": {
   "at": "2026-12-22",
   "ok": true,
-  "sec": 0.8,
+  "sec": 1.0,
   "why": ""
  },
  "https://shozokan.nich.go.jp/exhibitions/grand-opening-2": {
@@ -2660,7 +2660,7 @@
  "https://tcv.roppongihills.com/jp/events/9190/": {
   "at": "2026-12-22",
   "ok": true,
-  "sec": 0.7,
+  "sec": 1.0,
   "why": ""
  },
  "https://tcv.roppongihills.com/jp/exhibitions/hoshinooujisama/index.html": {
@@ -2697,7 +2697,7 @@
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-22",
   "ok": false,
-  "sec": 8.0,
+  "sec": 9.0,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
@@ -2895,7 +2895,7 @@
  "https://www.city.chiba.jp/shobo/somu/somu/r9dezomeshiki.html": {
   "at": "2026-12-22",
   "ok": true,
-  "sec": 0.6,
+  "sec": 0.9,
   "why": ""
  },
  "https://www.city.chiba.jp/sogoseisaku/shichokoshitsu/kohokocho/dayori26/1201-18.html": {
@@ -3243,7 +3243,7 @@
  "https://www.gsi.go.jp/MUSEUM/": {
   "at": "2026-12-22",
   "ok": false,
-  "sec": 0.5,
+  "sec": 1.4,
   "why": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] u"
  },
  "https://www.gsj.jp/Muse/event/archives/20261027_event.html": {
@@ -3472,7 +3472,7 @@
  "https://www.mt-nokogiri.co.jp/pc/topics.php?cateid=1&infoid=1151": {
   "at": "2026-12-22",
   "ok": true,
-  "sec": 0.8,
+  "sec": 1.5,
   "why": ""
  },
  "https://www.muse.pref.tochigi.lg.jp/event/experience.html": {
@@ -3910,7 +3910,7 @@
  "https://www.tokyowanferry.com/hatuhinode/": {
   "at": "2026-12-22",
   "ok": true,
-  "sec": 0.7,
+  "sec": 0.9,
   "why": ""
  },
  "https://www.tomioka-silk.jp/_event/detail/id=2314": {
