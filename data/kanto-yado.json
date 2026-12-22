@@ -8234,7 +8234,7 @@
         "km": 2.0,
         "r": 4.28,
         "rc": 502,
-        "min": 3210
+        "min": 3050
       }
     ]
   },
@@ -16568,7 +16568,7 @@
         "km": 0.4,
         "r": 4.5,
         "rc": 66,
-        "min": 5785
+        "min": 5510
       },
       {
         "n": "いぬと海辺",
@@ -16592,15 +16592,15 @@
     "v": 2,
     "t": "2026-12-22",
     "ll": [
-      35.79021,
-      139.27372
+      35.78939,
+      139.26445
     ],
     "w": 1,
     "h": [
       {
         "n": "青龍kibako",
         "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D164479",
-        "km": 1.5,
+        "km": 0.6,
         "r": 4.22,
         "rc": 26,
         "min": 3400
@@ -16608,10 +16608,10 @@
       {
         "n": "奥多摩 清流リゾート 亀の井ホテル 青梅",
         "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D50573",
-        "km": 1.8,
+        "km": 1.0,
         "r": 4.18,
         "rc": 1131,
-        "min": 4515
+        "min": 10064
       }
     ]
   },
@@ -17034,7 +17034,7 @@
         "km": 1.1,
         "r": 4.05,
         "rc": 497,
-        "min": 3320
+        "min": 3150
       }
     ]
   },
