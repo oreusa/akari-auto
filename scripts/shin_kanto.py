@@ -265,6 +265,7 @@ def items():
         if x.get("days"): it["dy"] = x["days"]
         _y0, _m0 = int(it["s"][:4]), int(it["s"][5:7])
         _cl = [c for c in (x.get("cl") or "").split(",") if c and c[0] in "+-"] + _KY.cl_from_text((x.get("opennote") or "") + " " + (x.get("when") or ""), lambda mo: _y0 + (1 if mo < _m0 else 0))
+        _cl += [c for c in _KY.hyou_cl(_kaisaibi().get(re.sub(r"\s+", "", t)), TD, it["s"], it["e"]) if "+" + c[1:] not in _cl and c not in _cl]
         if _cl: it["cl"] = ",".join(_cl)
         enrich(it, t, x.get("place", ""))
         oid = hashlib.md5(key.encode()).hexdigest()[:8]
