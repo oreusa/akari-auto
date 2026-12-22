@@ -29,7 +29,7 @@ def _kw(x):
     w = x.get("w")
     if w != "soon" or "日は未発表" in (x.get("d") or ""):
         return w
-    s8 = str(x.get("id") or "")[:8]
+    s8 = str(x.get("dd") or x.get("id") or "")[:8]  # 12/22 開店日が変わった店はアドレスの日付（id）が古いまま → 本当の日は dd
     if not s8.isdigit():
         return w
     today = (_d.datetime.utcnow() + _d.timedelta(hours=9)).strftime("%Y%m%d")
@@ -821,6 +821,8 @@ def main():
             if og.get("img"):
                 it.update({"im": og["img"], "cr": "画像：" + og.get("site", "発表元") + "（公式の発表より）", "cu": x["u"]}); it.pop("th", None)
             intro = _intro(og.get("desc", ""), x["n"])
+            if it["id"][:8] != d.strftime("%Y%m%d"): it["dd"] = d.strftime("%Y%m%d")  # 12/22 開店日が変わった店はアドレスの日付（id）が古いまま → 本当の日は dd
+            if it.get("dd") and re.search(r"\d月\d+日", intro) and f"{d.month}月{d.day}日" not in intro: intro = ""  # 12/22 変わる前の日付の発表文は出さない
             if intro and len(it.get("hk") or "") < 40: it["hk"] = intro
             kt.append(it)
         # 12/4 同じ日・同じ店名（公式と PR TIMES の両方から入った物）は1つに。画面（list.js）だけで消していたので、上の件数・タブ・下の一覧の数が合わなかった
@@ -829,7 +831,7 @@ def main():
             return re.sub(r'店$', '', re.sub(r'[\s・]', '', _u.normalize('NFKC', str(t or '')))).lower()
         _seen, _out = {}, []
         for _x in kt:
-            _k = (str(_x.get('id', ''))[:8], _x['w'], _nm(_x['t']))
+            _k = (str(_x.get('dd') or _x.get('id', ''))[:8], _x['w'], _nm(_x['t']))
             _o = _seen.get(_k)
             if not _o: _seen[_k] = _x; _out.append(_x); continue
             if not _o.get('im') and _x.get('im'): _o.update({k: _x[k] for k in ('im', 'cr', 'cu', 'th') if k in _x})
@@ -850,8 +852,8 @@ def main():
                   "list", f"東京・神奈川・埼玉・千葉など関東の新しいお店・閉まるお店を、各社の公式の発表から毎日集めています。これから{cn['soon']}件・開いた{cn['done']}件・閉まる{cn['close']}件。")
             # 12/5 今週オープンのお店（関西 lists.py と同じ・きょうから7日・3店より少ない週は作らない）
             _t0 = datetime.date.today(); _t1 = _t0 + datetime.timedelta(days=6)
-            kw = [x for x in kt if x["w"] == "soon" and re.match(r"\d{8}", str(x.get("id", ""))) and _t0.strftime("%Y%m%d") <= str(x["id"])[:8] <= _t1.strftime("%Y%m%d")]
-            kw.sort(key=lambda x: str(x["id"])[:8])
+            kw = [x for x in kt if x["w"] == "soon" and re.match(r"\d{8}", str(x.get("id", ""))) and _t0.strftime("%Y%m%d") <= str(x.get("dd") or x["id"])[:8] <= _t1.strftime("%Y%m%d")]
+            kw.sort(key=lambda x: str(x.get("dd") or x["id"])[:8])
             if len(kw) >= 3:
                 _r = f"{_t0.month}/{_t0.day}〜{_t1.month}/{_t1.day}"
                 c = cfg("/kaiten-week")
