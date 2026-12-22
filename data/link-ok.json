@@ -2301,6 +2301,12 @@
   "sec": 1.3,
   "why": ""
  },
+ "https://imohaku.com/2027winter/": {
+  "at": "2026-12-23",
+  "ok": true,
+  "sec": 0.8,
+  "why": ""
+ },
  "https://imprehike.com/january_events/": {
   "at": "2026-12-22",
   "ok": true,
@@ -3448,6 +3454,12 @@
   "sec": 0.8,
   "why": ""
  },
+ "https://www.city.kisarazu.lg.jp/soshiki/shobo/shobosomu/2/13322.html": {
+  "at": "2026-12-23",
+  "ok": true,
+  "sec": 0.9,
+  "why": ""
+ },
  "https://www.city.kitamoto.lg.jp/material/files/group/1/koho-kitamoto-no1066-1-32-katamen-insatsuyou_compressed.pdf#page=11": {
   "at": "2026-12-23",
   "ok": true,
@@ -3718,6 +3730,12 @@
   "sec": 1.6,
   "why": ""
  },
+ "https://www.city.tsuchiura.lg.jp/tsuchiurashishobohonbu/news/page016792.html": {
+  "at": "2026-12-23",
+  "ok": true,
+  "sec": 1.7,
+  "why": ""
+ },
  "https://www.city.tsukuba.lg.jp/kankobunka/event/23952.html": {
   "at": "2026-12-21",
   "ok": true,
@@ -3938,7 +3956,7 @@
  "https://www.haramuseum.or.jp/jp/arc/exhibition/2275/": {
   "at": "2026-12-23",
   "ok": false,
-  "sec": 0.8,
+  "sec": 0.7,
   "why": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
  },
  "https://www.hgp.co.jp/karuizawa/plan/winter/": {
@@ -4301,6 +4319,12 @@
   "at": "2026-12-22",
   "ok": true,
   "sec": 1.3,
+  "why": ""
+ },
+ "https://www.nikko-kankou.org/event/572": {
+  "at": "2026-12-23",
+  "ok": true,
+  "sec": 1.2,
   "why": ""
  },
  "https://www.nikko-kankou.org/public/event/1200": {
@@ -4733,6 +4757,12 @@
   "at": "2026-12-23",
   "ok": true,
   "sec": 1.0,
+  "why": ""
+ },
+ "https://www.tochigi-kankou.or.jp/news/20834": {
+  "at": "2026-12-23",
+  "ok": true,
+  "sec": 0.9,
   "why": ""
  },
  "https://www.tochigiji.or.jp/event/e15352/": {
