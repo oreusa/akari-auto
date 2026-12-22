@@ -10,6 +10,19 @@ import datetime, json, os, re
 # 12/17 夜 C-3：「12/12・13・19・20・24の5日だけ」の催しを、間の日にも「きょう開いている」と出していた → 飛び飛びの日を読んで、その日だけにする
 _TS = None
 
+def shimari(t, _R={}):
+    """いまから行ける用：開く時刻が分からなくても「〜17:00（最終入場 16:30）」と公式の欄にあれば最終入場の時刻を返す。
+    曜日や日で変わると書いてある物（最終が2回以上・金曜・土曜など）は毎日同じと言えないので返さない"""
+    if not _R:
+        p = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'odekake_more.json')
+        for k, v in json.load(open(p, encoding='utf-8'))['rows'].items():
+            if isinstance(v, dict): _R[re.sub(r'[\s\u200b\u2060]+', '', k)] = str(v.get('time') or '')
+    s = _R.get(re.sub(r'[\s\u200b\u2060]+', '', t), '')
+    m = re.match(r'(?:\d{1,2}:\d\d)?〜\d{1,2}:\d\d（最終入場 ?(\d{1,2}:\d\d)）(.*)', s)
+    if not m or re.search(r'最終|[金土]曜?(?:は|日|\d)|夜間|延長|\d{1,2}:\d\d|カレンダー', m.group(2)): return None
+    return m.group(1)
+
+
 def _kw(x):
     """list.js と同じ：「これから」でも開く日（id の頭8けた）が日本時間のきょうより前なら「開いた」。日が未発表の店はそのまま"""
     import datetime as _d
@@ -735,6 +748,8 @@ def main():
             if k in seen: continue
             seen.add(k)
             it = dict(x); it["ll"] = [round(37.15 - (x["xy"][1] - 27) / 100, 4), round((x["xy"][0] - 10) / 81 + 138.4, 4)]
+            c = shimari(x['t'])
+            if c and not it.get('h'): it['c'] = c
             im.append(it)
     if len(im) >= 10:
         import shin_kanto_lists as SL
