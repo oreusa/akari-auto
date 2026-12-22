@@ -2279,6 +2279,18 @@
   "sec": 1.6,
   "why": ""
  },
+ "https://metsa-hanno.com/event/48342/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.0,
+  "why": ""
+ },
+ "https://metsa-hanno.com/event/48782/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.0,
+  "why": ""
+ },
  "https://metsa-hanno.com/news/press_release/47261/": {
   "at": "2026-12-20",
   "ok": true,
@@ -2523,7 +2535,7 @@
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-22",
   "ok": false,
-  "sec": 7.6,
+  "sec": 5.9,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
@@ -3039,7 +3051,7 @@
  "https://www.gsi.go.jp/MUSEUM/": {
   "at": "2026-12-22",
   "ok": false,
-  "sec": 0.8,
+  "sec": 1.0,
   "why": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] u"
  },
  "https://www.gsj.jp/Muse/event/archives/20261027_event.html": {
@@ -3344,6 +3356,12 @@
   "why": ""
  },
  "https://www.premiumoutlets.co.jp/ami/sp/godzilla/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 0.4,
+  "why": ""
+ },
+ "https://www.princehotels.co.jp/amuse/hakone-en/winter/snowpark.html": {
   "at": "2026-12-22",
   "ok": true,
   "sec": 0.4,
