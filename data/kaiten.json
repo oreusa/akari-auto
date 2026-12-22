@@ -3421,8 +3421,7 @@
    "pt": "家族で泊まる体験型の宿泊施設。12月24日から、部屋の数をしぼって先に開く（プレオープン）",
    "u": "https://prtimes.jp/main/html/rd/p/000000191.000043533.html",
    "added": "2026-11-27",
-   "src": "yoru",
-   "mae": "夜の確かめ：再オープン。新ブランド拠点だが宿泊棟は藤原3832-13の既存民宿を継承・改修。10/7計画。12/19は記念行事、一般客は12/24客室限定のプレ開業。別県の施設が地図の名称検索先頭に出るため、位置は住所で合わせる。 根拠 https://prtimes.jp/main/html/rd/p/000001047.000024241.html  https://prtimes.jp/main/html/rd/p/000000202.000043533.html  https://bub-resort.com/minakami/  https://www.town.minakami.gunma.jp/politics/05kouhou/files/r031001_03_minakamiheartpay_kanko.pdf#page=2"
+   "src": "yoru"
   },
   {
    "k": "open",
@@ -9414,6 +9413,60 @@
    "tm": "10:00〜19:00、売り切れ次第終了、定休日なし",
    "u": "https://prtimes.jp/main/html/rd/p/000000124.000102430.html",
    "added": "2026-12-22",
+   "src": "yoru",
+   "auto": 1
+  },
+  {
+   "d": "2026-12-25",
+   "k": "open",
+   "p": "神奈川",
+   "n": "しんぱち食堂 大倉山店",
+   "pt": "炭火で焼いた魚の定食を出すお店。",
+   "pl": "横浜市港北区大倉山1-3-17 オークラ駅前ビルIII 101",
+   "tm": "",
+   "u": "https://store-info.skylark.co.jp/map/520296/",
+   "added": "2026-12-23",
+   "src": "yoru",
+   "auto": 1,
+   "shinki": "新規"
+  },
+  {
+   "d": "2026-12-26",
+   "k": "open",
+   "p": "千葉",
+   "n": "松屋 千葉花島町店",
+   "pt": "牛めしの松屋と、とんかつの松のやが1つの店に入る新店です。",
+   "pl": "千葉市花見川区花島町481-3",
+   "tm": "12/26は10:00開店",
+   "u": "https://pkg.navitime.co.jp/matsuyafoods/spot/detail?code=0000002626",
+   "added": "2026-12-23",
+   "src": "yoru",
+   "auto": 1,
+   "shinki": "新規"
+  },
+  {
+   "d": "2027-01-17",
+   "k": "close",
+   "p": "埼玉",
+   "n": "手芸の丸十 上尾店",
+   "pt": "1/17で閉店（公式の発表より）。",
+   "pl": "上尾市愛宕3-8-1 イオンモール上尾2階",
+   "tm": "",
+   "u": "https://www.maru-jyu.com/information/4956/",
+   "added": "2026-12-23",
+   "src": "yoru",
+   "auto": 1
+  },
+  {
+   "d": "2027-01-27",
+   "k": "close",
+   "p": "神奈川",
+   "n": "そうてつローゼン さがみ野店",
+   "pt": "1/27で閉店（公式の発表より）。",
+   "pl": "海老名市東柏ケ谷3-3-15",
+   "tm": "",
+   "u": "https://www.sotetsu.rosen.co.jp/archives/46770",
+   "added": "2026-12-23",
    "src": "yoru",
    "auto": 1
   }
