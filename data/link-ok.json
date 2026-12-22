@@ -3734,7 +3734,7 @@
  "https://www.haramuseum.or.jp/jp/arc/exhibition/2275/": {
   "at": "2026-12-23",
   "ok": false,
-  "sec": 0.9,
+  "sec": 0.7,
   "why": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
  },
  "https://www.higashimatsuyama-botan.com/cgi-bin/disp.cgi?code=10346&mode=one&no=1": {
@@ -4031,6 +4031,12 @@
   "at": "2026-12-22",
   "ok": true,
   "sec": 0.6,
+  "why": ""
+ },
+ "https://www.nasukarasuyama.com/topics/": {
+  "at": "2026-12-23",
+  "ok": true,
+  "sec": 1.4,
   "why": ""
  },
  "https://www.nat.museum.ibk.ed.jp/eventpage/9822": {
