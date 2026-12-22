@@ -393,8 +393,14 @@ for sp in spots:
     if _mm: _ct, _pl = _mm.group(1), _pl[:_mm.start()].strip()
     where = fu + _ct + ("の" + _pl if _pl else "")
     _ds = [d for d in ((_ps or {}).get("days") or "").split(",") if re.fullmatch(r"\d{4}-\d\d-\d\d", d)]
+    if not _ds: _ds = sorted((KAISAI.get(re.sub(r"\s+", "", nm)) or {}).get("days") or [])   # 12/23 開催日の表の日付も使う（関西と同じ・4日だけの催しを「12/23〜1/28」と書いていた）
+    # 12/23 終わりの日が「5月中旬」「未発表」の催しに、仮の日付で「2/28まで・あと67日」・カレンダーの最終日を出していた → 分からない終わりは分からないと書く
+    _mt = re.search(r"〜\s*(?:((?:\d+月)[上中下]旬|\d+月末)|（?(終わりの日は未発表)）?)$", (_ps or {}).get("when") or "") if sp["st"] else None
+    if _mt:
+        when = jd(sp["st"]) + "〜" + (_mt.group(1) or "（終わりの日は未発表）")
+        stat = re.sub(r"・あと\d+日$", "", stat)
     if 1 < len(_ds) <= 8 and _ds[0] == sp["st"] and _ds[-1] == sp["en"]: when = "・".join(jd(d) for d in _ds)   # 12/22 5日だけの教室を、日程と質問の答えで「1/3〜1/31」と書いていた（関西と同じ形に）
-    lead = f"{nm}は、{where}で" + (f"、{'・'.join(jd(d) for d in _ds)}の{len(_ds)}日だけ開かれます。" if 1 < len(_ds) <= 8 and _ds[0] == sp["st"] and _ds[-1] == sp["en"] else f"、{jd(sp['st'])}から{jd(sp['en'])}まで開かれます。" if sp["st"] and sp["en"] and sp["en"] != sp["st"] else (f"、{jd(sp['st'])}に開かれます。" if sp["st"] else "楽しめます。"))
+    lead = f"{nm}は、{where}で" + (f"、{'・'.join(jd(d) for d in _ds)}の{len(_ds)}日だけ開かれます。" if 1 < len(_ds) <= 8 and _ds[0] == sp["st"] and _ds[-1] == sp["en"] else (f"、{jd(sp['st'])}から{_mt.group(1)}まで開かれます。" if _mt.group(1) else f"、{jd(sp['st'])}から開かれています。") if _mt else f"、{jd(sp['st'])}から{jd(sp['en'])}まで開かれます。" if sp["st"] and sp["en"] and sp["en"] != sp["st"] else (f"、{jd(sp['st'])}に開かれます。" if sp["st"] else "楽しめます。"))
     if not sp["st"] and sp.get("when", "").startswith("見ごろは例年"): lead = lead.replace("で楽しめます。", "で紅葉が楽しめます。") + sp["when"] + "です（年によって変わります）。"
     if sp["free"]: lead += "入場は無料です。"
     mo = MORE.get(sp["key"], {})
@@ -411,7 +417,7 @@ for sp in spots:
     ev = {"@type": "Event", "name": nm, "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled",
           "location": {"@type": "Place", "name": sp["place"] or fu, "address": {"@type": "PostalAddress", "addressRegion": fu, "addressCountry": "JP"}}, "url": sp["url"]}
     if sp["st"]: ev["startDate"] = sp["st"]
-    if sp["en"]: ev["endDate"] = sp["en"]
+    if sp["en"] and not _mt: ev["endDate"] = sp["en"]
     if sp["free"]: ev["isAccessibleForFree"] = True
     bc = {"@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "関東おでかけリスト", "item": BASE + "/odekake"},
@@ -452,7 +458,7 @@ for sp in spots:
         _cu = ("https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + urllib.parse.quote(nm if _short else f"{nm}（きょうまで）")
                + f"&dates={_a:%Y%m%d}/{(_b + datetime.timedelta(days=1)):%Y%m%d}&ctz=Asia%2FTokyo"
                + ("&location=" + urllib.parse.quote(sp["q"]) if sp["q"] else "") + "&details=" + urllib.parse.quote(f"公式ページ：{sp['url']}\nLIFE NOTE：https://kanto.townnote.app/o/{sp['id']}"))
-        if not mo.get("cal"): act += f'<a class="g" href="{e(_cu)}" target="_blank" rel="noopener" data-k="1件｜カレンダー">{"行く日をカレンダーに入れる" if _short else f"{_e.month}/{_e.day}までをカレンダーに入れる"}</a>'
+        if not mo.get("cal") and not _mt: act += f'<a class="g" href="{e(_cu)}" target="_blank" rel="noopener" data-k="1件｜カレンダー">{"行く日をカレンダーに入れる" if _short else f"{_e.month}/{_e.day}までをカレンダーに入れる"}</a>'
     # 12/18 会場ごとに最終日が違う催し（足立 光の祭典：公園12/25・駅前1/11）は odekake_more の cal＝[[会場, 最終日, 地図の言葉, "17:00-21:00"]] で会場ごとに出す
     for _vn, _ve, _vq, _vt in (mo.get("cal") or []):
         if _ve < TODAY: continue
