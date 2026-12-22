@@ -266,6 +266,10 @@ for f in glob.glob(os.path.join(S, "o", "*.html")):
     if _id in _live: os.remove(f); continue
     try: _t = open(f, encoding="utf-8").read()
     except Exception: os.remove(f); continue
+    # 12/22 新しい形に直した後のページは、shin_kanto.py が site/kyu/o/ の前の形から作り直す＝ここで付けた札（終わりました・外れています）が消えていた → 前の形に付けて置く
+    _kf = os.path.join(S, "kyu", "o", _id + ".html")
+    if ("/shin/shin.css" in _t or '<div class="big">' not in _t) and os.path.exists(_kf):
+        _t = open(_kf, encoding="utf-8").read(); open(f, "w", encoding="utf-8").write(_t)
     _m = re.search(r'data-ended="(\d{4}-\d\d-\d\d)"', _t)
     if _m:
         if (D0 - datetime.date.fromisoformat(_m.group(1))).days > 90: os.remove(f); continue

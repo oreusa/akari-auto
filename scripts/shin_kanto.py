@@ -611,7 +611,10 @@ def docs():
         import copy as _cp
         for f in sorted(os.listdir(od)):
             if not re.match(r"^[0-9a-f]+\.html$", f): continue
-            p_ = os.path.join(od, f); d = Y.spot(p_)
+            p_ = os.path.join(od, f)
+            try: d = Y.spot(p_)
+            except Exception as e:  # 12/22 1枚の形が違うだけで、そこから後ろの100枚あまりが前の形のまま出た → その1枚だけ飛ばす
+                print("!! shin_kanto: この1枚は前のまま o/" + f, repr(e)); continue
             if not d: continue
             ti, de = Y.meta(p_)
             _cm = re.search(r'<link rel="canonical" href="https?://[^/\"]+(/o/[0-9a-f]+)"', open(p_, encoding="utf-8").read())  # 12/4 重複の2枚目は正のページの canonical を引き継ぐ
