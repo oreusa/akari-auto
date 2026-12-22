@@ -740,6 +740,8 @@ try:
         _r = _l.rstrip("\n").split("\t")
         if _l.strip() and not _l.startswith("#") and len(_r) >= 5 and _r[1] and _r[3].startswith("https://"):
             KH[_r[0]] = _r
+    import kigen as _kg  # 12/22 杉並区（12/18 締め切り）が受付中のまま：締め切りを過ぎた「受付中」は受付終了に
+    for _r in KH.values(): _r[2] = _kg.fix_st(_r[1], _r[2])
 except Exception:
     KH = {}
 
