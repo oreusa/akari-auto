@@ -345,13 +345,12 @@
     {
       "pref": "東京",
       "name": "丸の内イルミネーション",
-      "start": null,
-      "end": null,
+      "start": "2026-11-12",
+      "end": "2027-02-14",
       "city": "千代田区",
       "venue": "丸の内仲通り",
       "free": true,
-      "url": "https://www.marunouchi.com/",
-      "last": "2025/11/13〜2026/2/15"
+      "url": "https://www.marunouchi.com/lp/brightholiday2026/"
     },
     {
       "pref": "東京",
@@ -1057,24 +1056,12 @@
     {
       "pref": "東京",
       "name": "目黒川みんなのイルミネーション",
-      "start": null,
-      "end": null,
+      "start": "2026-12-04",
+      "end": "2027-01-31",
       "city": "品川区",
       "venue": "五反田ふれあい水辺広場・目黒川沿道",
-      "free": false,
-      "url": "http://www.minna-no-illumi.com/",
-      "last": "2025/12/5〜2026/1/31"
-    },
-    {
-      "pref": "東京",
-      "name": "新宿サザンテラス イルミネーション",
-      "start": null,
-      "end": null,
-      "city": "渋谷区",
-      "venue": "新宿サザンテラス",
-      "free": false,
-      "url": "https://www.southernterrace.jp/",
-      "last": "2025/11/12〜2026/2/15"
+      "free": true,
+      "url": "https://www.minna-no-illumi.com/"
     },
     {
       "pref": "東京",
@@ -1090,13 +1077,12 @@
     {
       "pref": "東京",
       "name": "新宿中央公園イルミネーション TWINKLE PARK",
-      "start": null,
-      "end": null,
+      "start": "2026-11-28",
+      "end": "2027-01-11",
       "city": "新宿区",
       "venue": "新宿中央公園",
       "free": true,
-      "url": "https://parks.prfj.or.jp/shinjuku/",
-      "last": "2025/11/29〜2026/1/12"
+      "url": "https://parks.prfj.or.jp/shinjuku/"
     },
     {
       "pref": "東京",
@@ -1134,24 +1120,22 @@
     {
       "pref": "東京",
       "name": "東京ミッドタウン日比谷 HIBIYA Magic Time Illumination",
-      "start": null,
-      "end": null,
+      "start": "2026-11-12",
+      "end": "2027-02-28",
       "city": "千代田区",
       "venue": "日比谷仲通り・東京ミッドタウン日比谷",
-      "free": false,
-      "url": "https://www.hibiya.tokyo-midtown.com/",
-      "last": "2025/11/13〜2026/2/28"
+      "free": true,
+      "url": "https://www.hibiya.tokyo-midtown.com/jp/event/7587/"
     },
     {
       "pref": "東京",
       "name": "東京タワー CITY LIGHT FANTASIA",
-      "start": null,
-      "end": null,
+      "start": "2026-11-01",
+      "end": "2027-02-14",
       "city": "港区",
       "venue": "東京タワー メインデッキ",
       "free": false,
-      "url": "https://www.tokyotower.co.jp/",
-      "last": "2025/11/1〜2026/2/15"
+      "url": "https://www.tokyotower.co.jp/"
     },
     {
       "pref": "東京",
@@ -1189,13 +1173,12 @@
     {
       "pref": "東京",
       "name": "東銀座 和と光のWinter Festa",
-      "start": null,
-      "end": null,
+      "start": "2026-11-20",
+      "end": "2027-02-17",
       "city": "中央区",
       "venue": "歌舞伎座・銀座松竹スクエア・東劇周辺",
-      "free": false,
-      "url": "https://www.higashiginza-area.com/",
-      "last": "2025/11/20〜2026/2/15"
+      "free": true,
+      "url": "https://www.higashiginza-area.com/event/higashiginza_winterfesta2026/"
     },
     {
       "pref": "東京",
@@ -1266,13 +1249,12 @@
     {
       "pref": "東京",
       "name": "中目黒あかりまつり",
-      "start": null,
-      "end": null,
+      "start": "2026-11-16",
+      "end": "2027-01-11",
       "city": "目黒区",
       "venue": "中目黒GT",
       "free": true,
-      "url": "https://nakamegurogt.jp/information/index.php",
-      "last": "2025/11/17〜2026/1/12"
+      "url": "https://nakamegurogt.jp/information/index.php"
     },
     {
       "pref": "東京",
@@ -1475,24 +1457,22 @@
     {
       "pref": "東京",
       "name": "イルミネーションアイランドお台場",
-      "start": null,
-      "end": null,
+      "start": "2026-11-20",
+      "end": "2026-12-31",
       "city": "港区",
       "venue": "フジテレビ・アクアシティ・ダイバーシティ・デックス",
-      "free": false,
-      "url": "https://www.tokyo-odaiba.net/illumination2025/",
-      "last": "2025/11/21〜12/25"
+      "free": true,
+      "url": "https://www.tokyo-odaiba.net/illumination2026/"
     },
     {
       "pref": "東京",
       "name": "東京ジョイポリス デジタリアルイルミネーション",
-      "start": null,
-      "end": null,
+      "start": "2026-11-20",
+      "end": "2027-02-11",
       "city": "港区",
       "venue": "デックス東京ビーチ 東京ジョイポリス",
       "free": false,
-      "url": "https://tokyo-joypolis.com/",
-      "last": "2025/11/22〜2026/2/8"
+      "url": "https://tokyo-joypolis.com/event/illumination2026/index.html"
     },
     {
       "pref": "東京",
@@ -1540,14 +1520,13 @@
     },
     {
       "pref": "東京",
-      "name": "スタジオツアー東京 ホグワーツ・イン・ザ・スノー",
-      "start": null,
-      "end": null,
+      "name": "スタジオツアー東京 マジカルウィンター",
+      "start": "2026-11-13",
+      "end": "2027-01-11",
       "city": "練馬区",
       "venue": "ワーナー ブラザース スタジオツアー東京",
       "free": false,
-      "url": "https://www.wbstudiotour.jp/",
-      "last": "2025/11/8〜2026/1/12"
+      "url": "https://www.wbstudiotour.jp/magical-winter/"
     },
     {
       "pref": "東京",
@@ -1574,24 +1553,22 @@
     {
       "pref": "東京",
       "name": "東京下町回遊 竹あかり",
-      "start": null,
-      "end": null,
+      "start": "2026-12-10",
+      "end": "2027-01-31",
       "city": "墨田区",
       "venue": "すみだリバーウォーク・隅田公園",
-      "free": false,
-      "url": "https://www.tobu.co.jp/odekake/special/takeakari/",
-      "last": "2025/11/7〜2026/1/31"
+      "free": true,
+      "url": "https://www.tobu.co.jp/odekake/special/takeakari/"
     },
     {
       "pref": "東京",
       "name": "GREEN SPRINGS 冬季イルミネーション",
-      "start": null,
-      "end": null,
+      "start": "2026-11-01",
+      "end": "2027-02-14",
       "city": "立川市",
       "venue": "GREEN SPRINGS",
-      "free": false,
-      "url": "https://greensprings.jp/",
-      "last": "2025/11/1〜2026/2/15"
+      "free": true,
+      "url": "https://greensprings.jp/"
     },
     {
       "pref": "東京",
@@ -1651,13 +1628,12 @@
     {
       "pref": "神奈川",
       "name": "EBINA CITY LIGHTS",
-      "start": null,
-      "end": null,
+      "start": "2026-11-01",
+      "end": "2027-02-14",
       "city": "海老名市",
       "venue": "海老名中央公園・ビナウォーク・西口プロムナード",
       "free": true,
-      "url": "https://www.city.ebina.kanagawa.jp/",
-      "last": "2025/11/1〜2026/2/14"
+      "url": "https://kanagawa-kankou.or.jp/event/7853"
     },
     {
       "pref": "神奈川",
@@ -1684,13 +1660,12 @@
     {
       "pref": "神奈川",
       "name": "ヨコハマミライト",
-      "start": null,
-      "end": null,
+      "start": "2026-11-13",
+      "end": "2027-03-31",
       "city": "横浜市西区",
       "venue": "横浜駅東口〜グランモール公園周辺・そごう横浜店",
-      "free": false,
-      "url": "https://ymm21-illumination.jp/",
-      "last": "2025/11/6〜2026/2/28"
+      "free": true,
+      "url": "https://ymm21-illumination.jp/"
     },
     {
       "pref": "神奈川",
@@ -1706,24 +1681,22 @@
     {
       "pref": "神奈川",
       "name": "ヨコハマイルミネーションニシグチ（横浜駅西口）",
-      "start": null,
-      "end": null,
+      "start": "2026-12-05",
+      "end": "2027-03-31",
       "city": "横浜市西区",
       "venue": "横浜駅西口周辺",
-      "free": false,
-      "url": "https://ymm21-illumination.jp/",
-      "last": "2025/11/12〜2026/2/14"
+      "free": true,
+      "url": "https://www.kanagawa-kankou.or.jp/event/7922"
     },
     {
       "pref": "神奈川",
       "name": "横浜港大さん橋 フォトジェニックイルミネーション",
-      "start": null,
-      "end": null,
+      "start": "2026-11-01",
+      "end": "2027-02-28",
       "city": "横浜市中区",
       "venue": "横浜港大さん橋国際客船ターミナル屋上",
       "free": true,
-      "url": "https://www.osanbashi.jp/",
-      "last": "2025/11/1〜2026/2/28"
+      "url": "https://www.osanbashi.jp/"
     },
     {
       "pref": "神奈川",
@@ -1750,13 +1723,12 @@
     {
       "pref": "神奈川",
       "name": "ラ チッタデッラ ウィンターイルミネーション",
-      "start": null,
-      "end": null,
+      "start": "2026-11-12",
+      "end": "2027-01-31",
       "city": "川崎市川崎区",
       "venue": "ラ チッタデッラ",
-      "free": false,
-      "url": "https://lacittadella.co.jp/",
-      "last": "2025/11/14〜2026/2/1"
+      "free": true,
+      "url": "https://lacittadella.co.jp/topics/illumination2026-2027"
     },
     {
       "pref": "神奈川",
@@ -1804,13 +1776,12 @@
     {
       "pref": "神奈川",
       "name": "江の島 湘南の宝石",
-      "start": null,
-      "end": null,
+      "start": "2026-12-01",
+      "end": "2027-02-28",
       "city": "藤沢市",
       "venue": "江の島サムエル・コッキング苑ほか",
       "free": false,
-      "url": "https://enoshima-seacandle.com/",
-      "last": "2025/11/22〜2026/2/28"
+      "url": "https://enoshima-seacandle.com/event/shonannohoseki/"
     },
     {
       "pref": "神奈川",
@@ -1869,13 +1840,12 @@
     {
       "pref": "埼玉",
       "name": "マリーゴールドの丘 イルミネーション",
-      "start": null,
-      "end": null,
+      "start": "2026-11-21",
+      "end": "2027-01-24",
       "city": "本庄市",
       "venue": "マリーゴールドの丘公園",
       "free": true,
-      "url": "https://www.city.honjo.lg.jp/soshiki/toshiseibi/toshikeikaku/tantoujouhou/sisetukouen/kouenn/marigoldillumination.html",
-      "last": "2025/11/22〜2026/1/25"
+      "url": "https://www.city.honjo.lg.jp/soshiki/toshiseibi/toshikeikaku/tantoujouhou/sisetukouen/kouenn/marigoldillumination.html"
     },
     {
       "pref": "埼玉",
@@ -1945,13 +1915,12 @@
     {
       "pref": "千葉",
       "name": "ルミラージュちば（千葉都心イルミネーション）",
-      "start": null,
-      "end": null,
+      "start": "2026-11-21",
+      "end": "2027-01-31",
       "city": "千葉市中央区",
       "venue": "千葉駅前大通り・中央公園・通町公園",
-      "free": false,
-      "url": "https://yorumachi.info/illumination/",
-      "last": "2025/11/22〜2026/1/31"
+      "free": true,
+      "url": "https://www.city.chiba.jp/keizainosei/keizai/sangyo/2026illumination.html"
     },
     {
       "pref": "千葉",
@@ -1989,13 +1958,12 @@
     {
       "pref": "栃木",
       "name": "グリムの森イルミネーション",
-      "start": null,
-      "end": null,
+      "start": "2026-11-22",
+      "end": "2027-01-03",
       "city": "下野市",
       "venue": "グリムの森",
       "free": true,
-      "url": "https://www.grimm-no.net/",
-      "last": "2025/11/23〜2026/1/3"
+      "url": "https://www.grimm-no.net/"
     },
     {
       "pref": "栃木",
@@ -2241,6 +2209,16 @@
       "venue": "道の駅まえばし赤城",
       "free": true,
       "url": "https://maebashi-akagi.jp/amuse/maebashi-akagi-illumination-2026"
+    },
+    {
+      "pref": "東京",
+      "name": "立教大学 池袋キャンパス クリスマスイルミネーション",
+      "start": "2026-11-27",
+      "end": "2027-01-06",
+      "city": "豊島区",
+      "venue": "立教大学 池袋キャンパス",
+      "free": true,
+      "url": "https://www.rikkyo.ac.jp/christmas/"
     }
   ]
 }
