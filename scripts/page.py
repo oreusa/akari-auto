@@ -58,6 +58,7 @@ def cats(now):
 
 
 SPOT_AHEAD = 14  # HPだけのおでかけは、始まる14日前から載せる
+SPOT_AHEAD_KOI = 100  # 12/22 自分で確かめた説明（data/odekake_more.json の note が80字以上）がある催しは、100日前から載せる（梅まつり・氷柱・いちご狩りは早くから探される。関東だけ123件が404だった）
 
 
 def page_spots_ended(now):
@@ -142,13 +143,16 @@ def _fix_url(url):
 
 def _page_spots(now, ended=None):
     """HPだけに載せるおでかけ（投稿しない物も、来た人が使えるように。10/24 オーナー「投稿前に入れといてもいい」）。
-    夜の回が公式ページで日時・料金を確かめて data/page-spots.json に書く。終わった物・始まる14日より前の物は出さない。"""
+    夜の回が公式ページで日時・料金を確かめて data/page-spots.json に書く。終わった物・まだ先の物（説明の無い物は14日より前、ある物は100日より前）は出さない。"""
     out = []
+    _koi = {re.sub(r"\s+", "", k) for k, v in ((load_json(path("data", "odekake_more.json"), {}) or {}).get("rows", {})).items()
+            if len((v or {}).get("note") or "") >= 80}
     for it in (load_json(path("data", "page-spots.json"), {}) or {}).get("items", []):
         try:
             if it.get("ends") and datetime.fromisoformat(it["ends"]).replace(tzinfo=JST) < now:
                 continue
-            if it.get("start") and datetime.fromisoformat(it["start"]).replace(tzinfo=JST) > now + timedelta(days=SPOT_AHEAD):
+            if it.get("start") and datetime.fromisoformat(it["start"]).replace(tzinfo=JST) > now + timedelta(
+                    days=SPOT_AHEAD_KOI if re.sub(r"\s+", "", it.get("title", "")) in _koi else SPOT_AHEAD):
                 # 12/18 月：もう /o/ ページがある物は先の催しでも載せる（外すと古い日付のページが作り直されず残っていた・調布お面 12/8〜1/9 の誤り）
                 _oid = hashlib.md5(re.sub(r"\s+", "", it.get("title", "")).encode()).hexdigest()[:8]
                 if not os.path.exists(path("site", "o", _oid + ".html")):
