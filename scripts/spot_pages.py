@@ -125,6 +125,8 @@ if os.path.exists(yp):
     for k, v in json.load(open(yp, encoding="utf-8")).items():
         Y[re.sub(r"\s+", "", k)] = v.get("h", []) if isinstance(v, dict) else v
 
+try: KAISAI = {re.sub(r"\s+", "", k): v for k, v in json.load(open(os.path.join(R, "data", "kaisaibi.json"), encoding="utf-8")).items() if isinstance(v, dict)}
+except Exception: KAISAI = {}
 PSD = {re.sub(r"\s+", "", x.get("title") or ""): x for x in json.load(open(os.path.join(R, "data", "page-spots.json"), encoding="utf-8"))["items"]}
 spots, seen = [], set()
 for m in re.finditer(r'<div class="card it"([^>]*)>(.*?)<svg class="arw"', src, re.S):
@@ -382,6 +384,9 @@ for sp in spots:
         # 11/24 夜（関西と同じ）：開く日だけの催しは、休みの日に「次は◯月◯日」
         _dl = sorted(d for d in (_ps.get("days") or "").split(",") if re.fullmatch(r"\d{4}-\d\d-\d\d", d) and d >= TODAY)
         if _why == "休みの日" and _dl and _dl[0] > TODAY: stat = "きょうはお休み・次は " + ("あした " if (datetime.date.fromisoformat(_dl[0]) - D0).days == 1 else "") + jd(_dl[0])
+    if sp["st"] and sp["en"] and sp["st"] <= TODAY:   # 12/22 開催日の表（kaisaibi.json）で、きょう休みなら次に開く日を出す（関西と同じ）
+        _t = KY.tsugi(KAISAI.get(re.sub(r"\s+", "", nm)), D0, sp["en"])
+        if _t: stat = "きょうはお休み・次は " + ("あした " if (_t - D0).days == 1 else "") + jd(_t.isoformat())
     # 11/20 「千葉県のマザー牧場 千葉県富津市」のように県名が2回出ていた → 「千葉県富津市のマザー牧場」
     _pl = sp["place"]; _ct = ""
     _mm = re.search(r"\s+(?:" + re.escape(fu) + r")?(\S+[市区町村])$", _pl)
