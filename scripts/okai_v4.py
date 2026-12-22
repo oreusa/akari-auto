@@ -36,7 +36,7 @@ NAME = {"water": "水", "soda": "炭酸水", "rice": "お米", "tp": "トイレ�
         "detergent": "洗濯洗剤", "softener": "柔軟剤", "shampoo": "シャンプー", "bodysoap": "ボディソープ", "dish": "食器用洗剤",
         "tissue": "ティッシュ", "diaper": "おむつ", "wipes": "おしりふき", "trash": "ゴミ袋", "battery": "乾電池", "mask": "マスク",
         "pasta": "パスタ", "beans": "コーヒー豆", "dogfood": "ドッグフード", "catfood": "キャットフード", "greentea": "緑茶の茶葉", "protein": "プロテイン",
-        "mugicha": "麦茶", "sports": "スポーツドリンク", "cola": "コーラ・サイダー", "vjuice": "野菜ジュース", "soymilk": "豆乳", "noodle": "うどん・そば", "oatmeal": "オートミール", "nuts": "ミックスナッツ", "instcoffee": "インスタントコーヒー", "sugar": "砂糖", "flour": "小麦粉", "soy": "しょうゆ", "oil": "サラダ油", "bleach": "衣類の漂白剤", "toiletclean": "トイレ用洗剤", "alcohol": "除菌アルコール", "conditioner": "コンディショナー", "handsoap": "ハンドソープ", "mouthwash": "マウスウォッシュ", "toothpaste": "歯みがき粉", "toothbrush": "歯ブラシ", "menbou": "綿棒", "napkin": "生理用ナプキン", "adultdiaper": "大人用おむつ", "wettissue": "ウェットティッシュ", "trash70": "大きいゴミ袋", "freezer": "保存袋", "gloves": "使い捨て手袋", "kairo": "カイロ", "battery4": "乾電池（単4）", "catlitter": "猫砂", "petsheet": "ペットシーツ", "powdermilk": "粉ミルク",
+        "mugicha": "麦茶", "sports": "スポーツドリンク", "cola": "コーラ・サイダー", "vjuice": "野菜ジュース", "soymilk": "豆乳", "noodle": "うどん・そば・そうめん", "oatmeal": "オートミール", "nuts": "ミックスナッツ", "instcoffee": "インスタントコーヒー", "sugar": "砂糖", "flour": "小麦粉", "soy": "しょうゆ", "oil": "サラダ油", "bleach": "衣類の漂白剤", "toiletclean": "トイレ用洗剤", "alcohol": "除菌アルコール", "conditioner": "コンディショナー", "handsoap": "ハンドソープ", "mouthwash": "マウスウォッシュ", "toothpaste": "歯みがき粉", "toothbrush": "歯ブラシ", "menbou": "綿棒", "napkin": "生理用ナプキン", "adultdiaper": "大人用おむつ", "wettissue": "ウェットティッシュ", "trash70": "大きいゴミ袋", "freezer": "保存袋", "gloves": "使い捨て手袋", "kairo": "カイロ", "battery4": "乾電池（単4）", "catlitter": "猫砂", "petsheet": "ペットシーツ", "powdermilk": "粉ミルク",
         "sesameoil": "ごま油", "olive": "オリーブオイル", "vinegar": "お酢", "mirin": "みりん", "ryorishu": "料理酒", "mayo": "マヨネーズ", "miso": "みそ", "curry": "カレールウ", "dishwasher": "食洗機用洗剤", "kbleach": "キッチン用漂白剤", "wrap": "ラップ", "foil": "アルミホイル", "cooksheet": "クッキングシート", "papercup": "紙コップ", "paperplate": "紙皿", "powderdet": "粉末洗剤", "gelball": "ジェルボール", "bathclean": "お風呂用洗剤", "fabreeze": "消臭スプレー", "jusou": "重曹", "citric": "クエン酸", "floorsheet": "床のシート", "copypaper": "コピー用紙", "floss": "フロス", "interdental": "歯間ブラシ", "cottonpad": "コットン", "contactsol": "コンタクト保存液", "longmilk": "常温牛乳", "amazake": "甘酒", "chips": "ポテトチップス", "cupnoodle": "カップ麺", "dogtreat": "犬のおやつ", "churu": "ちゅ〜る"}
 try:  # 12/4 夜が出した新しい種類の名前（data/okai_cats_extra.json）
     for _x in json.load(open(os.path.join(R, "data", "okai_cats_extra.json"), encoding="utf-8")).get("cats", []):
@@ -628,6 +628,48 @@ def _yen(u):
     return f"{u:,.1f}" if u < 100 else f"{u:,.0f}"
 
 
+def furui_pages(cats, made, head, base):
+    """12/22：比べられる物が3つを切った種類は作り直しを飛ばすだけで、12/5 の値段のページがそのまま残っていた（食洗機用洗剤ほか6枚）。
+    古い値段は出さず、いまの様子と一覧への道だけのページにする（検索には出さない）。3つそろえば cat_pages がまた順位のページに戻す。"""
+    import glob
+    by = {c["k"]: c for c in cats}
+    n = 0
+    for p in sorted(glob.glob(os.path.join(SITE, "okaimono-*.html"))):
+        k = os.path.basename(p)[len("okaimono-"):-len(".html")]
+        if k in made:
+            continue
+        old = open(p, encoding="utf-8").read()
+        m = re.search(r'<body data-nm="([^"]*)"', old)
+        nm = by[k]["nm"] if k in by else (m.group(1).replace("&amp;", "&") if m else "")
+        if not nm:
+            continue
+        L = sorted(by[k]["o"], key=lambda o: o["u"]) if k in by else []
+        unit = by[k]["unit"] if k in by else ""
+        title = f"{nm}の値段｜くらべたおかいものリスト"
+        h = re.sub(r"<title>.*?</title>", f"<title>{E(title)}</title>", head, flags=re.S)
+        h = re.sub(r'<meta name="description"[^>]*>', f'<meta name="description" content="{E(nm)}は、いま送料込みで比べられるお店が少ないため、順位を出していません。"><meta name="robots" content="noindex,follow">', h)
+        h = re.sub(r'<link rel="canonical"[^>]*>', f'<link rel="canonical" href="{base}/okaimono-{k}">', h)
+        h = re.sub(r'<meta property="og:url"[^>]*>', f'<meta property="og:url" content="{base}/okaimono-{k}">', h)
+        h = re.sub(r'<meta property="og:title"[^>]*>', f'<meta property="og:title" content="{E(title)}">', h)
+        h = h.replace('href="logo.png"', 'href="/logo.png"')
+        rows = "".join(f'<li><a href="{E(o["url"])}" rel="sponsored noopener" target="_blank" data-k="kp:{E(nm)}">'
+                       f'<div class="tx"><p class="nm">{E(o["n"])}</p><p class="pz"><b>{_yen(o["u"])}</b>円/{E(unit)}　<span>総額 {o["p"]:,}円</span></p>'
+                       f'<p class="sh">{E(o["s"][:18])}・{E(o["w"])}</p></div><span class="go">見る</span></a></li>' for o in L)
+        others = "".join(f'<a class="ch" href="/okaimono-{x["k"]}" style="text-decoration:none;display:inline-block">{E(x["nm"])}</a>' for x in cats if x["k"] in made)
+        body = f"""<header class="v4top"><a href="/" class="en">LIFE NOTE</a><b>くらべたおかいものリスト</b></header>
+<main class="v4" role="main"><p class="pr">リンクは広告（PR）です</p>
+<a class="ohb" href="/okaimono">‹ ほかの種類もくらべる</a>
+<h1>{E(nm)}の値段</h1>
+<p class="lead">いま、送料込みの値段と量がはっきり分かるお店が{"少ない" if L else "見つからない"}ため、安い順の順位は出していません。3つ以上そろったら、また順位を出します。</p>
+{f'<ol class="rkl">{rows}</ol>' if rows else ""}
+<h3>値段をくらべられる種類</h3><div class="chs" style="flex-wrap:wrap">{others}</div>
+</main>"""
+        open(p, "w", encoding="utf-8").write(
+            f'<!doctype html><html lang="ja"><head>{h}<style>{CSS}{okai_home.CSS}</style></head><body data-nm="{E(nm)}">{body}<script>{BEACON_JS}</script></body></html>')
+        n += 1
+    print("okai_v4: 順位を出していない種類のページ", n)
+
+
 def cat_pages(at, cats, head):
     """11/12 オーナー「おかいもの少なすぎる、改善してくれ」→ 検索から直に来られる入口を作る。
     それまで おかいものは /okaimono の1枚だけ（中身は押してから出る）で、「トイレットペーパー 最安」などで探す人が来る道が無かった。
@@ -652,8 +694,10 @@ def cat_pages(at, cats, head):
         if len(L) < 3:
             continue
         unit = c["unit"]; nm = c["nm"]; top = L[0]
+        # 12/22：順位に Yahoo! のお店が入っているのに「楽天の○件から」とだけ書いていた
+        yh = "とYahoo!" if any("Yahoo" in str(o.get("w")) for o in L) else ""
         title = f"{nm}の最安はどれ？送料込み・{unit}あたりの安い順（{up}更新）｜くらべたおかいものリスト"
-        desc = f"{nm}を、楽天の送料込み{c['seen']:,}件から{unit}あたりの値段でくらべました。いまの最安は{_yen(top['u'])}円/{unit}（{top['n'][:24]}）。名の知れたメーカーだけ・1日2回更新。広告（PR）を含みます。"
+        desc = f"{nm}を、楽天の送料込み{c['seen']:,}件{yh}から{unit}あたりの値段でくらべました。いまの最安は{_yen(top['u'])}円/{unit}（{top['n'][:24]}）。名の知れたメーカーだけ・1日2回更新。広告（PR）を含みます。"
         h = re.sub(r"<title>.*?</title>", f"<title>{E(title)}</title>", head, flags=re.S)
         h = re.sub(r'<meta name="description"[^>]*>', f'<meta name="description" content="{E(desc)}">', h)
         h = re.sub(r'<link rel="canonical"[^>]*>', f'<link rel="canonical" href="{base}/okaimono-{c["k"]}">', h)
@@ -673,7 +717,7 @@ def cat_pages(at, cats, head):
 <main class="v4" role="main"><p class="pr">リンクは広告（PR）です</p>
 <a class="ohb" href="/okaimono">‹ ほかの種類もくらべる</a>
 <h1>{E(nm)}の最安<br>送料込み・{E(unit)}あたりの安い順</h1>
-<p class="lead">楽天の送料込み<b class="n">{c["seen"]:,}</b>件から　<span class="n">{E(up)}</span> 更新（1日2回）</p>{save}
+<p class="lead">楽天の送料込み<b class="n">{c["seen"]:,}</b>件{yh}から　<span class="n">{E(up)}</span> 更新（1日2回）</p>{save}
 <ol class="rkl">{rows}</ol>
 {furu.get(c["k"], "")}<p style="margin:10px 16px 0"><a href="https://www.amazon.co.jp/s?k={quote(nm)}&amp;tag={AMZ}" rel="sponsored noopener" target="_blank" data-k="kp:Amazon {E(nm)}" style="display:block;text-align:center;border:1px solid var(--ink,#222);border-radius:10px;padding:11px;font-weight:700;font-size:14px;color:inherit;text-decoration:none">Amazonでも{E(nm)}の値段を見る</a></p>
 <p class="kij" style="margin:6px 16px 0">Amazonは、送料込みの値段がお店のページでしか分からないため、上の順位には入れていません。</p>
@@ -684,6 +728,7 @@ def cat_pages(at, cats, head):
         open(os.path.join(out, "okaimono-" + c["k"] + ".html"), "w", encoding="utf-8").write(
             f'<!doctype html><html lang="ja"><head>{h}<style>{CSS}{okai_home.CSS}</style></head><body data-nm="{E(nm)}">{body}<script>{BEACON_JS}</script></body></html>')
         made.append(c["k"])
+    furui_pages(cats, made, head, base)
     sm = os.path.join(SITE, "sitemap.xml")
     if os.path.exists(sm):
         x = open(sm, encoding="utf-8").read()
