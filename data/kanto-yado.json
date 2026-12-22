@@ -18445,5 +18445,67 @@
         "min": 4500
       }
     ]
+  },
+  "子育てプレイルーム（大穴子育てサロン）": {
+    "v": 2,
+    "t": "2026-12-22",
+    "ll": [
+      35.74104,
+      140.0426
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "徳寿司旅館",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167789",
+        "km": 3.5,
+        "r": 4.67,
+        "rc": 15,
+        "min": 7480
+      },
+      {
+        "n": "アパホテル〈千葉八千代緑が丘〉",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D30805",
+        "km": 3.1,
+        "r": 4.05,
+        "rc": 3011,
+        "min": 3690
+      }
+    ]
+  },
+  "親子ふれあい遊び7か月から歩きはじめ": {
+    "v": 2,
+    "t": "2026-12-22",
+    "ll": [
+      35.44241,
+      139.36569
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "厚木カプセルホテル",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D84731",
+        "km": 0.2,
+        "r": 4.45,
+        "rc": 1142,
+        "min": 3700
+      },
+      {
+        "n": "旅館 さがみ",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D67887",
+        "km": 0.4,
+        "r": 4.37,
+        "rc": 199,
+        "min": 6380
+      },
+      {
+        "n": "ホテルルートイン海老名駅前",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D149276",
+        "km": 2.7,
+        "r": 4.27,
+        "rc": 2075,
+        "min": 5975
+      }
+    ]
   }
 }
