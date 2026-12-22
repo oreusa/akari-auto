@@ -352,6 +352,14 @@ def machi_of(city):
     if not ks: return "", ""
     k = max(ks, key=len)
     return k, _MACHI[k]
+def time_only(t, st, en):
+    """12/23 「時間」の欄の頭に、日程の欄と同じ期間（「12/5～2027/1/29 17:00～21:00」）が二重に出ていた約90枚 → 期間が日程と同じ時だけ外す。違う期間（会期の一部だけの時刻）は残す"""
+    D = r"(?:20\d\d[/年])?(\d{1,2})[/月](\d{1,2})日?(?:[（(][^）)]*[）)])?"
+    m = re.match(rf"(?:{D}\s*[〜～]\s*)?{D}(まで)?[、,\s]+(?=\d{{1,2}}[:：時]|各|開園|平日)", t or "")
+    if not m or not (m.group(1) or m.group(5)): return t
+    md = lambda d: (int(d[5:7]), int(d[8:10])) if re.fullmatch(r"\d{4}-\d\d-\d\d", d or "") else None
+    if md(en) != (int(m.group(3)), int(m.group(4))) or (m.group(1) and md(st) != (int(m.group(1)), int(m.group(2)))): return t
+    return t[m.end():] if not re.search(r"\d/\d", t[m.end():]) else t
 def city_of(sp):
     m = re.search(r"\s+(?:" + re.escape(FU[sp["pref"]]) + r")?(\S+[市区町村])$", sp["place"] or "")
     return m.group(1) if m else (adr_of(sp) or ("", note_city(sp)))[1]
@@ -420,6 +428,7 @@ for sp in spots:
     mo = MORE.get(sp["key"], {})
     if sp["free"] and mo.get("price") and not _YEN.search(mo["price"]): mo = {k: v for k, v in mo.items() if k != "price"}  # 「入場無料」だけなら上の「入場：無料」で分かる
     has = [x for x, k in (("時間", "time"), ("料金", "price"), ("駐車場", "park")) if mo.get(k)]
+    if mo.get("time"): mo = {**mo, "time": time_only(mo["time"], sp["st"], sp["en"])}
     if mo.get("time"): lead += f"時間は{mo['time'].rstrip('。')}です。"
     if mo.get("price"): lead += f"料金は{mo['price'].rstrip('。')}です。"
     if mo.get("park"): lead += f"駐車場は{mo['park'].rstrip('。')}" + ("。" if re.search(r"(?:ません|です|ます)。?$", mo["park"]) else "です。")

@@ -2736,14 +2736,14 @@
     {
       "title": "都筑民家園 節分行事",
       "pref": "神奈川",
-      "place": "都筑民家園",
+      "place": "都筑民家園 神奈川県横浜市都筑区",
       "when": "1/30〜2/3",
       "start": "2027-01-30",
-      "ends": "2027-02-03T23:00",
-      "free": false,
-      "note": "都筑民家園。10:00〜16:00",
+      "ends": "2027-02-03T16:00",
+      "free": true,
+      "note": "横浜市都筑区｜柊鰯と福茶の展示。10:00〜16:00・見学無料",
       "url": "https://tminkaen.org/regular-events/annual",
-      "checked": "2026-12-02"
+      "checked": "2026-12-23"
     },
     {
       "title": "都筑民家園 ひな祭りお茶会",
@@ -6950,18 +6950,6 @@
       "checked": "2026-12-23"
     },
     {
-      "title": "都筑民家園 節分行事の展示",
-      "pref": "神奈川",
-      "place": "都筑民家園 神奈川県横浜市都筑区大棚西2",
-      "when": "1/30〜2/3",
-      "start": "2027-01-30",
-      "ends": "2027-02-03T17:00",
-      "free": true,
-      "note": "横浜市｜鬼に豆を投げる以外に、節分にはどんな過ごし方があったのでしょう。",
-      "url": "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112011",
-      "checked": "2026-12-23"
-    },
-    {
       "title": "季節の木目込み・ひな人形づくり",
       "pref": "埼玉",
       "place": "鈴谷公民館 埼玉県さいたま市中央区",
@@ -7355,6 +7343,66 @@
       "free": false,
       "note": "港区｜新橋駅の改札を出てすぐの駅ビル地下1階に、オッジとパステルのバレンタイン菓子が並びます。",
       "url": "https://www.cucina-oggi.com/news/2027%E5%B9%B4oggi%E3%83%90%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%A4%E3%83%B3%E5%82%AC%E4%BA%8B%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "木更津市 消防出初式",
+      "pref": "千葉",
+      "place": "木更津市 旧市役所の敷地 千葉県木更津市",
+      "when": "1/24",
+      "start": "2027-01-24",
+      "ends": "2027-01-24T17:00",
+      "free": false,
+      "note": "木更津市｜消防車の展示、子どもの放水や防火服の体験があります。",
+      "url": "https://www.city.kisarazu.lg.jp/soshiki/shobo/shobosomu/2/13322.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "寺尾どんど焼き＆マルシェ",
+      "pref": "栃木",
+      "place": "寺尾ふれあい水辺の広場 栃木県栃木市",
+      "when": "1/10",
+      "start": "2027-01-10",
+      "ends": "2027-01-10T17:00",
+      "free": false,
+      "note": "栃木市｜広場のマルシェと、近くの田んぼで焚くどんど焼きを同じ日に楽しめます。",
+      "url": "https://www.tochigi-kankou.or.jp/news/20834",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "鬼怒川温泉 招福鬼まつり 駅前イベント",
+      "pref": "栃木",
+      "place": "鬼怒川温泉駅前広場 栃木県日光市",
+      "when": "2/6〜2/7",
+      "start": "2027-02-06",
+      "ends": "2027-02-07T17:00",
+      "free": false,
+      "note": "日光市｜2月の鬼まつりの中で、駅前広場に食べ物の店や体験の店、ステージが集まる2日間です。",
+      "url": "https://www.nikko-kankou.org/event/572",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "冬のさつまいも博2027",
+      "pref": "千葉",
+      "place": "豊砂公園 千葉県千葉市美浜区",
+      "when": "2/9〜2/14",
+      "start": "2027-02-09",
+      "ends": "2027-02-14T17:00",
+      "free": true,
+      "note": "千葉市｜焼き芋やさつまいもの菓子の店が公園に集まります。",
+      "url": "https://imohaku.com/2027winter/",
+      "checked": "2026-12-23"
+    },
+    {
+      "title": "土浦市 消防出初式",
+      "pref": "茨城",
+      "place": "クラフトシビックホール土浦 茨城県土浦市",
+      "when": "1/9",
+      "start": "2027-01-09",
+      "ends": "2027-01-09T17:00",
+      "free": false,
+      "note": "土浦市｜見る物で場所が変わります。",
+      "url": "https://www.city.tsuchiura.lg.jp/tsuchiurashishobohonbu/news/page016792.html",
       "checked": "2026-12-23"
     }
   ]
