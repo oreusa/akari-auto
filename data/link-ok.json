@@ -125,10 +125,28 @@
   "sec": 0.8,
   "why": ""
  },
+ "https://dai-toukiichi.com/event/2027omiya": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 0.7,
+  "why": ""
+ },
  "https://daigo-rakuda-market.com/": {
   "at": "2026-12-11",
   "ok": true,
   "sec": 1.1,
+  "why": ""
+ },
+ "https://dondoyaki.com/2027/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 0.9,
+  "why": ""
+ },
+ "https://e-kinenkan.com/next/index.html": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.0,
   "why": ""
  },
  "https://edmont.metropolitan.jp/topics/Crystalgarden2026-2027.html": {
@@ -2139,16 +2157,40 @@
   "sec": 0.3,
   "why": ""
  },
+ "https://ichigo-gari.jp/2026/12/15/2027ichigo-gari/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 3.4,
+  "why": ""
+ },
  "https://ichigo-town.com/ichigogari/": {
   "at": "2026-12-22",
   "ok": true,
   "sec": 0.7,
   "why": ""
  },
+ "https://icicles.woodroof.jp/guide/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.3,
+  "why": ""
+ },
  "https://kadcul.com/event/276": {
   "at": "2026-12-20",
   "ok": true,
   "sec": 0.8,
+  "why": ""
+ },
+ "https://kamakura-park.com/images/2027dondo.pdf": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.5,
+  "why": ""
+ },
+ "https://kamotabi.jp/news/detail/389": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.2,
   "why": ""
  },
  "https://kanko-shiki.com/archives/5214": {
@@ -2161,6 +2203,12 @@
   "at": "2026-12-09",
   "ok": true,
   "sec": 0.5,
+  "why": ""
+ },
+ "https://kasukabe-hachiman.com/news/r9shogatu/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.1,
   "why": ""
  },
  "https://kawachi-illumination.lanitech.jp/": {
@@ -2191,6 +2239,12 @@
   "at": "2026-12-22",
   "ok": true,
   "sec": 1.3,
+  "why": ""
+ },
+ "https://kosuginouen.com/news/20261211-01/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.7,
   "why": ""
  },
  "https://koyano.to/": {
@@ -2339,6 +2393,18 @@
   "sec": 0.5,
   "why": ""
  },
+ "https://mitokoumon.com/ume/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.2,
+  "why": ""
+ },
+ "https://miura-info.ne.jp/23rd-sakura-festival/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.7,
+  "why": ""
+ },
  "https://mmag.pref.gunma.jp/exhibition/exhibition-7218": {
   "at": "2026-12-21",
   "ok": true,
@@ -2375,6 +2441,12 @@
   "sec": 1.0,
   "why": ""
  },
+ "https://niwa-ichigo.com/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 0.1,
+  "why": ""
+ },
  "https://norn.co.jp/winter/gerande/": {
   "at": "2026-12-20",
   "ok": true,
@@ -2387,10 +2459,22 @@
   "sec": 1.7,
   "why": ""
  },
+ "https://onjuku-kankou.com/event/turuhina/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 0.9,
+  "why": ""
+ },
  "https://outdoor-earth.com/ikaho_haruna_shima.html": {
   "at": "2026-12-22",
   "ok": true,
   "sec": 0.7,
+  "why": ""
+ },
+ "https://panasonic.co.jp/ew/museum/exhibition/27/270116/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 0.4,
   "why": ""
  },
  "https://parks.or.jp/suizokukan/event/009/009401.html": {
@@ -2489,6 +2573,12 @@
   "sec": 1.8,
   "why": ""
  },
+ "https://shozokan.nich.go.jp/exhibitions/grand-opening-2": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.4,
+  "why": ""
+ },
  "https://shozokan.nich.go.jp/feature/grand-opening/beauty/": {
   "at": "2026-12-22",
   "ok": true,
@@ -2571,7 +2661,7 @@
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-22",
   "ok": false,
-  "sec": 6.5,
+  "sec": 6.8,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
@@ -2704,6 +2794,12 @@
   "at": "2026-12-20",
   "ok": true,
   "sec": 1.3,
+  "why": ""
+ },
+ "https://www.chiba-muse.or.jp/MURA/exhibition/page-1520320390787/page-1520124709771/page-1521019911045/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.6,
   "why": ""
  },
  "https://www.chiba-muse.or.jp/SCIENCE/visit/": {
@@ -3078,6 +3174,12 @@
   "sec": 0.7,
   "why": ""
  },
+ "https://www.gotokyo.org/en/spot/ev158/index.html": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 2.8,
+  "why": ""
+ },
  "https://www.gotokyo.org/jp/kanko/taito/event/hagoita.html": {
   "at": "2026-12-19",
   "ok": true,
@@ -3099,7 +3201,7 @@
  "https://www.gsi.go.jp/MUSEUM/": {
   "at": "2026-12-22",
   "ok": false,
-  "sec": 0.4,
+  "sec": 1.0,
   "why": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] u"
  },
  "https://www.gsj.jp/Muse/event/archives/20261027_event.html": {
@@ -3193,11 +3295,17 @@
   "sec": 1.7,
   "why": ""
  },
+ "https://www.itigo.co.jp/eventplus/ichigogari/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.8,
+  "why": ""
+ },
  "https://www.ja-hagano.or.jp/product/ichigogari": {
   "at": "2026-12-22",
-  "ok": false,
-  "sec": 15.2,
-  "why": "<urlopen error timed out>"
+  "ok": true,
+  "sec": 2.1,
+  "why": ""
  },
  "https://www.kamakura-arts.or.jp/kaburaki/exhibition/r08_kikaku3.html": {
   "at": "2026-12-22",
@@ -3331,10 +3439,34 @@
   "sec": 1.1,
   "why": ""
  },
+ "https://www.nikko-kankou.org/event/557": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.3,
+  "why": ""
+ },
+ "https://www.nikko-kankou.org/public/event/1210": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.6,
+  "why": ""
+ },
+ "https://www.nishichichibu.or.jp/information/2026/11/8299/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.4,
+  "why": ""
+ },
  "https://www.nmwa.go.jp/jp/exhibitions/2026turner.html": {
   "at": "2026-12-20",
   "ok": true,
   "sec": 1.7,
+  "why": ""
+ },
+ "https://www.ohme-marathon.jp/about/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 0.9,
   "why": ""
  },
  "https://www.omochaoukoku.com/karuizawa/": {
@@ -3553,6 +3685,12 @@
   "sec": 1.6,
   "why": ""
  },
+ "https://www.teien-art-museum.ne.jp/exhibition/270116-0328_lithuania/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 0.2,
+  "why": ""
+ },
  "https://www.tenshin.museum.ibk.ed.jp/viewer/info.html?id=302": {
   "at": "2026-12-19",
   "ok": true,
@@ -3649,6 +3787,12 @@
   "sec": 1.7,
   "why": ""
  },
+ "https://www.tokyo-park.or.jp/park/mukojima-hyakkaen/news/2026/umematsuri.html": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 0.9,
+  "why": ""
+ },
  "https://www.tokyo-park.or.jp/special/shogatsu/furukawa.html": {
   "at": "2026-12-19",
   "ok": true,
@@ -3727,6 +3871,12 @@
   "sec": 1.2,
   "why": ""
  },
+ "https://www.town.oiso.kanagawa.jp/soshiki/kyoiku/shogaigakushu/tanto/syogai_gakusyu/culture/18534.html": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.8,
+  "why": ""
+ },
  "https://www.town.ora.gunma.jp/orabiyori/050/040/2026HiKARiMiRAi.html": {
   "at": "2026-12-22",
   "ok": true,
@@ -3761,6 +3911,12 @@
   "at": "2026-12-20",
   "ok": true,
   "sec": 1.5,
+  "why": ""
+ },
+ "https://www.utsunomiya-cvb.org/event/detail_20012.html": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.8,
   "why": ""
  },
  "https://www.utsunomiya-cvb.org/event/detail_20022.html": {
@@ -3835,10 +3991,22 @@
   "sec": 0.1,
   "why": ""
  },
+ "https://www.yokoze.org/hyouchuu/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.3,
+  "why": ""
+ },
  "https://www.yomiuriland.com/jewellumination/": {
   "at": "2026-12-20",
   "ok": true,
   "sec": 0.9,
+  "why": ""
+ },
+ "https://www.yugawara.or.jp/event/953/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.4,
   "why": ""
  },
  "https://www.yugawara.or.jp/sightseeing/701/": {
@@ -3869,6 +4037,12 @@
   "at": "2026-12-21",
   "ok": true,
   "sec": 1.1,
+  "why": ""
+ },
+ "https://yokohama-kanazawakanko.com/2026/12/01/202612event998/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.4,
   "why": ""
  },
  "https://yokohama-landmark.jp/plaza_news/detail.html?act=64030": {
