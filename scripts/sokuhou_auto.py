@@ -10,6 +10,9 @@
 import hashlib, json, os, re, sys
 from datetime import datetime, timedelta, timezone
 
+if __name__ == "__main__":  # 予約の前に main の最新を取り込む（二重の起動の時、前の回の記録を見るため）
+    from saishin import saishin
+    saishin()
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JST = timezone(timedelta(hours=9))
 SITE = "https://kanto.townnote.app/kaiten/"
