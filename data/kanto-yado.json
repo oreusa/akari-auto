@@ -16336,5 +16336,110 @@
         "min": 11770
       }
     ]
+  },
+  "地図と測量の科学館冬休みイベント": {
+    "v": 2,
+    "t": "2026-12-22",
+    "ll": [
+      36.10484,
+      140.08632
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ホテルベストランド",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D68560",
+        "km": 2.5,
+        "r": 4.47,
+        "rc": 2378,
+        "min": 5000
+      },
+      {
+        "n": "ダイワロイネットホテルつくば",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D79343",
+        "km": 3.4,
+        "r": 4.3,
+        "rc": 3739,
+        "min": 4500
+      },
+      {
+        "n": "ホテルマークワンつくば研究学園",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D109034",
+        "km": 2.4,
+        "r": 4.12,
+        "rc": 1850,
+        "min": 5610
+      }
+    ]
+  },
+  "サロン・デュ・ショコラ2027東京会場": {
+    "v": 2,
+    "t": "2026-12-22",
+    "ll": [
+      35.69107,
+      139.70465
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "安心お宿 Tokyo Man 新宿駅南口店",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D147662",
+        "km": 0.2,
+        "r": 4.33,
+        "rc": 1254,
+        "min": 5000
+      },
+      {
+        "n": "アパホテル〈新宿御苑前〉",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D146108",
+        "km": 0.5,
+        "r": 4.17,
+        "rc": 2489,
+        "min": 6750
+      },
+      {
+        "n": "東急ステイ新宿(2026年9月29日リニューアルオープン)",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D147784",
+        "km": 0.1,
+        "r": 4.13,
+        "rc": 312,
+        "min": 18000
+      }
+    ]
+  },
+  "銀座スイーツコレクション2027": {
+    "v": 2,
+    "t": "2026-12-22",
+    "ll": [
+      35.67158,
+      139.76559
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ACホテル・バイ・マリオット東京銀座",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D179292",
+        "km": 0.3,
+        "r": 5.0,
+        "rc": 33,
+        "min": 31625
+      },
+      {
+        "n": "MUJI HOTEL GINZA",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D181069",
+        "km": 0.2,
+        "r": 4.71,
+        "rc": 183,
+        "min": 24750
+      },
+      {
+        "n": "天然温泉 七宝の湯 ドーミーインPREMIUM銀座",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D182801",
+        "km": 0.4,
+        "r": 4.53,
+        "rc": 232,
+        "min": 17020
+      }
+    ]
   }
 }
