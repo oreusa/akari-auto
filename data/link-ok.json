@@ -161,6 +161,12 @@
   "sec": 1.0,
   "why": ""
  },
+ "https://ginza6.tokyo/news/detail/news/224387": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.4,
+  "why": ""
+ },
  "https://global.toyota/info/themoveum/": {
   "at": "2026-12-20",
   "ok": true,
@@ -2169,6 +2175,12 @@
   "sec": 0.6,
   "why": ""
  },
+ "https://kodomonokuni.org/sports/skate.html": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.3,
+  "why": ""
+ },
  "https://livepocket.jp/e/1l5af": {
   "at": "2026-12-10",
   "ok": true,
@@ -2243,6 +2255,12 @@
   "sec": 1.2,
   "why": ""
  },
+ "https://marunouchi.jp-kitte.jp/shop/event/item_eventnews.jsp?id=837": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 0.4,
+  "why": ""
+ },
  "https://matsudoeki.net/": {
   "at": "2026-12-21",
   "ok": true,
@@ -2283,6 +2301,12 @@
   "at": "2026-12-21",
   "ok": true,
   "sec": 1.1,
+  "why": ""
+ },
+ "https://mt-tsukuba.com/2027%e5%b9%b4%e3%80%90%e5%85%83%e6%97%a6%e3%80%91%e5%88%9d%e6%97%a5%e3%81%ae%e5%87%ba%e6%97%a9%e6%9c%9d%e9%81%8b%e8%bb%a2/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.0,
   "why": ""
  },
  "https://namekan.jp/2026/12/04/%e9%9c%9e%e3%82%b1%e6%b5%a6%e3%81%b5%e3%82%8c%e3%81%82%e3%81%84%e3%83%a9%e3%83%b3%e3%83%89%e8%99%b9%e3%81%ae%e5%a1%94%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%a9%e3%82%a4%e3%83%88%e3%82%a2/": {
@@ -2499,7 +2523,7 @@
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
   "at": "2026-12-22",
   "ok": false,
-  "sec": 8.1,
+  "sec": 10.5,
   "why": "[Errno 104] Connection reset by peer"
  },
  "https://tokyo-sg.com/news/3963": {
@@ -2565,13 +2589,19 @@
  "https://wahhhp.com/titanic": {
   "at": "2026-12-22",
   "ok": true,
-  "sec": 1.0,
+  "sec": 0.9,
+  "why": ""
+ },
+ "https://winterwonderpark.yokohama/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.1,
   "why": ""
  },
  "https://wonderia.jp/news/261104/": {
   "at": "2026-12-22",
   "ok": true,
-  "sec": 0.6,
+  "sec": 0.9,
   "why": ""
  },
  "https://www.aeon.com/store/lp/592760/": {
@@ -3009,7 +3039,7 @@
  "https://www.gsi.go.jp/MUSEUM/": {
   "at": "2026-12-22",
   "ok": false,
-  "sec": 0.8,
+  "sec": 1.5,
   "why": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] u"
  },
  "https://www.gsj.jp/Muse/event/archives/20261027_event.html": {
@@ -3331,6 +3361,12 @@
   "sec": 0.8,
   "why": ""
  },
+ "https://www.rise.sc/eventnews/detail/index_cd-001500.html": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 0.8,
+  "why": ""
+ },
  "https://www.riviera.co.jp/area/zushi/event/christmas-restaurant/": {
   "at": "2026-12-18",
   "ok": true,
@@ -3419,6 +3455,12 @@
   "at": "2026-12-21",
   "ok": true,
   "sec": 1.7,
+  "why": ""
+ },
+ "https://www.takaotozan.co.jp/info/detail.php?q=info6b1b37d31cbbc": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.0,
   "why": ""
  },
  "https://www.takasaki.fm/hikari/": {
@@ -3517,6 +3559,12 @@
   "sec": 0.1,
   "why": ""
  },
+ "https://www.tokyo-midtown.com/jp/event/8188/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 0.8,
+  "why": ""
+ },
  "https://www.tokyo-park.or.jp/park/hibiya/news/2026/12_19_20_hibiya_park_terrace.html": {
   "at": "2026-12-17",
   "ok": true,
@@ -3532,7 +3580,7 @@
  "https://www.tokyo-park.or.jp/special/shogatsu/hamarikyu.html": {
   "at": "2026-12-22",
   "ok": true,
-  "sec": 1.6,
+  "sec": 1.0,
   "why": ""
  },
  "https://www.tokyo-park.or.jp/special/shogatsu/iwasaki.html": {
@@ -3581,6 +3629,12 @@
   "at": "2026-12-22",
   "ok": true,
   "sec": 3.0,
+  "why": ""
+ },
+ "https://www.tokyotower.co.jp/event/hatsuhinokai2027/": {
+  "at": "2026-12-22",
+  "ok": true,
+  "sec": 1.0,
   "why": ""
  },
  "https://www.tomioka-silk.jp/_event/detail/id=2314": {
@@ -3724,7 +3778,7 @@
  "https://yamasta.yamakei.co.jp/info/tsukuba.html": {
   "at": "2026-12-22",
   "ok": true,
-  "sec": 1.0,
+  "sec": 0.9,
   "why": ""
  },
  "https://yayoikusamamuseum.jp/en/exhibition/": {

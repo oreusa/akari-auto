@@ -12303,6 +12303,68 @@
       }
     ]
   },
+  "高尾山元日のケーブルカー・リフト早朝運転": {
+    "v": 2,
+    "t": "2026-12-22",
+    "ll": [
+      35.6322,
+      139.2714
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "タカオネ",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D182499",
+        "km": 0.1,
+        "r": 4.43,
+        "rc": 251,
+        "min": 6750
+      },
+      {
+        "n": "Mt.TAKAO BASE CAMP",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177916",
+        "km": 0.3,
+        "r": 4.31,
+        "rc": 58,
+        "min": 3850
+      }
+    ]
+  },
+  "筑波山初日の出早朝運転": {
+    "v": 2,
+    "t": "2026-12-22",
+    "ll": [
+      36.21786,
+      140.10034
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "筑波山温泉 筑波山ホテル 青木屋",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D13479",
+        "km": 0.7,
+        "r": 4.39,
+        "rc": 492,
+        "min": 13310
+      },
+      {
+        "n": "亀の井ホテル 筑波山",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D38574",
+        "km": 0.7,
+        "r": 4.22,
+        "rc": 1144,
+        "min": 6610
+      },
+      {
+        "n": "筑波温泉ホテル",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D182422",
+        "km": 1.1,
+        "r": 4.17,
+        "rc": 571,
+        "min": 5000
+      }
+    ]
+  },
   "大人のための野鳥観察会": {
     "v": 2,
     "t": "2026-12-22",
@@ -12338,6 +12400,200 @@
       }
     ]
   },
+  "KITTE丸の内屋外スケートリンク": {
+    "v": 2,
+    "t": "2026-12-22",
+    "ll": [
+      35.67986,
+      139.76478
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "オークウッドプレミア東京",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D165685",
+        "km": 0.5,
+        "r": 5.0,
+        "rc": 30,
+        "min": 37960
+      },
+      {
+        "n": "東横INN東京駅八重洲北口",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D162820",
+        "km": 0.6,
+        "r": 5.0,
+        "rc": 15,
+        "min": 7875
+      },
+      {
+        "n": "アスコット丸の内東京",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D161216",
+        "km": 0.8,
+        "r": 5.0,
+        "rc": 50,
+        "min": 36367
+      }
+    ]
+  },
+  "GINZASIX屋上スケートリンク": {
+    "v": 2,
+    "t": "2026-12-22",
+    "ll": [
+      35.67201,
+      139.76472
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ACホテル・バイ・マリオット東京銀座",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D179292",
+        "km": 0.4,
+        "r": 5.0,
+        "rc": 33,
+        "min": 31625
+      },
+      {
+        "n": "MUJI HOTEL GINZA",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D181069",
+        "km": 0.2,
+        "r": 4.71,
+        "rc": 183,
+        "min": 24750
+      },
+      {
+        "n": "アゴーラ 東京銀座",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D179937",
+        "km": 0.4,
+        "r": 4.5,
+        "rc": 151,
+        "min": 8625
+      }
+    ]
+  },
+  "東京ミッドタウンアイススケートリンク": {
+    "v": 2,
+    "t": "2026-12-22",
+    "ll": [
+      35.66584,
+      139.73092
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "MIMARU東京 赤坂",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D166096",
+        "km": 0.5,
+        "r": 5.0,
+        "rc": 18,
+        "min": 10615
+      },
+      {
+        "n": "三井ガーデンホテル六本木プレミア",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177558",
+        "km": 0.6,
+        "r": 4.57,
+        "rc": 194,
+        "min": 9555
+      },
+      {
+        "n": "ザ・リッツ・カールトン東京",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D64045",
+        "km": 0.0,
+        "r": 4.55,
+        "rc": 119,
+        "min": 55294
+      }
+    ]
+  },
+  "こどもの国アイススケート場": {
+    "v": 2,
+    "t": "2026-12-22",
+    "ll": [
+      35.55813,
+      139.48649
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "青葉台フォーラム",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D7995",
+        "km": 3.3,
+        "r": 4.33,
+        "rc": 649,
+        "min": 7800
+      }
+    ]
+  },
+  "二子玉川ライズスケートガーデン2026": {
+    "v": 2,
+    "t": "2026-12-22",
+    "ll": [
+      35.61219,
+      139.62808
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "JR東日本ホテルメッツ溝ノ口",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D5007",
+        "km": 2.1,
+        "r": 4.58,
+        "rc": 2333,
+        "min": 4700
+      },
+      {
+        "n": "HOTEL ARU KSP",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D5737",
+        "km": 2.0,
+        "r": 4.57,
+        "rc": 2758,
+        "min": 5500
+      },
+      {
+        "n": "東急ステイ用賀",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D41705",
+        "km": 1.7,
+        "r": 4.44,
+        "rc": 1136,
+        "min": 5680
+      }
+    ]
+  },
+  "WinterWonderParkYokohama（山下公園のスケート）": {
+    "v": 2,
+    "t": "2026-12-22",
+    "ll": [
+      35.44571,
+      139.64995
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ザ・ゲートホテル横浜 by HULIC",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D192809",
+        "km": 0.1,
+        "r": 4.7,
+        "rc": 357,
+        "min": 9377
+      },
+      {
+        "n": "ホテルニューグランド",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D2013",
+        "km": 0.1,
+        "r": 4.64,
+        "rc": 3987,
+        "min": 10400
+      },
+      {
+        "n": "ハイアットリージェンシー横浜",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178689",
+        "km": 0.4,
+        "r": 4.57,
+        "rc": 1241,
+        "min": 11770
+      }
+    ]
+  },
   "終わらないクリスマスからの脱出": {
     "v": 2,
     "t": "2026-12-22",
@@ -12370,6 +12626,41 @@
         "r": 4.68,
         "rc": 1070,
         "min": 6422
+      }
+    ]
+  },
+  "東京タワー初日の会2027": {
+    "v": 2,
+    "t": "2026-12-22",
+    "ll": [
+      35.65845,
+      139.74554
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "オークウッドホテル&アパートメンツ麻布",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183079",
+        "km": 0.7,
+        "r": 5.0,
+        "rc": 12,
+        "min": 17325
+      },
+      {
+        "n": "inumo 芝公園 by Villa Fontaine",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183714",
+        "km": 0.6,
+        "r": 4.73,
+        "rc": 87,
+        "min": 15230
+      },
+      {
+        "n": "東京エディション虎ノ門",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D179869",
+        "km": 0.7,
+        "r": 4.63,
+        "rc": 70,
+        "min": 133669
       }
     ]
   }
