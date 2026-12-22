@@ -210,7 +210,7 @@
       "city": "新宿区",
       "venue": "東京オペラシティ",
       "free": true,
-      "url": "https://www.operacity.jp/"
+      "url": "https://www.tokyooperacity.co.jp/shop/page.jsp?id=55"
     },
     {
       "pref": "東京",
@@ -1270,13 +1270,12 @@
     {
       "pref": "東京",
       "name": "玉川高島屋S・C クリスマス",
-      "start": null,
-      "end": null,
+      "start": "2026-11-11",
+      "end": "2027-02-14",
       "city": "世田谷区",
       "venue": "玉川高島屋S・C",
       "free": true,
-      "url": "https://www.takashimaya.co.jp/tamagawa/sc/",
-      "last": "2025/11/12〜2026/2/14"
+      "url": "https://www.takashimaya.co.jp/tamagawa/sc/feature/2026_christmas/index.html"
     },
     {
       "pref": "東京",
@@ -1325,24 +1324,22 @@
     {
       "pref": "東京",
       "name": "グランドニッコー東京 台場 イルミネーション",
-      "start": null,
-      "end": null,
+      "start": "2026-11-13",
+      "end": "2027-02-28",
       "city": "港区",
       "venue": "グランドニッコー東京 台場",
       "free": false,
-      "url": "https://www.tokyo.grandnikko.com/lp/christmas/",
-      "last": "2025/11/14〜12/25"
+      "url": "https://www.tokyo.grandnikko.com/events/2799"
     },
     {
       "pref": "東京",
       "name": "ホテルニューオータニ ウィンターイルミネーション",
-      "start": null,
-      "end": null,
+      "start": "2026-10-23",
+      "end": "2027-02-28",
       "city": "千代田区",
       "venue": "ホテルニューオータニ",
-      "free": false,
-      "url": "https://www.newotani.co.jp/tokyo/",
-      "last": "2025/10/24〜2026/2/28"
+      "free": true,
+      "url": "https://www.newotani.co.jp/tokyo/event/illumination"
     },
     {
       "pref": "東京",
@@ -1435,13 +1432,12 @@
     {
       "pref": "東京",
       "name": "お台場イルミネーション YAKEI",
-      "start": null,
-      "end": null,
+      "start": "2026-12-01",
+      "end": "2027-04-04",
       "city": "港区",
       "venue": "デックス東京ビーチ シーサイドデッキ",
-      "free": false,
-      "url": "https://www.odaiba-decks.com/",
-      "last": "通年（冬季 2025/11/14〜2026/2/27）"
+      "free": true,
+      "url": "https://www.odaiba-decks.com/event/detail/125"
     },
     {
       "pref": "東京",
@@ -1542,13 +1538,12 @@
     {
       "pref": "東京",
       "name": "オリナス錦糸町 イルミネーション",
-      "start": null,
-      "end": null,
+      "start": "2026-11-24",
+      "end": "2027-01-31",
       "city": "墨田区",
       "venue": "オリナス",
       "free": false,
-      "url": "https://www.olinas.jp/",
-      "last": "2025/11/8〜2026/2/3"
+      "url": "https://www.olinas.jp/event/detail/179"
     },
     {
       "pref": "東京",
@@ -1701,13 +1696,12 @@
     {
       "pref": "神奈川",
       "name": "トレッサ横浜 イルミネーション",
-      "start": null,
-      "end": null,
+      "start": "2026-11-03",
+      "end": "2026-12-25",
       "city": "横浜市港北区",
       "venue": "トレッサ横浜",
       "free": false,
-      "url": "https://www.tressa-yokohama.jp/",
-      "last": "2025/11/1〜2026/2/23"
+      "url": "https://www.tressa-yokohama.jp/event/item_eventnews.jsp?id=175"
     },
     {
       "pref": "神奈川",
@@ -1893,13 +1887,12 @@
     {
       "pref": "千葉",
       "name": "酒々井プレミアム・アウトレット ウィンターイルミネーション",
-      "start": null,
-      "end": null,
+      "start": "2026-11-06",
+      "end": "2027-02-24",
       "city": "酒々井町",
       "venue": "酒々井プレミアム・アウトレット",
       "free": false,
-      "url": "https://www.premiumoutlets.co.jp/shisui/",
-      "last": "2025/11/7〜2026/2/23"
+      "url": "https://www.premiumoutlets.co.jp/shisui/"
     },
     {
       "pref": "千葉",
@@ -2219,6 +2212,26 @@
       "venue": "立教大学 池袋キャンパス",
       "free": true,
       "url": "https://www.rikkyo.ac.jp/christmas/"
+    },
+    {
+      "pref": "神奈川",
+      "name": "アメリカ山公園 ROOFTOP ILLUMINATION",
+      "start": "2026-12-04",
+      "end": "2027-02-28",
+      "city": "横浜市中区",
+      "venue": "アメリカ山公園",
+      "free": true,
+      "url": "https://theyokohamaillumination.jp/events/americayama-rooftop/"
+    },
+    {
+      "pref": "東京",
+      "name": "日本橋イルミネーション",
+      "start": "2026-11-19",
+      "end": "2027-02-14",
+      "city": "中央区",
+      "venue": "日本橋 江戸桜通り・本町通り",
+      "free": false,
+      "url": "https://www.muromachi-area.jp/information/detail.php?id=mf10creo15"
     }
   ]
 }
