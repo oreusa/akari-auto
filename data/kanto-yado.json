@@ -12232,5 +12232,40 @@
         "min": 7700
       }
     ]
+  },
+  "浜離宮のお正月放鷹術と獅子舞": {
+    "v": 2,
+    "t": "2026-12-22",
+    "ll": [
+      35.66143,
+      139.7642
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "メズム東京、オートグラフ コレクション",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184035",
+        "km": 0.6,
+        "r": 4.83,
+        "rc": 34,
+        "min": 32258
+      },
+      {
+        "n": "パークホテル東京",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D18239",
+        "km": 0.5,
+        "r": 4.8,
+        "rc": 1559,
+        "min": 15921
+      },
+      {
+        "n": "ザ ロイヤルパークホテル アイコニック 東京汐留",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D18100",
+        "km": 0.5,
+        "r": 4.54,
+        "rc": 4674,
+        "min": 18975
+      }
+    ]
   }
 }
