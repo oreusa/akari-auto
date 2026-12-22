@@ -393,6 +393,7 @@ for sp in spots:
     if _mm: _ct, _pl = _mm.group(1), _pl[:_mm.start()].strip()
     where = fu + _ct + ("の" + _pl if _pl else "")
     _ds = [d for d in ((_ps or {}).get("days") or "").split(",") if re.fullmatch(r"\d{4}-\d\d-\d\d", d)]
+    if 1 < len(_ds) <= 8 and _ds[0] == sp["st"] and _ds[-1] == sp["en"]: when = "・".join(jd(d) for d in _ds)   # 12/22 5日だけの教室を、日程と質問の答えで「1/3〜1/31」と書いていた（関西と同じ形に）
     lead = f"{nm}は、{where}で" + (f"、{'・'.join(jd(d) for d in _ds)}の{len(_ds)}日だけ開かれます。" if 1 < len(_ds) <= 8 and _ds[0] == sp["st"] and _ds[-1] == sp["en"] else f"、{jd(sp['st'])}から{jd(sp['en'])}まで開かれます。" if sp["st"] and sp["en"] and sp["en"] != sp["st"] else (f"、{jd(sp['st'])}に開かれます。" if sp["st"] else "楽しめます。"))
     if not sp["st"] and sp.get("when", "").startswith("見ごろは例年"): lead = lead.replace("で楽しめます。", "で紅葉が楽しめます。") + sp["when"] + "です（年によって変わります）。"
     if sp["free"]: lead += "入場は無料です。"
