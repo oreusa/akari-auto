@@ -1708,36 +1708,36 @@
   },
   "京都 秋めぐりパスポート": {
     "v": 2,
-    "t": "2026-12-19",
+    "t": "2026-12-22",
     "ll": [
-      34.95134,
-      135.82093
+      34.98585,
+      135.7588
     ],
     "w": 1,
     "h": [
       {
-        "n": "旅人宿 麒麟舎",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D153486",
-        "km": 6.8,
-        "r": 5.0,
-        "rc": 33,
-        "min": 3500
+        "n": "ホテルヴィスキオ京都",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D168654",
+        "km": 0.3,
+        "r": 4.66,
+        "rc": 752,
+        "min": 6842
       },
       {
-        "n": "南禅寺 八千代",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D40344",
-        "km": 7.2,
-        "r": 5.0,
-        "rc": 321,
-        "min": 32000
+        "n": "ロイヤルツインホテル京都八条口",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177759",
+        "km": 0.3,
+        "r": 4.56,
+        "rc": 3283,
+        "min": 6545
       },
       {
-        "n": "京都山科 ホテル山楽",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167811",
-        "km": 4.5,
-        "r": 4.51,
-        "rc": 821,
-        "min": 4150
+        "n": "ダイワロイネットホテル京都テラス八条 PREMIER",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D173030",
+        "km": 0.3,
+        "r": 4.56,
+        "rc": 1009,
+        "min": 6075
       }
     ]
   },
