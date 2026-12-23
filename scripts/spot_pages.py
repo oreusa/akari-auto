@@ -434,7 +434,7 @@ for sp in spots:
     if mo.get("park"): lead += f"駐車場は{mo['park'].rstrip('。')}" + ("。" if re.search(r"(?:ません|です|ます)。?$", mo["park"]) else "です。")
     if mo.get("note"): mo["note"] = _memo_clean(mo["note"])
     if mo.get("note"): lead += mo["note"]
-    title = f"{nm if yr in nm else nm + " " + yr}｜{'・'.join(has) + '・' if has else ''}日程・場所{'' if len(has) > 1 else ('・入場無料' if sp['free'] else '・アクセス')}（{fu}{city_of(sp)}）｜LIFE NOTE"
+    title = f"{nm if re.search(r'20[23]\d', nm) else nm + " " + yr}｜{'・'.join(has) + '・' if has else ''}日程・場所{'' if len(has) > 1 else ('・入場無料' if sp['free'] else '・アクセス')}（{fu}{city_of(sp)}）｜LIFE NOTE"
     desc = f"{nm}（{where}）の{yr}年の日程は{when}。{'入場無料。' if sp['free'] else ''}{('時間は' + mo['time'] + '。') if mo.get('time') else ''}{('料金は' + mo['price'] + '。') if mo.get('price') else ''}公式ページ、地図、近くの宿をまとめました。{UPD}確認。"
     canon = f"{BASE}/o/{SAME.get(sp['id'], sp['id'])}"
     ev = {"@type": "Event", "name": nm, "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled",
@@ -539,7 +539,7 @@ for sp in spots:
     ih = (f'<h2>公式ページの紹介</h2><p class="lead">{e(_sn(_o.get("site")))}では「{e(_oi.rstrip("。"))}」と紹介されています。</p><p class="cap">出典：{e(_sn(_o.get("site")))}（<a href="{e(sp["url"])}" target="_blank" rel="noopener">元のページ</a>）</p>') if _oi else ""
     page = head(title, desc, canon, {"@context": "https://schema.org", "@graph": graph}, pc)
     page += f"""<div class="head"><img src="/logo-s.png" width="60" height="60" alt="LIFE NOTE のロゴ"><div class="en">{SLUG[p].upper()} ─ ODEKAKE</div>
-<h1>{e(nm)}<span>{"" if yr in nm else yr + " "}日程・場所</span></h1><p class="sub">{e(where)}</p><div class="upd">{UPD} 確認</div></div>
+<h1>{e(nm)}<span>{"" if re.search(r'20[23]\d', nm) else yr + " "}日程・場所</span></h1><p class="sub">{e(where)}</p><div class="upd">{UPD} 確認</div></div>
 <div class="big">{big}</div>{mapd}<p class="lead">{e(lead)}</p><div class="act">{act}</div>{ih}{xs}{yh}{xs2}
 <h2>{e(p)}のほかのおでかけ</h2>{"".join(card(o) for o in near)}{nx1(_city, mk)}{prefnav(p)}
 <a class="back" href="/odekake-{SLUG[p]}">{e(p)}おでかけリストへ</a><a class="back" href="/odekake" style="margin-top:14px">関東おでかけリストへ</a>
