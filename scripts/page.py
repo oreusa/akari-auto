@@ -966,7 +966,13 @@ def all_spots(items, now):
     posted = [e for e in items["odekake"] + items["shop"] if e.get("url")]
     seen_t = {re.sub(r"\W", "", e["title"])[:12] for e in posted}
     ps = _page_spots(now)
-    extra = [e for e in ps if not any(k and k in re.sub(r"\W", "", e["title"]) for k in seen_t)]
+    # 12/23 頭の12文字が同じ別の回（サイエンスクラブ「力・運動」と「数理」）が、だまって落ちていた → 「」の中が投稿した物に無ければ別の催し
+    posted_t = "\n".join(e["title"] for e in posted)
+
+    def _betsu(t):
+        q = re.search(r"「([^」]+)」\s*$", t)
+        return bool(q) and q[1] not in posted_t
+    extra = [e for e in ps if _betsu(e["title"]) or not any(k and k in re.sub(r"\W", "", e["title"]) for k in seen_t)]
     # 11/9 夜#155：投稿したカードが先に出ると、page-spots の「開く曜日（days）・opennote」が付かず、休館日も「行ける」に出ていた → 同じ催しなら移す
     for p in ps:
         if not (p.get("days") or p.get("opennote")):
@@ -995,7 +1001,7 @@ def all_spots(items, now):
         n0 = re.sub(r"\W", "", nm or "").lower()
         u0 = re.sub(r"[?#].*$", "", str(e.get("url") or "")).rstrip("/")
         # 同じ名前、または同じ公式ページで名前の頭が同じ物（やきいもフェス TOKYO と TOKYO・OSAKA）。観光サイトの別の催しは名前の頭が違うので残る
-        keys = {k for k in ((n0, reg), (u0, n0[:6], reg)) if k[0]}
+        keys = {k for k in ((n0, reg), (u0, n0 if _betsu(e["title"]) else n0[:6], reg)) if k[0]}  # 「」の中がちがう回は、同じ公式ページでも別の催し
         keys = {k for k in keys if k[0]}
         if keys & seen:
             continue
