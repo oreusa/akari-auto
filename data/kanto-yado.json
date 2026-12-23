@@ -22176,15 +22176,15 @@
     "v": 2,
     "t": "2026-12-23",
     "ll": [
-      35.63246,
-      139.62352
+      35.63268,
+      139.62222
     ],
     "w": 1,
     "h": [
       {
         "n": "東急ステイ用賀",
         "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D41705",
-        "km": 1.1,
+        "km": 1.2,
         "r": 4.44,
         "rc": 1136,
         "min": 5360
@@ -22344,6 +22344,41 @@
         "r": 3.54,
         "rc": 232,
         "min": 11000
+      }
+    ]
+  },
+  "リビエラ逗子マリーナニューイヤーフェスティバル2027": {
+    "v": 2,
+    "t": "2026-12-23",
+    "ll": [
+      35.29698,
+      139.55382
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "KIYAZARESORT鎌倉",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D168619",
+        "km": 1.5,
+        "r": 5.0,
+        "rc": 12,
+        "min": 9333
+      },
+      {
+        "n": "小坪海岸 凛花",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D16584",
+        "km": 0.2,
+        "r": 4.64,
+        "rc": 57,
+        "min": 17600
+      },
+      {
+        "n": "パーパスリゾート オーシャンビュー鎌倉",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D180112",
+        "km": 1.6,
+        "r": 4.6,
+        "rc": 22,
+        "min": 7560
       }
     ]
   },
@@ -23063,41 +23098,6 @@
         "r": 3.77,
         "rc": 1718,
         "min": 6175
-      }
-    ]
-  },
-  "リビエラ逗子マリーナニューイヤーフェスティバル2027": {
-    "v": 2,
-    "t": "2026-12-23",
-    "ll": [
-      35.29698,
-      139.55382
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "KIYAZARESORT鎌倉",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D168619",
-        "km": 1.5,
-        "r": 5.0,
-        "rc": 12,
-        "min": 9333
-      },
-      {
-        "n": "小坪海岸 凛花",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D16584",
-        "km": 0.2,
-        "r": 4.64,
-        "rc": 57,
-        "min": 17600
-      },
-      {
-        "n": "パーパスリゾート オーシャンビュー鎌倉",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D180112",
-        "km": 1.6,
-        "r": 4.6,
-        "rc": 22,
-        "min": 7560
       }
     ]
   },
