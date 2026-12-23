@@ -95,6 +95,10 @@ if DO == 'usage':
                 d = x['dimensions']; h = datetime.datetime.strptime(d['datetimeHour'], '%Y-%m-%dT%H:%M:%SZ') + datetime.timedelta(hours=9)
                 c.setdefault(d['scriptName'], {})[h.strftime('%d日%H時')] = x['sum']['requests']
             for k, v in sorted(c.items(), key=lambda z: -sum(z[1].values()))[:2]: print('時間ごと（日本時間）', k, ' '.join(f'{a}={b}' for a, b in sorted(v.items())))
+    if not os.environ.get('ALARM'):
+        for _p in ('townnote', 'lifenote-kanto'):  # 上限に当たった時に、計算を通さずページを出し続ける設定（fail_open）か。読むだけ
+            r = api(f'/accounts/{A}/pages/projects/{_p}')
+            print('上限の時も出し続ける', _p, (((r.get('result') or {}).get('deployment_configs') or {}).get('production') or {}).get('fail_open', err(r) or '書かれていない'))
     # 毎時の見張り（jougen.yml）：きょうの分が8万回を超えたら × にする（10万回で HP が止まる）
     kyo = t.strftime('%Y-%m-%d'); n = sum(v for kk, v in tot.get(kyo, {}).items() if not kk.startswith('x:'))
     print('きょう', kyo, n, '回／上限 100000')
