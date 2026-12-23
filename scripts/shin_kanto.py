@@ -6,7 +6,7 @@
 page.yml の最後の方（投稿の画像を撮った後・skin_bake の前）で動かす。python3 scripts/shin_kanto.py"""
 # 12/11 月：ページの分野の表（kbn.json）を sora.js・shin.js・skin.js の頭の1行へ（5か所の写しをやめた）
 
-import datetime, json, os, re
+import datetime, json, os, re, unicodedata
 # 12/17 夜 C-3：「12/12・13・19・20・24の5日だけ」の催しを、間の日にも「きょう開いている」と出していた → 飛び飛びの日を読んで、その日だけにする
 _TS = None
 
@@ -50,6 +50,18 @@ _DAYS = re.compile(r'((?:\d{1,2}/)?\d{1,2}(?:日)?(?:\s*[・、,]\s*(?:\d{1,2}/)
 # 12/17 夜 C-23：土日祝だけ・月の決まった日だけ・休みの日がある催しを「きょう開いている」に出していた → 開催日の表（夜の【夜 開催日】・公式で確かめた物）で決める
 _KD = None
 HOLI = {'2026-11-03', '2026-11-23', '2027-01-01', '2027-01-11', '2027-02-11', '2027-02-23', '2027-03-21', '2027-03-22'}
+def _illumi_hoka(items, il, td):
+    """おでかけの一覧のうち題がイルミの物で、イルミの表（il）に無い物。同じ公式ページ、または年と飾りの言葉を取った名前が重なる物は同じと見る"""
+    key = lambda t: re.sub(r"20\d\d|クリスマス|イルミネーション|ウィンター|ウインター|illuminations?|winter|[\W_]", "", unicodedata.normalize("NFKC", t).lower())
+    has = [(x["p"], key(x["t"]), x.get("u", "").rstrip("/")) for x in il]; out = []
+    for x in items:
+        if not re.search(r"イルミ|illumi", x["t"], re.I) or not x.get("s") or (x.get("e") or "") < td or x["t"].startswith("ROPPONGI HILLS CHRISTMAS 66"): continue  # 六本木は表に2行ある（66プラザ・毛利庭園）
+        k, u = key(x["t"]), x.get("u", "").rstrip("/")
+        if any(p == x["p"] and (u and u == b or k and k == a or min(len(k), len(a)) >= 3 and (k in a or a in k)) for p, a, b in has): continue
+        has.append((x["p"], k, u)); out.append(dict(x, k="light"))
+    return out
+
+
 def _kaisaibi():
     global _KD
     if _KD is None:
@@ -688,6 +700,8 @@ def main():
         if x.get("hours"): it["h"] = x["hours"]
         if x.get("fee"): it["fe"] = x["fee"]
         il.append(ENRICH(it, x["name"], x.get("venue", "")))
+    # 12/23 おでかけの方にだけ入っているイルミも一覧に載せる（けやきひろば・かわち・妙義山など約30件が抜けていた）。同じ物は1つだけ
+    il += _illumi_hoka(IT, il, TD)
     for x in rd("data", "koyo.json")["items"]:
         e, s_ = (x.get("end") or x.get("start") or "")[:10], (x.get("start") or "")[:10]
         if x.get("pref") not in FULL or not s_ or e < TD: continue
