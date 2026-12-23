@@ -798,6 +798,9 @@ def shosai(n, d=""):
     return {}
 
 
+_ALL = []  # 館のまとめ（kaiten_kan.py）に渡す今の全部の行
+
+
 def store_page(x, shell, near, nb=None):
     d = datetime.date.fromisoformat(x["d"])
     g, ic = genre(x)
@@ -937,6 +940,7 @@ def store_page(x, shell, near, nb=None):
         # 12/17 PC の目視：どの1店ページにも同じ「この街の数字」（地価・人口）の文が入り、ジムにまで出ていた＝同じ文の山 → 数字の文は外し、相場への1行だけ
         body += f'<p class="sp-more"><a href="{mu}" data-k="1店｜この街の数字">{E(mk)}の家と土地の相場を見る →</a></p>'
     # 12/11 関西と同じ：店名で楽天・Yahoo を検索する広告リンク（shop_links）と、府県のほかの店のカードをやめた＝同じ文・広告だけのページの山に見える元
+    body += __import__('kaiten_kan').link_of(x, _ALL, TODAY)  # 12/23 館のまとめへ
     body += afi_links(x)   # 12/16 決めた語の表の店だけ戻す
     pk = {"東京": "tokyo", "神奈川": "kanagawa", "埼玉": "saitama", "千葉": "chiba", "茨城": "ibaraki", "栃木": "tochigi", "群馬": "gunma"}.get(x["p"])
     if pk:  # 下の「あわせて見る」は一覧と同じ物がそのまま付くので、ここは府県のおでかけへの1本だけ
@@ -1132,6 +1136,7 @@ def build():
         if f.endswith(".html"):
             os.remove(os.path.join(SPD, f))
     made = []
+    _ALL[:] = items
     pages = {slug(x) for x in items if not is_chain(x) and (TODAY - datetime.date.fromisoformat(x["d"])).days <= 120}
     for x in [x for x in items if not is_chain(x) and (TODAY - datetime.date.fromisoformat(x["d"])).days <= 120]:
         sb, sc = neighbors(x, items, pages)
@@ -1141,6 +1146,8 @@ def build():
         open(os.path.join(SPD, slug(x) + ".html"), "w", encoding="utf-8").write(store_page(x, s, [card(y) for y in nb[:5]], (sb, sc)).replace('<div class="sp-map">', quick_next(x, sb, sc, nb, pages, items) + '<div class="sp-map">', 1))
         if slug(x) not in NOIDX:
             made.append(slug(x))
+    import kaiten_kan as _kan  # 12/23 館ごとの開店・閉店まとめ（関西 tools/kaiten/kan.py の写し）
+    _km = _kan.pages(items, TODAY, SPD, slug, shosai, E, BASE); made += _km; print("館のまとめ", _km)
     # 12/17 名前・日付を直す前に一度出した1店ページのアドレス → 案内だけ（noindex・正しいページへ）。表は data/kaiten_moved.json {"前のslug": "今のslug"}
     try:
         _mv = json.load(open(os.path.join(os.path.dirname(__file__), "..", "data", "kaiten_moved.json"), encoding="utf-8"))
@@ -1155,7 +1162,7 @@ def build():
         sm = os.path.join(SITE, smn)
         if os.path.exists(sm):
             t0 = t = open(sm, encoding="utf-8").read()
-            t = re.sub(r"<url><loc>[^<]*/kaiten/([0-9a-f-]+)</loc>.*?</url>\n?", lambda m: m.group(0) if m.group(1) in made else "", t)
+            t = re.sub(r"<url><loc>[^<]*/kaiten/([0-9a-z-]+)</loc>.*?</url>\n?", lambda m: m.group(0) if m.group(1) in made else "", t)
             t = t.replace("</urlset>", "".join(f"<url><loc>{BASE}kaiten/{m}</loc><lastmod>{TODAY}</lastmod></url>\n" for m in made if f"/kaiten/{m}<" not in t) + "</urlset>", 1)
             if t != t0:
                 open(sm, "w", encoding="utf-8").write(t)

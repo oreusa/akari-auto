@@ -631,7 +631,7 @@ def docs():
               "foot": "日付・場所は各社の公式の発表をもとにしています。出かける前に公式の発表をご確認ください。"}
         import copy as _cp
         for f in sorted(os.listdir(kd)):
-            if not re.match(r"^\d{8}-[0-9a-f]+\.html$", f): continue
+            if not re.match(r"^(?:\d{8}-[0-9a-f]+|kan-[a-z-]+)\.html$", f): continue
             p_ = os.path.join(kd, f); d = Y.shop(p_)
             if not d: continue
             ti, de = Y.meta(p_)
