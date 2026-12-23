@@ -223,10 +223,9 @@
 },
 "https://mitsui-shopping-park.com/lalaport/hiratsuka/openrenewal/3692337.html": {
 "desc": "",
-"img": "",
-"shared": 1,
+"img": "https://mitsui-shopping-park.com/lalaport/common/image/common/og-lalaport.jpg",
 "site": "ららぽーと湘南平塚",
-"tried": "2026-12-20"
+"tried": "2026-12-23"
 },
 "https://mitsui-shopping-park.com/lalaport/hiratsuka/openrenewal/3717469.html": {
 "desc": "",
@@ -350,10 +349,9 @@
 },
 "https://mitsui-shopping-park.com/lalaport/tachikawa/openrenewal/3707193.html": {
 "desc": "",
-"img": "",
-"shared": 1,
+"img": "https://mitsui-shopping-park.com/lalaport/tachikawa/openrenewal/3707193/image1.jpg",
 "site": "ららぽーと立川立飛",
-"tried": "2026-12-20"
+"tried": "2026-12-23"
 },
 "https://mitsui-shopping-park.com/lalaport/tachikawa/openrenewal/3715299.html": {
 "desc": "",
@@ -583,6 +581,18 @@
 "site": "ppih.co.jp",
 "tried": "2026-12-22"
 },
+"https://prtimes.com/main/html/rd/p/000000001.000196810.html": {
+"desc": "Eclair株式会社のプレスリリース（2026年12月23日 09時00分）国産素材にこだわったエッグタルト専門店「HATCH」、12月24日に中目黒にグランドオープン",
+"img": "https://prcdn.freetls.fastly.net/release_image/196810/1/196810-1-b0e89c4a75fbfb129c0a9600f44e4ada-2576x1717.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+"site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR T",
+"tried": "2026-12-23"
+},
+"https://prtimes.com/main/html/rd/p/000000001.000197151.html": {
+"desc": "株式会社greenbrewingのプレスリリース（2026年12月23日 10時10分）日本茶専門店「煎茶堂東京」、中目黒に新店舗を12月24日オープン",
+"img": "https://prcdn.freetls.fastly.net/release_image/197151/1/197151-1-5d99c0ef0a099d6a1bc4b1cadd48763b-3900x2601.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+"site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR T",
+"tried": "2026-12-23"
+},
 "https://prtimes.com/main/html/rd/p/000000002.000189581.html": {
 "desc": "Arc株式会社のプレスリリース（2026年12月18日 10時00分）開業わずか3カ月でミシュランセレクテッドレストランに掲載！目黒の隠れ家フレンチ「Ansolence」",
 "img": "https://prcdn.freetls.fastly.net/release_image/189581/2/189581-2-32d77b140dcd3f3b75173c0ba13554c5-939x669.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
@@ -619,11 +629,29 @@
 "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR T",
 "tried": "2026-12-18"
 },
+"https://prtimes.com/main/html/rd/p/000000012.000055107.html": {
+"desc": "株式会社アンコンサルティングのプレスリリース（2026年12月23日 10時00分）【12月23日開業】東京・浜松町の新たな滞在拠点「LISGO TOKYO Hamamatsucho」の全貌を初公開",
+"img": "https://prcdn.freetls.fastly.net/release_image/55107/12/55107-12-6a3826fefef21953793d4ff405a6b9b9-3000x2000.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+"site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR T",
+"tried": "2026-12-23"
+},
+"https://prtimes.com/main/html/rd/p/000000016.000061644.html": {
+"desc": "一般社団法人水郷介護支援パートナーのプレスリリース（2026年12月23日 10時20分）【茨城・稲敷】現役介護従事者がDIY再生した宿『民宿MARU〜稲敷〜』2027年1月31日グランドオープン■",
+"img": "https://prcdn.freetls.fastly.net/release_image/61644/16/61644-16-b6c217b883f0f4af248dfb02e1fa32f3-2956x2224.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+"site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR T",
+"tried": "2026-12-23"
+},
 "https://prtimes.com/main/html/rd/p/000000026.000135288.html": {
 "desc": "マッチングワールド株式会社のプレスリリース（2026年12月18日 10時30分）秋葉原発の大型ホビーショップ「まちキャラ町田店」が12月26日オープン。96席のデュエルスペースを完備。トレカ・プラモデル・フィギュア・カプセルトイが集結",
 "img": "https://prcdn.freetls.fastly.net/release_image/135288/26/135288-26-b52a67f22f8d4da834574beccc6942c3-618x768.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
 "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR T",
 "tried": "2026-12-18"
+},
+"https://prtimes.com/main/html/rd/p/000000027.000152791.html": {
+"desc": "株式会社エクラシアのプレスリリース（2026年12月23日 10時00分）千葉県に住宅型有料老人ホーム＋デイサービス「エクラシア若葉小倉町」オープン",
+"img": "https://prcdn.freetls.fastly.net/release_image/152791/27/152791-27-c18f2a0be2d27d904e95dcd230147efc-2048x1365.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+"site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR T",
+"tried": "2026-12-23"
 },
 "https://prtimes.com/main/html/rd/p/000000028.000054079.html": {
 "desc": "チラクシー株式会社のプレスリリース（2026年12月22日 20時09分）【CHILLAXY】12月7日から千葉・柏にCBD専門店「CHILLAXY CBD DISPENSARY」をグランドオープン",
@@ -714,6 +742,12 @@
 "img": "https://prcdn.freetls.fastly.net/release_image/5340/1090/5340-1090-ce37f5460df05a8c2f4bf90c318484ba-1920x1280.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
 "site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR T",
 "tried": "2026-12-18"
+},
+"https://prtimes.com/main/html/rd/p/000001544.000013125.html": {
+"desc": "株式会社ケイシイシイのプレスリリース（2026年12月23日 09時30分）【箱根ときのみ】2027年1月31日（日）グランドオープン。箱根・芦之湯に、旧フラワーセンターを再生した森のスイーツリゾートが誕生。1月2日・3日は「しるこブラン」を先行特別販売。",
+"img": "https://prcdn.freetls.fastly.net/release_image/13125/1544/13125-1544-db0b1d8d6edc6e86e972d443d6baf01d-1134x756.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+"site": "プレスリリース・ニュースリリース配信シェアNo.1｜PR T",
+"tried": "2026-12-23"
 },
 "https://prtimes.com/main/html/rd/p/000001793.000007303.html": {
 "desc": "株式会社DDグループのプレスリリース（2026年12月22日 11時25分）【本日グランドオープン＆店内初公開】川崎駅前・地上約100mの天空スカイリゾートイタリアン『晴れ色』が12/22（火）誕生！",
@@ -3832,6 +3866,12 @@
 "img": "",
 "site": "丸福珈琲店公式ブログ | 公式ブログ",
 "tried": "2026-12-22"
+},
+"https://www.moimoln.jp/2026/12/01/6133/": {
+"desc": "イオンモール京都桂川店 CLOSING SALE!",
+"img": "https://www.moimoln.jp/cms/wp-content/uploads/2026/12/261127_CLOSINGSALE_yokohamahujimi.png",
+"site": "moimoln Online Store",
+"tried": "2026-12-23"
 },
 "https://www.mybasket.co.jp/news/detail/20261105142719.html": {
 "desc": "まいばすけっと株式会社のニュース「１２月１８日（金）「青葉台駅前店」リニューアルオープンのお知らせ 」についてご案内いいたします。まいばすけっとのコンセプトは「近い・安い・きれい・フレンドリィ」。都市で生活する方へ、こだわりのある安さと品質を毎日提供し、清潔でレジ待ちの少ないお店を目指しています。",

@@ -3388,6 +3388,12 @@
   "sec": 1.1,
   "why": ""
  },
+ "https://www.city.hiratsuka.kanagawa.jp/art-muse/lend5_00003.html": {
+  "at": "2026-12-23",
+  "ok": true,
+  "sec": 1.0,
+  "why": ""
+ },
  "https://www.city.hiratsuka.kanagawa.jp/press/page02_e00001_03409.html": {
   "at": "2026-12-22",
   "ok": true,
@@ -4016,7 +4022,7 @@
  "https://www.haramuseum.or.jp/jp/arc/exhibition/2275/": {
   "at": "2026-12-23",
   "ok": false,
-  "sec": 1.0,
+  "sec": 0.6,
   "why": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
  },
  "https://www.hgp.co.jp/karuizawa/plan/winter/": {
@@ -4045,6 +4051,12 @@
  },
  "https://www.hkc.or.jp/takaosan/momiji_fes/": {
   "at": "2026-12-12",
+  "ok": true,
+  "sec": 1.4,
+  "why": ""
+ },
+ "https://www.honjo-kanko.jp/topics/none/20261211_10885/": {
+  "at": "2026-12-23",
   "ok": true,
   "sec": 1.4,
   "why": ""
@@ -4631,6 +4643,12 @@
   "at": "2026-12-20",
   "ok": true,
   "sec": 1.4,
+  "why": ""
+ },
+ "https://www.railway-museum.jp/news/pdf/20261208_1.pdf": {
+  "at": "2026-12-23",
+  "ok": true,
+  "sec": 0.9,
   "why": ""
  },
  "https://www.rindo.co.jp/event/134": {
