@@ -49,6 +49,8 @@ def bucket(x, t=TODAY):
         return "soon"
     if x["k"] == "pop" and x.get("end"):
         return "done" if datetime.date.fromisoformat(x["end"]) >= t else None
+    if x["k"] == "pop" and not x.get("itsu"):  # 12/23 終わりの日が分からない期間限定の店が、終わった後も「開いている店」に残っていた（関西17・関東8）→ 2週間で一覧から外す。長く続くと公式にある店は itsu に書く
+        return "done" if n >= -14 else None
     return "done" if n >= -DONE_DAYS else None
 
 
@@ -851,7 +853,9 @@ def store_page(x, shell, near, nb=None):
     if x.get("tm"):
         rows.append(("営業時間", E(x["tm"])))
     if x.get("end"):
-        e = datetime.date.fromisoformat(x["end"]); rows.append(("いつまで", E(wdate(e))))
+        e = datetime.date.fromisoformat(x["end"]); rows.append(("いつまで", E(wdate(e) + ("（終わりました）" if e < TODAY else ""))))
+    elif x.get("itsu"):
+        rows.append(("いつまで", E(x["itsu"])))
     if g and g != "その他":   # 12/11「その他」だけの行は何も伝えない
         rows.append(("ジャンル", E(g)))
     # 12/5 【夜 開店 詳しく】（kanri/yoru/kaiten_shosai.py）：オープン記念・駐車場・チラシ・営業時間を名前で付ける

@@ -712,6 +712,162 @@
    "set": {
     "pl": "新宿区新宿3-38-1 ルミネエスト新宿8階"
    }
+  },
+  {
+   "u": "https://mitsui-shopping-park.com/lalaport/hiratsuka/openrenewal/3692337.html",
+   "n": "インターモードPOPUPショップ ららぽーと湘南平塚",
+   "set": {
+    "end": "2027-01-15",
+    "k": "pop"
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000000108.000054560.html",
+   "n": "出張牡蠣小屋 かき太鼓",
+   "set": {
+    "itsu": "冬の間だけ。終わる日は発表されていません"
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000001234.000034930.html",
+   "n": "GiGO NEO SNACK",
+   "set": {
+    "end": "2026-11-30",
+    "k": "pop"
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000001026.000022933.html",
+   "n": "MEGA POPUP",
+   "set": {
+    "k": "open",
+    "itsu": "ずっとある店（行く前に予約が要ります）"
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000000340.000086964.html",
+   "n": "葬送のフリーレンCafe ～Winter Journey～",
+   "set": {
+    "end": "2027-02-07",
+    "k": "pop",
+    "pl": "新宿区新宿3-38-1 ルミネエスト新宿 BOX cafe&space 1号店",
+    "slug": "20261217-66fd36"
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000000368.000010541.html",
+   "n": "MOONSTAR",
+   "set": {
+    "itsu": "終わる日は発表されていません",
+    "slug": "20261204-164c2c"
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000000810.000009047.html",
+   "n": "Unfilo / Steppi 酒々井プレミアム・アウトレット",
+   "set": {
+    "end": "2027-02-28",
+    "k": "pop",
+    "slug": "20261204-56efaa"
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000000810.000009047.html",
+   "n": "Jamie Kay 酒々井プレミアム・アウトレット",
+   "set": {
+    "end": "2027-02-28",
+    "k": "pop",
+    "slug": "20261217-e7b295"
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000000415.000001117.html",
+   "n": "KIDDY LAND POP UP SHOP",
+   "set": {
+    "end": "2027-01-07",
+    "k": "pop",
+    "slug": "20261211-3ba12f"
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000000487.000010201.html",
+   "n": "いい寝で飲めるカフェ",
+   "set": {
+    "end": "2026-12-13",
+    "k": "pop"
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000000021.000163333.html",
+   "n": "HATAGO 西武池袋本店",
+   "set": {
+    "end": "2026-12-15",
+    "k": "pop",
+    "pl": "豊島区南池袋1-28-1 西武池袋本店3階",
+    "p": "東京",
+    "tm": ""
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000000004.000193747.html",
+   "n": "W CONCEPT",
+   "set": {
+    "end": "2026-12-06",
+    "k": "pop",
+    "slug": "20261206-d3fcf7"
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000000045.000062707.html",
+   "n": "POP MART「Twinkle Twinkle」ポップアップ 六本木ヒルズ",
+   "set": {
+    "end": "2026-12-25",
+    "k": "pop"
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000000139.000060866.html",
+   "n": "GIFT MARKET by PASS THE BATON",
+   "set": {
+    "end": "2026-12-27",
+    "k": "pop",
+    "slug": "20261209-22e9b3"
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000000687.000035410.html",
+   "n": "Chill ST/チルスト",
+   "set": {
+    "end": "2026-12-29",
+    "k": "pop",
+    "slug": "20261216-238bd5"
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000000014.000187232.html",
+   "n": "PHARMA21",
+   "set": {
+    "end": "2026-12-25",
+    "k": "pop",
+    "slug": "20261216-d22118"
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000000308.000079541.html",
+   "n": "江戸前玉子寿司",
+   "set": {
+    "end": "2027-01-11",
+    "k": "pop",
+    "slug": "20261214-4a5c6d"
+   }
+  },
+  {
+   "u": "https://prtimes.com/main/html/rd/p/000000211.000042426.html",
+   "n": "Bicerin GINZA",
+   "set": {
+    "end": "2027-07-31",
+    "k": "pop"
+   }
   }
  ]
 }
