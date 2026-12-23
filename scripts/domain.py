@@ -31,6 +31,24 @@ A = acc['result'][0]['id']
 z = api('/zones?name=' + ZONE)
 zid = z['result'][0]['id'] if z.get('success') and z.get('result') else ''
 print('ゾーン', ZONE, '見える' if zid else '見えない（鍵にゾーンの権限がない）', (z['result'][0].get('status') if zid else err(z)))
+# 12/23 関西の公開（Pages の組み立て）が 17:22 から進まず、GitHub の印だけでは理由が見えなかった。どこで止まっているか・今月の回数（無料は月500回まで）を数える。読むだけ。
+if DO in ('usage', 'status'):
+    import datetime as _d
+    for _h, _p in MAP:
+        rows, page = [], 1
+        month = _d.datetime.utcnow().strftime('%Y-%m')
+        while page <= 80:
+            r = api(f'/accounts/{A}/pages/projects/{_p}/deployments?per_page=25&page={page}')
+            got = r.get('result') or []
+            if not r.get('success'): print('公開の記録', _p, '読めない：' + err(r)); break
+            rows += got
+            if DO != 'status' or not got or got[-1]['created_on'][:7] < month: break  # 毎時は新しい25件だけ
+            page += 1
+        for x in rows[:4]:
+            st = x.get('latest_stage') or {}
+            print('公開の記録', _p, x['created_on'][:19], ((x.get('deployment_trigger') or {}).get('metadata') or {}).get('commit_hash', '')[:8], st.get('name'), st.get('status'), str(st.get('started_on'))[:19])
+        if DO == 'status': print('公開の回数', _p, month, sum(x['created_on'][:7] == month for x in rows))
+
 # 12/11 無料の上限（Worker＋Pages Functions 合わせて1日10万回）に当たっていないかを日ごとに数える。読むだけ。
 if DO == 'usage':
     import datetime
