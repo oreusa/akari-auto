@@ -49,6 +49,8 @@ def load(p, d):
 
 
 def slug(x):
+    if x.get("slug"):  # 12/24 アドレスを固定した店（kaiten.py slug() と同じ）
+        return x["slug"]
     return x["d"].replace("-", "") + "-" + hashlib.sha1((x["n"] + "|" + x["u"]).encode()).hexdigest()[:6]
 
 
