@@ -2471,6 +2471,56 @@
       "venue": "太田市役所 東側駐車場",
       "free": true,
       "url": "https://www.city.ota.gunma.jp/site/kankou/1556.html"
+    },
+    {
+      "pref": "千葉",
+      "name": "銚子駅前イルミネーション 2026",
+      "start": "2026-12-05",
+      "end": "2027-01-29",
+      "city": "銚子市",
+      "venue": "JR銚子駅前",
+      "free": true,
+      "url": "https://maruchiba.jp/event/detail_10896.html"
+    },
+    {
+      "pref": "千葉",
+      "name": "新松戸 光のフェスタ 2026",
+      "start": "2026-11-28",
+      "end": "2027-02-14",
+      "city": "松戸市",
+      "venue": "新松戸駅のまわり",
+      "free": true,
+      "url": "https://www.matsudo-kankou.jp/news/christmas_events_illumination/"
+    },
+    {
+      "pref": "埼玉",
+      "name": "所沢駅西口 イルミライティングファンタジア 2026-2027",
+      "start": "2026-12-05",
+      "end": "2027-02-14",
+      "city": "所沢市",
+      "venue": "所沢駅 西口駅前広場",
+      "free": true,
+      "url": "https://waltz-tokorozawa.com/"
+    },
+    {
+      "pref": "栃木",
+      "name": "矢板駅前イルミネーション 2026-2027",
+      "start": "2026-11-13",
+      "end": "2027-01-31",
+      "city": "矢板市",
+      "venue": "JR矢板駅 東口・西口の広場",
+      "free": true,
+      "url": "https://www.city.yaita.tochigi.jp/site/kankou/"
+    },
+    {
+      "pref": "栃木",
+      "name": "片岡駅前イルミネーション 2026-2027",
+      "start": "2026-12-05",
+      "end": "2027-02-14",
+      "city": "矢板市",
+      "venue": "JR片岡駅 西広場",
+      "free": true,
+      "url": "https://www.city.yaita.tochigi.jp/site/kankou/"
     }
   ]
 }
