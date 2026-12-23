@@ -652,11 +652,17 @@ def _nz(s):
     return re.sub(r"[\s・「」『』（）()【】]", "", _ud.normalize("NFKC", s or "")).lower()
 
 
+# 12/23 館や会社のサイトの説明（「…店舗をご案内します」）は、その店の紹介ではない（関西 tools/kaiten/build.py と同じ）
+ANNAI = re.compile(r"ご案内します|ご案内しています|ご紹介します|ご紹介しています|に店舗を置く|の店舗情報|店舗一覧|公式サイト(?:です|。|$)|公式ホームページ")
+
+
 def official_quote(x):
     """公式の発表の紹介文から、PR TIMES の「〇〇のプレスリリース（日時）」と【】を外した短い1文（80字まで）。そのお店の話でない決まり文句（会社のサイトの説明）は使わない"""
     if is_chain(x):
         return ""
     d = _ud.normalize("NFKC", ogp_desc(x)).replace("　", " ")
+    if ANNAI.search(d[:160]):
+        return ""
     d = re.sub(r"^.{0,80}?のプレスリリース[（(][^）)]{0,40}[）)]\s*", "", d)
     d = re.sub(r"【[^】]{0,40}】|\[[^\]]{0,40}\]|<[^>]{0,40}>", " ", d)
     d = re.sub(r"\s+", " ", d).strip(" ・/／|｜")
@@ -962,6 +968,7 @@ def store_page(x, shell, near, nb=None):
     if x["k"] == "close" and _sh.get("sale"): faq.append((f"{x['n']}の閉店セールは？", _sh["sale"].rstrip("。") + "（公式の発表による。品切れや終わる日は店でご確認ください）。"))
     if x["k"] == "close" and _sh.get("ato"): faq.append((f"{x['n']}が閉まった後の問い合わせ先は？", _sh["ato"] + "です。"))
     if _sh.get("perk"): faq.append((f"{x['n']}のオープン記念は？", _sh["perk"].rstrip("。") + "（公式の発表による。数や条件は公式でご確認ください）。"))
+    faq += [tuple(q) for q in _sh.get("qa", [])]  # 12/23 その店だけの質問（data/kaiten_shosai.json の qa。公式の発表で確かめた物だけ）
     faq = [(q_, a_) for q_, a_ in faq if ng_ok(q_ + a_)]
     if len(faq) >= 2:
         body += ('<section class="sp-sec"><h2>よくある質問</h2>' + "".join(f'<p class="sp-pt"><b>{E(q_)}</b><br>{E(a_)}</p>' for q_, a_ in faq) + "</section>")
