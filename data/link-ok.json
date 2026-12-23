@@ -2367,6 +2367,12 @@
   "sec": 1.6,
   "why": ""
  },
+ "https://hinameguri.com/": {
+  "at": "2026-12-24",
+  "ok": true,
+  "sec": 2.5,
+  "why": ""
+ },
  "https://hokusai-museum.jp/modules/Exhibition/exhibitions/view/5023": {
   "at": "2026-12-23",
   "ok": true,
@@ -2454,7 +2460,7 @@
  "https://kanko-shiki.com/archives/5214": {
   "at": "2026-12-24",
   "ok": false,
-  "sec": 15.2,
+  "sec": 15.5,
   "why": "<urlopen error timed out>"
  },
  "https://kasukabe-hachiman.com/news/r9shogatu/": {
@@ -2884,6 +2890,12 @@
   "at": "2026-12-23",
   "ok": true,
   "sec": 1.4,
+  "why": ""
+ },
+ "https://ogose-kanko.jp/tourist_attractions/ogose-bairin": {
+  "at": "2026-12-24",
+  "ok": true,
+  "sec": 4.0,
   "why": ""
  },
  "https://ohimesamagokko.com/": {
@@ -3320,6 +3332,12 @@
   "at": "2026-12-24",
   "ok": true,
   "sec": 0.8,
+  "why": ""
+ },
+ "https://umematsuri.jp/": {
+  "at": "2026-12-24",
+  "ok": true,
+  "sec": 1.9,
   "why": ""
  },
  "https://uo10.jp/": {
@@ -4442,7 +4460,7 @@
  "https://www.haramuseum.or.jp/jp/arc/exhibition/2275/": {
   "at": "2026-12-24",
   "ok": false,
-  "sec": 0.6,
+  "sec": 0.7,
   "why": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
  },
  "https://www.hgp.co.jp/karuizawa/plan/winter/": {

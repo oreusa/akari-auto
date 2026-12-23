@@ -23765,5 +23765,94 @@
         "min": 14475
       }
     ]
+  },
+  "第54回筑波山梅まつり": {
+    "v": 2,
+    "t": "2026-12-23",
+    "ll": [
+      36.21786,
+      140.10034
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "筑波山温泉 筑波山ホテル 青木屋",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D13479",
+        "km": 0.7,
+        "r": 4.39,
+        "rc": 492,
+        "min": 13310
+      },
+      {
+        "n": "亀の井ホテル 筑波山",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D38574",
+        "km": 0.7,
+        "r": 4.22,
+        "rc": 1144,
+        "min": 7560
+      },
+      {
+        "n": "筑波温泉ホテル",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D182422",
+        "km": 1.1,
+        "r": 4.17,
+        "rc": 571,
+        "min": 5000
+      }
+    ]
+  },
+  "越生梅林梅まつり": {
+    "v": 2,
+    "t": "2026-12-23",
+    "ll": [
+      35.97179,
+      139.26643
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "BIO-RESORT HOTEL & SPA O Park OGOSE(オーパークおごせ)",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167663",
+        "km": 3.8,
+        "r": 3.8,
+        "rc": 221,
+        "min": 4760
+      },
+      {
+        "n": "越生温泉美白の湯 温泉宿ニューサンピア埼玉おごせ",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D107843",
+        "km": 1.2,
+        "r": 3.66,
+        "rc": 741,
+        "min": 6700
+      }
+    ]
+  },
+  "第24回人形のまち岩槻まちかど雛めぐり": {
+    "v": 2,
+    "t": "2026-12-23",
+    "ll": [
+      35.95003,
+      139.69328
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ビジネスホテルミウラ(料亭鮒又 併設)",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D38603",
+        "km": 0.4,
+        "r": 4.51,
+        "rc": 185,
+        "min": 5000
+      },
+      {
+        "n": "東横INNさいたま岩槻駅前",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D158666",
+        "km": 0.1,
+        "r": 4.17,
+        "rc": 330,
+        "min": 4980
+      }
+    ]
   }
 }
