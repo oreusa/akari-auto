@@ -58,7 +58,7 @@ def cats(now):
 
 
 SPOT_AHEAD = 14  # HPだけのおでかけは、始まる14日前から載せる
-SPOT_AHEAD_KOI = 100  # 12/22 自分で確かめた説明（data/odekake_more.json の note が80字以上）がある催しは、100日前から載せる（梅まつり・氷柱・いちご狩りは早くから探される。関東だけ123件が404だった）
+SPOT_AHEAD_KOI = 100  # 12/22 自分で確かめた説明（data/odekake_more.json の note が60字以上）がある催しは、100日前から載せる（梅まつり・氷柱・いちご狩りは早くから探される。関東だけ123件が404だった）
 
 
 def page_spots_ended(now):
@@ -148,7 +148,7 @@ def _page_spots(now, ended=None):
     夜の回が公式ページで日時・料金を確かめて data/page-spots.json に書く。終わった物・まだ先の物（説明の無い物は14日より前、ある物は100日より前）は出さない。"""
     out = []
     _koi = {re.sub(r"\s+", "", k) for k, v in ((load_json(path("data", "odekake_more.json"), {}) or {}).get("rows", {})).items()
-            if len((v or {}).get("note") or "") >= 80}
+            if len((v or {}).get("note") or "") >= 60}
     for it in (load_json(path("data", "page-spots.json"), {}) or {}).get("items", []):
         try:
             if it.get("ends") and datetime.fromisoformat(it["ends"]).replace(tzinfo=JST) < now:
@@ -161,7 +161,8 @@ def _page_spots(now, ended=None):
                     continue
         except ValueError:
             continue
-        if not str(it.get("url", "")).startswith("https://") or not it.get("title"):
+        # 12/23 公式が http:// の催し（成田スカイタウンの展示など）が、だまって落ちていた
+        if not str(it.get("url", "")).startswith(("https://", "http://")) or not it.get("title"):
             continue
         shop = it.get("kind") == "shop"  # 新しいお店：open（開店日）が先なら「もうすぐ」、過ぎたら「できた」。開店から30日で外す
         if shop:
