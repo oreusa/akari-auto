@@ -3259,7 +3259,7 @@
  "https://www.city.atsugi.kanagawa.jp/soshiki/kenkozukurika/37312.html": {
   "at": "2026-12-23",
   "ok": true,
-  "sec": 2.2,
+  "sec": 1.7,
   "why": ""
  },
  "https://www.city.atsugi.kanagawa.jp/soshiki/seishonenka/kagakukan/events/20153.html": {
@@ -3373,7 +3373,7 @@
  "https://www.city.funabashi.lg.jp/funakkonavi/event/8180/8779/05/p128854.html": {
   "at": "2026-12-23",
   "ok": true,
-  "sec": 0.8,
+  "sec": 1.0,
   "why": ""
  },
  "https://www.city.funabashi.lg.jp/kurashi/shoubou/001/p121321.html": {
@@ -4016,7 +4016,7 @@
  "https://www.haramuseum.or.jp/jp/arc/exhibition/2275/": {
   "at": "2026-12-23",
   "ok": false,
-  "sec": 0.7,
+  "sec": 1.0,
   "why": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
  },
  "https://www.hgp.co.jp/karuizawa/plan/winter/": {
