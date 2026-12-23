@@ -84,6 +84,25 @@ if DO == 'usage':
     for k in sorted(tot):
         v = tot[k]; al = sum(n for kk, n in v.items() if not kk.startswith('x:'))
         print(k, '合計', al, '!! 上限' if al >= 95000 else '', ' '.join(f'{kk}={n}' for kk, n in sorted(v.items(), key=lambda z: -z[1])[:8]))
+    # 12/23 8万回を超えた時に「誰が・どのページを」読んでいるかが分からなかった → この24時間の内わけを、読む相手の種類・ページの種類・時間ごとに出す（IP は出さない）
+    if zid and not os.environ.get('ALARM'):
+        s1 = (t - datetime.timedelta(hours=23, minutes=50)).strftime('%Y-%m-%dT%H:%M:%SZ')
+        for nm, dim in (('相手', 'userAgent'), ('ページ', 'clientRequestPath'), ('時', 'datetimeHour')):
+            for h, _ in MAP:
+                q = '{viewer{zones(filter:{zoneTag:"%s"}){httpRequestsAdaptiveGroups(limit:3000,filter:{datetime_geq:"%s",datetime_leq:"%s",clientRequestHTTPHost:"%s"},orderBy:[count_DESC]){count dimensions{%s}}}}}' % (zid, s1, e0, h, dim)
+                j = gql(q)
+                if j.get('errors'): print('内わけ', nm, h, '読めない', str(j['errors'])[:200]); continue
+                c = {}
+                for x in j['data']['viewer']['zones'][0]['httpRequestsAdaptiveGroups']:
+                    k = x['dimensions'][dim]
+                    if dim == 'clientRequestPath':
+                        if k.startswith(('/shin/', '/assets/', '/townnotes/')): k = '（静かな部品）'
+                        else: k = '/' + k.split('/')[1] + ('/…' if k.count('/') > 1 else '')
+                    elif dim == 'datetimeHour': k = k[5:13]
+                    else: k = k[:90] or '（名のらない）'
+                    c[k] = c.get(k, 0) + x['count']
+                L = sorted(c.items()) if dim == 'datetimeHour' else sorted(c.items(), key=lambda z: -z[1])[:16]
+                print('内わけ', nm, h, '／'.join(f'{a} {b}' for a, b in L))
     # 毎時の見張り（jougen.yml）：きょうの分が8万回を超えたら × にする（10万回で HP が止まる）
     kyo = t.strftime('%Y-%m-%d'); n = sum(v for kk, v in tot.get(kyo, {}).items() if not kk.startswith('x:'))
     print('きょう', kyo, n, '回／上限 100000')
