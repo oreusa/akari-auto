@@ -275,18 +275,6 @@
       "checked": "2026-10-26"
     },
     {
-      "title": "八王子いちょう祭り",
-      "pref": "東京",
-      "place": "陵南公園",
-      "when": "11/21〜11/22",
-      "start": "2026-11-21",
-      "ends": "2026-11-22T16:00",
-      "free": true,
-      "note": "八王子市｜甲州街道のいちょう並木。入場無料（通行手形は700円）",
-      "url": "https://www.ichou-festa.org/",
-      "checked": "2026-10-27"
-    },
-    {
       "title": "棚田のあかり 大山千枚田",
       "pref": "千葉",
       "place": "大山千枚田",
@@ -1516,19 +1504,6 @@
       "checked": "2026-11-09"
     },
     {
-      "title": "さのあかり まちなか寺社の光",
-      "pref": "栃木",
-      "place": "朝日森天満宮",
-      "when": "11/14〜11/22",
-      "start": "2026-11-14",
-      "ends": "2026-11-22T20:00",
-      "free": true,
-      "note": "佐野市｜朝日森天満宮は16:00〜20:00。佐野厄よけ大師は11/14・15・20〜22",
-      "url": "https://www.city.sano.lg.jp/miryokuhasshin/event/29076.html",
-      "checked": "2026-11-09",
-      "opennote": "厄よけ大師の会場は11/14・15・20〜22のみ"
-    },
-    {
       "title": "志木駅東口駅前イルミネーション",
       "pref": "埼玉",
       "place": "志木駅",
@@ -1700,18 +1675,6 @@
       "checked": "2026-11-22"
     },
     {
-      "title": "第15回 世界キャラクターさみっとin羽生",
-      "pref": "埼玉",
-      "place": "羽生市役所",
-      "when": "11/21〜11/22",
-      "start": "2026-11-21",
-      "ends": "2026-11-22T15:00",
-      "free": true,
-      "note": "羽生市｜全国のご当地キャラが集まる。10:00〜15:00",
-      "url": "https://gotouchi-chara.jp/hanyu2026/",
-      "checked": "2026-11-17"
-    },
-    {
       "title": "KURKKU FIELDS 7TH ANNIVERSARY MARKET",
       "pref": "千葉",
       "place": "KURKKU FIELDS",
@@ -1724,30 +1687,6 @@
       "checked": "2026-11-17"
     },
     {
-      "title": "第20回 長沼コミュニティまつり",
-      "pref": "千葉",
-      "place": "千葉市長沼コミュニティセンター 千葉市稲毛区",
-      "when": "11/22",
-      "start": "2026-11-22",
-      "ends": "2026-11-22T15:00",
-      "free": true,
-      "note": "千葉市稲毛区｜入場無料。9:30〜15:00",
-      "url": "https://naganumacc.jp/",
-      "checked": "2026-11-17"
-    },
-    {
-      "title": "2026日本ローカルヒーロー祭",
-      "pref": "千葉",
-      "place": "フェスティバルウォーク蘇我",
-      "when": "11/21〜11/22",
-      "start": "2026-11-21",
-      "ends": "2026-11-22T18:00",
-      "free": false,
-      "note": "千葉市中央区｜21日はアリオ蘇我で観覧無料、22日は有料（大人前売1,500円・子ども500円）",
-      "url": "https://yatsutama.com/localherojp/",
-      "checked": "2026-11-17"
-    },
-    {
       "title": "第2回 常総新花火2026 X'mas",
       "pref": "茨城",
       "place": "鬼怒川堤防決壊の碑",
@@ -1757,18 +1696,6 @@
       "free": false,
       "note": "常総市｜若手花火師の選手権。全席有料、17:00〜",
       "url": "https://shin-hanabi.com/",
-      "checked": "2026-11-17"
-    },
-    {
-      "title": "第23回 土浦カレーフェスティバル",
-      "pref": "茨城",
-      "place": "川口運動公園 土浦市",
-      "when": "11/21〜11/22",
-      "start": "2026-11-21",
-      "ends": "2026-11-22T15:00",
-      "free": true,
-      "note": "土浦市｜入場無料。10:00〜15:00",
-      "url": "https://www.city.tsuchiura.lg.jp/kanko-bunka-sports/kanko-matsuri-event/news/page022212.html",
       "checked": "2026-11-17"
     },
     {
@@ -1880,30 +1807,6 @@
       "checked": "2026-11-18"
     },
     {
-      "title": "柏の葉街まるごとフェスティバル",
-      "pref": "千葉",
-      "place": "柏の葉キャンパス駅",
-      "when": "11/22",
-      "start": "2026-11-22",
-      "ends": "2026-11-22T18:00",
-      "free": true,
-      "note": "柏市｜駅周辺と柏の葉公園で街じゅうの催し。11:00〜18:00（一部16:00・19:00まで）",
-      "url": "https://www.city.kashiwa.lg.jp/hokubuseibi/kurashi/chiiki/event/kashiwanoha_marugoto_festival.html",
-      "checked": "2026-11-19"
-    },
-    {
-      "title": "第23回 黒潮よさこい祭り",
-      "pref": "千葉",
-      "place": "銚子市役所",
-      "when": "11/21〜22",
-      "start": "2026-11-21",
-      "ends": "2026-11-22T18:30",
-      "free": true,
-      "note": "銚子市｜11/21前夜祭（飯沼観音）、11/22本祭は9:30開会。観覧無料",
-      "url": "https://www.kuroyosa.com/",
-      "checked": "2026-11-19"
-    },
-    {
       "title": "狭山スキー場 2026-27シーズン",
       "pref": "埼玉",
       "place": "狭山スキー場",
@@ -1928,18 +1831,6 @@
       "checked": "2026-11-19"
     },
     {
-      "title": "活きな世界のグルメ横丁",
-      "pref": "群馬",
-      "place": "西小泉駅",
-      "when": "11/22",
-      "start": "2026-11-22",
-      "ends": "2026-11-22T16:00",
-      "free": true,
-      "note": "大泉町｜ブラジルなど世界の屋台が並ぶ、今年最後の回。11:00〜16:00",
-      "url": "https://www.oizumimachi-kankoukyoukai.jp/event/416",
-      "checked": "2026-11-19"
-    },
-    {
       "title": "竜神峡 紅葉まつり",
       "pref": "茨城",
       "place": "竜神大吊橋",
@@ -1949,18 +1840,6 @@
       "free": false,
       "note": "常陸太田市｜竜神大吊橋から谷の紅葉。8:30〜17:00、大人320円",
       "url": "https://ohtsuribashi.ryujinkyo.jp/",
-      "checked": "2026-11-20"
-    },
-    {
-      "title": "第14回ぐんまフランス祭2026",
-      "pref": "群馬",
-      "place": "群馬県庁",
-      "when": "11/20〜11/22",
-      "start": "2026-11-20",
-      "ends": "2026-11-22T17:00",
-      "free": false,
-      "note": "前橋市｜県庁1階県民ホール・県民広場にフランスの食と雑貨が並ぶ。10:00〜18:00（22日は17:00まで）",
-      "url": "https://www.fj-de-gunma.com/",
       "checked": "2026-11-20"
     },
     {
