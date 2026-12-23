@@ -832,6 +832,7 @@ def store_page(x, shell, near, nb=None):
     # 11/30 開いた後は「いつ開店？」で探されない（「めちゃスパ ららぽーと堺」が7日で153回出てクリック0）→ 開いた店は 店名＋館名＋営業時間 の題に
     _mall = (re.search(r"（([^（）]{2,20})）", x.get("pl") or "") or [None, ""])[1]
     if x["k"] != "close" and d <= TODAY:
+        _mall = area if _mall and re.sub(r"\s", "", _mall).replace("アーバンドック", "") in re.sub(r"\s", "", x["n"]) else _mall  # 12/23 店名に施設の名前が入った店で「ゴンチャ ららぽーと門真（ららぽーと門真）」とくり返さない
         title = f"{x['n']}（{_mall or area}）｜{dl}オープン・場所{'・営業時間' if x.get('tm') else ''}{'・期間限定' if x['k'] == 'pop' else ''}"[:70]
     desc = (f"{x['n']}は{when}。{x['pt']} 場所は{x['p']}{('・' + pl2) if pl2 else ''}。"
             f"{('営業時間は' + x['tm'].rstrip('。.') + '。') if x.get('tm') else ''}公式の発表と地図へすぐ行けます。")[:150]
@@ -1026,8 +1027,10 @@ def items_all():
         print("kaiten_fix.json を読めない", repr(_e))
     items = mclean_all(_raw)
     # 12/16 関東の外の店（会社の住所が東京で東京の区に化けた物）を落とす：data/kaiten_chiiki_out.json の names
-    _out = set(json.load(open(os.path.join(ROOT, "data", "kaiten_chiiki_out.json"), encoding="utf-8")).get("names", []))
-    items = [x for x in items if x.get("n") not in _out]
+    _outj = json.load(open(os.path.join(ROOT, "data", "kaiten_chiiki_out.json"), encoding="utf-8"))
+    _out = set(_outj.get("names", []))
+    _outd = {tuple(a) for a in _outj.get("items", [])}  # 12/23 名前と日付の両方で落とす（新しい店ではなく、料理や設備の名前が店名になっていた行）
+    items = [x for x in items if x.get("n") not in _out and (x.get("n"), x.get("d")) not in _outd]
     # 12/18 海外の店（niko and ... マレーシア初出店が東京の開店に）：一覧・1店ページ・v2 の全部で外す（下の _KAIGAI と同じ式）
     items = [x for x in items if not _KAIGAI_ALL.search((x.get("n") or "") + " " + (x.get("pt") or ""))]
     # 12/19 手本「開店にモデルハウス・展示場・スキー場の今季の営業開始が出ている」→ 店ではないので一覧・ホーム・1店ページの全部で外す
