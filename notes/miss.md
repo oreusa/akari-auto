@@ -1,4 +1,4 @@
-# 漏れの見張り（12/24 01:07 機械が調べた）
+# 漏れの見張り（12/24 03:07 機械が調べた）
 
 判定：× 6件
 
@@ -23,7 +23,7 @@
 - × リンク（重い以外）282件：載せる前に止めた物、載せる前に止めた物、載せる前に止めた物、載せる前に止めた物、載せる前に止めた物、載せる前に止めた物
 
 ## 機械（2）
-- × 機械 jougen が×（12/24 01:06）https://github.com/oreusa/akari-auto/actions/runs/51377066307
+- × 機械 jougen が×（12/24 03:05）https://github.com/oreusa/akari-auto/actions/runs/51402312917
 - × 機械 check（予定表の機械チェック） が×（12/23 23:09）https://github.com/oreusa/akari-auto/actions/runs/51352123840
 
 ## 売上（1）
