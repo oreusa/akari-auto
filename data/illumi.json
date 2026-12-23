@@ -2521,6 +2521,36 @@
       "venue": "JR片岡駅 西広場",
       "free": true,
       "url": "https://www.city.yaita.tochigi.jp/site/kankou/"
+    },
+    {
+      "pref": "東京",
+      "name": "三鷹駅北口イルミネーション",
+      "start": "2026-11-19",
+      "end": "2027-01-31",
+      "city": "武蔵野市",
+      "venue": "三鷹駅北口ロータリー",
+      "free": true,
+      "url": "https://www.musashino-shouren.com/event/illumi2026/"
+    },
+    {
+      "pref": "神奈川",
+      "name": "箱根ガラスの森美術館 クリスタル・イルミネーション",
+      "start": "2026-11-01",
+      "end": "2027-01-11",
+      "city": "箱根町",
+      "venue": "箱根ガラスの森美術館",
+      "free": false,
+      "url": "https://www.hakone-garasunomori.jp/garden/christmas/"
+    },
+    {
+      "pref": "埼玉",
+      "name": "ふかや花園駅ロータリー イルミネーション",
+      "start": "2026-12-01",
+      "end": "2027-01-28",
+      "city": "深谷市",
+      "venue": "秩父鉄道 ふかや花園駅",
+      "free": true,
+      "url": "https://fukaya-sci.net/%e3%82%a4%e3%83%ab%e3%83%9f%e3%83%8d%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3%e3%81%ae%e5%ae%9f%e6%96%bd%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/"
     }
   ]
 }
