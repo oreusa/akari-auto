@@ -267,6 +267,7 @@ def items():
         if len(live) >= 5 and u not in live: continue
         key = re.sub(r"\s+", "", t)
         if key in seen: continue
+        if _KY.mosu_sumi(t, TD): continue   # 12/23 申し込みが終わった催しは一覧に並べない（1件ページは残す）
         seen.add(key)
         it = {"t": t, "u": u, "p": p, "s": s or TD, "e": e, "a": x.get("place", ""), "v": x.get("place", ""), "k": kind(t, x.get("note", ""))}
         if x.get("free"): it["f"] = 1
