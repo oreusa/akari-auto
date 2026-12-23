@@ -2490,7 +2490,7 @@
  "https://kitain.net/information/annual-events/03-jan/": {
   "at": "2026-12-23",
   "ok": true,
-  "sec": 1.3,
+  "sec": 1.5,
   "why": ""
  },
  "https://kitte-museum.jp/2026/03/18/k20270106/": {
@@ -4448,7 +4448,7 @@
  "https://www.haramuseum.or.jp/jp/arc/exhibition/2275/": {
   "at": "2026-12-23",
   "ok": false,
-  "sec": 0.6,
+  "sec": 0.7,
   "why": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
  },
  "https://www.hgp.co.jp/karuizawa/plan/winter/": {
@@ -5422,7 +5422,7 @@
  "https://www.suntory.co.jp/sma/exhibition/2026_4/index.html": {
   "at": "2026-12-23",
   "ok": true,
-  "sec": 0.4,
+  "sec": 0.1,
   "why": "403"
  },
  "https://www.takaotozan.co.jp/info/detail.php?q=info6b1b37d31cbbc": {
@@ -5679,7 +5679,7 @@
  },
  "https://www.tokyodisneyresort.jp/treasure/newyear2027/tdl/": {
   "at": "2026-12-23",
-  "ok": false,
+  "ok": true,
   "sec": 15.3,
   "why": "The read operation timed out"
  },
