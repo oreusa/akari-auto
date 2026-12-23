@@ -114,8 +114,10 @@ def hatsuuri(path, region):
         _eigyo = bool(re.search(r"企画[^。]*(記載なし|確認できず|なし)|記載なし|確認できず", clean(fuku))) or bool(re.match(r"\s*(年始営業|年始初営業)", clean(hatsu)))
         # 12/23：元日の欄に「1/1・2休業、1/3 9:30〜19:00」と開く日と時刻があるのに、初売りの欄が「公式で確認」のままの店が多かった → 休みのすぐ後ろの日と時刻を「年始の営業」に出す
         if not hs and not re.search(r"\d", clean(hatsu)):
-            _ake = _aku(clean(ganjitsu))
-            if _ake: hs = _short(_ake); _eigyo = True; it["rows"][1][1] = _ake
+            _ake, _k = _aku(clean(ganjitsu))
+            if _ake:
+                _eigyo = "初売り" not in _ake; gj = {1: "元日 休み", 2: "元日・1/2 休み"}.get(_k, f"1/1〜{_k} 休み")  # 「1/2物販10:00〜」の店が「元日・1/2 休み」になっていた
+                _ake = re.sub(r"\s*初売り[・り]?\s*", " ", _ake).strip(); hs = _short(_ake); it["rows"][1][1] = _ake
         # 12/23 見回り：ハーバーセンター「初売り B1F業務スーパーは1/1〜3休業　元日 営業」＝館の中の1店の休みを初売りとして出していた → 日付で始まらない休みの文は初売りに出さない
         if re.match(r"\s*[^\d\s].*休", hs) and not re.search(r"\d:\d\d|から", hs): hs = ""
         if _eigyo: it["rows"][1][0] = "年始の営業"
@@ -157,10 +159,21 @@ def _short(t, n=26):
 
 
 def _aku(t):
-    """「1/1・2休業、1/3 9:30〜19:00（この売場）」→「1/3 9:30〜19:00」。元日から続く休みのすぐ後ろの日に時刻が書いてある時だけ（読めなければ空）"""
-    m = re.match(r"\s*(?:2027/)?(?:1/1|元日)(?:[・〜~、](?:1/)?(\d))?\s*(?:は)?(?:全館|店舗|店)?(?:は)?休(?:業|館|み)?[、。]\s*((?:2027/)?1/(\d)(?:[・〜](?:1/)?\d)?)\s*(?:は)?\s*(\d{1,2}:\d\d\s*[〜～–-]\s*\d{1,2}:\d\d)(?!\d)", t)
-    if not m or int(m.group(3)) != int(m.group(1) or 1) + 1: return ""  # 休みの次の日でなければ、間の日が分からないので出さない
-    return f"{m.group(2).replace('2027/', '')} {m.group(4)}"
+    """「1/1・2休業、1/3 9:30〜19:00（この売場）」→「1/3 9:30〜19:00」と休みの最後の日2、「1/1休業、1/2初売り11:00〜20:00」→「1/2 初売り11:00〜20:00」。
+    元日から続く休みのすぐ次の日に、時刻か「通常営業」が書いてある時だけ"""
+    t = t.strip(); k = 0
+    while True:  # 「1/1 休業、1/2 休業、…」「12/29〜1/3休業、…」と続く休みを読み進める
+        m = re.match(r"(?:12/\d+\s*[〜～]\s*)?(?:2027/)?(?:1/(\d)|元日)(?:[・〜～、](?:1/)?(\d))?\s*(?:は)?(?:全館|店舗|店|直営)?(?:は)?\s*休(?:業|館|み)?(?:（[^）]*）)?[、。]\s*", t)
+        if not m or int(m.group(1) or 1) > k + 1 and not t.startswith("12/"): break
+        k = int(m.group(2) or m.group(1) or 1); t = t[m.end():]
+    if not k: return "", 0
+    m = re.match(r"([^\d、。]{0,10}?)(?:2027/)?(1/(\d)(?:[・〜～](?:1/)?\d(?![\d:：]))?)\s*(?:は)?([^、。]{0,60})", t)
+    if not m or int(m.group(3)) != k + 1: return "", 0
+    a = re.sub(r"（[^）]*(?:）|$)", "", m.group(4)).strip()
+    if re.search(r"休|店別|店舗別|表|例外|異なる|一部", a) or not re.search(r"\d:\d\d|通常営業|から営業|から通常", a) or re.search(r"ガラポン|抽選|福袋|イベント", a): return "", 0
+    a = re.sub(r"で(?=初売り|$)", "", a)
+    if "初売り" in m.group(1) and "初売り" not in a: a = "初売り" + a
+    return (f"{m.group(2)} {a}" if not re.match("から|まで", a) else m.group(2) + a), k
 
 
 def _gan_jikan(t):
