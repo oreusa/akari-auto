@@ -1921,13 +1921,12 @@
     {
       "pref": "茨城",
       "name": "かわちイルミネーション",
-      "start": null,
-      "end": null,
+      "start": "2026-11-03",
+      "end": "2027-02-14",
       "city": "河内町",
       "venue": "かわち水と緑のふれあい公園",
-      "free": false,
-      "url": "https://kawachi-illumination.lanitech.jp/",
-      "last": "2025/11/2〜2026/2/15"
+      "free": true,
+      "url": "https://kawachi-illumination.lanitech.jp/"
     },
     {
       "pref": "茨城",
