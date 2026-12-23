@@ -63,6 +63,7 @@ def main(path):
             skip.append((name, f"量が読めない（{amt}）")); continue
         core = re.sub(r"（.*?）|\(.*?\)", "", name).strip()
         key = "x" + hashlib.sha1(core.encode("utf-8")).hexdigest()[:6]
+        if any(c["k"] == key for c in cur["cats"]): continue  # 12/23 月が題を直した種類（フック→マグネットフック）を、元の題でもう一度足していた
         cur["cats"].append({"k": key, "t": name, "nm": core[:12], "q": f"{core} {k[2]} まとめ買い".replace("  ", " "), "u": k[1], "kind": k[0],
                             "must": [core.split()[0]], "ng": list(NG_ALL), "day": f[0][:16], "from": f[1], "amt": amt, "urls": urls[:3], "on": True})
         have.add(norm(name))
