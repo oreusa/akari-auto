@@ -49,6 +49,20 @@ if DO in ('usage', 'status'):
             print('公開の記録', _p, x['created_on'][:19], ((x.get('deployment_trigger') or {}).get('metadata') or {}).get('commit_hash', '')[:8], st.get('name'), st.get('status'), str(st.get('started_on'))[:19])
         if DO == 'status': print('公開の回数', _p, month, sum(x['created_on'][:7] == month for x in rows))
 
+# 12/23 組み立てが25分より長く同じ所で動かない時（いつもは3〜4分）だけ、その1件を取りやめて次を進める。本番に出ている物・終わった物には触らない。
+if DO == 'tomari':
+    import datetime as _d
+    for _h, _p in MAP:
+        live = ((api(f'/accounts/{A}/pages/projects/{_p}').get('result') or {}).get('canonical_deployment') or {}).get('id')
+        for x in (api(f'/accounts/{A}/pages/projects/{_p}/deployments?per_page=25').get('result') or []):
+            st = x.get('latest_stage') or {}
+            if x['id'] == live or st.get('name') == 'queued' or st.get('status') != 'active' or not st.get('started_on'): continue
+            age = (_d.datetime.utcnow() - _d.datetime.strptime(st['started_on'][:19], '%Y-%m-%dT%H:%M:%S')).total_seconds() / 60
+            if age < 25: continue
+            r = api(f'/accounts/{A}/pages/projects/{_p}/deployments/{x["id"]}/cancel', 'POST')
+            print('止まった組み立てを取りやめる', _p, x['created_on'][:19], st['name'], f'{age:.0f}分', 'OK' if r.get('success') else err(r))
+    sys.exit(0)
+
 # 12/11 無料の上限（Worker＋Pages Functions 合わせて1日10万回）に当たっていないかを日ごとに数える。読むだけ。
 if DO == 'usage':
     import datetime
