@@ -456,6 +456,10 @@ def online_problems(fp):
     return out
 
 
+# 公式サイトが https を受け付けない所だけ（開いて確かめた物を1つずつ書く。12/24 成田市文化芸術センター）
+HTTP_ONLY = ("http://www.narita-bungei-skytown.jp/",)
+
+
 def store_problems():
     """集め係が足す data/page-goods.json と data/page-spots.json の形（10/27から足した物）。"""
     out = []
@@ -482,7 +486,7 @@ def store_problems():
             out.append(f"{where}：{'・'.join(miss)} が無い")
         if it.get("pref") and it["pref"] not in ("東京", "神奈川", "埼玉", "千葉", "茨城", "栃木", "群馬"):
             out.append(f"{where}：HPは関東だけ（pref は東京・神奈川・埼玉・千葉・茨城・栃木・群馬）")
-        if not str(it.get("url", "")).startswith("https://"):
+        if not str(it.get("url", "")).startswith(("https://",) + HTTP_ONLY):
             out.append(f"{where}：url は https の公式ページ")
     return out
 
