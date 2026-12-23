@@ -116,7 +116,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/meshiya_001-0010-001-spu1712"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "soda",
@@ -203,7 +203,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/petkan_1908795"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "rice",
@@ -221,7 +221,7 @@
           "price": 4710,
           "per": 471.0,
           "amt": "10kg",
-          "rc": 523,
+          "rc": 525,
           "av": 4.8,
           "shop": "天間ファーム 楽天市場店",
           "plain": "https://item.rakuten.co.jp/tenma-farm/10000002/",
@@ -320,7 +320,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/otentosun_0432008562004"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "tp",
@@ -422,7 +422,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/itoman_10150009"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "tea",
@@ -539,7 +539,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/drinkya_021-0132-147"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "coffee",
@@ -548,7 +548,7 @@
       "seen": 60,
       "read": 42,
       "ok": 18,
-      "avg": 353.4,
+      "avg": 339.0,
       "rmin": 50,
       "top": [
         {
@@ -656,7 +656,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/quickfactory_1396"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "detergent",
@@ -803,7 +803,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_x699692"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "softener",
@@ -920,16 +920,16 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/cosmebox_j4902135670171s6"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "shampoo",
       "title": "シャンプー（詰め替え）",
       "unit": "1L・1kg",
       "seen": 150,
-      "read": 32,
+      "read": 31,
       "ok": 4,
-      "avg": 2613.1,
+      "avg": 2541.4,
       "rmin": 100,
       "top": [
         {
@@ -1007,7 +1007,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/next1021_310042445"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "bodysoap",
@@ -1124,16 +1124,16 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/koyama-p_4902895016547-6"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "dish",
       "title": "食器用洗剤（詰め替え）",
       "unit": "1L・1kg",
       "seen": 171,
-      "read": 66,
+      "read": 68,
       "ok": 9,
-      "avg": 939.4,
+      "avg": 931.4,
       "rmin": 20,
       "top": [
         {
@@ -1199,7 +1199,7 @@
       ],
       "amazon": [],
       "yahoo": [],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "tissue",
@@ -1316,16 +1316,16 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/petkan_7176101"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "diaper",
       "title": "おむつ",
       "unit": "1枚",
       "seen": 120,
-      "read": 45,
-      "ok": 45,
-      "avg": 56.2,
+      "read": 41,
+      "ok": 41,
+      "avg": 59.9,
       "rmin": 0,
       "top": [
         {
@@ -1334,7 +1334,7 @@
           "price": 6920,
           "per": 25.4,
           "amt": "272枚",
-          "rc": 55,
+          "rc": 56,
           "av": 4.89,
           "shop": "ベイシア楽天市場店",
           "plain": "https://item.rakuten.co.jp/beisia/10126180/",
@@ -1389,18 +1389,18 @@
           "ship": ""
         },
         {
-          "name": "マミーポコ パンツ ドラえもん オムツ（6~13kg）144枚（48枚×3）［ケース品］",
-          "full": "【パンツ Mサイズ】マミーポコ パンツ ドラえもん オムツ（6~13kg）144枚（48枚×3）［ケース品］",
-          "price": 4493,
-          "per": 31.2,
-          "amt": "144枚",
+          "name": "マミーポコ パンツ ドラえもん オムツ（4~9kg）156枚（52枚×3）ケース品",
+          "full": "【パンツ Sサイズ】マミーポコ パンツ ドラえもん オムツ（4~9kg）156枚（52枚×3）ケース品",
+          "price": 5414,
+          "per": 34.7,
+          "amt": "156枚",
           "rc": 0,
           "av": 0.0,
-          "shop": "actonlineshop",
-          "plain": "https://item.rakuten.co.jp/actonlineshop/10025244/",
+          "shop": "Senses",
+          "plain": "https://item.rakuten.co.jp/senses/10030911/",
           "bd": "マミーポコ",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00uq9uo.m2lhfa3d.g00uq9uo.m2lhg7fc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Factonlineshop%2Facton2687cebc142b%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Factonlineshop%2Fi%2F10025244%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/actonlineshop/cabinet/onesell027/acton2687cebc142b_0.jpg?_ex=300x300",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00url3o.m2lhfea6.g00url3o.m2lhgf9c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsenses%2F20250812230014_20%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsenses%2Fi%2F10030911%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/senses/cabinet/r_2025080932/20250812230014_20_1.jpg?_ex=300x300",
           "ship": ""
         },
         {
@@ -1431,6 +1431,21 @@
           "bd": "ムーニー",
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00u8wjo.m2lhf18c.g00u8wjo.m2lhgf20/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fup-shop%2Fomutu-185%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fup-shop%2Fi%2F10001464%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
           "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/up-shop/cabinet/imgrc0189227409.jpg?_ex=300x300",
+          "ship": ""
+        },
+        {
+          "name": "マミーポコ ビッグ サンリオ マミーポコ サンリオ マミーポコ パンツ…",
+          "full": "マミーポコ ビッグ サンリオ マミーポコ サンリオ 【パンツ ビッグサイズ】マミーポコ パンツ サンリオキャラクターズデザイン オムツ（12~22kg）162枚（54枚×3）［ケース品］",
+          "price": 7393,
+          "per": 45.6,
+          "amt": "162枚",
+          "rc": 1,
+          "av": 5.0,
+          "shop": "花丸良品堂 楽天市場店",
+          "plain": "https://item.rakuten.co.jp/hanamaruryohin/10075183/",
+          "bd": "マミーポコ",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tvu9o.m2lhfdfd.g00tvu9o.m2lhgc42/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhanamaruryohin%2F20260708145926_240%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhanamaruryohin%2Fi%2F10075183%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/hanamaruryohin/cabinet/r_2026070838/20260708145926_240_1.jpg?_ex=300x300",
           "ship": ""
         },
         {
@@ -1508,14 +1523,14 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/unicharm-yp_100652"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "wipes",
       "title": "おしりふき",
       "unit": "1枚",
       "seen": 139,
-      "read": 46,
+      "read": 48,
       "ok": 14,
       "avg": 5.5,
       "rmin": 50,
@@ -1598,7 +1613,7 @@
       ],
       "amazon": [],
       "yahoo": [],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "trash",
@@ -1685,7 +1700,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/wagonsale_4974824122612-4"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "battery",
@@ -1802,7 +1817,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/goodmedia-wholesale_20151215-000010"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "mask",
@@ -1820,7 +1835,7 @@
           "price": 1551,
           "per": 15.5,
           "amt": "100枚",
-          "rc": 2392,
+          "rc": 2393,
           "av": 4.56,
           "shop": "アイリスオーヤマ公式 楽天市場店",
           "plain": "https://item.rakuten.co.jp/irisplaza-r/10134480/",
@@ -1919,16 +1934,16 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/takuhaibin_288368"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "pasta",
       "title": "パスタ",
       "unit": "1kg",
-      "seen": 128,
-      "read": 85,
+      "seen": 127,
+      "read": 84,
       "ok": 26,
-      "avg": 681.9,
+      "avg": 676.3,
       "rmin": 50,
       "top": [
         {
@@ -2036,7 +2051,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/petkan_9430302"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "beans",
@@ -2153,18 +2168,33 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/gourmetcoffee_0630-15a"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "dogfood",
       "title": "ドッグフード",
       "unit": "1kg",
       "seen": 60,
-      "read": 26,
+      "read": 25,
       "ok": 25,
-      "avg": 2321.2,
+      "avg": 2255.2,
       "rmin": 100,
       "top": [
+        {
+          "name": "愛犬元気 10kg ジャンボパック ビーフ・緑黄色野菜・小魚味 /…",
+          "full": "【即納在庫品】 愛犬元気 10kg ジャンボパック ビーフ・緑黄色野菜・小魚味 / ささみ・ビーフ・緑黄色野菜味 ユニ・チャーム 10キロ ドライフード ドックフード ユニチャーム 消化吸収のサポート 健康維持 ビタミン・ミネラル 歯・骨の健康維持 お腹の健康維持 食物繊維",
+          "price": 4191,
+          "per": 419.1,
+          "amt": "10kg",
+          "rc": 115,
+          "av": 4.83,
+          "shop": "ホームセンターバロー 楽天市場店",
+          "plain": "https://item.rakuten.co.jp/hcvalor-eshop/16877629/",
+          "bd": "ユニ・チャーム",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00t6oao.m2lhfba2.g00t6oao.m2lhgaa3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhcvalor-eshop%2Fmt-33-9000000006%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhcvalor-eshop%2Fi%2F16877629%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/hcvalor-eshop/cabinet/475uni/mt-33-9000000006.jpg?_ex=300x300",
+          "ship": ""
+        },
         {
           "name": "ドッグフード ライト 小粒 12kg ドッグフード サイエンスダイエット",
           "full": "【 サイエンス 】　ドッグフード ライト　小粒　【肥満傾向の成犬用】　12kg　ドッグフード サイエンスダイエット",
@@ -2224,21 +2254,6 @@
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00re8po.m2lhf639.g00re8po.m2lhgf1b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffamilypet%2F52902061%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffamilypet%2Fi%2F10001183%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
           "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/familypet/cabinet/asd/item/royalcanin/52902061.jpg?_ex=300x300",
           "ship": ""
-        },
-        {
-          "name": "正規品 ホリスティックレセピー シニア ラム＆ライス18．1kg…",
-          "full": "正規品　ホリスティックレセピー　シニア　ラム＆ライス18．1kg【中粒】【送料無料・同梱不可】【ドッグフード　ドライ　ブリーダー　大袋】　食物アレルギーの愛犬に配慮したフード。",
-          "price": 13982,
-          "per": 772.5,
-          "amt": "18.1kg",
-          "rc": 100,
-          "av": 4.67,
-          "shop": "ホヌ・ホヌ",
-          "plain": "https://item.rakuten.co.jp/comcon/10010601/",
-          "bd": "",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00pjrho.m2lhf02a.g00pjrho.m2lhge85/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcomcon%2F4516950110509%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcomcon%2Fi%2F10010601%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/comcon/cabinet/0220007/imgrc0071476704.jpg?_ex=300x300",
-          "ship": ""
         }
       ],
       "amazon": [],
@@ -2270,31 +2285,61 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/sweet-pet_91596840"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "catfood",
       "title": "キャットフード",
       "unit": "1kg",
-      "seen": 60,
-      "read": 25,
-      "ok": 24,
-      "avg": 1664.9,
+      "seen": 116,
+      "read": 56,
+      "ok": 39,
+      "avg": 1516.5,
       "rmin": 100,
       "top": [
         {
-          "name": "マースジャパン アイムス成猫用インドアキャット チキン5kg | 室内飼い キャットフード…",
-          "full": "【ポイント5倍！12/1 20:00-12/31迄】マースジャパン アイムス成猫用インドアキャット チキン5kg | 室内飼い キャットフード ドライフード 総合栄養食 健康維持 食いつき 大容量 お留守番 多頭飼い ストック",
-          "price": 4080,
-          "per": 816.0,
-          "amt": "5kg",
-          "rc": 50,
-          "av": 4.82,
-          "shop": "ベイシア楽天市場店",
-          "plain": "https://item.rakuten.co.jp/beisia/10034717/",
-          "bd": "アイムス",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00s0vmo.m2lhf5d9.g00s0vmo.m2lhge2f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeisia%2F4902397841678%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbeisia%2Fi%2F10034717%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/beisia/cabinet/10031801/4902397841678.jpg?_ex=300x300",
+          "name": "キャットフード サイエンスダイエット アダルト 1〜6歳 成猫用 チキン 2．8kg×4袋…",
+          "full": "キャットフード　サイエンスダイエット　アダルト　1〜6歳　成猫用　チキン　2．8kg×4袋　ヒルズ　猫　ドライ",
+          "price": 10922,
+          "per": 975.2,
+          "amt": "2.8kg×4",
+          "rc": 13,
+          "av": 5.0,
+          "shop": "charm 楽天市場店",
+          "plain": "https://item.rakuten.co.jp/chanet/10337948/",
+          "bd": "ヒルズ",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00pyjho.m2lhfd01.g00pyjho.m2lhg7fc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchanet%2F109807%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fchanet%2Fi%2F10337948%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/chanet/cabinet/1101/109807-1.jpg?_ex=300x300",
+          "ship": ""
+        },
+        {
+          "name": "サイエンスダイエット アダルト 成猫 猫用 1〜6歳 チキン 2.8kg(2.8kg)…",
+          "full": "サイエンスダイエット アダルト 成猫 猫用 1〜6歳 チキン 2.8kg(2.8kg)【hillsactiv-cat】【ヒルズ サイエンスダイエット】[キャットフード アダルト]",
+          "price": 3388,
+          "per": 1210.0,
+          "amt": "2.8kg",
+          "rc": 77,
+          "av": 4.77,
+          "shop": "ヒルズ ペットフード公式ショップ",
+          "plain": "https://item.rakuten.co.jp/hills-pet/10000177/",
+          "bd": "ヒルズ",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tbzmo.m2lhf6a0.g00tbzmo.m2lhg9e7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhills-pet%2F52742353609%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhills-pet%2Fi%2F10000177%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/hills-pet/cabinet/09/52742353609.jpg?_ex=300x300",
+          "ship": ""
+        },
+        {
+          "name": "サイエンスダイエット ライト 猫用 1〜6歳 チキン 2.8kg 成猫 肥満(2.8kg)…",
+          "full": "サイエンスダイエット ライト 猫用 1〜6歳 チキン 2.8kg 成猫 肥満(2.8kg)【dalc_sciencediet】【ヒルズ サイエンスダイエット】[キャットフード アダルト]",
+          "price": 3388,
+          "per": 1210.0,
+          "amt": "2.8kg",
+          "rc": 12,
+          "av": 4.0,
+          "shop": "楽天24",
+          "plain": "https://item.rakuten.co.jp/rakuten24/10322277/",
+          "bd": "ヒルズ",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.m2lhfd9e.g00r136o.m2lhge3b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2Fe381061h%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F10322277%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/002/52742354002.jpg?_ex=300x300",
           "ship": ""
         },
         {
@@ -2313,48 +2358,18 @@
           "ship": ""
         },
         {
-          "name": "ロイヤルカナン インドア プレミアムフード ドライ ドライフード 猫 室内で生活する成猫用…",
-          "full": "【LINE追加で最大2,000円OFF】ロイヤルカナン インドア プレミアムフード ドライ ドライフード 猫 室内で生活する成猫用 室内飼い 室内猫 猫フード インドアキャット キャットフード 10kg FHN 大容量 3182550706940 ≪正規品≫ 【rccf06】",
-          "price": 15656,
-          "per": 1565.6,
-          "amt": "10kg",
-          "rc": 748,
-          "av": 4.51,
-          "shop": "キャットランド",
-          "plain": "https://item.rakuten.co.jp/cat-land/10000608/",
-          "bd": "ロイヤルカナン",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qr6oo.m2lhfac7.g00qr6oo.m2lhg872/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcat-land%2F9214407%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcat-land%2Fi%2F10000608%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/cat-land/cabinet/logo/9214407.jpg?_ex=300x300",
-          "ship": ""
-        },
-        {
-          "name": "ロイヤルカナン 猫 インドア 室内で生活する成猫用 生後12ヵ月齢から7歳まで 10kg…",
-          "full": "ロイヤルカナン　猫　インドア　室内で生活する成猫用　生後12ヵ月齢から7歳まで　10kg　ジップ付（キャットフード　ドライ）　関東当日便",
-          "price": 15657,
-          "per": 1565.7,
-          "amt": "10kg",
-          "rc": 289,
-          "av": 4.61,
-          "shop": "charm 楽天市場店",
-          "plain": "https://item.rakuten.co.jp/chanet/10136355/",
-          "bd": "ロイヤルカナン",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00pyjho.m2lhfd01.g00pyjho.m2lhg7fc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchanet%2F75320%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fchanet%2Fi%2F10136355%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/chanet/cabinet/753/75320-1.jpg?_ex=300x300",
-          "ship": ""
-        },
-        {
-          "name": "ロイヤルカナン FHN インドア 室内で生活する成猫用 2kg (52905077)…",
-          "full": "ロイヤルカナン FHN インドア 室内で生活する成猫用 2kg (52905077) ※お一人様5個まで [猫 キャット ドライフード]【送料無料】北海道・沖縄・離島は除く",
-          "price": 3630,
-          "per": 1815.0,
-          "amt": "2kg",
-          "rc": 80,
-          "av": 4.84,
-          "shop": "ペットファミリー",
-          "plain": "https://item.rakuten.co.jp/familypet/10001222/",
-          "bd": "ロイヤルカナン",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00re8po.m2lhf639.g00re8po.m2lhgf1b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffamilypet%2F52905077%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffamilypet%2Fi%2F10001222%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/familypet/cabinet/asd/item/royalcanin/3182550704625.jpg?_ex=300x300",
+          "name": "猫用 サイエンスダイエット 1.4kg キャットフード ドライ 子猫 キトン 成猫…",
+          "full": "≪ポイント5倍★24日10時まで≫ヒルズ 猫用 サイエンスダイエット 1.4kg キャットフード ドライ 子猫 キトン 成猫 アダルト 高齢猫 シニア 肥満傾向 体重管理 ライト チキン まぐろ 猫 総合栄養食",
+          "price": 2030,
+          "per": 1450.0,
+          "amt": "1.4kg",
+          "rc": 14,
+          "av": 4.29,
+          "shop": "Pet館〜ペット館〜",
+          "plain": "https://item.rakuten.co.jp/dog-kan/10196545/",
+          "bd": "ヒルズ",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00pr3zo.m2lhf6dd.g00pr3zo.m2lhg773/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdog-kan%2F7262104%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdog-kan%2Fi%2F10196545%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/dog-kan/cabinet/hills/7262104main.jpg?_ex=300x300",
           "ship": ""
         }
       ],
@@ -2387,7 +2402,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/chanet_75320"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "mugicha",
@@ -2504,7 +2519,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/felicity-y_suf0072"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "sports",
@@ -2621,7 +2636,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/likaman_913204-24"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "cola",
@@ -2696,7 +2711,7 @@
       ],
       "amazon": [],
       "yahoo": [],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "vjuice",
@@ -2813,7 +2828,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/felicity-02_kag0018"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "soymilk",
@@ -2930,7 +2945,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/felicity-02_fuk0004-2"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "noodle",
@@ -3019,33 +3034,18 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/siasunet_sc-sk-inaud600-y1"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "oatmeal",
       "title": "オートミール",
       "unit": "1kg",
       "seen": 128,
-      "read": 67,
-      "ok": 6,
-      "avg": 1545.6,
+      "read": 70,
+      "ok": 4,
+      "avg": 1659.7,
       "rmin": 20,
       "top": [
-        {
-          "name": "ケロッグ オートミール(800g*6袋セット)",
-          "full": "ケロッグ オートミール(800g*6袋セット)【ケロッグ】",
-          "price": 4860,
-          "per": 1012.5,
-          "amt": "800g×6",
-          "rc": 29,
-          "av": 4.62,
-          "shop": "楽天24",
-          "plain": "https://item.rakuten.co.jp/rakuten24/11110966/",
-          "bd": "ケロッグ",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.m2lhfd9e.g00r136o.m2lhge3b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F532377%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11110966%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/377/532377.jpg?_ex=300x300",
-          "ship": ""
-        },
         {
           "name": "クエーカー オールドファッション オートミール 1.2kg 2個 QUAKER オーツ麦…",
           "full": "【大感謝祭 最大2000円OFF】 クエーカー オールドファッション オートミール 1.2kg 2個 QUAKER オーツ麦 えん麦 燕麦 大容量 オーストラリア産 穀物100% シリアル フレーク 全粒 シリアル 輸入菓子 ランキング ポイント消化 福袋 送料無料",
@@ -3121,7 +3121,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/tucano_4532416700022-sm"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "nuts",
@@ -3238,7 +3238,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/treemark2_al-sure-001"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "instcoffee",
@@ -3310,7 +3310,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/takaomarket_dc10080"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "sugar",
@@ -3319,7 +3319,7 @@
       "seen": 60,
       "read": 54,
       "ok": 5,
-      "avg": 681.3,
+      "avg": 675.1,
       "rmin": 20,
       "top": [
         {
@@ -3354,7 +3354,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/hokubei-shop_34102o"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "soy",
@@ -3363,7 +3363,7 @@
       "seen": 145,
       "read": 44,
       "ok": 8,
-      "avg": 1184.2,
+      "avg": 1145.8,
       "rmin": 20,
       "top": [
         {
@@ -3471,7 +3471,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/maruya_nami6"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "bleach",
@@ -3480,7 +3480,7 @@
       "seen": 127,
       "read": 75,
       "ok": 11,
-      "avg": 984.6,
+      "avg": 1011.4,
       "rmin": 20,
       "top": [
         {
@@ -3575,7 +3575,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/irisplaza_9957657"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "toiletclean",
@@ -3665,7 +3665,7 @@
       ],
       "amazon": [],
       "yahoo": [],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "alcohol",
@@ -3782,7 +3782,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/kenko-depart_920061"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "conditioner",
@@ -3791,7 +3791,7 @@
       "seen": 148,
       "read": 48,
       "ok": 2,
-      "avg": 2083.5,
+      "avg": 2038.1,
       "rmin": 20,
       "top": [
         {
@@ -3854,7 +3854,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/santelabo_r0310048"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "handsoap",
@@ -3971,16 +3971,16 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/butterflyeffectllc_348-3"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "mouthwash",
       "title": "マウスウォッシュ",
       "unit": "1L・1kg",
       "seen": 60,
-      "read": 45,
+      "read": 44,
       "ok": 4,
-      "avg": 1270.7,
+      "avg": 1360.0,
       "rmin": 20,
       "top": [
         {
@@ -4043,16 +4043,16 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/liroha-store_4901730180740"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "toothpaste",
       "title": "歯みがき粉",
       "unit": "1kg",
       "seen": 90,
-      "read": 15,
+      "read": 17,
       "ok": 2,
-      "avg": 5506.1,
+      "avg": 4859.4,
       "rmin": 20,
       "top": [
         {
@@ -4100,7 +4100,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/aoyama-market-store_2578-010951"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "toothbrush",
@@ -4217,14 +4217,14 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/hanico_4184073set"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "menbou",
       "title": "綿棒",
       "unit": "1本",
-      "seen": 148,
-      "read": 8,
+      "seen": 147,
+      "read": 9,
       "ok": 1,
       "avg": 1.8,
       "rmin": 20,
@@ -4247,16 +4247,16 @@
       ],
       "amazon": [],
       "yahoo": [],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "napkin",
       "title": "生理用ナプキン",
       "unit": "1枚",
       "seen": 128,
-      "read": 30,
+      "read": 26,
       "ok": 1,
-      "avg": 42.2,
+      "avg": 40.9,
       "rmin": 20,
       "top": [
         {
@@ -4277,7 +4277,7 @@
       ],
       "amazon": [],
       "yahoo": [],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "adultdiaper",
@@ -4394,7 +4394,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/sundrugec_4987603358539x3"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "wettissue",
@@ -4511,7 +4511,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/wagonsale_4962035613449-30"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "trash70",
@@ -4598,16 +4598,16 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/tanomail_4666783"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "freezer",
       "title": "保存袋（フリーザーバッグ）",
       "unit": "1枚",
       "seen": 104,
-      "read": 34,
+      "read": 35,
       "ok": 5,
-      "avg": 32.7,
+      "avg": 31.2,
       "rmin": 20,
       "top": [
         {
@@ -4643,16 +4643,16 @@
       ],
       "amazon": [],
       "yahoo": [],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "gloves",
       "title": "使い捨て手袋",
       "unit": "1枚",
       "seen": 149,
-      "read": 65,
+      "read": 64,
       "ok": 5,
-      "avg": 12.5,
+      "avg": 13.0,
       "rmin": 20,
       "top": [
         {
@@ -4730,16 +4730,16 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/irisplaza_106462f"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "kairo",
       "title": "使い捨てカイロ",
       "unit": "1個",
       "seen": 60,
-      "read": 29,
+      "read": 27,
       "ok": 1,
-      "avg": 48.5,
+      "avg": 52.1,
       "rmin": 20,
       "top": [
         {
@@ -4760,16 +4760,16 @@
       ],
       "amazon": [],
       "yahoo": [],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "battery4",
       "title": "乾電池（単4）",
       "unit": "1本",
       "seen": 132,
-      "read": 32,
+      "read": 33,
       "ok": 27,
-      "avg": 83.7,
+      "avg": 87.4,
       "rmin": 20,
       "top": [
         {
@@ -4877,7 +4877,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/lightingworld_la-t4-4"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "catlitter",
@@ -4994,7 +4994,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/kilat_9p3458"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "petsheet",
@@ -5003,7 +5003,7 @@
       "seen": 138,
       "read": 19,
       "ok": 9,
-      "avg": 22.6,
+      "avg": 21.6,
       "rmin": 20,
       "top": [
         {
@@ -5111,16 +5111,16 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/wannyan_m1896988"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "powdermilk",
       "title": "粉ミルク",
       "unit": "1kg",
       "seen": 129,
-      "read": 10,
+      "read": 11,
       "ok": 3,
-      "avg": 4432.2,
+      "avg": 4301.1,
       "rmin": 20,
       "top": [
         {
@@ -5185,16 +5185,16 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/rd-lohaco_j304513"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "sesameoil",
       "title": "ごま油",
       "unit": "1L・1kg",
       "seen": 75,
-      "read": 33,
+      "read": 32,
       "ok": 7,
-      "avg": 1885.4,
+      "avg": 1884.1,
       "rmin": 20,
       "top": [
         {
@@ -5275,16 +5275,16 @@
       ],
       "amazon": [],
       "yahoo": [],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "olive",
       "title": "オリーブオイル",
       "unit": "1L・1kg",
       "seen": 122,
-      "read": 62,
+      "read": 60,
       "ok": 2,
-      "avg": 2996.0,
+      "avg": 3003.3,
       "rmin": 20,
       "top": [
         {
@@ -5347,16 +5347,16 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/kilat_sy4447"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "vinegar",
       "title": "お酢",
       "unit": "1L・1kg",
-      "seen": 110,
-      "read": 51,
+      "seen": 112,
+      "read": 54,
       "ok": 2,
-      "avg": 820.6,
+      "avg": 830.2,
       "rmin": 20,
       "top": [
         {
@@ -5392,16 +5392,16 @@
       ],
       "amazon": [],
       "yahoo": [],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "mirin",
       "title": "みりん",
       "unit": "1L・1kg",
-      "seen": 133,
-      "read": 68,
+      "seen": 132,
+      "read": 66,
       "ok": 3,
-      "avg": 1176.5,
+      "avg": 1185.3,
       "rmin": 20,
       "top": [
         {
@@ -5451,16 +5451,16 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/tokyo-syusui_8018608003"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "mayo",
       "title": "マヨネーズ",
       "unit": "1kg",
       "seen": 60,
-      "read": 39,
+      "read": 36,
       "ok": 4,
-      "avg": 1417.3,
+      "avg": 1348.9,
       "rmin": 20,
       "top": [
         {
@@ -5525,7 +5525,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/goyougura-okawa_4901577053986-10"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "miso",
@@ -5534,7 +5534,7 @@
       "seen": 150,
       "read": 23,
       "ok": 6,
-      "avg": 1056.6,
+      "avg": 1050.1,
       "rmin": 20,
       "top": [
         {
@@ -5642,16 +5642,16 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/geki-niku_miso-hormone500gx2"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "dishwasher",
       "title": "食洗機用洗剤",
       "unit": "1L・1kg",
       "seen": 60,
-      "read": 35,
+      "read": 36,
       "ok": 1,
-      "avg": 1443.1,
+      "avg": 1492.0,
       "rmin": 20,
       "top": [
         {
@@ -5671,31 +5671,17 @@
         }
       ],
       "amazon": [],
-      "yahoo": [
-        {
-          "name": "業務用食器洗浄機用洗剤 [クックルSK 20Kg]",
-          "full": "業務用食器洗浄機用洗剤 [クックルSK 20Kg]",
-          "price": 4378,
-          "per": 218.9,
-          "amt": "20kg",
-          "rc": 23,
-          "av": 4.3,
-          "shop": "厨房機器キッチンキング",
-          "bd": "",
-          "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3786665&pid=892753201&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkitchenking%2Fsk202003.html",
-          "img": "https://item-shopping.c.yimg.jp/i/g/kitchenking_sk202003"
-        }
-      ],
-      "at": "2026-12-23 17:13"
+      "yahoo": [],
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "kbleach",
       "title": "キッチン用漂白剤",
       "unit": "1L・1kg",
       "seen": 147,
-      "read": 74,
+      "read": 71,
       "ok": 3,
-      "avg": 527.3,
+      "avg": 547.9,
       "rmin": 20,
       "top": [
         {
@@ -5746,16 +5732,16 @@
       ],
       "amazon": [],
       "yahoo": [],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "wrap",
       "title": "食品用ラップ",
       "unit": "100m",
       "seen": 121,
-      "read": 39,
+      "read": 40,
       "ok": 1,
-      "avg": 1280.6,
+      "avg": 1267.2,
       "rmin": 20,
       "top": [
         {
@@ -5776,7 +5762,7 @@
       ],
       "amazon": [],
       "yahoo": [],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "papercup",
@@ -5785,7 +5771,7 @@
       "seen": 99,
       "read": 50,
       "ok": 8,
-      "avg": 10.7,
+      "avg": 11.6,
       "rmin": 20,
       "top": [
         {
@@ -5878,16 +5864,16 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/e-miyaco_2017851"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "paperplate",
       "title": "紙皿",
       "unit": "1枚",
       "seen": 150,
-      "read": 83,
+      "read": 85,
       "ok": 4,
-      "avg": 33.2,
+      "avg": 32.3,
       "rmin": 20,
       "top": [
         {
@@ -5908,16 +5894,16 @@
       ],
       "amazon": [],
       "yahoo": [],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "powderdet",
       "title": "粉末の洗濯洗剤",
       "unit": "1kg",
       "seen": 121,
-      "read": 43,
+      "read": 44,
       "ok": 2,
-      "avg": 947.9,
+      "avg": 941.5,
       "rmin": 20,
       "top": [
         {
@@ -5965,16 +5951,16 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/sudareyosizu_10054695"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "gelball",
       "title": "洗剤ジェルボール",
       "unit": "1個",
-      "seen": 71,
-      "read": 26,
+      "seen": 72,
+      "read": 25,
       "ok": 3,
-      "avg": 43.1,
+      "avg": 43.5,
       "rmin": 20,
       "top": [
         {
@@ -6052,16 +6038,16 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/tokimekiya777_cos02232"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "bathclean",
       "title": "お風呂用洗剤（詰め替え）",
       "unit": "1L・1kg",
       "seen": 60,
-      "read": 24,
+      "read": 23,
       "ok": 1,
-      "avg": 1348.7,
+      "avg": 1398.9,
       "rmin": 20,
       "top": [
         {
@@ -6082,16 +6068,16 @@
       ],
       "amazon": [],
       "yahoo": [],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "fabreeze",
       "title": "布の消臭スプレー（詰め替え）",
       "unit": "1L・1kg",
       "seen": 103,
-      "read": 46,
+      "read": 47,
       "ok": 2,
-      "avg": 1780.4,
+      "avg": 1738.3,
       "rmin": 20,
       "top": [
         {
@@ -6127,16 +6113,16 @@
       ],
       "amazon": [],
       "yahoo": [],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "jusou",
       "title": "重曹",
       "unit": "1kg",
       "seen": 149,
-      "read": 39,
+      "read": 38,
       "ok": 2,
-      "avg": 686.0,
+      "avg": 663.5,
       "rmin": 20,
       "top": [
         {
@@ -6199,16 +6185,16 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/ns-manin_0009"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "citric",
       "title": "クエン酸",
       "unit": "1kg",
-      "seen": 140,
-      "read": 39,
+      "seen": 141,
+      "read": 38,
       "ok": 9,
-      "avg": 2487.8,
+      "avg": 2536.7,
       "rmin": 20,
       "top": [
         {
@@ -6288,16 +6274,16 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/nichiga_kuensan-s-1000m"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "floorsheet",
       "title": "フローリングワイパーのシート",
       "unit": "1枚",
-      "seen": 96,
+      "seen": 97,
       "read": 33,
       "ok": 3,
-      "avg": 23.7,
+      "avg": 24.2,
       "rmin": 20,
       "top": [
         {
@@ -6360,7 +6346,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/wagonsale_4957434002857-30"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "copypaper",
@@ -6477,16 +6463,16 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/officetrust_014000"
         }
       ],
-      "at": "2026-12-23 16:20"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "floss",
       "title": "デンタルフロス",
       "unit": "1本",
       "seen": 148,
-      "read": 52,
+      "read": 50,
       "ok": 13,
-      "avg": 24.3,
+      "avg": 23.2,
       "rmin": 20,
       "top": [
         {
@@ -6594,7 +6580,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/kurasio-en_lion-flo-5"
         }
       ],
-      "at": "2026-12-23 16:20"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "interdental",
@@ -6669,7 +6655,7 @@
       ],
       "amazon": [],
       "yahoo": [],
-      "at": "2026-12-23 16:20"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "contactsol",
@@ -6759,7 +6745,7 @@
       ],
       "amazon": [],
       "yahoo": [],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "longmilk",
@@ -6831,7 +6817,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/murakami-ya_md11103-2"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "amazake",
@@ -6948,7 +6934,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/shikokuumaimonya_555-957590-006"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "cupnoodle",
@@ -7020,7 +7006,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/cupmenshop_10002701"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "dogtreat",
@@ -7065,16 +7051,16 @@
       ],
       "amazon": [],
       "yahoo": [],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "churu",
       "title": "ちゅ〜る（猫のおやつ）",
       "unit": "1本",
       "seen": 90,
-      "read": 63,
+      "read": 58,
       "ok": 20,
-      "avg": 68.3,
+      "avg": 67.6,
       "rmin": 20,
       "top": [
         {
@@ -7155,16 +7141,16 @@
       ],
       "amazon": [],
       "yahoo": [],
-      "at": "2026-12-23 16:20"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "x80d883",
       "title": "食器洗いスポンジ",
       "unit": "1個",
       "seen": 60,
-      "read": 28,
+      "read": 26,
       "ok": 2,
-      "avg": 322.2,
+      "avg": 325.3,
       "rmin": 20,
       "top": [
         {
@@ -7214,7 +7200,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/galleries_10441001-4"
         }
       ],
-      "at": "2026-12-23 16:20"
+      "at": "2026-12-23 17:38"
     },
     {
       "key": "xeee695",
@@ -7361,16 +7347,16 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/hitsumi_0034"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 16:51"
     },
     {
       "key": "x0f432a",
       "title": "衣類ハンガー",
       "unit": "1本",
       "seen": 60,
-      "read": 32,
+      "read": 31,
       "ok": 4,
-      "avg": 164.6,
+      "avg": 171.0,
       "rmin": 20,
       "top": [
         {
@@ -7405,7 +7391,7 @@
           "img": "https://item-shopping.c.yimg.jp/i/g/tamatoshi_4061050-4"
         }
       ],
-      "at": "2026-12-23 17:13"
+      "at": "2026-12-23 16:51"
     }
   ]
 }

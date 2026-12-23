@@ -23665,8 +23665,8 @@
     "v": 2,
     "t": "2026-12-23",
     "ll": [
-      35.9117,
-      139.49201
+      35.91142,
+      139.49176
     ],
     "w": 1,
     "h": [
@@ -23681,7 +23681,7 @@
       {
         "n": "川越東武ホテル",
         "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178703",
-        "km": 1.2,
+        "km": 1.1,
         "r": 4.41,
         "rc": 1192,
         "min": 4000
@@ -23693,6 +23693,41 @@
         "r": 4.32,
         "rc": 806,
         "min": 5790
+      }
+    ]
+  },
+  "法華経の美術つくるとは、願うこと（サントリー美術館）": {
+    "v": 2,
+    "t": "2026-12-23",
+    "ll": [
+      35.66643,
+      139.73046
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "MIMARU東京 赤坂",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D166096",
+        "km": 0.4,
+        "r": 5.0,
+        "rc": 18,
+        "min": 10615
+      },
+      {
+        "n": "三井ガーデンホテル六本木プレミア",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177558",
+        "km": 0.7,
+        "r": 4.57,
+        "rc": 194,
+        "min": 9555
+      },
+      {
+        "n": "ザ・リッツ・カールトン東京",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D64045",
+        "km": 0.1,
+        "r": 4.55,
+        "rc": 119,
+        "min": 55294
       }
     ]
   }
