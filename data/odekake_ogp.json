@@ -4175,6 +4175,10 @@
 "site": "SOMPO美術館",
 "tried": "2026-12-23"
 },
+"https://www.suntory.co.jp/sma/exhibition/2026_4/index.html": {
+"err": "HTTP Error 403: Forbidden",
+"tried": "2026-12-23"
+},
 "https://www.takaotozan.co.jp/info/detail.php?q=info6b1b37d31cbbc": {
 "desc": "",
 "img": "",
