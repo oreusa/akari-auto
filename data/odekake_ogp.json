@@ -1,4 +1,10 @@
 {
+"http://www.narita-bungei-skytown.jp/": {
+"desc": "このWebサイトは成田市文化芸術センターが運営する公式Webサイトです。",
+"img": "",
+"site": "成田市文化芸術センター なごみの米屋 スカイタウンホール/な",
+"tried": "2026-12-23"
+},
 "http://www.yumeooka.org/": {
 "desc": "上大岡駅は、1日の乗降客27万人余・市内第3位のターミナル拠点として横浜市の総合計画「ゆめはま2010プラン」において副都心のひとつと位置付けられています。 上大岡駅再開発事業は、副都心18haのまちづくりの第1段階として整備されたもので上大岡の新しいランドマークとなる大規模総合ビル「ゆめおおおか」として誕生しました。 その「ゆめおおおか」は、商業・業務・公共施設などを集積し、様々な機能が友好的に結びついたひとにやさしい\"まち\"として形成されています。 「ゆめおおおか」の名称は広く一般に公募し、1万1千通の中から決定いたしました。 名前の由来は、生まれ変わる上大岡にふさわしく「夢」が広がり、大",
 "img": "",
@@ -371,6 +377,12 @@
 "site": "GREEN SPRINGS（グリーンスプリングス）",
 "tried": "2026-12-22"
 },
+"https://grekisi.pref.gunma.jp/children/workshop/": {
+"desc": "",
+"img": "",
+"site": "grekisi.pref.gunma.jp",
+"tried": "2026-12-23"
+},
 "https://gunma-kodomonokuni.jp/xo_event/%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88%E3%81%A0%E3%82%8B%E3%81%BE%E4%BD%9C%E3%82%8A-2/": {
 "desc": "日程：1月10日（日） 時間：13:00~15:00（受付12:50~） 受付：エントランス広場 定員：先着25名 対象：5歳~小学生（小2以下は要保護者） 参加費：無料 内容：千成ひょうたんを使ってだるまを作ろう",
 "img": "https://gunma-kodomonokuni.jp/info/wp-content/uploads/2025/12/daruma.png",
@@ -418,6 +430,10 @@
 "img": "https://gunma-kodomonokuni.jp/info/wp-content/uploads/2021/12/img_minomusi.jpg",
 "site": "ぐんまこどもの国[群馬県立金山総合公園]",
 "tried": "2026-12-22"
+},
+"https://gunma-kodomonokuni.jp/xo_event/自然と遊ぼう！-19/": {
+"err": "'ascii' codec can't encode characters in position 14-20: ordinal not in range(12",
+"tried": "2026-12-23"
 },
 "https://h2ymensk.autosns.app/cp/kz5OsGUQ2E": {
 "desc": "",
@@ -1987,6 +2003,12 @@
 "site": "船橋市ホームページ",
 "tried": "2026-12-23"
 },
+"https://www.city.funabashi.lg.jp/funakkonavi/event/8180/8779/05/p128856.html": {
+"desc": "船橋市の子育て応援・情報サイト",
+"img": "https://www.city.funabashi.lg.jp/share/imgs/main-ogimg.png",
+"site": "船橋市ホームページ",
+"tried": "2026-12-23"
+},
 "https://www.city.funabashi.lg.jp/kurashi/shoubou/001/p121321.html": {
 "desc": "",
 "img": "",
@@ -2466,6 +2488,12 @@
 "site": "立川市",
 "tried": "2026-12-22"
 },
+"https://www.city.takasaki.gunma.jp/uploaded/attachment/45617.pdf#page=1": {
+"desc": "",
+"img": "",
+"site": "city.takasaki.gunma.jp",
+"tried": "2026-12-23"
+},
 "https://www.city.tochigi.lg.jp/site/museum-tcam/92628.html": {
 "desc": "",
 "img": "",
@@ -2590,6 +2618,12 @@
 "desc": "横須賀の観光・イベント情報サイトです。季節の開花情報から旬のスポット、米軍基地や自衛隊施設の開放イベントまで、ヨコスカがめいっぱい詰まっています.",
 "img": "https://www.cocoyoko.net/global-image/page/3728-ogp-20220314135337.png",
 "site": "横須賀市観光情報",
+"tried": "2026-12-23"
+},
+"https://www.cucina-oggi.com/news/2027%E5%B9%B4oggi%E3%83%90%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%A4%E3%83%B3%E5%82%AC%E4%BA%8B%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/": {
+"desc": "いつも当店をご利用いただき誠にありがとうございます。 バレンタイン期間中、催事店舗を出店いたします。※バレンタイン商品は1月21日(木)から順次販売を予定しております。商品の詳細は【こちら】 お近くにお越しの際には、ぜひ...",
+"img": "",
+"site": "オッジ（OGGI） 記憶に残る、大人のためのショコラ。",
 "tried": "2026-12-23"
 },
 "https://www.culture.city.taito.lg.jp/ja/news/43676": {
@@ -3911,6 +3945,10 @@
 "site": "狭山スキー場",
 "tried": "2026-12-05"
 },
+"https://www.seaparadise.co.jp/": {
+"err": "HTTP Error 403: Forbidden",
+"tried": "2026-12-23"
+},
 "https://www.seibu-green.co.jp/wako-jurin/": {
 "desc": "和光樹林公園は「キャンプ朝霞基地」の跡地の一部で、芝生広場や遊具、樹林地などが整備されています。新座緑道は、快適な歩行者空間を確保すると共に、災害時には住民の避難路となる480メートルの遊歩道です。",
 "img": "https://www.seibu-green.co.jp/wako-jurin//files/og-image.jpg",
@@ -3939,6 +3977,12 @@
 "desc": "世田谷文学館 2026年10月3日（土）〜2027年2月7日（日）",
 "img": "https://www.setabun.or.jp/wp/wp-content/uploads/20261003_yamazakimari_ogp.jpg",
 "site": "世田谷文学館 - 文学を体験する空間",
+"tried": "2026-12-23"
+},
+"https://www.setagayaartmuseum.or.jp/exhibition/special/detail.php?id=sp00232": {
+"desc": "2023年に開催した「わたしたちは生きている！ セタビの森の動物たち」展、2025年に開催した「緑の惑星 セタビの森の植物たち」展に続く、当館コレクションによる展覧会「セタビの森シリーズ」第3弾。今回は「人間」をテーマとした展覧会です。美術を通じ、なぜ人は生き、ものを創るのか？―人とは何か、わたしとは何か？を改めて考え、特に、子どもたちに向けて、自分らしく生きることを伝える機会になればと思います。",
+"img": "https://www.setagayaartmuseum.or.jp/assets/exhibition/images/sp_upld01172_c.jpg",
+"site": "世田谷美術館 SETAGAYA ART MUSEUM",
 "tried": "2026-12-23"
 },
 "https://www.shibuya-scramble-square.com/sky/sparkling_view": {
