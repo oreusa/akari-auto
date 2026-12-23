@@ -1,31 +1,31 @@
-2026-12-23T08:05Z
+2026-12-23T08:29Z
 ・関東の本番：canonical 外 0・noindex 3026枚・サイトマップ 1481枚
 ○ 穴さがし：0（全ページ・開店のデータ・本番読み）
 ？ 変さがし：まだ見ていない候補 13種類（関西 0・関東 13・本番で読んだ物 0）→ python3 tools/allcheck/hen.py で見て、穴なら直す＋ana.py に1行／穴でなければ hen_ok.txt に1行
-？ 変（関東）かっこの片割れ：o/* に 16か所（例 o/5d40de7e.html「駐車場あり（棚田下」）
-？ 変（関東）かっこの片割れ：hatsuuri/* に 12か所（例 hatsuuri/e4898f.html「酒々井プレミアム・アウトレットは、千葉県の初売り・福袋です。日にちは1/1から（〜1/3 NEW YEAR SALE（時間は公式）。福袋は店」）
-？ 変（関東）かっこの片割れ：shin/_old/hatsuuri/* に 10か所（例 shin/_old/hatsuuri/d47a17.html「予約締切 12/20 23:59・オンライン予約・店頭受取（浅草梅園 あんみつ福袋に限る」）
-？ 変（関東）かっこの片割れ：nenmatsu/* に 6か所（例 nenmatsu/555003.html「ごみ 年末の最後の収集と年始のはじめは地区で違う（今年の日付は市の広報12月号」）
-？ 変（関東）かっこの片割れ：shin/_old/o/* に 5か所（例 shin/_old/o/5d40de7e.html「駐車場あり（棚田下」）
+？ 変（関東）かっこの片割れ：o/* に 16か所（例 o/3c6bdb77.html「温泉群馬GUNMA桐生自然観察の森（駐車場集…」）
+？ 変（関東）かっこの片割れ：hatsuuri/* に 12か所（例 hatsuuri/c5b45c.html「ふかや花園プレミアム・アウトレットは、埼玉県の初売り・福袋です。日にちは1/1から（〜1/3 NEW YEAR SALE（時間は公式）。福袋」）
+？ 変（関東）かっこの片割れ：shin/_old/hatsuuri/* に 10か所（例 shin/_old/hatsuuri/1d0090.html「予約締切 12/20 23:59・オンライン予約・店頭受取（ブールミッシュ 新春 福BOXに限る」）
+？ 変（関東）かっこの片割れ：nenmatsu/* に 6か所（例 nenmatsu/5047b6.html「ごみ 年末の最後の収集と年始のはじめは地区で違う（今年の日付は市の広報12月号」）
+？ 変（関東）かっこの片割れ：shin/_old/o/* に 5か所（例 shin/_old/o/2fb3c976.html「東京タワー東京TOKYO表参道（神宮橋〜表参道交差…」）
 ？ 変（関東）かっこの片割れ：nesage.html に 4か所（例 nesage.html「大人用紙おむつ パンツ サルバ うす型やわ楽パンツ Mサイズ(腰周り：60〜90…11/8から46日、ずっと6,336円です。」）
-？ 変（関東）かっこの片割れ：okaimono-copypaper.html に 1か所（例 okaimono-copypaper.html「コピー用紙 A4 5000枚(500枚×10冊)ペーパーワン（PAPER」）
 ？ 変（関東）かっこの片割れ：okaimono-softener.html に 1か所（例 okaimono-softener.html「ファーファ(FaFa) 柔軟剤 ファインフレグランス(FINE」）
 ？ 変（関東）かっこの片割れ：okaimono-petsheet.html に 1か所（例 okaimono-petsheet.html「デオシート しっかり超吸収 無香消臭タイプ レギュラー(」）
-？ 変（関東）めずらしい記号：o/* に 5か所（例 o/d2ea0cf7.html「「💕」(U+1F495) 行方市観光協会では「行方市の観光交流拠点である✨ ランドマークである『虹の塔』がクリスマス仕様にライトアップされま」）
+？ 変（関東）かっこの片割れ：okaimono-copypaper.html に 1か所（例 okaimono-copypaper.html「コピー用紙 A4 5000枚(500枚×10冊)ペーパーワン（PAPER」）
+？ 変（関東）めずらしい記号：o/* に 5か所（例 o/d2ea0cf7.html「「🎄」(U+1F384) 行方市観光協会では「行方市の観光交流拠点である✨ ランドマークである『虹の塔』がクリスマス仕様にライトアップされま」）
 ？ 変（関東）めずらしい記号：kaimawari.html に 1か所（例 kaimawari.html「「⇒」(U+21D2) 通常価格1,200円⇒セール価格1,000円 Petamii タグ用 お名前シー…1,000円（送料込み） ★4.4」）
-？ 変（関東）句読点の崩れ：machi/* に 225か所（例 machi/chiba-13.html「令和7年の数字：」）
-？ 変（関東）句読点の崩れ：o/* に 2か所（例 o/9556632b.html「としまや別荘 海と空と・・・」）
+？ 変（関東）句読点の崩れ：machi/* に 225か所（例 machi/tokyo-31.html「令和7年の数字：」）
+？ 変（関東）句読点の崩れ：o/* に 2か所（例 o/d40fa5e0.html「としまや別荘 海と空と・・・」）
 ？ 変（関東）句読点の崩れ：shin/_old/o/* に 1か所（例 shin/_old/o/9556632b.html「としまや別荘 海と空と・・・」）
-？ 変（関東）同じ文が1ページに2回：hatsuuri/* に 188か所（例 hatsuuri/c9b689.html「年始営業 1/3 10:00〜20:00 元日・1/2 休み」）
+？ 変（関東）同じ文が1ページに2回：hatsuuri/* に 188か所（例 hatsuuri/4578b9.html「年始営業 1/3 10:00〜20:00 元日・1/2 休み」）
 ？ 変（関東）同じ文が1ページに2回：okaimono-contactsol.html に 2か所（例 okaimono-contactsol.html「1,054円/1L・1kg 総額 4,490円」）
 ？ 変（関東）同じ文が1ページに2回：shin/_old/hatsuuri/* に 2か所（例 shin/_old/hatsuuri/989c9d.html「企画福袋3種は1/2〜11に店頭・Web抽選」）
-？ 変（関東）同じ文が1ページに2回：okaimono-water.html に 1か所（例 okaimono-water.html「クリスタルガイザー 水 CRYSTAL GEYSER 500ml × 48本」）
-？ 変（関東）同じ文が1ページに2回：okaimono-tissue.html に 1か所（例 okaimono-tissue.html「スコッティ カシミヤ ティッシュペーパー 220組 20箱 まとめ買い」）
-？ 変（関東）同じ文が1ページに2回：okaimono-copypaper.html に 1か所（例 okaimono-copypaper.html「PPC コピー用紙 A4 5000枚 高白色（500枚×10冊） 印」）
-？ 変（関東）同じ文が1ページに2回：okaimono-mugicha.html に 1か所（例 okaimono-mugicha.html「サントリー GREEN DA KA RA グリーン ダカラ やさしい麦茶」）
-？ 変（関東）同じ文が1ページに2回：okaimono-tp.html に 1か所（例 okaimono-tp.html「トイレットペーパー ダブル まとめ買い 3倍長持ち スコッティ フラワーパック」）
-？ 変（関東）同じ文が1ページに2回：tanka.html に 1か所（例 tanka.html「Yahoo!ショッピングでは（送料無料・同じ物差し）」）
 ？ 変（関東）同じ文が1ページに2回：okaimono-soymilk.html に 1か所（例 okaimono-soymilk.html「マルサン 毎日おいしい 無調整豆乳 1L 紙パック 1000ml」）
 ？ 変（関東）同じ文が1ページに2回：okaimono-battery.html に 1か所（例 okaimono-battery.html「単3形 40本 三菱電機 アルカリ乾電池 LR6N/10S x4パック 水銀」）
+？ 変（関東）同じ文が1ページに2回：okaimono-tp.html に 1か所（例 okaimono-tp.html「トイレットペーパー ダブル まとめ買い 3倍長持ち スコッティ フラワーパック」）
 ？ 変（関東）同じ文が1ページに2回：okaimono-pasta.html に 1か所（例 okaimono-pasta.html「バリラ No.5 5kg 3袋 業務用 パスタ スパゲティ」）
+？ 変（関東）同じ文が1ページに2回：okaimono-copypaper.html に 1か所（例 okaimono-copypaper.html「PPC コピー用紙 A4 5000枚 高白色（500枚×10冊） 印」）
+？ 変（関東）同じ文が1ページに2回：okaimono-mugicha.html に 1か所（例 okaimono-mugicha.html「サントリー GREEN DA KA RA グリーン ダカラ やさしい麦茶」）
+？ 変（関東）同じ文が1ページに2回：okaimono-tissue.html に 1か所（例 okaimono-tissue.html「スコッティ カシミヤ ティッシュペーパー 220組 20箱 まとめ買い」）
+？ 変（関東）同じ文が1ページに2回：tanka.html に 1か所（例 tanka.html「Yahoo!ショッピングでは（送料無料・同じ物差し）」）
+？ 変（関東）同じ文が1ページに2回：okaimono-water.html に 1か所（例 okaimono-water.html「クリスタルガイザー 水 CRYSTAL GEYSER 500ml × 48本」）
 ？ 変（関東）曜日の間違い：o/* に 1か所（例 o/393e3b0b.html「では「TVアニメ『薬屋のひとりごと』展が3/26(水)より@松屋銀座にて開催!」）
