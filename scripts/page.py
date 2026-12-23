@@ -72,6 +72,7 @@ def page_spots_ended(now):
     return out
 
 
+_KAE = {}  # 12/23 公式のページが開かなくなった催しの、差し替え先（data/odekake_more.json の src で確かめた物）
 _HOLD = set()  # 載せる前の確かめで通らなかったURL（このページには出さない）
 UA_PHONE = ("Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 "
             "(KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1")
@@ -131,6 +132,15 @@ def gate(urls, now):
     if len(bad) > len(set(urls)) / 2:  # 半分より多く×は、確かめる側（ネット）の不調。HPを空にしない
         print("確かめで×が多すぎるので、今回は止めずに載せる:", len(bad))
         return
+    # 12/23 公式が催しのページの番地を変えると、だまって落ちていた（都筑民家園の行事など）→ 説明を書いた時の公式ページ（src）が開けばそちらを使う
+    _KAE.clear()
+    more = {re.sub(r"\s+", "", k): (v or {}).get("src") or "" for k, v in ((load_json(path("data", "odekake_more.json"), {}) or {}).get("rows", {})).items()}
+    for it in (load_json(path("data", "page-spots.json"), {}) or {}).get("items", []):
+        s = more.get(re.sub(r"\s+", "", it.get("title", "")), "")
+        if it.get("url") in bad and s.startswith("http") and s != it["url"] and _open_ok(s)["ok"]:
+            _KAE[it["url"]] = s
+            bad.discard(it["url"])
+            print("差し替えて載せる（公式の番地が変わった）:", it["title"], s)
     _HOLD.update(bad)
     for u in sorted(_HOLD):
         print("載せない（確かめで×）:", u, book[u].get("why"), book[u].get("sec"))
@@ -140,7 +150,7 @@ def _fix_url(url):
     """投稿のあとで開かなくなった公式ページを差し替える（data/link-fix.json。notes/linkcheck.md を見て集め係・夜の回が書く）。
     ""に差し替えた物はカードを出さない。"""
     fix = (load_json(path("data", "link-fix.json"), {}) or {}).get("fix", {})
-    return fix.get(url, url) if url else url
+    return _KAE.get(url) or fix.get(url, url) if url else url
 
 
 def _page_spots(now, ended=None):
