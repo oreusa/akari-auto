@@ -4524,6 +4524,10 @@
 "site": "TOKYO AUTO SALON 2027 | 東京オートサ",
 "tried": "2026-12-23"
 },
+"https://www.tokyodisneyresort.jp/treasure/newyear2027/tdl/": {
+"err": "The read operation timed out",
+"tried": "2026-12-23"
+},
 "https://www.tokyodome-hotels.co.jp/event/tdh-christmas/": {
 "desc": "東京ドームホテルのクリスマスでは、各レストランのクリスマス限定メニューや、表情豊かなこだわりのクリスマスケーキをご用意しております。",
 "img": "https://www.tokyodome-hotels.co.jp/assets/common/images/ogp.jpeg",
