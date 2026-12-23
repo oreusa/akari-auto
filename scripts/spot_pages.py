@@ -42,6 +42,16 @@ _PR = re.compile(r"\d[\d,]*円|無料")
 _NT = re.compile(r"休み|休館|休園|休室|予約|日時指定|先着|要ります|変わります|中止|整理券|駅から|歩いて|撮影|入れません")
 # 12/5 夜の行のメモには書き手向けの決まり（「〜と書かない」「断定しない」等）が混ざる→その文はお客さんに出さない
 _MEMO_NG = re.compile(r"(と|とは)書かない|断定しない|追記候補|個別URL|既報|と区別|記事への|要確認|固定ではない|公式には.{0,3}まで")
+def iu(k, v):
+    """12/24 時間・料金を文にする。「時間は6:30から入場できますです」「料金はお参りは無料です」のような二重の言い方を作らない（関西・関東で同じ）"""
+    v = v.strip().rstrip("。")
+    v = re.sub(r"(公式)(?:ページ|サイト)?(?:で確認|案内参照|の公式告知参照)$", r"公式ページで確かめてください", v)
+    owari = "" if re.search(r"(?:ます|です|ません|ください)$", v) else "です"
+    if k and re.match(r"公式ページ", v): return f"{k}は、{v}{owari}。"
+    atama = "" if not k or re.match(r"[^、。（(0-9]{1,14}は", v) else f"{k}は"
+    return f"{atama}{v}{owari}。"
+
+
 def _memo_clean(s):
     return "".join(t for t in re.split(r"(?<=。)", s or "") if t and not _MEMO_NG.search(t))
 
@@ -445,8 +455,8 @@ for sp in spots:
     if sp["free"] and mo.get("price") and not _YEN.search(mo["price"]): mo = {k: v for k, v in mo.items() if k != "price"}  # 「入場無料」だけなら上の「入場：無料」で分かる
     has = [x for x, k in (("時間", "time"), ("料金", "price"), ("駐車場", "park")) if mo.get(k)]
     if mo.get("time"): mo = {**mo, "time": time_only(mo["time"], sp["st"], sp["en"])}
-    if mo.get("time"): lead += f"時間は{mo['time'].rstrip('。')}です。"
-    if mo.get("price"): lead += f"料金は{mo['price'].rstrip('。')}です。"
+    if mo.get("time"): lead += iu('時間', mo['time'])
+    if mo.get("price"): lead += iu('料金', mo['price'])
     if mo.get("park"): lead += f"駐車場は{mo['park'].rstrip('。')}" + ("。" if re.search(r"(?:ません|です|ます)。?$", mo["park"]) else "です。")
     if mo.get("note"): mo["note"] = _memo_clean(mo["note"])
     if mo.get("note"): lead += mo["note"]
@@ -529,8 +539,8 @@ for sp in spots:
     faq = [(f"{nm}はいつ開かれますか？" if sp["st"] else f"{nm}はいつ行けばいいですか？", f"{when}です。" if sp["st"] else f"{when}です（年によって変わります）。"),
            (f"{nm}の場所はどこですか？", f"{where}です。")]
     if sp["free"]: faq.append((f"{nm}の入場料は？", "入場は無料です。" + (f"ほかに、{mo['price'].rstrip('。')}。" if mo.get("price") else "")))
-    elif mo.get("price"): faq.append((f"{nm}の料金は？", f"{mo['price'].rstrip('。')}です。"))
-    if mo.get("time"): faq.append((f"{nm}の時間は？", f"{mo['time'].rstrip('。')}です。"))
+    elif mo.get("price"): faq.append((f"{nm}の料金は？", iu('', mo['price'])))
+    if mo.get("time"): faq.append((f"{nm}の時間は？", iu('', mo['time'])))
     if mo.get("park"): faq.append((f"{nm}に駐車場はありますか？", f"駐車場は{mo['park'].rstrip('。')}" + ("。" if re.search(r"(?:ません|です|ます)。?$", mo["park"]) else "です。")))
     faq = [(q_, a_) for q_, a_ in faq if ng_ok(q_ + a_)]
     xs = ""
