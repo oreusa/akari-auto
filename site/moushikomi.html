@@ -210,6 +210,7 @@ var $=function(i){return document.getElementById(i)},hide=function(el){if(el)el.
 var nm=$("nm"),ln=lab(nm);if(ln)ln.innerHTML="お名前<em>必須・名字だけでOK</em>";nm.placeholder="例）山田";var kw=$("kw");if(kw)kw.open=false;
 ["kind","want"].forEach(function(n){var r=f.querySelector('input[name="'+n+'"]');if(r){var c=r.closest(".ch");hide(c);hide(lab(c));}});
 var W=P.get("want")||"",kt=/片付け/.test(W)?"片付け":"解体";
+if(kt==="解体"||kt==="片付け"){/* 12/23 夜の指摘 C-5：解体・片付けで来た人に「なるべく高く」「査定をご希望の方」が出て、売る用紙に見えた → 売る時だけの欄を隠す */if(!/査定|売|相続/.test(W)){var ad=lab($("k_ad"));if(ad)ad.innerHTML="くわしい住所（町名・番地）<em>任意</em>";["k_pr","k_age"].forEach(function(n){var r=f.querySelector('input[name="'+n+'"]');if(r){var c=r.closest(".ch");hide(c);hide(lab(c));}});}}
 var h=document.querySelector(".s3h h1"),l=document.querySelector(".s3l"),m=document.querySelector(".s3m");
 if(h)h.textContent="うちの場合の概算を聞く";document.title=kt+"の費用を聞く｜LIFE NOTE";
 if(l)l.innerHTML="必須は3つだけ（場所・お名前・メールか電話）。お名前は名字だけで大丈夫です。<br><small style=\"font-size:12.5px;color:#857A70\">関東（東京・神奈川・埼玉・千葉・茨城・栃木・群馬）のお家が対象です。</small>";
