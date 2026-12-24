@@ -1,31 +1,31 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "now": {
-  "views": 2874,
-  "come": 712,
+  "views": 2893,
+  "come": 656,
   "post": 0,
-  "ask": 117,
-  "cost": 0,
-  "open": 1,
-  "sent": 0,
-  "buy": 0,
-  "days": 7
- },
- "prev": {
-  "views": 1588,
-  "come": 412,
-  "post": 0,
-  "ask": 107,
+  "ask": 95,
   "cost": 0,
   "open": 0,
   "sent": 0,
   "buy": 0,
   "days": 7
  },
+ "prev": {
+  "views": 1838,
+  "come": 506,
+  "post": 0,
+  "ask": 129,
+  "cost": 0,
+  "open": 1,
+  "sent": 0,
+  "buy": 0,
+  "days": 7
+ },
  "kino": {
-  "day": "2026-12-23",
-  "views": 500,
-  "come": 172,
+  "day": "2026-12-24",
+  "views": 381,
+  "come": 59,
   "post": 0,
   "ask": 0,
   "open": 0,
@@ -34,23 +34,23 @@
  },
  "slots": [
   {
-   "name": "th-iedo-1218a",
-   "n": 25
-  },
-  {
    "name": "th-iedo-1222a",
    "n": 23
+  },
+  {
+   "name": "th-iedo-1218a",
+   "n": 21
   },
   {
    "name": "x-sokuhou-1223s1",
    "n": 21
   },
   {
-   "name": "th-dekiru-1222s1",
-   "n": 20
+   "name": "x-sokuhou-1223s2",
+   "n": 21
   },
   {
-   "name": "x-sokuhou-1223s2",
+   "name": "th-dekiru-1222s1",
    "n": 20
   }
  ],
