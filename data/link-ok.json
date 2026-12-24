@@ -197,6 +197,24 @@
   "sec": 1.9,
   "why": ""
  },
+ "https://chocotabi-saitama.jp/event/131990/": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 2.0,
+  "why": ""
+ },
+ "https://chocotabi-saitama.jp/event/158624/": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 2.4,
+  "why": ""
+ },
+ "https://chocotabi-saitama.jp/event/162455/": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 2.9,
+  "why": ""
+ },
  "https://choshi-iruka-watching.co.jp/2026/11/01/【２０２７年初日の出クルーズ】予約受付開始！/": {
   "at": "2026-12-23",
   "ok": true,
@@ -2478,7 +2496,7 @@
  "https://kanko-shiki.com/archives/5214": {
   "at": "2026-12-25",
   "ok": false,
-  "sec": 15.7,
+  "sec": 15.3,
   "why": "<urlopen error timed out>"
  },
  "https://kashimajingu.jp/event/%e5%b9%b4%e9%96%93%e3%81%ae%e7%a5%ad%e5%85%b8%e3%83%bb%e8%a1%8c%e4%ba%8b/": {
@@ -2644,6 +2662,36 @@
   "sec": 2.3,
   "why": ""
  },
+ "https://maruchiba.jp/event/detail_10836.html": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.9,
+  "why": ""
+ },
+ "https://maruchiba.jp/event/detail_10837.html": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 1.1,
+  "why": ""
+ },
+ "https://maruchiba.jp/event/detail_10838.html": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.9,
+  "why": ""
+ },
+ "https://maruchiba.jp/event/detail_10841.html": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.9,
+  "why": ""
+ },
+ "https://maruchiba.jp/event/detail_10888.html": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 1.1,
+  "why": ""
+ },
  "https://maruchiba.jp/event/detail_10893.html": {
   "at": "2026-12-24",
   "ok": true,
@@ -2657,6 +2705,12 @@
   "sec": 1.1,
   "why": "404"
  },
+ "https://maruchiba.jp/event/detail_11174.html": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.9,
+  "why": ""
+ },
  "https://maruchiba.jp/event/detail_11447.html": {
   "at": "2026-12-22",
   "ok": true,
@@ -2669,16 +2723,88 @@
   "sec": 1.5,
   "why": ""
  },
+ "https://maruchiba.jp/event/detail_11512.html": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.9,
+  "why": ""
+ },
+ "https://maruchiba.jp/event/detail_11530.html": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.9,
+  "why": ""
+ },
+ "https://maruchiba.jp/event/detail_11680.html": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.8,
+  "why": ""
+ },
+ "https://maruchiba.jp/event/detail_11711.html": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.9,
+  "why": ""
+ },
+ "https://maruchiba.jp/event/detail_11795.html": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.8,
+  "why": ""
+ },
+ "https://maruchiba.jp/event/detail_11796.html": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.9,
+  "why": ""
+ },
+ "https://maruchiba.jp/event/detail_11802.html": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 1.1,
+  "why": ""
+ },
  "https://maruchiba.jp/event/detail_13412.html": {
   "at": "2026-12-24",
   "ok": true,
   "sec": 1.0,
   "why": ""
  },
+ "https://maruchiba.jp/event/detail_13448.html": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.9,
+  "why": ""
+ },
+ "https://maruchiba.jp/event/detail_13461.html": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.9,
+  "why": ""
+ },
  "https://maruchiba.jp/event/detail_13481.html": {
   "at": "2026-12-22",
   "ok": true,
   "sec": 1.2,
+  "why": ""
+ },
+ "https://maruchiba.jp/event/detail_13488.html": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.9,
+  "why": ""
+ },
+ "https://maruchiba.jp/event/detail_13490.html": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.9,
+  "why": ""
+ },
+ "https://maruchiba.jp/event/detail_13491.html": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.9,
   "why": ""
  },
  "https://maruchiba.jp/event/detail_14113.html": {
@@ -4728,8 +4854,62 @@
   "sec": 2.2,
   "why": ""
  },
+ "https://www.kanagawa-kankou.or.jp/event/7317": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 1.3,
+  "why": ""
+ },
+ "https://www.kanagawa-kankou.or.jp/event/7396": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 1.5,
+  "why": ""
+ },
+ "https://www.kanagawa-kankou.or.jp/event/7469": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 1.1,
+  "why": ""
+ },
+ "https://www.kanagawa-kankou.or.jp/event/7495": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 1.2,
+  "why": ""
+ },
+ "https://www.kanagawa-kankou.or.jp/event/7497": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 1.6,
+  "why": ""
+ },
+ "https://www.kanagawa-kankou.or.jp/event/7900": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 1.3,
+  "why": ""
+ },
  "https://www.kanagawa-kankou.or.jp/event/7931": {
   "at": "2026-12-24",
+  "ok": true,
+  "sec": 1.5,
+  "why": ""
+ },
+ "https://www.kanagawa-kankou.or.jp/event/7938": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 1.3,
+  "why": ""
+ },
+ "https://www.kanagawa-kankou.or.jp/event/7941": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 1.3,
+  "why": ""
+ },
+ "https://www.kanagawa-kankou.or.jp/event/7944": {
+  "at": "2026-12-25",
   "ok": true,
   "sec": 1.5,
   "why": ""
@@ -5984,6 +6164,102 @@
   "sec": 0.3,
   "why": ""
  },
+ "https://www.trip-kamakura.com/event/detail.php?id=100": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.5,
+  "why": ""
+ },
+ "https://www.trip-kamakura.com/event/detail.php?id=101": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.5,
+  "why": ""
+ },
+ "https://www.trip-kamakura.com/event/detail.php?id=102": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.5,
+  "why": ""
+ },
+ "https://www.trip-kamakura.com/event/detail.php?id=103": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.4,
+  "why": ""
+ },
+ "https://www.trip-kamakura.com/event/detail.php?id=106": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.5,
+  "why": ""
+ },
+ "https://www.trip-kamakura.com/event/detail.php?id=107": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.5,
+  "why": ""
+ },
+ "https://www.trip-kamakura.com/event/detail.php?id=108": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.5,
+  "why": ""
+ },
+ "https://www.trip-kamakura.com/event/detail.php?id=109": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.4,
+  "why": ""
+ },
+ "https://www.trip-kamakura.com/event/detail.php?id=92": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.4,
+  "why": ""
+ },
+ "https://www.trip-kamakura.com/event/detail.php?id=93": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.4,
+  "why": ""
+ },
+ "https://www.trip-kamakura.com/event/detail.php?id=94": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.5,
+  "why": ""
+ },
+ "https://www.trip-kamakura.com/event/detail.php?id=95": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.5,
+  "why": ""
+ },
+ "https://www.trip-kamakura.com/event/detail.php?id=96": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.5,
+  "why": ""
+ },
+ "https://www.trip-kamakura.com/event/detail.php?id=97": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.4,
+  "why": ""
+ },
+ "https://www.trip-kamakura.com/event/detail.php?id=98": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.6,
+  "why": ""
+ },
+ "https://www.trip-kamakura.com/event/detail.php?id=99": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.4,
+  "why": ""
+ },
  "https://www.tsuchiura-kankou.jp/whats_new/%e7%ac%ac34%e5%9b%9e%e5%9c%9f%e6%b5%a6%e3%82%a6%e3%82%a4%e3%83%b3%e3%82%bf%e3%83%bc%e3%83%95%e3%82%a7%e3%82%b9%e3%83%86%e3%82%a3%e3%83%90%e3%83%ab/": {
   "at": "2026-12-22",
   "ok": true,
@@ -6068,10 +6344,58 @@
   "sec": 1.0,
   "why": ""
  },
+ "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw10239": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.7,
+  "why": ""
+ },
+ "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw11463": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.5,
+  "why": ""
+ },
+ "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw11819": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.5,
+  "why": ""
+ },
+ "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw12186": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.5,
+  "why": ""
+ },
+ "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw12442": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.6,
+  "why": ""
+ },
+ "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw12467": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.5,
+  "why": ""
+ },
  "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw12729": {
   "at": "2026-12-24",
   "ok": true,
   "sec": 0.9,
+  "why": ""
+ },
+ "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw13145": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.5,
+  "why": ""
+ },
+ "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw13567": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.5,
   "why": ""
  },
  "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw4848": {
