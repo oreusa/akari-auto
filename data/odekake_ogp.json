@@ -501,6 +501,12 @@
 "site": "hokusai-museum.jp",
 "tried": "2026-12-23"
 },
+"https://honmonji.jp/news/schedule.html": {
+"desc": "",
+"img": "",
+"site": "honmonji.jp",
+"tried": "2026-12-24"
+},
 "https://hoshun.jp/exhibitions/": {
 "desc": "",
 "img": "",
@@ -609,11 +615,23 @@
 "site": "kanko-shiki.com",
 "tried": "2026-12-05"
 },
+"https://kashimajingu.jp/event/%e5%b9%b4%e9%96%93%e3%81%ae%e7%a5%ad%e5%85%b8%e3%83%bb%e8%a1%8c%e4%ba%8b/": {
+"desc": "鹿島神宮では年間約90の祭典が執り行われているほか、武道にまつわる催しや当地ならではの特色ある年中行事が行われています。",
+"img": "",
+"site": "鹿島神宮 | 常陸国一之宮",
+"tried": "2026-12-24"
+},
 "https://kasukabe-hachiman.com/news/r9shogatu/": {
 "desc": "",
 "img": "",
 "site": "kasukabe-hachiman.com",
 "tried": "2026-12-22"
+},
+"https://katori-jingu.or.jp/event/": {
+"desc": "1月 2月 3月 4月 5月 6月 7月 8月 9月 10月 11月 12月 月間恒例祭 日 時間 祭典の規模",
+"img": "https://katori-jingu.or.jp/wp/wp-content/uploads/2017/04/ogimage.jpg",
+"site": "香取神宮",
+"tried": "2026-12-24"
 },
 "https://kawachi-illumination.lanitech.jp/": {
 "desc": "茨城県河内町の冬を彩る「かわちイルミネーション2026」。幻想的なイルミネーションをはじめ、X’mas HANABIやこたつでイルミnightなどを開催。開催期間・点灯時間・駐車場・アクセス情報をご案内します。",
@@ -1094,6 +1112,12 @@
 "site": "NPO　ベイプラン・アソシエイツ",
 "tried": "2026-12-22"
 },
+"https://oarai-isosakijinja.net/gyouji/": {
+"desc": "1日 歳旦祭 1日 初日の出奉拝式 御祭神が降臨された磯に降り、宮司他神社 役員が初日の出に一年の安泰を祈願する。",
+"img": "https://image.jimcdn.com/app/cms/image/transf/none/path/scb324581ba7278fa/backgroundarea/i472f2a65cd1f2af6/version/1732171769/image.jpg",
+"site": "大洗磯前神社",
+"tried": "2026-12-24"
+},
 "https://odasho.org/20270116_dondoyaki/": {
 "err": "<urlopen error [Errno 111] Connection refused>",
 "tried": "2026-12-22"
@@ -1262,6 +1286,18 @@
 "desc": "",
 "img": "",
 "site": "sakitama-muse.spec.ed.jp",
+"tried": "2026-12-24"
+},
+"https://samukawajinjya.jp/festival/": {
+"desc": "神社の年間の祭典についてご案内します。古来唯一、八方除の相模國一之宮 寒川神社公式サイトです。寒川神社は、古くより八方除の守護神として信仰されています。",
+"img": "https://samukawajinjya.jp/img/ogp-jp.png",
+"site": "寒川神社公式サイト",
+"tried": "2026-12-24"
+},
+"https://samukawajinjya.jp/info/370.html": {
+"desc": "寒川神社からのお知らせをご案内します。古来唯一、八方除の相模國一之宮 寒川神社公式サイトです。寒川神社は、古くより八方除の守護神として信仰されています。",
+"img": "https://samukawajinjya.jp/img/ogp-jp.png",
+"site": "寒川神社公式サイト",
 "tried": "2026-12-24"
 },
 "https://santahills.co.jp/": {
@@ -1877,6 +1913,12 @@
 "img": "",
 "site": "千葉県立中央博物館分館 海の博物館 - 千葉県立中央博物館分",
 "tried": "2026-12-22"
+},
+"https://www.chichibu-jinja.or.jp/saiten/": {
+"desc": "",
+"img": "",
+"site": "秩父神社 | 埼玉県秩父市の秩父神社公式サイト。秩父地方の総",
+"tried": "2026-12-24"
 },
 "https://www.chichibu-railway.co.jp/blog/news/sl2026/": {
 "desc": "秩父鉄道では、2026年のSLパレオエクスプレスの運行を3月20日（金・祝）から開始します。 2026年「SLパレオエクスプレス」運行について 運行期間 2026年3月20日（金・祝）～12月6日（日）の土日祝日中心 → […]",
@@ -3346,6 +3388,12 @@
 "site": "kawasakidaishi.com",
 "tried": "2026-12-23"
 },
+"https://www.kawasakidaishi.com/event/jan/": {
+"desc": "川崎大師で1月に行われている行事をご紹介するページです。",
+"img": "",
+"site": "kawasakidaishi.com",
+"tried": "2026-12-24"
+},
 "https://www.kcf.or.jp//fukagawa/event/detail/?id=9891": {
 "desc": "",
 "img": "",
@@ -3897,6 +3945,12 @@
 "site": "omotesandohills.com",
 "tried": "2026-12-23"
 },
+"https://www.ookunitamajinja.or.jp/matsuri/2-setsubun.php": {
+"desc": "節分祭は新春を迎える神事です。毎年様々なゲストを招いて、盛大にまめまきが行われます。",
+"img": "",
+"site": "ookunitamajinja.or.jp",
+"tried": "2026-12-24"
+},
 "https://www.ootemori.jp/": {
 "desc": "上質でカジュアルな25のショップ＆レストラン。自然の森「大手町の森」を備えた、安らぎと憩いの空間。大手町駅直結の高感度商業ゾーン、誕生。",
 "img": "",
@@ -4124,6 +4178,18 @@
 "img": "https://www.rindo.co.jp/img/event/img_134_77807249-300c-4e57-8c21-2f459d44b5a7.51c3fd6b72.webp",
 "site": "那須高原りんどう湖ファミリー牧場",
 "tried": "2026-12-05"
+},
+"https://www.rinnoji.or.jp/event/february/01.html": {
+"desc": "",
+"img": "",
+"site": "rinnoji.or.jp",
+"tried": "2026-12-24"
+},
+"https://www.rinnoji.or.jp/event/january/03.html": {
+"desc": "",
+"img": "",
+"site": "rinnoji.or.jp",
+"tried": "2026-12-24"
 },
 "https://www.rise.sc/eventnews/detail/index_cd-001500.html": {
 "desc": "本物の氷を張った、期間限定の屋外スケートリンク「二子玉川ライズ スケートガーデン」が今年も開催します！ 今年は、リンクのデザインをアートディレクター・グラフィックデザイナーの増子勇作氏が担当し、ツリーやイルミネーションと同じ、シャンパンゴールドカラーを基調とた...",
