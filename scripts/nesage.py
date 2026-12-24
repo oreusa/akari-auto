@@ -16,6 +16,7 @@ from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(__file__))
 import lib  # noqa: E402
+from kaimawari import shina  # noqa: E402  12/24 品名の「楽天1位」「1位6冠」「即納」などの売り文句を外す表は1つ
 
 JST = timezone(timedelta(hours=9))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -62,7 +63,7 @@ def short(name, n=46):
     import re
     t = re.sub(r"[【\[＜<《≪].*?[】\]＞>》≫]", " ", str(name))
     t = re.sub(r"(P\s*\d+倍|ポイント\s*\d+倍|\d+倍|\d{1,2}[/／]\d{1,2}\S*|\d{1,2}:\d\d\S*|\S*迄|送料無料|あす楽|クーポン\S*|最大\S*%\S*|\d+%\s*OFF)", " ", t, flags=re.I)
-    name = " ".join(t.split()) or str(name)
+    name = shina(" ".join(t.split()) or name)
     if len(name) <= n:
         return name
     cut = name[:n]
