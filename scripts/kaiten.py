@@ -49,6 +49,8 @@ def bucket(x, t=TODAY):
         return "soon"
     if x["k"] == "pop" and x.get("end"):
         return "done" if datetime.date.fromisoformat(x["end"]) >= t else None
+    if x["k"] == "pop" and not x.get("itsu"):  # 12/23 終わりの日が分からない期間限定の店が、終わった後も「開いている店」に残っていた（関西17・関東8）→ 2週間で一覧から外す。長く続くと公式にある店は itsu に書く
+        return "done" if n >= -14 else None
     return "done" if n >= -DONE_DAYS else None
 
 
@@ -70,7 +72,20 @@ STRONG = [("くらし", "shop", r"コインランドリー|ランドリー|WASH|
           ("遊び・体験", "star", r"タイトー|TAITO|ゲーセン|ラウンドワン|ROUND1|アニタッチ|スキー場|スノーパーク|ふれあい"),
           ("スーパー・コンビニ", "cart", r"リカーマウンテン|リカー|酒販|酒のやまや|カクヤス"),
           ("ドラッグ・薬", "pill", r"^(?:ウエルシア|ツルハ|スギ薬局|スギドラッグ|サンドラッグ|マツモトキヨシ|マツキヨ|ココカラファイン|コスモス薬局|クスリのアオキ|キリン堂|ドラッグ)"),  # 12/22 夜：「ウエルシア イオンタウン富雄南」が建物の名前でスーパーに
-          ("服・雑貨", "bag", r"^(?:西松屋|しまむら|アカチャンホンポ|バースデイ|ニトリ|ユニクロ|無印良品)|買取|おたからや|大黒屋|なんぼや|ブランドオフ")]
+          ("服・雑貨", "bag", r"^(?:西松屋|しまむら|アカチャンホンポ|バースデイ|ニトリ|ユニクロ|無印良品)|買取|おたからや|大黒屋|なんぼや|ブランドオフ"),
+    # 12/23 本番を目で見て：ケンタッキー・サブウェイ・ジム・保険など約110店が「その他」だった → 名前で決める
+    ("ごはん", "bowl", r"ケンタッキー|wanna manna|太陽ノ塔パーラー|秋野テーブル|BAR LIVET|やよい軒|夏火鉢|博多大衆|ウェンディーズ|サブウェイ|^松屋|もんじゃ|しゃぶ葉|おむすび|おにぎり|鶏笑|からあげ|洋食|オムライス|コロッケ|スナック横丁|赤坂うまや|Burger|京鼎樓|サラダワークス|WithGreen|ハマグリ鍋|釜めし|一品香|UOBase|アマガサキダウンタウン|吾座|今未|だし尾粂"),
+    ("パン・スイーツ", "cake", r"たい焼き|タルト|Hyde＆Away|OrySNACK|ヒトツブカンロ|堂島ロール|PAPABUBBLE|ほしいも|ノワ・ドゥ・ブール|ビアードパパ|ワッフル|グラニースミス|ヨーグルト|^HATCH$|イヴァン・シュヴァリエ"),
+    ("カフェ", "cup", r"COFFEE|煎茶堂|MELON LAB"),
+    ("スーパー・コンビニ", "cart", r"^ビッグ・エー|ビオラル|ヴェルジェ|マジヤス|カクヤス|KAKUYASU|まいばすけっと|ローゼン|ロビン・フッド"),
+    ("ドラッグ・薬", "pill", r"^ダックス"),
+    ("美容・からだ", "spark", r"FiT24|つぼみや|Choki Peta|QB PREMIUM|シミケア|Kick|キックボクシング|BOXING|b-monster|おふろの王様|メイクアップ|Suilive"),
+    ("遊び・体験", "star", r"ガシャポン|ケンエレスタンド|カンドゥートンネル|gashacoco|カプセル楽局|HOLD.EM|OSAKA WHEEL|いちご狩り|PHOTO STUDIO|TOKIO KYOTO|TAG GALLERY"),
+    ("泊まる", "bed", r"東急ステイ|ファーストキャビン|THE KNOT|東横INN|コートヤード|LISGO TOKYO"),
+    ("車・家電", "car", r"KeePer|バイチャリ|BYD|カワサキ|Joshin|洗車|スプラッシュンゴー|Anker"),
+    ("服・雑貨", "bag", r"L\.L\.Bean|アモスタイル|きもの|BRAND OFF|WETSUITS|POP MART|手芸|AYANOKOJI|anytee|CRONOS|アニメイト|NUIR VINTAGE|高く売れる|Alpen|^スミス|e\.r\.g|コメリ|TXまるしぇ|dig kamakura"),
+    ("くらし", "shop", r"ニッカホーム|AONA|me:rise|BIZcomfort|ENN Space|ワンルーク|セレイエ|ソーシャルインクルー|ルネ鎌倉|SMOKERS|保険見直し|ペットセレモニー|家族葬|ZEH|リバブル|平屋展示場|Flower shop|ベル・フルール|ソプラ|老人ホーム|エクラシア"),
+    ("施設", "bldg", r"^HiViE|^アトレ中野$|高島屋S\.C\.")]
 ICON = {  # 線の絵（24×24、線1.6）。色は文字の色（夜は night.js が反転）
     "cup": '<path d="M5 9h11v5a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3.5c0 1 1 1.3 1 2.3M11.5 3.5c0 1 1 1.3 1 2.3"/>',
     "cake": '<path d="M4 20h16v-7H4z"/><path d="M4 15c2 1.3 4 1.3 6 0s4-1.3 6 0 3 1.3 4 .5"/><path d="M12 13V9"/><path d="M12 6.5c-.8-.8-.8-2 0-3 .8 1 .8 2.2 0 3z"/>',
@@ -652,11 +667,17 @@ def _nz(s):
     return re.sub(r"[\s・「」『』（）()【】]", "", _ud.normalize("NFKC", s or "")).lower()
 
 
+# 12/23 館や会社のサイトの説明（「…店舗をご案内します」）は、その店の紹介ではない（関西 tools/kaiten/build.py と同じ）
+ANNAI = re.compile(r"ご案内します|ご案内しています|ご紹介します|ご紹介しています|に店舗を置く|の店舗情報|店舗一覧|公式サイト(?:です|。|$)|公式ホームページ")
+
+
 def official_quote(x):
     """公式の発表の紹介文から、PR TIMES の「〇〇のプレスリリース（日時）」と【】を外した短い1文（80字まで）。そのお店の話でない決まり文句（会社のサイトの説明）は使わない"""
     if is_chain(x):
         return ""
     d = _ud.normalize("NFKC", ogp_desc(x)).replace("　", " ")
+    if ANNAI.search(d[:160]):
+        return ""
     d = re.sub(r"^.{0,80}?のプレスリリース[（(][^）)]{0,40}[）)]\s*", "", d)
     d = re.sub(r"【[^】]{0,40}】|\[[^\]]{0,40}\]|<[^>]{0,40}>", " ", d)
     d = re.sub(r"\s+", " ", d).strip(" ・/／|｜")
@@ -845,7 +866,9 @@ def store_page(x, shell, near, nb=None):
     if x.get("tm"):
         rows.append(("営業時間", E(x["tm"])))
     if x.get("end"):
-        e = datetime.date.fromisoformat(x["end"]); rows.append(("いつまで", E(wdate(e))))
+        e = datetime.date.fromisoformat(x["end"]); rows.append(("いつまで", E(wdate(e) + ("（終わりました）" if e < TODAY else ""))))
+    elif x.get("itsu"):
+        rows.append(("いつまで", E(x["itsu"])))
     if g and g != "その他":   # 12/11「その他」だけの行は何も伝えない
         rows.append(("ジャンル", E(g)))
     # 12/5 【夜 開店 詳しく】（kanri/yoru/kaiten_shosai.py）：オープン記念・駐車場・チラシ・営業時間を名前で付ける
@@ -962,6 +985,7 @@ def store_page(x, shell, near, nb=None):
     if x["k"] == "close" and _sh.get("sale"): faq.append((f"{x['n']}の閉店セールは？", _sh["sale"].rstrip("。") + "（公式の発表による。品切れや終わる日は店でご確認ください）。"))
     if x["k"] == "close" and _sh.get("ato"): faq.append((f"{x['n']}が閉まった後の問い合わせ先は？", _sh["ato"] + "です。"))
     if _sh.get("perk"): faq.append((f"{x['n']}のオープン記念は？", _sh["perk"].rstrip("。") + "（公式の発表による。数や条件は公式でご確認ください）。"))
+    faq += [tuple(q) for q in _sh.get("qa", [])]  # 12/23 その店だけの質問（data/kaiten_shosai.json の qa。公式の発表で確かめた物だけ）
     faq = [(q_, a_) for q_, a_ in faq if ng_ok(q_ + a_)]
     if len(faq) >= 2:
         body += ('<section class="sp-sec"><h2>よくある質問</h2>' + "".join(f'<p class="sp-pt"><b>{E(q_)}</b><br>{E(a_)}</p>' for q_, a_ in faq) + "</section>")

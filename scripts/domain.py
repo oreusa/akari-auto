@@ -31,6 +31,38 @@ A = acc['result'][0]['id']
 z = api('/zones?name=' + ZONE)
 zid = z['result'][0]['id'] if z.get('success') and z.get('result') else ''
 print('ゾーン', ZONE, '見える' if zid else '見えない（鍵にゾーンの権限がない）', (z['result'][0].get('status') if zid else err(z)))
+# 12/23 関西の公開（Pages の組み立て）が 17:22 から進まず、GitHub の印だけでは理由が見えなかった。どこで止まっているか・今月の回数（無料は月500回まで）を数える。読むだけ。
+if DO in ('usage', 'status'):
+    import datetime as _d
+    for _h, _p in MAP:
+        rows, page = [], 1
+        month = _d.datetime.utcnow().strftime('%Y-%m')
+        while page <= 80:
+            r = api(f'/accounts/{A}/pages/projects/{_p}/deployments?per_page=25&page={page}')
+            got = r.get('result') or []
+            if not r.get('success'): print('公開の記録', _p, '読めない：' + err(r)); break
+            rows += got
+            if DO != 'status' or not got or got[-1]['created_on'][:7] < month: break  # 毎時は新しい25件だけ
+            page += 1
+        for x in rows[:4]:
+            st = x.get('latest_stage') or {}
+            print('公開の記録', _p, x['created_on'][:19], ((x.get('deployment_trigger') or {}).get('metadata') or {}).get('commit_hash', '')[:8], st.get('name'), st.get('status'), str(st.get('started_on'))[:19])
+        if DO == 'status': print('公開の回数', _p, month, sum(x['created_on'][:7] == month for x in rows))
+
+# 12/23 組み立てが25分より長く同じ所で動かない時（いつもは3〜4分）だけ、その1件を取りやめて次を進める。本番に出ている物・終わった物には触らない。
+if DO == 'tomari':
+    import datetime as _d
+    for _h, _p in MAP:
+        live = ((api(f'/accounts/{A}/pages/projects/{_p}').get('result') or {}).get('canonical_deployment') or {}).get('id')
+        for x in (api(f'/accounts/{A}/pages/projects/{_p}/deployments?per_page=25').get('result') or []):
+            st = x.get('latest_stage') or {}
+            if x['id'] == live or st.get('name') == 'queued' or st.get('status') != 'active' or not st.get('started_on'): continue
+            age = (_d.datetime.utcnow() - _d.datetime.strptime(st['started_on'][:19], '%Y-%m-%dT%H:%M:%S')).total_seconds() / 60
+            if age < 25: continue
+            r = api(f'/accounts/{A}/pages/projects/{_p}/deployments/{x["id"]}/cancel', 'POST')
+            print('止まった組み立てを取りやめる', _p, x['created_on'][:19], st['name'], f'{age:.0f}分', 'OK' if r.get('success') else err(r))
+    sys.exit(0)
+
 # 12/11 無料の上限（Worker＋Pages Functions 合わせて1日10万回）に当たっていないかを日ごとに数える。読むだけ。
 if DO == 'usage':
     import datetime
@@ -52,6 +84,21 @@ if DO == 'usage':
     for k in sorted(tot):
         v = tot[k]; al = sum(n for kk, n in v.items() if not kk.startswith('x:'))
         print(k, '合計', al, '!! 上限' if al >= 95000 else '', ' '.join(f'{kk}={n}' for kk, n in sorted(v.items(), key=lambda z: -z[1])[:8]))
+    # 12/23 8万回を超えた時に、いつ増えたかが分からなかった → この36時間を1時間ごとに出す（相手やページの内わけは、今の鍵の権限では読めない）
+    if not os.environ.get('ALARM'):
+        s1 = (t - datetime.timedelta(hours=36)).strftime('%Y-%m-%dT%H:00:00Z')
+        q = '{viewer{accounts(filter:{accountTag:"%s"}){pagesFunctionsInvocationsAdaptiveGroups(limit:2000,filter:{datetime_geq:"%s",datetime_leq:"%s"},orderBy:[datetimeHour_ASC]){sum{requests} dimensions{datetimeHour scriptName}}}}}' % (A, s1, e0)
+        j = gql(q); c = {}
+        if j.get('errors'): print('時間ごと 読めない', str(j['errors'])[:200])
+        else:
+            for x in j['data']['viewer']['accounts'][0]['pagesFunctionsInvocationsAdaptiveGroups']:
+                d = x['dimensions']; h = datetime.datetime.strptime(d['datetimeHour'], '%Y-%m-%dT%H:%M:%SZ') + datetime.timedelta(hours=9)
+                c.setdefault(d['scriptName'], {})[h.strftime('%d日%H時')] = x['sum']['requests']
+            for k, v in sorted(c.items(), key=lambda z: -sum(z[1].values()))[:2]: print('時間ごと（日本時間）', k, ' '.join(f'{a}={b}' for a, b in sorted(v.items())))
+    if not os.environ.get('ALARM'):
+        for _p in ('townnote', 'lifenote-kanto'):  # 上限に当たった時に、計算を通さずページを出し続ける設定（fail_open）か。読むだけ
+            r = api(f'/accounts/{A}/pages/projects/{_p}')
+            print('上限の時も出し続ける', _p, (((r.get('result') or {}).get('deployment_configs') or {}).get('production') or {}).get('fail_open', err(r) or '書かれていない'))
     # 毎時の見張り（jougen.yml）：きょうの分が8万回を超えたら × にする（10万回で HP が止まる）
     kyo = t.strftime('%Y-%m-%d'); n = sum(v for kk, v in tot.get(kyo, {}).items() if not kk.startswith('x:'))
     print('きょう', kyo, n, '回／上限 100000')

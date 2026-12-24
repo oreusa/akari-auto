@@ -138,7 +138,7 @@ def kaiten_page(texts):
             nm = re.sub(r"\W", "", re.sub(r"（.*?）|「|」", "", x.get("n") or "")).lower()
             if len(nm) < 4 or nm not in t or x.get("p") not in KANTO_PREF:
                 continue
-            sl = x["d"].replace("-", "") + "-" + hashlib.sha1((x["n"] + "|" + x["u"]).encode()).hexdigest()[:6]  # kaiten.py slug() と同じ
+            sl = x.get("slug") or x["d"].replace("-", "") + "-" + hashlib.sha1((x["n"] + "|" + x["u"]).encode()).hexdigest()[:6]  # kaiten.py slug() と同じ（12/24 slug を固定した店が1店ページにつながっていなかった）
             if os.path.exists(os.path.join(site, sl + ".html")):
                 return "kaiten/" + sl, ("閉店の日・場所・地図：" if x.get("k") == "close" else "開店の日・場所・地図、近くの新しいお店：")
     except Exception:

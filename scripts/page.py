@@ -78,6 +78,10 @@ UA_PHONE = ("Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/
             "(KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1")
 
 
+# 12/23 ロボットには返事をしない（時間切れ）が、人のスマホでは開く公式サイト。ここに無い所の時間切れは今までどおり載せない
+ROBOT_DAMARU = ("tokyodisneyresort.jp",)
+
+
 def _open_ok(url):
     """スマホと同じ形で開けるか（ページがない・15秒で開かないだけ×。重いだけの物は載せる）。"""
     import time
@@ -102,7 +106,8 @@ def _open_ok(url):
     except urllib.error.HTTPError as e:
         code = e.code
     except Exception as e:
-        return {"ok": False, "why": str(e)[:60], "sec": round(time.time() - t0, 1)}
+        damaru = "timed out" in str(e) and re.search(r"(?:^|\.)(?:" + "|".join(map(re.escape, ROBOT_DAMARU)) + r")$", u.hostname or "")
+        return {"ok": bool(damaru), "why": str(e)[:60], "sec": round(time.time() - t0, 1)}
     sec = round(time.time() - t0, 1)
     # 403・429はロボットを断るだけのことが多く、人のスマホでは開く（関内フード等）ので載せる
     return {"ok": code < 400 or code in (401, 403, 429), "why": "" if code < 400 else f"{code}", "sec": sec}

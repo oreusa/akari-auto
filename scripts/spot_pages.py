@@ -42,6 +42,16 @@ _PR = re.compile(r"\d[\d,]*円|無料")
 _NT = re.compile(r"休み|休館|休園|休室|予約|日時指定|先着|要ります|変わります|中止|整理券|駅から|歩いて|撮影|入れません")
 # 12/5 夜の行のメモには書き手向けの決まり（「〜と書かない」「断定しない」等）が混ざる→その文はお客さんに出さない
 _MEMO_NG = re.compile(r"(と|とは)書かない|断定しない|追記候補|個別URL|既報|と区別|記事への|要確認|固定ではない|公式には.{0,3}まで")
+def iu(k, v):
+    """12/24 時間・料金を文にする。「時間は6:30から入場できますです」「料金はお参りは無料です」のような二重の言い方を作らない（関西・関東で同じ）"""
+    v = v.strip().rstrip("。")
+    v = re.sub(r"(公式)(?:ページ|サイト)?(?:で確認|案内参照|の公式告知参照)$", r"公式ページで確かめてください", v)
+    owari = "" if re.search(r"(?:ます|です|ません|ください)$", v) else "です"
+    if k and re.match(r"公式ページ", v): return f"{k}は、{v}{owari}。"
+    atama = "" if not k or re.match(r"[^、。（(0-9]{1,14}は", v) else f"{k}は"
+    return f"{atama}{v}{owari}。"
+
+
 def _memo_clean(s):
     return "".join(t for t in re.split(r"(?<=。)", s or "") if t and not _MEMO_NG.search(t))
 
@@ -90,6 +100,21 @@ def _sn(t):  # 12/5 出典の名前：【公式】・[公式サイト]・「 - �
     t = re.split(r"\s+[-–]|｜|\|", t)[0]
     t = re.sub(r"20\d\d", "", t).strip(" 　-–:：")
     return t[:24] or "公式ページ"
+
+def _hi_chigau(t, st, en):
+    """12/23 公式ページの紹介に、別の会場・去年の日が書いてあった（水戸の展覧会に「3/26(水)より松屋銀座」・てんしばに「2025年11月28日〜」）
+    → 紹介の中に日付があるのに、この催しの期間に1つも入らない時は、紹介を出さない。"""
+    if not re.fullmatch(r"\d{4}-\d\d-\d\d", st or ""): return False
+    if not re.fullmatch(r"\d{4}-\d\d-\d\d", en or ""): en = st
+    hi = []
+    for y, m, d in re.findall(r"(?:(20\d\d)\s*[年/.]\s*)?(?<![\d/])(\d{1,2})\s*[月/]\s*(\d{1,2})(?=\s*(?:日|[(（]|[〜～~\-]))", t):
+        if y and int(y) < 2024: continue
+        if not (1 <= int(m) <= 12 and 1 <= int(d) <= 31): continue
+        for yy in ([y] if y else [st[:4], en[:4]]):
+            hi.append(f"{yy}-{int(m):02d}-{int(d):02d}")
+    return bool(hi) and not any(st <= h <= en for h in hi)
+
+
 def _og_intro(d, nm):
     d = re.sub(r"【[^】]{0,40}】|\[[^\]]{0,40}\]", "", _ud.normalize("NFKC", re.sub(r"<[^>]+>", "", html.unescape(d or "")))).strip()
     # 12/5 見直し：サイト全体の決まり文句（「〜の情報サイト」「掲載しています」）・別の年の回・※の注意書きは使わない
@@ -97,6 +122,7 @@ def _og_intro(d, nm):
     d = "".join(z for z in re.split(r"(?<=[。！!])", d) if z.strip() and not z.lstrip().startswith("※") and not _J.search(z))
     _yr = datetime.date.today().year
     if any(int(y) not in (_yr, _yr + 1) for y in re.findall(r"(20\d\d)(?!\d)", d)): return ""
+    d = re.sub("[\u2600-\u27BF\uFE0F\U0001F300-\U0001FAFF]+ *", "", d)  # 12/23 絵文字のまま引いていた（「⛄️❄️ 冬まつり」）
     d = re.sub(r"^.{0,80}?のプレスリリース[（(][^）)]{0,40}[）)]\s*", "", d)
     d = re.sub(r"^.{0,40}?のプレスリリース[:：]\s*", "", d)
     if len(re.findall(r"[A-Za-z]", d)) > len(d) * .3: return ""
@@ -429,8 +455,8 @@ for sp in spots:
     if sp["free"] and mo.get("price") and not _YEN.search(mo["price"]): mo = {k: v for k, v in mo.items() if k != "price"}  # 「入場無料」だけなら上の「入場：無料」で分かる
     has = [x for x, k in (("時間", "time"), ("料金", "price"), ("駐車場", "park")) if mo.get(k)]
     if mo.get("time"): mo = {**mo, "time": time_only(mo["time"], sp["st"], sp["en"])}
-    if mo.get("time"): lead += f"時間は{mo['time'].rstrip('。')}です。"
-    if mo.get("price"): lead += f"料金は{mo['price'].rstrip('。')}です。"
+    if mo.get("time"): lead += iu('時間', mo['time'])
+    if mo.get("price"): lead += iu('料金', mo['price'])
     if mo.get("park"): lead += f"駐車場は{mo['park'].rstrip('。')}" + ("。" if re.search(r"(?:ません|です|ます)。?$", mo["park"]) else "です。")
     if mo.get("note"): mo["note"] = _memo_clean(mo["note"])
     if mo.get("note"): lead += mo["note"]
@@ -513,8 +539,8 @@ for sp in spots:
     faq = [(f"{nm}はいつ開かれますか？" if sp["st"] else f"{nm}はいつ行けばいいですか？", f"{when}です。" if sp["st"] else f"{when}です（年によって変わります）。"),
            (f"{nm}の場所はどこですか？", f"{where}です。")]
     if sp["free"]: faq.append((f"{nm}の入場料は？", "入場は無料です。" + (f"ほかに、{mo['price'].rstrip('。')}。" if mo.get("price") else "")))
-    elif mo.get("price"): faq.append((f"{nm}の料金は？", f"{mo['price'].rstrip('。')}です。"))
-    if mo.get("time"): faq.append((f"{nm}の時間は？", f"{mo['time'].rstrip('。')}です。"))
+    elif mo.get("price"): faq.append((f"{nm}の料金は？", iu('', mo['price'])))
+    if mo.get("time"): faq.append((f"{nm}の時間は？", iu('', mo['time'])))
     if mo.get("park"): faq.append((f"{nm}に駐車場はありますか？", f"駐車場は{mo['park'].rstrip('。')}" + ("。" if re.search(r"(?:ません|です|ます)。?$", mo["park"]) else "です。")))
     faq = [(q_, a_) for q_, a_ in faq if ng_ok(q_ + a_)]
     xs = ""
@@ -533,6 +559,7 @@ for sp in spots:
     graph = [ev, bc] + ([{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q_, "acceptedAnswer": {"@type": "Answer", "text": a_}} for q_, a_ in faq]}] if len(faq) >= 2 else [])
     _o = _OGP.get(sp["url"]) or {}
     _oi = _og_intro(_o.get("desc", ""), nm)
+    if _hi_chigau(_o.get("desc") or "", sp["st"], sp["en"]): _oi = ""
     if _OGN.get((_o.get("desc") or "")[:60], 0) > 1: _oi = ""
     _have = lead + re.sub(r"<[^>]+>", "", xs)
     if _oi and (_oi[:18] in _have or len(set(_oi) & set(_have)) > len(set(_oi)) * .85 or not ng_ok(_oi)): _oi = ""
