@@ -2460,7 +2460,7 @@
  "https://kanko-shiki.com/archives/5214": {
   "at": "2026-12-24",
   "ok": false,
-  "sec": 15.6,
+  "sec": 15.5,
   "why": "<urlopen error timed out>"
  },
  "https://kasukabe-hachiman.com/news/r9shogatu/": {
@@ -2952,6 +2952,12 @@
   "sec": 0.3,
   "why": ""
  },
+ "https://prtimes.jp/main/html/rd/p/000000006.000042884.html": {
+  "at": "2026-12-24",
+  "ok": true,
+  "sec": 0.2,
+  "why": ""
+ },
  "https://prtimes.jp/main/html/rd/p/000000177.000082301.html": {
   "at": "2026-12-21",
   "ok": true,
@@ -2974,6 +2980,12 @@
   "at": "2026-12-22",
   "ok": true,
   "sec": 0.1,
+  "why": ""
+ },
+ "https://realdgame.jp/s/nankyoku/": {
+  "at": "2026-12-24",
+  "ok": true,
+  "sec": 0.6,
   "why": ""
  },
  "https://rekishikan-ibk.jp": {
@@ -3200,6 +3212,12 @@
  },
  "https://tenkukairou.com/events/99/": {
   "at": "2026-12-22",
+  "ok": true,
+  "sec": 0.9,
+  "why": ""
+ },
+ "https://tgs.jp.net/event/miniature-bistro/": {
+  "at": "2026-12-24",
   "ok": true,
   "sec": 0.9,
   "why": ""
@@ -4348,6 +4366,12 @@
   "sec": 1.4,
   "why": ""
  },
+ "https://www.fuchu-cpf.or.jp/museum/1000077/1007950.html": {
+  "at": "2026-12-24",
+  "ok": true,
+  "sec": 0.8,
+  "why": ""
+ },
  "https://www.fuchu-cpf.or.jp/museum/event/1000084/index.html": {
   "at": "2026-12-22",
   "ok": true,
@@ -4460,7 +4484,7 @@
  "https://www.haramuseum.or.jp/jp/arc/exhibition/2275/": {
   "at": "2026-12-24",
   "ok": false,
-  "sec": 1.0,
+  "sec": 0.7,
   "why": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
  },
  "https://www.hgp.co.jp/karuizawa/plan/winter/": {
@@ -4503,6 +4527,12 @@
   "at": "2026-12-23",
   "ok": true,
   "sec": 1.0,
+  "why": ""
+ },
+ "https://www.human.ac.jp/cooperation_research/regional_cooperation/artfestival/": {
+  "at": "2026-12-24",
+  "ok": true,
+  "sec": 2.5,
   "why": ""
  },
  "https://www.hunter.co.jp/winter/": {
@@ -4757,6 +4787,12 @@
   "sec": 1.2,
   "why": ""
  },
+ "https://www.mboso-etoko.jp/news/news-6107/": {
+  "at": "2026-12-24",
+  "ok": true,
+  "sec": 1.0,
+  "why": ""
+ },
  "https://www.meiji.co.jp/products/brand/mchoco/anniversary/100th-exhibition/": {
   "at": "2026-12-23",
   "ok": true,
@@ -4836,6 +4872,24 @@
   "ok": true,
   "sec": 1.3,
   "why": ""
+ },
+ "https://www.mot-art-museum.jp/exhibitions/Haacke/": {
+  "at": "2026-12-24",
+  "ok": true,
+  "sec": 0.3,
+  "why": "403"
+ },
+ "https://www.mot-art-museum.jp/exhibitions/SUNPRIDE/": {
+  "at": "2026-12-24",
+  "ok": true,
+  "sec": 0.3,
+  "why": "403"
+ },
+ "https://www.mot-art-museum.jp/exhibitions/mot-annual-2026/": {
+  "at": "2026-12-24",
+  "ok": true,
+  "sec": 0.3,
+  "why": "403"
  },
  "https://www.motherfarm.co.jp/info/2026-winter-event/": {
   "at": "2026-12-22",
@@ -4937,6 +4991,12 @@
   "at": "2026-12-22",
   "ok": true,
   "sec": 0.8,
+  "why": ""
+ },
+ "https://www.nfaj.go.jp/exhibition/e-konte2026/": {
+  "at": "2026-12-24",
+  "ok": true,
+  "sec": 0.7,
   "why": ""
  },
  "https://www.nihonminkaen.jp/event/oshogatsu": {
@@ -5341,6 +5401,12 @@
   "sec": 2.3,
   "why": ""
  },
+ "https://www.senbonmatsu.com/strawberry/": {
+  "at": "2026-12-24",
+  "ok": true,
+  "sec": 0.8,
+  "why": ""
+ },
  "https://www.senmaida.com/": {
   "at": "2026-12-24",
   "ok": true,
@@ -5357,6 +5423,12 @@
   "at": "2026-12-23",
   "ok": true,
   "sec": 0.8,
+  "why": ""
+ },
+ "https://www.shibuya-scramble-square.com/sky/exhibition_enrico_isamu_oyama/": {
+  "at": "2026-12-24",
+  "ok": true,
+  "sec": 0.5,
   "why": ""
  },
  "https://www.shibuya-scramble-square.com/sky/sparkling_view": {
