@@ -2460,7 +2460,7 @@
  "https://kanko-shiki.com/archives/5214": {
   "at": "2026-12-24",
   "ok": false,
-  "sec": 15.7,
+  "sec": 15.3,
   "why": "<urlopen error timed out>"
  },
  "https://kasukabe-hachiman.com/news/r9shogatu/": {
@@ -2866,6 +2866,12 @@
   "at": "2026-12-23",
   "ok": true,
   "sec": 0.6,
+  "why": ""
+ },
+ "https://nh.kanagawa-museum.jp/exhibition/temporary/planned20270220.html": {
+  "at": "2026-12-24",
+  "ok": true,
+  "sec": 0.7,
   "why": ""
  },
  "https://niwa-ichigo.com/": {
@@ -4484,7 +4490,7 @@
  "https://www.haramuseum.or.jp/jp/arc/exhibition/2275/": {
   "at": "2026-12-24",
   "ok": false,
-  "sec": 0.5,
+  "sec": 0.6,
   "why": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
  },
  "https://www.hgp.co.jp/karuizawa/plan/winter/": {

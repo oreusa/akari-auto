@@ -3481,15 +3481,21 @@
 "tried": "2026-12-23"
 },
 "https://www.mot-art-museum.jp/exhibitions/Haacke/": {
-"err": "HTTP Error 403: Forbidden",
+"desc": "東京都現代美術館は、常に動き続けるコンテンポラリー・アートを肌で感じることのできるスペースです。",
+"img": "https://www.mot-art-museum.jp/exhibitions/images/20261104_haacke_web_og.jpg",
+"site": "東京都現代美術館｜MUSEUM OF CONTEMPORAR",
 "tried": "2026-12-24"
 },
 "https://www.mot-art-museum.jp/exhibitions/SUNPRIDE/": {
-"err": "HTTP Error 403: Forbidden",
+"desc": "東京都現代美術館は、常に動き続けるコンテンポラリー・アートを肌で感じることのできるスペースです。",
+"img": "https://www.mot-art-museum.jp/exhibitions/images/Mot_Weinvent_Banner_1300x630.jpg",
+"site": "東京都現代美術館｜MUSEUM OF CONTEMPORAR",
 "tried": "2026-12-24"
 },
 "https://www.mot-art-museum.jp/exhibitions/mot-annual-2026/": {
-"err": "HTTP Error 403: Forbidden",
+"desc": "東京都現代美術館は、常に動き続けるコンテンポラリー・アートを肌で感じることのできるスペースです。",
+"img": "https://www.mot-art-museum.jp/exhibitions/images/Embodying_web_og-image1200x630_72.jpg",
+"site": "東京都現代美術館｜MUSEUM OF CONTEMPORAR",
 "tried": "2026-12-24"
 },
 "https://www.motherfarm.co.jp/": {
@@ -4148,9 +4154,7 @@
 "tried": "2026-12-11"
 },
 "https://www.senbonmatsu.com/strawberry/": {
-"desc": "入場･駐車場無料！ 豊かな自然と歴史、こだわりの乳製品",
-"img": "https://www.senbonmatsu.com/assets/img/common/og_image.png",
-"site": "那須千本松牧場",
+"err": "<urlopen error timed out>",
 "tried": "2026-12-24"
 },
 "https://www.senmaida.com/": {

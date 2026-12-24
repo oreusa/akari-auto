@@ -24258,5 +24258,40 @@
         "min": 6000
       }
     ]
+  },
+  "企画展「森は動く」": {
+    "v": 2,
+    "t": "2026-12-24",
+    "ll": [
+      35.23966,
+      139.12181
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "箱根湯本温泉 箱根 花紋",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D19985",
+        "km": 2.0,
+        "r": 4.72,
+        "rc": 861,
+        "min": 33000
+      },
+      {
+        "n": "箱根湯本温泉 湯本富士屋ホテル",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1729",
+        "km": 1.7,
+        "r": 4.4,
+        "rc": 1578,
+        "min": 15400
+      },
+      {
+        "n": "箱根湯本温泉 箱根水明荘",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D41468",
+        "km": 1.9,
+        "r": 4.39,
+        "rc": 706,
+        "min": 15400
+      }
+    ]
   }
 }
