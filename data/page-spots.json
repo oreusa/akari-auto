@@ -89,20 +89,6 @@
       "opennote": "月曜休館（祝日は開館）"
     },
     {
-      "title": "ベスト オブ すみだ北斎美術館",
-      "pref": "東京",
-      "place": "すみだ北斎美術館",
-      "when": "9/15〜11/23",
-      "start": "2026-09-15",
-      "ends": "2026-11-23T17:30",
-      "free": false,
-      "note": "墨田区｜開館10周年の特別展。両国駅から歩いて行けます",
-      "url": "https://hokusai-museum.jp/modules/Exhibition/exhibitions/view/5021",
-      "checked": "2026-11-09",
-      "days": "wd:023456h",
-      "opennote": "月曜休館（祝日は開館）"
-    },
-    {
       "title": "テート美術館 ターナー展",
       "pref": "東京",
       "place": "国立西洋美術館",
@@ -152,18 +138,6 @@
       "free": false,
       "note": "横浜市中区｜海の上の没入型ミュージアム。一般3,000円、中学生以下無料",
       "url": "https://global.toyota/info/themoveum/",
-      "checked": "2026-10-26"
-    },
-    {
-      "title": "マリー・アントワネット・スタイル",
-      "pref": "神奈川",
-      "place": "横浜美術館",
-      "when": "8/1〜11/23",
-      "start": "2026-08-01",
-      "ends": "2026-11-23T18:00",
-      "free": false,
-      "note": "横浜市西区｜日本で唯一の世界巡回展。一般2,500円、木曜休館",
-      "url": "https://www.marie2026.jp/",
       "checked": "2026-10-26"
     },
     {
@@ -227,30 +201,6 @@
       "checked": "2026-10-26"
     },
     {
-      "title": "京成バラ園 白うさぎのロイヤル インビテーション",
-      "pref": "千葉",
-      "place": "京成バラ園",
-      "when": "10/10〜11/23",
-      "start": "2026-10-10",
-      "ends": "2026-11-23T17:00",
-      "free": false,
-      "note": "八千代市｜秋バラ1,000品種。大人1,700円、9:00〜17:00",
-      "url": "https://www.keiseirose.co.jp/garden/",
-      "checked": "2026-10-26"
-    },
-    {
-      "title": "笠間の菊まつり",
-      "pref": "茨城",
-      "place": "笠間稲荷神社",
-      "when": "10/24〜11/23",
-      "start": "2026-10-24",
-      "ends": "2026-11-23T16:00",
-      "free": false,
-      "note": "笠間市｜第119回。日本でいちばん古い菊まつり",
-      "url": "https://www.kasama-kankou.jp/page/dir000187.html",
-      "checked": "2026-10-26"
-    },
-    {
       "title": "寳登山神社 ライトアップ×雲海",
       "pref": "埼玉",
       "place": "寳登山神社",
@@ -298,18 +248,6 @@
       "url": "https://maruchiba.jp/event/detail_10812.html",
       "checked": "2026-11-09",
       "opennote": "イベントは土日祝のみ"
-    },
-    {
-      "title": "いばらきフラワーパーク バラ農家の収穫祭",
-      "pref": "茨城",
-      "place": "いばらきフラワーパーク",
-      "when": "10/10〜11/23",
-      "start": "2026-10-10",
-      "ends": "2026-11-23T20:30",
-      "free": false,
-      "note": "石岡市｜秋バラの園。9:00〜20:30、大人1,500円・小中学生500円",
-      "url": "https://www.flowerpark.or.jp/news-column/autumn2026/",
-      "checked": "2026-10-27"
     },
     {
       "title": "ARIAKE GARDEN Winter Illuminations",
@@ -431,19 +369,6 @@
       "opennote": "1/1と、1/12〜2月の火・水曜は休み（祝日を除く）"
     },
     {
-      "title": "Night Bloom 2026",
-      "pref": "群馬",
-      "place": "ぐんまフラワーパークプラス",
-      "when": "10/10〜11/23",
-      "start": "2026-10-10",
-      "ends": "2026-11-23T20:30",
-      "note": "前橋市｜17:00〜20:30。大人1,200円",
-      "url": "https://www.flower-park.jp/night-bloom/",
-      "checked": "2026-11-09",
-      "days": "wd:013456h",
-      "opennote": "火曜休み（祝日は開館）"
-    },
-    {
       "title": "イルミライ★INZAI",
       "pref": "千葉",
       "place": "千葉ニュータウン中央駅",
@@ -558,18 +483,6 @@
       "checked": "2026-10-30"
     },
     {
-      "title": "湯西川温泉 平家あかり",
-      "pref": "栃木",
-      "place": "湯西川温泉",
-      "when": "9/18〜11/23",
-      "start": "2026-09-18",
-      "ends": "2026-11-23T21:00",
-      "free": true,
-      "note": "日光市｜川沿いの灯り。17:00〜21:00",
-      "url": "https://www.nikko-kankou.org/event/1672",
-      "checked": "2026-10-30"
-    },
-    {
       "title": "第一回 前橋国際芸術祭 2026",
       "pref": "群馬",
       "place": "アーツ前橋",
@@ -594,19 +507,6 @@
       "note": "桐生市｜11月は1,200円。11/14からライトアップ",
       "url": "https://www.houtokuji.jp/reflection-autumn.html",
       "checked": "2026-11-03"
-    },
-    {
-      "title": "オータムワークショップ",
-      "days": "we",
-      "pref": "群馬",
-      "place": "群馬県立歴史博物館",
-      "when": "10/24〜11/23",
-      "start": "2026-10-24",
-      "ends": "2026-11-23T15:00",
-      "free": false,
-      "note": "高崎市｜土日祝に、まゆ玉の守り猫づくり。工作代なし・当日の観覧券が要る（一般1,000円・中学生以下無料）。各回20名・館内で先着",
-      "url": "https://grekisi.pref.gunma.jp/event/6025/",
-      "checked": "2026-11-19"
     },
     {
       "title": "湯河原温泉 みかん狩り",
@@ -827,20 +727,6 @@
       "checked": "2026-11-09"
     },
     {
-      "title": "歴史館いちょうまつり",
-      "pref": "茨城",
-      "place": "茨城県立歴史館",
-      "when": "11/1〜11/23",
-      "start": "2026-11-01",
-      "ends": "2026-11-23T17:00",
-      "free": false,
-      "note": "水戸市｜いちょう並木と庭園のライトアップ",
-      "url": "https://rekishikan-ibk.jp/event/festival/post-15132/",
-      "checked": "2026-11-09",
-      "days": "wd:023456h",
-      "opennote": "月曜休館（祝日は開館）"
-    },
-    {
       "title": "こびとづかん こびと大発見",
       "pref": "千葉",
       "place": "東京ドイツ村",
@@ -913,18 +799,6 @@
       "checked": "2026-11-02"
     },
     {
-      "title": "秋の大ゆる運動会",
-      "pref": "東京",
-      "place": "ダイアログ・ダイバーシティミュージアム「対話の森」 港区",
-      "when": "9/8〜11/23",
-      "start": "2026-09-08",
-      "ends": "2026-11-23T18:00",
-      "free": false,
-      "note": "暗闇でも明るい場所でも楽しめる「ゆるスポーツ」を体験。チケットは公式サイトで販売",
-      "url": "https://djs.dialogue.or.jp/news/20260826news/",
-      "checked": "2026-11-02"
-    },
-    {
       "title": "エリック・カールと いのちの色 ―同じ世界で、ちがう色―",
       "pref": "東京",
       "place": "しながわ水族館 品川区",
@@ -951,20 +825,6 @@
       "checked": "2026-11-09",
       "days": "wd:0456h",
       "opennote": "木〜日・祝のみ開館"
-    },
-    {
-      "title": "ミニチュアベーカリーの世界展 2026",
-      "pref": "東京",
-      "place": "TODAYS GALLERY STUDIO.（浅草橋） 台東区",
-      "when": "10/23〜11/23",
-      "start": "2026-10-23",
-      "ends": "2026-11-23T18:00",
-      "free": false,
-      "note": "パンやスイーツのミニチュア作品を集めた展示。入場800円（3歳以下無料）",
-      "url": "https://tgs.jp.net/event/miniature-bakery/",
-      "checked": "2026-11-09",
-      "days": "wd:03456h",
-      "opennote": "月・火曜休み（祝日は開館）"
     },
     {
       "title": "ARTE TOKYO（東京国際文化芸術祭）",
@@ -1031,20 +891,6 @@
       "checked": "2026-11-02"
     },
     {
-      "title": "月と星と―美術がつなぐとき",
-      "pref": "千葉",
-      "place": "千葉市美術館 千葉市中央区",
-      "when": "9/16〜11/23",
-      "start": "2026-09-16",
-      "ends": "2026-11-23T18:00",
-      "free": false,
-      "note": "月と星をテーマにした企画展。一般1,500円・大学生1,000円・高校生以下無料",
-      "url": "https://www.ccma-net.jp/exhibitions/special/26-9-16-11-23/",
-      "checked": "2026-11-09",
-      "days": "wd:023456h",
-      "opennote": "月曜休館（祝日は開館）"
-    },
-    {
       "title": "まるっとオビツ製作所",
       "pref": "神奈川",
       "place": "横浜人形の家 横浜市中区",
@@ -1085,20 +931,6 @@
       "checked": "2026-11-09",
       "days": "wd:013456h",
       "opennote": "火曜休み（祝日は開館）"
-    },
-    {
-      "title": "現代によみがえる能装束 ―縫の精緻 箔の輝き―",
-      "pref": "群馬",
-      "place": "群馬県立歴史博物館 高崎市",
-      "when": "9/18〜11/23",
-      "start": "2026-09-18",
-      "ends": "2026-11-23T17:00",
-      "free": false,
-      "note": "第115回企画展。一般1,000円・高校生と大学生500円・中学生以下無料",
-      "url": "https://grekisi.pref.gunma.jp/event/5961/",
-      "checked": "2026-11-09",
-      "days": "wd:023456h",
-      "opennote": "月曜休館（祝日は開館）"
     },
     {
       "title": "Fly to the Moon: 月をめぐる5つの物語",
@@ -1263,18 +1095,6 @@
       "free": true,
       "note": "新宿区｜南口の6つのビルが光る。17:00〜24:00",
       "url": "https://www.gotokyo.org/jp/spot/ev134/index.html",
-      "checked": "2026-11-04"
-    },
-    {
-      "title": "Ezy Roller（軽井沢おもちゃ王国）",
-      "pref": "群馬",
-      "place": "軽井沢おもちゃ王国",
-      "when": "9/5〜11/23",
-      "start": "2026-09-05",
-      "ends": "2026-11-23T17:00",
-      "free": false,
-      "note": "嬬恋村｜2歳から乗れる足こぎカート。10分500円（入園料は別）",
-      "url": "https://www.omochaoukoku.com/karuizawa/event/ezy_roller/",
       "checked": "2026-11-04"
     },
     {
@@ -1450,18 +1270,6 @@
       "checked": "2026-11-08"
     },
     {
-      "title": "華厳滝ライトアップ",
-      "pref": "栃木",
-      "place": "華厳滝 県営無料観瀑台",
-      "when": "11/14〜11/23",
-      "start": "2026-11-14",
-      "ends": "2026-11-23T19:00",
-      "free": true,
-      "note": "日光市｜日没〜19:00。土日祝の夕方は華厳和太鼓",
-      "url": "https://www.nikko-kankou.org/event/1626",
-      "checked": "2026-11-09"
-    },
-    {
       "title": "志木駅東口駅前イルミネーション",
       "pref": "埼玉",
       "place": "志木駅",
@@ -1495,29 +1303,6 @@
       "note": "河内町｜17:00〜21:00（1/13からは17:30〜21:30）。駐車場は有料（月〜木300円・金土日祝500円）",
       "url": "https://kawachi-illumination.lanitech.jp/",
       "checked": "2026-11-10"
-    },
-    {
-      "title": "Vintage & Artisan Market in みなとみらい",
-      "pref": "神奈川",
-      "place": "横浜シンフォステージ",
-      "when": "11/21〜11/23",
-      "start": "2026-11-21",
-      "ends": "2026-11-23T17:00",
-      "free": true,
-      "note": "横浜市西区｜12:00〜17:00。古着・古道具・手仕事など500店超",
-      "url": "https://minatomirai.vintage-artisan-market.com/",
-      "checked": "2026-11-11"
-    },
-    {
-      "title": "企画展 瀬田貞二のおもかげ",
-      "pref": "埼玉",
-      "place": "さいたま文学館",
-      "when": "9/19〜11/23",
-      "start": "2026-09-19",
-      "ends": "2026-11-23T17:30",
-      "note": "桶川市｜10:00〜17:30。一般210円、中学生以下無料",
-      "url": "https://www.saitama-bungaku.jp/event/39634/",
-      "checked": "2026-11-11"
     },
     {
       "title": "目白庭園 秋の庭園ライトアップ TERASU2026",
@@ -1633,18 +1418,6 @@
       "checked": "2026-11-22"
     },
     {
-      "title": "KURKKU FIELDS 7TH ANNIVERSARY MARKET",
-      "pref": "千葉",
-      "place": "KURKKU FIELDS",
-      "when": "11/22〜11/23",
-      "start": "2026-11-22",
-      "ends": "2026-11-23T17:00",
-      "free": false,
-      "note": "木更津市｜7周年のマーケット。10:00〜17:00",
-      "url": "https://kurkkufields.jp/topic/7th-anniversary/",
-      "checked": "2026-11-17"
-    },
-    {
       "title": "第2回 常総新花火2026 X'mas",
       "pref": "茨城",
       "place": "鬼怒川堤防決壊の碑",
@@ -1705,30 +1478,6 @@
       "checked": "2026-11-18"
     },
     {
-      "title": "大宮けいりん チャリフェス",
-      "pref": "埼玉",
-      "place": "大宮競輪場",
-      "when": "11/23",
-      "start": "2026-11-23",
-      "ends": "2026-11-23T15:00",
-      "free": true,
-      "note": "さいたま市大宮区｜キッズバイク・ふわふわ遊具。入場無料、10:00〜15:00",
-      "url": "https://www.keirin-saitama.jp/omiya/topics/20261123/",
-      "checked": "2026-11-18"
-    },
-    {
-      "title": "Maple festa 秋の収穫祭",
-      "pref": "埼玉",
-      "place": "北本水辺プラザ公園",
-      "when": "11/23",
-      "start": "2026-11-23",
-      "ends": "2026-11-23T16:00",
-      "free": true,
-      "note": "北本市｜音楽・食べ物・子どもブース。入場無料、10:00〜16:00",
-      "url": "https://maple-festa.com/",
-      "checked": "2026-11-18"
-    },
-    {
       "title": "東京ランタンフェスティバル2026",
       "pref": "千葉",
       "place": "東京ドイツ村",
@@ -1738,18 +1487,6 @@
       "free": false,
       "note": "袖ケ浦市｜レイクエリアのランタン。入園大人1,500円、日没〜20:00",
       "url": "https://t-doitsumura.co.jp/lantern2026/",
-      "checked": "2026-11-18"
-    },
-    {
-      "title": "いきいきフェスタTAKO2026",
-      "pref": "千葉",
-      "place": "多古町コミュニティセンター",
-      "when": "11/23",
-      "start": "2026-11-23",
-      "ends": "2026-11-23T15:30",
-      "free": true,
-      "note": "多古町｜新米・野菜の販売、ステージ、もちまき。入場無料、9:00〜15:30",
-      "url": "https://tako-kankou.or.jp/ikiiki-event/",
       "checked": "2026-11-18"
     },
     {
@@ -1801,18 +1538,6 @@
       "checked": "2026-11-20"
     },
     {
-      "title": "八坂神社 太々神楽（11月）",
-      "pref": "栃木",
-      "place": "八坂神社 宇都宮市今泉",
-      "when": "11/23",
-      "start": "2026-11-23",
-      "ends": "2026-11-23T15:00",
-      "free": true,
-      "note": "宇都宮市｜勤労感謝の日に神楽の奉納。10:00〜15:00、無料",
-      "url": "https://www.utsunomiya-cvb.org/event/detail_20014.html",
-      "checked": "2026-11-20"
-    },
-    {
       "title": "根岸森林公園の紅葉",
       "pref": "神奈川",
       "place": "根岸森林公園",
@@ -1846,42 +1571,6 @@
       "free": false,
       "note": "港区｜御成門駅前の広場にドイツの屋台とツリー。大人1,000円〜、未就学児無料",
       "url": "https://tokyochristmas.net/shiba/",
-      "checked": "2026-11-22"
-    },
-    {
-      "title": "GRAND CYCLE TOKYO マルチスポーツ",
-      "pref": "東京",
-      "place": "青海NOP区画",
-      "when": "11/23",
-      "start": "2026-11-23",
-      "ends": "2026-11-23T15:30",
-      "free": true,
-      "note": "江東区｜レインボーライド当日、自転車・バスケ・サッカーなどの体験が子どもも無料（9:30〜15:30）",
-      "url": "https://grand-cycle-tokyo.jp/rainbow/multisports/",
-      "checked": "2026-11-22"
-    },
-    {
-      "title": "クスクスフェスタ Vol.4",
-      "pref": "神奈川",
-      "place": "クスクスグランピング真鶴 神奈川県足柄下郡真鶴町",
-      "when": "11/23",
-      "start": "2026-11-23",
-      "ends": "2026-11-23T17:00",
-      "free": true,
-      "note": "真鶴町｜森の遊び場・宝探し・焚き火。参加無料（12:00〜17:00）",
-      "url": "https://couscousglamping.com/event-detail/couscous-festa-vol4/",
-      "checked": "2026-11-22"
-    },
-    {
-      "title": "子どもの創造表現フェスティバル2026",
-      "pref": "千葉",
-      "place": "八千代市市民会館",
-      "when": "11/23",
-      "start": "2026-11-23",
-      "ends": "2026-11-23T16:00",
-      "free": true,
-      "note": "八千代市｜子どもたちの和太鼓・ダンス・劇。入場無料・出入り自由（13:30〜16:00）",
-      "url": "https://konet.ciao.jp/",
       "checked": "2026-11-22"
     },
     {
