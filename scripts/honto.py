@@ -35,7 +35,11 @@ def yen(n):
 def short(n, k=40):
     n = re.sub(r"【[^】]*】|\[[^\]]*\]|［[^］]*］|《[^》]*》|『[^』]*』|「[^」]*」|（[^）]*）|＼[^／]*／|＼[^ ]*|期間限定[^ ]*まで|[0-9０-９]+[%％]\s*OFF|★|☆|◆|■|●|！|!", " ", n or "")
     n = re.sub(r"\s+", " ", n).strip()
-    return n if len(n) <= k else n[:k].rstrip() + "…"
+    if len(n) <= k: return n
+    n = n[:k]
+    for a, b in (("(", ")"), ("（", "）")):  # 12/24 変さがし：「Mサイズ(腰周り：60〜90…」→ 閉じるかっこの無い所は残さない
+        if n.rfind(a) > n.rfind(b) and n.rfind(a) >= 8: n = n[:n.rfind(a)]
+    return n.rstrip() + "…"
 
 
 def link(h):
