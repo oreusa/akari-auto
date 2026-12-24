@@ -12,6 +12,7 @@ KIND = [("ie", "家と土地", "#C0532B"), ("hito", "人口", "#2E8B6E"), ("akiy
 ODE_NAV = lambda cur: [dict(n, **({"cur": 1} if n["href"] == cur else {})) for n in [
     {"t": "開催中", "ic": "now", "href": "/odekake"}, {"t": "今週末", "ic": "we", "href": "/odekake?w=we"},
     {"t": "いまから", "ic": "map", "href": "/ima"}, {"t": "泊まり", "ic": "inn", "href": "/tomari"}]]
+THEMA = []  # 季節の行事ごとのまとめ（shin_kanto.py が入れる）
 ALSO = [["関東のおでかけ・イベント", "/odekake"], ["関東のイルミネーション", "/illumination"], ["関東の紅葉", "/koyo"],
         ["いまから行けるおでかけ", "/ima"], ["泊まりで行くおでかけ", "/tomari"], ["関東の初詣", "/hatsumode"], ["年末年始のごみ・役所", "/nenmatsu"], ["初売り・福袋2027", "/hatsuuri"]]
 # 泊まりで行く所：大きな街の真ん中（東京駅・新宿・横浜）から25km以上（scripts/kansai_yado.py の kanto と同じ）
@@ -56,6 +57,17 @@ def build(write, cfg, IT, il, ky, ICONS, KINDS, R, S, TD, PREF, FULL, SLUG):
         page.setdefault("also", [a for a in ALSO if a[1] != cur])
         write(fname, url, title, c, {"items": its, "icons": ICONS, "page": page}, "list", desc)
         made.add(url)
+
+    # ---------- 12/25 季節の行事ごとのまとめ（scripts/shin_thema.py・関西と同じ） ----------
+    for nm_, url_, ti_, de_, pg_, its_ in THEMA:
+        ode(nm_ + ".html", url_, ti_, de_, pg_, its_, url_)
+        sm = os.path.join(S, "sitemap.xml")
+        if os.path.exists(sm):
+            x = open(sm, encoding="utf-8").read()
+            if f"{url_}<" not in x:
+                h = re.search(r"<loc>(https?://[^/<]+)", x); h = h.group(1) if h else "https://kanto.townnote.app"
+                open(sm, "w", encoding="utf-8").write(x.replace("</urlset>", f"<url><loc>{h}{url_}</loc><lastmod>{TD}</lastmod></url></urlset>", 1))
+        print("まとめ", nm_, len(its_))
 
     # ---------- 紅葉の都県ページ（関西 /koyo-osaka などと同じ） ----------
     for p in PREF:

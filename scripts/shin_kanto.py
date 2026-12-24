@@ -222,7 +222,8 @@ def hk_of(ds, t=""):
     return ""
 
 
-def items():
+def items(ahead=14):
+    """ahead＝何日先に始まる物まで入れるか。季節の行事のまとめは先の物も要る（1件ページがある物だけ）"""
     sp = rd("data", "page-spots.json")["items"]
     mh = rd("site", "assets", "mihon.json") if os.path.exists(os.path.join(S, "assets", "mihon.json")) else {}
     phh = rd("site", "assets", "phh.json") if os.path.exists(os.path.join(S, "assets", "phh.json")) else {}
@@ -263,8 +264,8 @@ def items():
         p, t, u = x.get("pref"), (x.get("title") or "").strip(), x.get("url", "")
         e, s = (x.get("ends") or "")[:10], (x.get("start") or "")[:10]
         if p not in FULL or not t or not e or e < TD: continue
-        if s and (datetime.date.fromisoformat(s) - datetime.date.fromisoformat(TD)).days > 14: continue
-        if len(live) >= 5 and u not in live: continue
+        if s and (datetime.date.fromisoformat(s) - datetime.date.fromisoformat(TD)).days > ahead: continue
+        if ahead <= 14 and len(live) >= 5 and u not in live: continue
         key = re.sub(r"\s+", "", t)
         if key in seen: continue
         if _KY.mosu_sumi(t, TD): continue   # 12/23 申し込みが終わった催しは一覧に並べない（1件ページは残す）
@@ -298,11 +299,15 @@ REL = [["おでかけ", "/odekake"], ["家と土地", "/fudosan-list"], ["おか
 SEC = {"Odekake": "/odekake", "Home & Land": "/fudosan-list", "Shopping": "/okaimono", "New Shops": "/kaiten"}
 # 11/20 owner「統一されてない・整理されてない」：MENU の項目と並び順は分野ごとにここ1か所だけ（関西 tools/shin/build.py の MENUS・skin.js と同じ形）
 MENUS = {
-    "Odekake": [["関東おでかけ", "/odekake"], ["イルミネーション", "/illumination"], ["紅葉", "/koyo"], ["いまから行ける", "/ima"], ["泊まり", "/tomari"], ["初詣", "/hatsumode"], ["クリスマス", "/christmas"], ["ケーキ予約の締切", "/cake"], ["除夜の鐘・年越し", "/toshikoshi"]],
+    "Odekake": [["関東おでかけ", "/odekake"], ["イルミネーション", "/illumination"], ["紅葉", "/koyo"], ["いまから行ける", "/ima"], ["泊まり", "/tomari"], ["初詣", "/hatsumode"], ["クリスマス", "/christmas"], ["ケーキ予約の締切", "/cake"], ["除夜の鐘・年越し", "/toshikoshi"], ["節分・豆まき", "/setsubun"], ["梅まつり", "/ume"], ["いちご狩り", "/ichigo"], ["ひなまつり", "/hina"]],
     "Home & Land": [["家と土地の相場", "/fudosan-list"], ["地価ランキング", "/chika-kanto"], ["まちランキング", "/ranking"], ["家を売る前に", "/uru"], ["いくらで売れる？", "/ikura"], ["実家・空き家", "/jikka/"], ["解体の費用と補助金", "/kaitai"], ["年末年始のごみ・役所", "/nenmatsu"]],
     "Shopping": [["日用品の値段くらべ", "/okaimono"], ["本当に安い？", "/nesage"], ["お得な物", "/otoku"], ["ふるさと納税", "/furusato"], ["初売り・福袋", "/hatsuuri"]],
     "New Shops": [["関東の開店・閉店", "/kaiten"]],
 }
+# 12/25 季節の行事のページは、その季節の間だけ MENU に出す（決まりは scripts/shin_thema.py の KISETSU・関西と同じ）。下の HTML の一覧には全部残す
+import shin_thema as TM
+MENUS_ALL = dict(MENUS)
+MENUS["Odekake"] = TM.menu(MENUS["Odekake"], TD)
 
 
 # 11/20 関西（usagi tools/shin/build.py の FIT）と同じ：写真ごとに 明るさ・赤や橙・緑・幅 を量り、ページに合う写真を先に
@@ -440,7 +445,7 @@ def write(fname, url, title, cfg, data, js, desc):
     # 11/20 検索の機械にも中身とリンクが見えるように、ページの下の「一覧」を HTML のまま（scripts/shin/ix.py・関西と同じ）
     # 12/11 MENU は JS が描く＝HTML に a が無い → 全部の一覧への a を HTML のまま置く（関西 tools/shin/build.py と同じ）
     _nv = '<section class="ix nv" aria-label="ページの一覧"><details><summary>LIFE NOTE のページ一覧</summary><ul>' + ''.join(
-        f'<li><a href="{u}">{html.escape(t)}</a></li>' for t, u in [['トップ', '/']] + [x[:2] for k in MENUS for x in MENUS[k]]) + '</ul></details></section>'
+        f'<li><a href="{u}">{html.escape(t)}</a></li>' for t, u in [['トップ', '/']] + [x[:2] for k in MENUS_ALL for x in MENUS_ALL[k]]) + '</ul></details></section>'
     nm = "cover" if url == "/" else fname[:-5]
     _ix = IX(nm, data, S)
     if url == "/": _nv = _nv_k3(data)  # 12/19 第3案の 8（関西 tools/shin/build.py と同じ）
@@ -788,6 +793,7 @@ def main():
     try:
         sys.path.insert(0, os.path.join(R, "scripts"))
         import shin_kanto_lists as SL
+        SL.THEMA = TM.pages("関東", "LIFE NOTE", [x for x in items(400) if x.get("o")], rd("data", "odekake_more.json").get("rows"), TD)
         SL.build(write, cfg, IT, il, ky, ICONS, KINDS, R, S, TD, PREF, FULL, SLUG)
     except Exception as e:
         print("shin_kanto: 初詣・泊まり・まちランキングは前のまま", repr(e))
