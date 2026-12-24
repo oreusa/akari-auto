@@ -457,7 +457,7 @@ for sp in spots:
     if mo.get("time"): mo = {**mo, "time": time_only(mo["time"], sp["st"], sp["en"])}
     if mo.get("time"): lead += iu('時間', mo['time'])
     if mo.get("price"): lead += iu('料金', mo['price'])
-    if mo.get("park"): lead += f"駐車場は{mo['park'].rstrip('。')}" + ("。" if re.search(r"(?:ません|です|ます)。?$", mo["park"]) else "です。")
+    if mo.get("park"): lead += KY.park_bun(mo["park"])
     if mo.get("note"): mo["note"] = _memo_clean(mo["note"])
     if mo.get("note"): lead += mo["note"]
     title = f"{nm if re.search(r'20[23]\d', nm) else nm + " " + yr}｜{'・'.join(has) + '・' if has else ''}日程・場所{'' if len(has) > 1 else ('・入場無料' if sp['free'] else '・アクセス')}（{fu}{city_of(sp)}）｜LIFE NOTE"
@@ -541,7 +541,7 @@ for sp in spots:
     if sp["free"]: faq.append((f"{nm}の入場料は？", "入場は無料です。" + (f"ほかに、{mo['price'].rstrip('。')}。" if mo.get("price") else "")))
     elif mo.get("price"): faq.append((f"{nm}の料金は？", iu('', mo['price'])))
     if mo.get("time"): faq.append((f"{nm}の時間は？", iu('', mo['time'])))
-    if mo.get("park"): faq.append((f"{nm}に駐車場はありますか？", f"駐車場は{mo['park'].rstrip('。')}" + ("。" if re.search(r"(?:ません|です|ます)。?$", mo["park"]) else "です。")))
+    if mo.get("park"): faq.append((f"{nm}に駐車場はありますか？", KY.park_bun(mo["park"])))
     faq = [(q_, a_) for q_, a_ in faq if ng_ok(q_ + a_)]
     xs = ""
     if intro: xs += f'<h2>どんなおでかけ？</h2><p class="lead">{e(intro)}</p><p class="cap">集めた時に公式ページで確かめた内容です。</p>'

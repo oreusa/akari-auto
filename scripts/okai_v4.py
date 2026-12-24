@@ -92,6 +92,8 @@ def clean(n):
     n = re.sub(r"\s+", " ", n).strip(" 　-〜~、,")
     if len(n) > 40:
         n = n[:40].rsplit(" ", 1)[0] if " " in n[:40] else n[:40]
+    for a, b in (("(", ")"), ("（", "）")):  # 12/24 変さがし：「ファインフレグランス(FINE」のように、閉じるかっこの無い所が残っていた
+        if n.rfind(a) > n.rfind(b) and n.rfind(a) >= 8: n = n[:n.rfind(a)].rstrip()
     return re.sub(r"[\s\d]+$", "", n) if n else ""
 
 
