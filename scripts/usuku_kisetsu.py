@@ -91,3 +91,9 @@ for sm in ("sitemap.xml", "sitemap-all.xml", "sitemap-main.xml"):
         y = re.sub(r"<url>\s*<loc>https://" + re.escape(HOST) + "/" + re.escape(u) + r"/?</loc>.*?</url>\s*", "", y, flags=re.S)
     if y != x: rm += x.count("<url>") - y.count("<url>"); open(p, "w", encoding="utf-8").write(y)
 print(f"季節の1件ページ：薄い {len(thin)}枚 noindex・サイトマップから {rm}行外した／中身あり {len(keep)}枚")
+
+# 12/24 関東だけ：サイトマップの更新日を本当に中身が変わった日にする（関西は tools/sitemap_dates.py がする）。同じ場所に sitemap_hi.py がある時だけ動く
+_hi = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sitemap_hi.py")
+if os.path.exists(_hi):
+    import subprocess
+    subprocess.run([sys.executable, _hi, R, HOST])
