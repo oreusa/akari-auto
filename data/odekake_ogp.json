@@ -2078,6 +2078,12 @@
 "site": "藤沢市",
 "tried": "2026-12-22"
 },
+"https://www.city.funabashi.lg.jp/funakkonavi/event/8180/8779/05/p128796.html": {
+"desc": "船橋市の子育て応援・情報サイト",
+"img": "https://www.city.funabashi.lg.jp/share/imgs/main-ogimg.png",
+"site": "船橋市ホームページ",
+"tried": "2026-12-24"
+},
 "https://www.city.funabashi.lg.jp/funakkonavi/event/8180/8779/05/p128808.html": {
 "desc": "船橋市の子育て応援・情報サイト",
 "img": "",
@@ -2524,6 +2530,12 @@
 "site": "埼玉県さいたま市役所公式ホームページ",
 "tried": "2026-12-23"
 },
+"https://www.city.saitama.lg.jp/midori/001/001/005/003/p134794.html": {
+"desc": "",
+"img": "",
+"site": "埼玉県さいたま市役所公式ホームページ",
+"tried": "2026-12-24"
+},
 "https://www.city.sano.lg.jp/": {
 "desc": "",
 "img": "",
@@ -2643,6 +2655,12 @@
 "img": "https://www.city.tsukuba.lg.jp/material/images/group/157/header2.PNG",
 "site": "city.tsukuba.lg.jp",
 "tried": "2026-12-22"
+},
+"https://www.city.utsunomiya.lg.jp/shisei/gaiyo/kokusai/1028546.html": {
+"desc": "宇都宮市公式Webサイト",
+"img": "",
+"site": "宇都宮市公式Webサイト",
+"tried": "2026-12-24"
 },
 "https://www.city.yaita.tochigi.jp/site/kankou/": {
 "desc": "",
@@ -2984,7 +3002,7 @@
 },
 "https://www.haramuseum.or.jp/jp/arc/exhibition/2275/": {
 "err": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
-"tried": "2026-12-20"
+"tried": "2026-12-24"
 },
 "https://www.heirinji.or.jp/": {
 "desc": "埼玉県新座市にある平林寺は専門の道場をもつ関東の代表的な禅寺です。正式名称は「金鳳山 平林禅寺」といい、臨済宗 妙心寺派の別格本山であり、武蔵野の面影を残す13万坪の境内を有しています。",
