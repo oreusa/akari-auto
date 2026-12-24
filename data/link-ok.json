@@ -247,9 +247,9 @@
  },
  "https://edmont.metropolitan.jp/topics/Crystalgarden2026-2027.html": {
   "at": "2026-12-25",
-  "ok": false,
-  "sec": 15.3,
-  "why": "<urlopen error timed out>"
+  "ok": true,
+  "sec": 0.8,
+  "why": ""
  },
  "https://edotokyo-dentogeinosai.jp/program/hananooedonodentogeinosai2027/": {
   "at": "2026-12-23",
@@ -2391,6 +2391,12 @@
   "sec": 1.7,
   "why": ""
  },
+ "https://honmonji.jp/news/schedule.html": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.7,
+  "why": ""
+ },
  "https://hoshun.jp/exhibitions/": {
   "at": "2026-12-23",
   "ok": true,
@@ -2472,13 +2478,25 @@
  "https://kanko-shiki.com/archives/5214": {
   "at": "2026-12-25",
   "ok": false,
-  "sec": 15.4,
+  "sec": 15.3,
   "why": "<urlopen error timed out>"
+ },
+ "https://kashimajingu.jp/event/%e5%b9%b4%e9%96%93%e3%81%ae%e7%a5%ad%e5%85%b8%e3%83%bb%e8%a1%8c%e4%ba%8b/": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.7,
+  "why": ""
  },
  "https://kasukabe-hachiman.com/news/r9shogatu/": {
   "at": "2026-12-22",
   "ok": true,
   "sec": 1.1,
+  "why": ""
+ },
+ "https://katori-jingu.or.jp/event/": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.9,
   "why": ""
  },
  "https://kawachi-illumination.lanitech.jp/": {
@@ -2904,6 +2922,12 @@
   "sec": 1.0,
   "why": ""
  },
+ "https://oarai-isosakijinja.net/gyouji/": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.5,
+  "why": ""
+ },
  "https://odasho.org/20270116_dondoyaki/": {
   "at": "2026-12-23",
   "ok": true,
@@ -3040,6 +3064,18 @@
   "at": "2026-12-22",
   "ok": true,
   "sec": 2.3,
+  "why": ""
+ },
+ "https://samukawajinjya.jp/festival/": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 1.2,
+  "why": ""
+ },
+ "https://samukawajinjya.jp/info/370.html": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 1.0,
   "why": ""
  },
  "https://sawaraokami.com/": {
@@ -3530,6 +3566,12 @@
   "at": "2026-12-22",
   "ok": true,
   "sec": 2.1,
+  "why": ""
+ },
+ "https://www.chichibu-jinja.or.jp/saiten/": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 4.9,
   "why": ""
  },
  "https://www.chigasaki-museum.jp/exhibition/11052/": {
@@ -4740,6 +4782,12 @@
   "sec": 0.8,
   "why": ""
  },
+ "https://www.kawasakidaishi.com/event/jan/": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.6,
+  "why": ""
+ },
  "https://www.kcf.or.jp//fukagawa/event/detail/?id=9891": {
   "at": "2026-12-23",
   "ok": true,
@@ -5186,6 +5234,12 @@
   "sec": 0.9,
   "why": ""
  },
+ "https://www.ookunitamajinja.or.jp/matsuri/2-setsubun.php": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.8,
+  "why": ""
+ },
  "https://www.pacifico.co.jp/": {
   "at": "2026-12-24",
   "ok": true,
@@ -5358,6 +5412,18 @@
   "at": "2026-12-24",
   "ok": true,
   "sec": 1.3,
+  "why": ""
+ },
+ "https://www.rinnoji.or.jp/event/february/01.html": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.9,
+  "why": ""
+ },
+ "https://www.rinnoji.or.jp/event/january/03.html": {
+  "at": "2026-12-25",
+  "ok": true,
+  "sec": 0.5,
   "why": ""
  },
  "https://www.rise.sc/eventnews/detail/index_cd-001500.html": {
