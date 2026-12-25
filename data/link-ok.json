@@ -55,14 +55,14 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.9,
+  "sec": 1.4,
   "why": "404"
  },
  "https://af.moshimo.com/af/c/click?a_id=5877817&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftakuhaibin%2F288368.html": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.9,
+  "sec": 1.4,
   "why": "404"
  },
  "https://aizumikan.com/exhibition/%e6%b2%a1%e5%be%8c70%e5%b9%b4-%e3%83%9e%e3%83%aa%e3%83%bc%e3%83%bb%e3%83%ad%e3%83%bc%e3%83%a9%e3%83%b3%e3%82%b5%e3%83%b3%e5%b1%95/": {
@@ -471,21 +471,21 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.2,
+  "sec": 0.3,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00pjfbo.m2lhfe52.g00pjfbo.m2lhgcac/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwatch-me%2Flr6t%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwatch-me%2Fi%2F10006181%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.2,
+  "sec": 0.3,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00pkggo.m2lhfbd9.g00pkggo.m2lhg2c7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fscope%2Fgj-410400%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fscope%2Fi%2F10005932%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.2,
+  "sec": 0.3,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00plfko.m2lhf814.g00plfko.m2lhgc66/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyonekyu%2F43490-0821126%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyonekyu%2Fi%2F10000040%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -506,21 +506,21 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.0,
+  "sec": 0.1,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00powbo.m2lhfbe3.g00powbo.m2lhg98e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsawaicoffee-tea%2Fac-sale-npb%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsawaicoffee-tea%2Fi%2F10001674%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00pq23o.m2lhf86d.g00pq23o.m2lhgb11/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fadd-kitchen%2F791-6029%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fadd-kitchen%2Fi%2F10421346%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00pr3zo.m2lhf6dd.g00pr3zo.m2lhg773/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdog-kan%2F1902936%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdog-kan%2Fi%2F10180507%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -534,7 +534,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00pr3zo.m2lhf6dd.g00pr3zo.m2lhg773/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdog-kan%2F9217324%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdog-kan%2Fi%2F10015385%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -548,14 +548,14 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00prcko.m2lhf20c.g00prcko.m2lhg0d6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fonestep%2Fs00760%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fonestep%2Fi%2F10045575%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00prcko.m2lhf20c.g00prcko.m2lhg0d6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fonestep%2Fs01195%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fonestep%2Fi%2F10086608%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -569,42 +569,42 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00psjvo.m2lhf0c0.g00psjvo.m2lhg83d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftry3%2F4901301406057%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftry3%2Fi%2F10034023%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00psjvo.m2lhf0c0.g00psjvo.m2lhg83d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftry3%2F4902111764443-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftry3%2Fi%2F10034136%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00ptgqo.m2lhfdc5.g00ptgqo.m2lhg2de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaimin-rs%2Fudst-s_z%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkaimin-rs%2Fi%2F10021341%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00pty6o.m2lhf931.g00pty6o.m2lhg360/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fonomichi%2F1240690%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fonomichi%2Fi%2F10001588%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00pui9o.m2lhf785.g00pui9o.m2lhg077/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2F1338101%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kurashi%2Fi%2F10000628%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.2,
+  "sec": 0.1,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00pui9o.m2lhf785.g00pui9o.m2lhg077/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2Fs1u57%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fe-kurashi%2Fi%2F10048736%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -618,49 +618,49 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00puvjo.m2lhf345.g00puvjo.m2lhg089/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhas%2Ff60-ad4%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhas%2Fi%2F10001086%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00pv4jo.m2lhfdbd.g00pv4jo.m2lhgaa5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flecdirect%2F4903320482647%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flecdirect%2Fi%2F10002420%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.2,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00pv4jo.m2lhfdbd.g00pv4jo.m2lhgaa5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flecdirect%2Fe163_999fun20p%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flecdirect%2Fi%2F10001749%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00pv4jo.m2lhfdbd.g00pv4jo.m2lhgaa5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flecdirect%2Fe242_999tekuchi15p%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flecdirect%2Fi%2F10001752%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.2,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00pvlao.m2lhfa8d.g00pvlao.m2lhgf12/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshizennoyakata%2Fotamesi%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshizennoyakata%2Fi%2F10000720%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00pwf8o.m2lhf313.g00pwf8o.m2lhgf0c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyunan%2F742846%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkyunan%2Fi%2F10001074%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00px2wo.m2lhfd21.g00px2wo.m2lhg5ad/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fqshoku%2Fdashipack%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fqshoku%2Fi%2F10001784%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -674,14 +674,14 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00pyjho.m2lhfd01.g00pyjho.m2lhg7fc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchanet%2F109807%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fchanet%2Fi%2F10337948%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00pyjho.m2lhfd01.g00pyjho.m2lhg7fc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchanet%2F75320%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fchanet%2Fi%2F10136355%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -709,7 +709,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00q2beo.m2lhfd4a.g00q2beo.m2lhg488/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdotwan%2Fotameshi1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdotwan%2Fi%2F10000027%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -737,7 +737,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00q63zo.m2lhf1b9.g00q63zo.m2lhg172/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feemon%2F001-1042%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Feemon%2Fi%2F10001029%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -751,7 +751,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00q8l4o.m2lhf410.g00q8l4o.m2lhg4eb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftasaburo%2Fkosihikari30k-tokka2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftasaburo%2Fi%2F10000441%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -772,7 +772,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00qcsmo.m2lhfe1b.g00qcsmo.m2lhg6ad/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshelly-shop%2Fisucover-w2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshelly-shop%2Fi%2F10000975%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -786,7 +786,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00qcsno.m2lhfb88.g00qcsno.m2lhg307/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyoto23%2F898972%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkyoto23%2Fi%2F10000216%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -800,14 +800,14 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00qfdwo.m2lhf856.g00qfdwo.m2lhgeb1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhankoya-shop%2Fjetstream-4105%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhankoya-shop%2Fi%2F10024424%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00qff7o.m2lhf012.g00qff7o.m2lhgcd9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhobinavi%2Fname-noniron%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhobinavi%2Fi%2F10548340%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -849,14 +849,14 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.3,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00qhoao.m2lhf9b4.g00qhoao.m2lhg3a9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashikenkou%2F7096355%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashikenkou%2Fi%2F10151090%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00qhoao.m2lhf9b4.g00qhoao.m2lhg3a9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashikenkou%2F7162877%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashikenkou%2Fi%2F10188680%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -891,7 +891,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00qhoao.m2lhf9b4.g00qhoao.m2lhg3a9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashikenkou%2F7251553%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashikenkou%2Fi%2F10215331%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -912,7 +912,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00qhoao.m2lhf9b4.g00qhoao.m2lhg3a9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashikenkou%2F9430302%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashikenkou%2Fi%2F10018427%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -989,14 +989,14 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00qpdqo.m2lhfaca.g00qpdqo.m2lhg429/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fp-tano%2F768-8478%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fp-tano%2Fi%2F10557565%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00qpdqo.m2lhfaca.g00qpdqo.m2lhg429/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fp-tano%2F964-4009%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fp-tano%2Fi%2F10606116%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1031,7 +1031,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00qqpqo.m2lhfab9.g00qqpqo.m2lhg568/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdondon%2Fmf-003%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdondon%2Fi%2F10001586%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1052,7 +1052,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.2,
+  "sec": 0.1,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00qth3o.m2lhf151.g00qth3o.m2lhg3ce/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fossis%2Falkaline-aa-40-free%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fossis%2Fi%2F10134718%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1094,14 +1094,14 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00qx13o.m2lhf9b4.g00qx13o.m2lhg48c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkarinhonpo2951%2Fset-014%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkarinhonpo2951%2Fi%2F10000954%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00qyx2o.m2lhfc27.g00qyx2o.m2lhgf1f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgoldcoffee%2F10000107%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgoldcoffee%2Fi%2F10000107%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1115,14 +1115,14 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.2,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00r136o.m2lhfd9e.g00r136o.m2lhge3b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2Fe381067h%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F10322418%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00r23no.m2lhf51e.g00r23no.m2lhg629/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkobe-beauty-labo%2Fmain-salo6%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkobe-beauty-labo%2Fi%2F10000074%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1136,14 +1136,14 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00r56ko.m2lhf164.g00r56ko.m2lhg614/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpoly-stadium%2Fk-53%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpoly-stadium%2Fi%2F10000059%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00r5zwo.m2lhfd0a.g00r5zwo.m2lhge92/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpururunhime%2F8360_2om%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpururunhime%2Fi%2F10000265%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1171,7 +1171,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00ra5fo.m2lhf7b6.g00ra5fo.m2lhg63f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffujitacoffee%2Fcoffee-0121%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffujitacoffee%2Fi%2F10000246%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1185,7 +1185,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00rb88o.m2lhfed8.g00rb88o.m2lhg5f0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fikuzus%2Ffc-001-2set%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fikuzus%2Fi%2F10055054%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1227,7 +1227,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00rgpgo.m2lhfdc9.g00rgpgo.m2lhgebc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-kaei-trading%2Fzk-snb02-all%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-kaei-trading%2Fi%2F10000740%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1255,7 +1255,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00rj4ro.m2lhf0a5.g00rj4ro.m2lhg902/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpia-konodai%2F1000001200%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpia-konodai%2Fi%2F10000199%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1269,14 +1269,14 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00rqlbo.m2lhfc93.g00rqlbo.m2lhg098/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fk-home%2F1908794%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fk-home%2Fi%2F10088179%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00rqlbo.m2lhfc93.g00rqlbo.m2lhg098/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fk-home%2F310791%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fk-home%2Fi%2F10084344%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1311,28 +1311,28 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00rr09o.m2lhf7b5.g00rr09o.m2lhg715/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fanker%2Fa1664%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fanker%2Fi%2F10002086%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00rriso.m2lhfb95.g00rriso.m2lhg8cc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyukihikari%2Fyumepirica003%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyukihikari%2Fi%2F10000073%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00rryxo.m2lhf371.g00rryxo.m2lhg9a4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fliquor-boss%2F13223c2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fliquor-boss%2Fi%2F10004086%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00rs47o.m2lhf5c5.g00rs47o.m2lhg677/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnaire-donya%2F4902102115001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnaire-donya%2Fi%2F10001751%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1346,14 +1346,14 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00ru0oo.m2lhfb94.g00ru0oo.m2lhgf2c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fat-life%2F4903111960804-004-wa%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fat-life%2Fi%2F11993969%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00rvhdo.m2lhf2f6.g00rvhdo.m2lhg3fd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdaily-shop%2F10001726%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdaily-shop%2Fi%2F10001726%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1367,7 +1367,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00rwqzo.m2lhfd92.g00rwqzo.m2lhg864/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaruka-foods%2Fdomestic1000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmaruka-foods%2Fi%2F10000233%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1381,21 +1381,21 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00rxi6o.m2lhfb53.g00rxi6o.m2lhg8a5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frenngekesyousui%2F10000002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frenngekesyousui%2Fi%2F10000002%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00ry4no.m2lhf159.g00ry4no.m2lhgbe0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faswel%2Fbwep_ch01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Faswel%2Fi%2F10000094%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.2,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00ry8xo.m2lhfe82.g00ry8xo.m2lhg459/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falude%2Fs01196%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falude%2Fi%2F10014403%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1430,7 +1430,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00s1l0o.m2lhff01.g00s1l0o.m2lhgd47/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fstarfilter%2Fsfsetm03%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fstarfilter%2Fi%2F10000112%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1444,7 +1444,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00s3t3o.m2lhf52f.g00s3t3o.m2lhgee1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fario-ario-ario%2Ftag_seal%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fario-ario-ario%2Fi%2F10000038%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1458,35 +1458,35 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.2,
+  "sec": 0.1,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00s5hno.m2lhf097.g00s5hno.m2lhg5f6/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falice-zk%2Fny485%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Falice-zk%2Fi%2F10003649%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00s6afo.m2lhffe4.g00s6afo.m2lhga1d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmorikawakomeya%2F10000001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmorikawakomeya%2Fi%2F10000029%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00s6gro.m2lhf8f0.g00s6gro.m2lhg67e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffuton-colors%2F10000194%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffuton-colors%2Fi%2F10000194%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00s6vfo.m2lhfddf.g00s6vfo.m2lhg27f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkainomahou%2Fquiltcf-sl-1500%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkainomahou%2Fi%2F10000163%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00s73io.m2lhfcf3.g00s73io.m2lhgafe/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-infuc%2Fkitchen-scale%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fauc-infuc%2Fi%2F10000018%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1500,35 +1500,35 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.2,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00s8oko.m2lhfe52.g00s8oko.m2lhg49c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvox-official-store%2F10000000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvox-official-store%2Fi%2F10000000%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.2,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00sa33o.m2lhf0c7.g00sa33o.m2lhgce3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcicib%2Fmsk1000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcicib%2Fi%2F10001790%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00sbmio.m2lhff0a.g00sbmio.m2lhg7e1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpatri%2Fny485%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpatri%2Fi%2F10003645%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00sbolo.m2lhf6da.g00sbolo.m2lhg543/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnaireseisakusho%2Fnuno-nonironseal1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnaireseisakusho%2Fi%2F10000819%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00sjg0o.m2lhf8f9.g00sjg0o.m2lhgc31/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flacasta%2Frt-ae-refills%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flacasta%2Fi%2F10000722%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1542,35 +1542,35 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00skdro.m2lhfb68.g00skdro.m2lhg2d0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fajiwainoasa%2Fblend_10_b%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fajiwainoasa%2Fi%2F10000028%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00skdyo.m2lhfb7b.g00skdyo.m2lhg351/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff023213-ajigasawa%2F0232130010013%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff023213-ajigasawa%2Fi%2F10000095%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00sl9eo.m2lhf9cf.g00sl9eo.m2lhgd89/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcerestshop%2F35613-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcerestshop%2Fi%2F10008088%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00sma5o.m2lhff2e.g00sma5o.m2lhg578/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyakudachi%2Ffl-03%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyakudachi%2Fi%2F10000007%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00smmdo.m2lhf1cc.g00smmdo.m2lhg97b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fminatofarm%2Fmf-a-s05%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fminatofarm%2Fi%2F10000006%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1584,21 +1584,21 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00smopo.m2lhf609.g00smopo.m2lhgb9b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgood-item%2Fco-1287-3set%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgood-item%2Fi%2F10002563%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00so8do.m2lhf3b1.g00so8do.m2lhg945/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frcmdki%2Fnf-pc-prn7%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frcmdki%2Fi%2F10404976%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00sqjgo.m2lhf21c.g00sqjgo.m2lhg895/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeautypark2017%2Floaoil%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbeautypark2017%2Fi%2F10002719%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1612,7 +1612,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00st9oo.m2lhfdab.g00st9oo.m2lhgf28/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhoshinoya-bodyscrub%2F225gmax%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhoshinoya-bodyscrub%2Fi%2F10000007%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1647,7 +1647,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00sykso.m2lhfa9b.g00sykso.m2lhg7a3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhayaritsushin%2Fvi220%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhayaritsushin%2Fi%2F10000738%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1661,7 +1661,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00t1x2o.m2lhfc21.g00t1x2o.m2lhg719/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyowashokken%2Fhtaro-kossori-pw-01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkyowashokken%2Fi%2F10000097%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1682,28 +1682,28 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00t3zto.m2lhfc3f.g00t3zto.m2lhg012/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F311139%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Firisplaza-r%2Fi%2F10151238%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00t3zto.m2lhfc3f.g00t3zto.m2lhg012/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F312010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Firisplaza-r%2Fi%2F10158174%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00t3zto.m2lhfc3f.g00t3zto.m2lhg012/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F328967%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Firisplaza-r%2Fi%2F10180783%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00t3zto.m2lhfc3f.g00t3zto.m2lhg012/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F7185251%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Firisplaza-r%2Fi%2F10136109%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1731,21 +1731,21 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00t5tfo.m2lhf640.g00t5tfo.m2lhg170/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff402141-buzen%2Fvaa015%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff402141-buzen%2Fi%2F10000378%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00t6keo.m2lhf582.g00t6keo.m2lhg383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Femecosme%2Fwash127-4set-666%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Femecosme%2Fi%2F10000531%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.2,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00t6oao.m2lhfba2.g00t6oao.m2lhgaa3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhcvalor-eshop%2Fmt-33-9000000006%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhcvalor-eshop%2Fi%2F16877629%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1759,7 +1759,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00t7v5o.m2lhf44f.g00t7v5o.m2lhg401/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamabikoya%2Ftowel_whgrpk%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamabikoya%2Fi%2F10000278%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1773,14 +1773,14 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00t98eo.m2lhf348.g00t98eo.m2lhg292/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmizuomoi%2F4571461292779%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmizuomoi%2Fi%2F10000004%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00t9z2o.m2lhfe12.g00t9z2o.m2lhg94d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdrink-partner%2F2gacfmu95p%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdrink-partner%2Fi%2F10000376%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1801,7 +1801,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00tbsuo.m2lhff86.g00tbsuo.m2lhg0ce/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbrita%2Fmaxtraplus-3-w%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbrita%2Fi%2F10000052%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1850,7 +1850,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00tg8do.m2lhfd67.g00tg8do.m2lhg685/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff434442-kosa%2Faa20220000018%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff434442-kosa%2Fi%2F10000561%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1892,14 +1892,14 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00tkn4o.m2lhff63.g00tkn4o.m2lhg6f1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifedrinkcompany%2Fayamizu-500-48%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flifedrinkcompany%2Fi%2F10000014%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00tkn4o.m2lhff63.g00tkn4o.m2lhg6f1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flifedrinkcompany%2Fzaosoda-500%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flifedrinkcompany%2Fi%2F10000004%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1934,14 +1934,14 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00tmkpo.m2lhf324.g00tmkpo.m2lhg6ab/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftakeuchi-labo%2Fta-the-prwg-3%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftakeuchi-labo%2Fi%2F10000323%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.2,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00tmu9o.m2lhfe39.g00tmu9o.m2lhg759/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhaoxie%2Fsm-hpd-oc2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhaoxie%2Fi%2F10000256%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1955,7 +1955,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00tnrso.m2lhf90b.g00tnrso.m2lhg9ab/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flatuna%2F10000005%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flatuna%2Fi%2F10000005%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -1976,28 +1976,28 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00tp1mo.m2lhfc1c.g00tp1mo.m2lhgb52/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffelicity-wine%2Fnes0002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffelicity-wine%2Fi%2F10010787%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00tqswo.m2lhf58d.g00tqswo.m2lhg1b5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhigh-high%2Fbaby-gate-003%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhigh-high%2Fi%2F10000174%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00trzxo.m2lhf882.g00trzxo.m2lhg5f3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhagoogi%2Flxe-01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhagoogi%2Fi%2F10000213%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00ts2ao.m2lhf133.g00ts2ao.m2lhg852/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsubonoya%2Fwa-sof01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftsubonoya%2Fi%2F10000023%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -2060,14 +2060,14 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00tx9ao.m2lhfdfd.g00tx9ao.m2lhge20/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsuzuyaebisudo%2Fr-lindor-48-gsp%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsuzuyaebisudo%2Fi%2F10000425%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00txego.m2lhfca7.g00txego.m2lhgeea/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkitchenavi%2F2498-001010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkitchenavi%2Fi%2F10000408%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -2088,28 +2088,28 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.2,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00tynho.m2lhf392.g00tynho.m2lhg137/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftrade-abc%2F178-k121-n01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftrade-abc%2Fi%2F10012389%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00tynho.m2lhf392.g00tynho.m2lhg137/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftrade-abc%2F245-k166-n01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftrade-abc%2Fi%2F10012454%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00tzkto.m2lhf0a3.g00tzkto.m2lhg7ab/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fzaccama%2F2417-002109%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fzaccama%2Fi%2F10000299%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00u15no.m2lhf575.g00u15no.m2lhg649/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff141305-kawasaki%2Ffy03%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff141305-kawasaki%2Fi%2F10001190%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -2165,7 +2165,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00u8lpo.m2lhfb9a.g00u8lpo.m2lhg1b8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flivlan%2F1004-000066%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flivlan%2Fi%2F10000663%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -2179,14 +2179,14 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00u97qo.m2lhfd56.g00u97qo.m2lhg8d8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdoshisha-marche%2Fegfp26or%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdoshisha-marche%2Fi%2F10000033%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00u9h5o.m2lhf52b.g00u9h5o.m2lhg76b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ft-interior%2Fhtc18%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ft-interior%2Fi%2F10000113%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -2270,14 +2270,14 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00uj1so.m2lhf735.g00uj1so.m2lhg6ec/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkumano-official%2Fshikioriorikbtd3set%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkumano-official%2Fi%2F10000255%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00uki0o.m2lhfc3c.g00uki0o.m2lhgec9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdajie%2Fstoole%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdajie%2Fi%2F10000000%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -2312,7 +2312,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 0.1,
+  "sec": 0.0,
   "why": "Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://m.r"
  },
  "https://hb.afl.rakuten.co.jp/hgc/g00uorlo.m2lhfceb.g00uorlo.m2lhg5e7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkantouyouryo%2F3776-002250%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkantouyouryo%2Fi%2F10000079%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c": {
@@ -2703,7 +2703,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 1.1,
+  "sec": 1.3,
   "why": "404"
  },
  "https://maruchiba.jp/event/detail_11174.html": {
@@ -2812,7 +2812,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 1.1,
+  "sec": 1.2,
   "why": "404"
  },
  "https://maruchiba.jp/event/detail_15191.html": {
@@ -3407,14 +3407,14 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 1.2,
+  "sec": 1.4,
   "why": "404"
  },
  "https://tminkaen.org/events/event_6728?mc_id=4280": {
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 1.2,
+  "sec": 1.4,
   "why": "404"
  },
  "https://tminkaen.org/recommended-events": {
@@ -3451,7 +3451,7 @@
   "at": "2026-12-25",
   "by": "browser",
   "ok": false,
-  "sec": 7.4,
+  "sec": 8.4,
   "why": "Page.goto: net::ERR_CONNECTION_RESET at https://tokorozawa-s"
  },
  "https://tokorozawa-sakuratown.com/event_all/lightup26.html": {
