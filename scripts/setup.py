@@ -6,7 +6,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from lib import buffer_gql, path, save_json  # noqa: E402
+from lib import buffer_gql, load_json, path, save_json  # noqa: E402
 
 Q_ORG = "{ account { email organizations { id name limits { scheduledPosts } } } }"
 Q_CH = """query($o: OrganizationId!) { channels(input: {organizationId: $o}) {
@@ -21,10 +21,13 @@ def main():
         return 1
     org = orgs[0]
     chans = buffer_gql(Q_CH, {"o": org["id"]})["channels"]
-    cfg = {"organizationId": org["id"], "channels": {}, "names": {}}
+    # つなぎ替えた後にもう一度動かしてよい：番号と名前だけ入れ直し、ほかの設定（HP の URL など）は残す
+    cfg = dict(load_json(path("config.json")) or {}, organizationId=org["id"], channels={}, names={})
     for c in chans:
         print(f"{c['service']:10} {c['name']:25} 切断={c['isDisconnected']} 停止={c['isQueuePaused']}")
-        if c["service"] in ("twitter", "threads", "instagram") and c["service"] not in cfg["channels"]:
+        if c["isDisconnected"]:
+            continue
+        if c["service"] in ("twitter", "threads", "instagram", "tiktok") and c["service"] not in cfg["channels"]:
             cfg["channels"][c["service"]] = c["id"]
             cfg["names"][c["service"]] = c["name"]
     # 月（不動産）のアカウントが入っていないかを確かめる。入っていたら止める。
@@ -32,6 +35,8 @@ def main():
     if "fudosan" in names or "fudousan" in names:
         print("× 月（不動産）のアカウントが見つかりました。燈のBufferのキーではありません。止めます。")
         return 1
+    # インスタの枠を TikTok にゆずった時は、リールはインスタへ直接出す（igreel.run_outing）
+    cfg["reel_ig_direct"] = "tiktok" in cfg["channels"] and "instagram" not in cfg["channels"]
     save_json(path("config.json"), cfg)
     print("config.json を書きました:", cfg["names"])
     return 0
