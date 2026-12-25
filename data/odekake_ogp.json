@@ -1930,6 +1930,12 @@
 "err": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
 "tried": "2026-12-23"
 },
+"https://www.arkhills.com/": {
+"desc": "オフィス、住まい、商業施設、緑地など、様々な都市機能を徒歩圏内に備えたアークヒルズエリアは、「ヴァーティカル・ガーデンシティ（立体緑園都市）」へと進化。まさに“ヒルズ”の原点です。",
+"img": "https://www.arkhills.com/assets/images/og_img.png",
+"site": "アークヒルズ - Ark Hills",
+"tried": "2026-12-25"
+},
 "https://www.arkhills.com/events/2026/11/0231.html": {
 "desc": "アークヒルズでは、2026年11月7日（土）～12月25日（金）の期間、 「ARK HILLS CHRISTMAS 2026」を開催します。アーク・カラヤン広場には、温もりを感じられるオーセンティックで美しいクリスマスツリーが登場。今年はクリスマスらしい赤と白を中心としたカラーリングで、訪れる人々に華やかなひとときをお届けします。",
 "img": "https://www.arkhills.com/assets/images/events/2026/20261107_0231_pic_01.jpg",
@@ -5385,6 +5391,10 @@
 "img": "https://www.xrcenter.space/ja/tokyotower/assets/img/ogp.jpg",
 "site": "日本XRセンター",
 "tried": "2026-12-23"
+},
+"https://www.yaesu.tokyo-midtown.com/": {
+"err": "HTTP Error 503: Service Unavailable",
+"tried": "2026-12-25"
 },
 "https://www.yaesu.tokyo-midtown.com/special/xmas/": {
 "desc": "MIDTOWN YAESU CHRISTMAS 2026を開催！",
