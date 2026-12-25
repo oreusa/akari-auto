@@ -1,14 +1,14 @@
 {
-  "at": "2026-12-26 05:03",
+  "at": "2026-12-26 05:58",
   "cats": [
     {
       "key": "rice",
       "title": "お米",
       "unit": "kg",
       "seen": 180,
-      "read": 7,
-      "ok": 6,
-      "avg": 6.5,
+      "read": 8,
+      "ok": 7,
+      "avg": 6.6,
       "page": true,
       "top": [
         {
@@ -34,6 +34,18 @@
           "plain": "https://item.rakuten.co.jp/f082031-tsuchiura/10003739/",
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00tg4bo.m2lhf948.g00tg4bo.m2lhg143/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff082031-tsuchiura%2F61203-40007345%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff082031-tsuchiura%2Fi%2F10003739%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
           "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/f082031-tsuchiura/cabinet/tajima/imgrc0121938403.jpg?_ex=300x300"
+        },
+        {
+          "name": "ミルキークイーンのふるさと『稲敷市』からふっくらもっちりミルキークイーン10kg_ 米 こめ お米…",
+          "price": 15000,
+          "per": 6.7,
+          "amt": "10kg",
+          "rc": 85,
+          "av": 4.47,
+          "shop": "茨城県稲敷市",
+          "plain": "https://item.rakuten.co.jp/f082295-inashiki/10000195/",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00so86o.m2lhf4b1.g00so86o.m2lhgb37/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ff082295-inashiki%2F1083437%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ff082295-inashiki%2Fi%2F10000195%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+          "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/f082295-inashiki/cabinet/0148_1083437_01.jpg?_ex=300x300"
         },
         {
           "name": "令和8年産 米 まっしぐら 10kg [無洗米] 青森県産 新米 精米 10キロ (5kg×2) 特A…",
@@ -161,10 +173,10 @@
       "key": "water",
       "title": "水",
       "unit": "L",
-      "seen": 178,
-      "read": 27,
+      "seen": 179,
+      "read": 29,
       "ok": 1,
-      "avg": 15.1,
+      "avg": 15.4,
       "page": false,
       "top": [
         {
