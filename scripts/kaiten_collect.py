@@ -52,6 +52,20 @@ HOME = {"kansai": r"大阪|梅田|難波|なんば|心斎橋|天王寺|(?<!東)�
         "kanto": r"東京|秋葉原|渋谷|新宿|池袋|銀座|横浜|川崎|大宮|浦和|千葉|船橋|柏|埼玉|神奈川|茨城|栃木|群馬|関東|首都圏"}[REGION]
 
 
+
+def kakko(t):
+    """40字で切った時間の文の、かっこの片方だけが残った所から後ろを落とす（12/25「10:00〜22:00(料理L.O. 21」「16:00〜21:00)のスペース利用も…」）"""
+    hiraku = []
+    for n, c in enumerate(t):
+        if c in "(（":
+            hiraku.append(n)
+        elif c in ")）":
+            if not hiraku:
+                return t[:n].rstrip("／/・、 ")
+            hiraku.pop()
+    return (t[:hiraku[0]] if hiraku else t).rstrip("／/・、 ")
+
+
 def get(u):
     r = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=25)
     b = r.read()
@@ -308,6 +322,7 @@ def from_release(u, t, pub, h):
         p = _tp[0]; pl = _mc.group(1) if _mc else ""; st = ""
     tm = re.sub(r"^[>＞→\s]+", "", tm)
     tm = re.sub(r"[\s　・、■※]*(?:定休日|休業日|休館日|所在地|住所|アクセス|電話番号|TEL)\s*[:：]?\s*$", "", tm)  # 12/23 次の項目の見出しだけが後ろに残っていた
+    tm = kakko(tm.lstrip("｜| "))
     tm = re.sub(r"^(?:[\[［]|定休日\s*[:：]\s*(?=\d)|\(予定\)\s*[:：]?\s*)", "", tm)  # 12/22 「[17:00〜翌5:00」「定休日:10:00〜18:00」
     x = {"d": ds[0].isoformat(), "k": k, "p": SHORT[p], "n": n, "pt": pt, "pl": re.sub(r"[・\s]*【\s*|\s*】", " ", re.sub(r"^[］】」）)、・\s]+", "", (pl + ("・" + st if st and st not in pl else "")))).strip()[:70],  # 12/17 PC の目視：「東京・］東京都中央区」
 
