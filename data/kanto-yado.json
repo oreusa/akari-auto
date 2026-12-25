@@ -24434,5 +24434,75 @@
         "min": 6422
       }
     ]
+  },
+  "おえかき凧をとばしちゃおう！": {
+    "v": 2,
+    "t": "2026-12-25",
+    "ll": [
+      35.77495,
+      139.59794
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "和光市東武ホテル",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178241",
+        "km": 2.0,
+        "r": 4.56,
+        "rc": 832,
+        "min": 3600
+      },
+      {
+        "n": "スーパーホテルさいたま・和光市駅前",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D109184",
+        "km": 1.8,
+        "r": 4.48,
+        "rc": 977,
+        "min": 5030
+      },
+      {
+        "n": "ホテルカデンツァ東京",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D10988",
+        "km": 3.0,
+        "r": 4.27,
+        "rc": 2083,
+        "min": 6350
+      }
+    ]
+  },
+  "体験型防災フェスタ": {
+    "v": 2,
+    "t": "2026-12-25",
+    "ll": [
+      35.66991,
+      139.54796
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "東横INN調布京王線布田駅",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D176978",
+        "km": 1.9,
+        "r": 4.13,
+        "rc": 290,
+        "min": 5775
+      },
+      {
+        "n": "ホテルノービス調布",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D70906",
+        "km": 2.1,
+        "r": 4.12,
+        "rc": 402,
+        "min": 7150
+      },
+      {
+        "n": "ホテル朝日グランドール府中",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D165033",
+        "km": 3.0,
+        "r": 4.05,
+        "rc": 66,
+        "min": 5740
+      }
+    ]
   }
 }
