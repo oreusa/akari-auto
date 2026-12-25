@@ -1,4 +1,4 @@
-2026-12-25T19:02Z
+2026-12-25T20:08Z
 ・関東の本番：canonical 外 0・noindex 1498枚・サイトマップ 1693枚
 × 穴（関東）駐車場の文がおかしい：o/* に 4か所（例 o/d38d87a7.html「場は無料です。時間は16:00〜24:00です。駐車場はなしです。銀座4丁目の交差点」）
 ？ 変さがし：まだ見ていない候補 13種類（関西 0・関東 13・本番で読んだ物 0）→ python3 tools/allcheck/hen.py で見て、穴なら直す＋ana.py に1行／穴でなければ hen_ok.txt に1行
@@ -6,6 +6,6 @@
 ？ 変（関東）かっこの片割れ：shin/_old/o/* に 5か所（例 shin/_old/o/2fb3c976.html「東京タワー東京TOKYO表参道（神宮橋〜表参道交差…」）
 ？ 変（関東）めずらしい記号：o/* に 1か所（例 o/f0566e89.html「「︎」(U+FE0E) 目黒川みんなのイルミネーションでは「再生可能エネルギーで咲く冬の桜®︎。『目黒川みんなのイルミネーション』は、地域の」）
 ？ 変（関東）句読点の崩れ：christmas/* に 7か所（例 christmas/b19e4c.html「通常12:00〜21:00、初日16:00開始、最終日20:00終了／入場無料、」）
-？ 変（関東）同じ文が1ページに2回：o/* に 3か所（例 o/c31a0de5.html「Hello！ Leaf Art World in Yokohama リト＠葉っぱ切り絵展 4th Season」）
+？ 変（関東）同じ文が1ページに2回：o/* に 7か所（例 o/c31a0de5.html「Hello！ Leaf Art World in Yokohama リト＠葉っぱ切り絵展 4th Season」）
 ？ 変（関東）同じ文が1ページに2回：shin/_old/hatsuuri/* に 2か所（例 shin/_old/hatsuuri/989c9d.html「企画福袋3種は1/2〜11に店頭・Web抽選」）
 ？ 変（関東）題が同じページ：o/* に 1か所（例 o/d22df141.html「Christmas Market in 横浜赤レンガ倉庫 2026｜日程・場所・アクセス（神奈川県）｜LIFE NOTE｜2枚（o/f0b8」）
