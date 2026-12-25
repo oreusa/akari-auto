@@ -13,6 +13,7 @@ import json
 import os
 import re
 import sys
+import urllib.request
 from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -657,6 +658,7 @@ def run(now=None):
     try:
         changed |= book_outing_reel(cfg, state, now)
         changed |= book_reel_sns(cfg, state, now)
+        changed |= book_tiktok(cfg, state, now)
         changed |= book_reel_again(cfg, state, now)
         changed |= book_hp_reel(cfg, state, now)
     except BufferError as e:
@@ -975,7 +977,9 @@ def reel_stopped(day):
 def book_outing_reel(cfg, state, now):
     day = now.date().isoformat()
     spec = load_json(path("reel", f"{day}.json"))
-    if not spec or "instagram" not in cfg["channels"]:
+    import igreel
+    direct = igreel.reel_direct_ready(cfg)  # 12/25 Buffer を通さずインスタへ直接出す（枠を TikTok に空けるため）
+    if not spec or ("instagram" not in cfg["channels"] and not direct):
         return False
     if reel_stopped(day):  # 11/16 21:41 オーナー「関西も関東も止める」＝絵の基盤ができるまでおでかけリールを出さない
         return False
@@ -993,7 +997,8 @@ def book_outing_reel(cfg, state, now):
     # （reel/out の url が予約した url と違う）、出る10分より前なら古い予約を消して新しい動画で予約し直す。消せない時は予約し直さない（2本出さない）。
     if rec.get("id") and not rec.get("seen") and made.get("url") and top.get("url") and made["url"] != top["url"] and mins > 10:
         try:
-            delete_post(rec["id"])
+            if rec["id"] != igreel.DIRECT_ID:  # 直接の回は、出る時に新しい URL を読むだけ
+                delete_post(rec["id"])
         except Exception as e:
             append_log(day, f"おでかけリール 古い予約を消せない（作り直した動画に替えられない）：{str(e)[:150]}")
             return False
@@ -1011,7 +1016,6 @@ def book_outing_reel(cfg, state, now):
             append_log(day, f"おでかけリール 予約できない：{rec['error']}（reel/out/{day}.json。outing-reel.yml を見る）")
             return True
         return False
-    import igreel
     if not top.get("url"):
         url, err = igreel.host_bytes(open(mp4, "rb").read(), f"{day}-odekake-{now.strftime('%H%M%S')}")
         if not url:
@@ -1031,6 +1035,12 @@ def book_outing_reel(cfg, state, now):
     if tags and tags not in cap:
         cap += "\n\n" + tags
     when = due if mins >= 3 else now + timedelta(minutes=3)
+    if direct and rec.get("direct") != "failed":  # 出すのは igreel.run_outing（同じ回のすぐ後に動く）
+        rec.update({"id": igreel.DIRECT_ID, "kind": "おでかけリール", "at": when.strftime("%H:%M"), "texts": [cap], "svc": "instagram"})
+        append_log(day, f"おでかけリール instagram 予約OK（{when.strftime('%H:%M')}・直接）")
+        return True
+    if "instagram" not in cfg["channels"]:
+        return False
     rec["tries"] = rec.get("tries", 0) + 1
     try:
         p = buffer_create(cfg["channels"]["instagram"], "instagram", [cap], when.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z"),
@@ -1084,7 +1094,7 @@ def book_reel_sns(cfg, state, now):
     spec = load_json(path("reel", f"{day}.json"))
     top = state.get(f"{day} おでかけリール") or {}
     ig = top.get("instagram") or {}
-    if not spec or not ig.get("id") or not top.get("url") or reel_stopped(day):
+    if not spec or not (ig.get("id") or ig.get("direct") == "failed") or not top.get("url") or reel_stopped(day):
         return False
     changed = False
     for svc, hhmm in REEL_SNS:
@@ -1117,12 +1127,66 @@ def book_reel_sns(cfg, state, now):
         try:
             p = buffer_create(cfg["channels"][svc], svc, texts, due.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z"),
                               topic=spec.get("tab") if svc == "threads" else None, video=top["url"])
-            rec.update({"id": p["id"], "kind": "おでかけリール", "at": slot, "texts": texts, "svc": svc, "url": top["url"]})
+            rec.update({"id": p["id"], "kind": "おでかけリール", "at": slot, "texts": texts, "svc": svc, "url": top["url"], "media": {"video": top["url"]}})
             rec.pop("error", None)
             append_log(day, f"おでかけリール {svc} 予約OK（{slot}）")
         except BufferError as e:
             rec["error"] = str(e)[:200]
             append_log(day, f"おでかけリール {svc} 予約×（{rec['tries']}回目）：{str(e)[:150]}")
+        changed = True
+    return changed
+
+
+# 12/25 オーナー「毎回自動でできるように」：TikTok（関西・関東で1つのアカウント）。config の channels に tiktok がある時だけ動く。
+# 関西の動画と文は usagi の ig/reels/D.json（公開）を読む。
+TIKTOK_KANSAI = "https://raw.githubusercontent.com/oreusa/usagi-fudosan-media/main/ig/reels/{d}.json"
+TIKTOK_AT = {"関西": "12:00", "関東": "18:30"}
+
+
+def tiktok_reel(area, day):
+    """その日の動画の URL と文。戻り値：(url, 文)。無ければ (None, None)"""
+    if area == "関東":
+        spec, made = load_json(path("reel", f"{day}.json")) or {}, load_json(path("reel", "out", f"{day}.json")) or {}
+        if reel_stopped(day):
+            return None, None
+        url, cap, tags = made.get("url"), spec.get("caption"), " ".join(spec.get("ig_tags") or [])
+    else:
+        try:
+            with urllib.request.urlopen(TIKTOK_KANSAI.format(d=day), timeout=30) as f:
+                spec = json.loads(f.read().decode())
+        except (OSError, ValueError):  # その日の動画が無い（404）・つながらない → 次の回でまた見る
+            return None, None
+        url, cap, tags = spec.get("video_url"), spec.get("caption"), ""
+    if not url or not cap:
+        return None, None
+    return url, (cap.strip() + ("\n\n" + tags if tags and tags not in cap else ""))
+
+
+def book_tiktok(cfg, state, now):
+    ch = cfg["channels"].get("tiktok")
+    if not ch:
+        return False
+    day, changed = now.date().isoformat(), False
+    for area, slot in TIKTOK_AT.items():
+        due = datetime.fromisoformat(f"{day}T{slot}").replace(tzinfo=JST)
+        if not 5 < (due - now).total_seconds() / 60 <= LEAD_MIN:
+            continue
+        rec = (state.get(f"{day} TikTok {area}") or {}).get("tiktok") or {"tries": 0}
+        if rec.get("id") or rec["tries"] >= MAX_TRIES:
+            continue
+        url, cap = tiktok_reel(area, day)
+        if not url:
+            continue
+        state[f"{day} TikTok {area}"] = {"tiktok": rec}
+        rec["tries"] += 1
+        try:
+            p = buffer_create(ch, "tiktok", [cap], due.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z"), video=url)
+            rec.update({"id": p["id"], "kind": "TikTok", "at": slot, "texts": [cap], "svc": "tiktok", "url": url, "media": {"video": url}})
+            rec.pop("error", None)
+            append_log(day, f"TikTok {area} 予約OK（{slot}）")
+        except BufferError as e:
+            rec["error"] = str(e)[:200]
+            append_log(day, f"TikTok {area} 予約×（{rec['tries']}回目）：{str(e)[:150]}")
         changed = True
     return changed
 
@@ -1283,7 +1347,7 @@ def after_check(cfg, state, now):
         if " " not in key:
             continue
         for s, r in rec.items():
-            if not isinstance(r, dict) or not r.get("id") or r.get("seen") or r.get("cancelled"):
+            if not isinstance(r, dict) or not r.get("id") or r.get("seen") or r.get("cancelled") or r["id"] == "direct":
                 continue  # 取り消した投稿は「出たか」を見ない（10/25 取り消し済みを出し直そうとした）
             at = r.get("at") or key.split(" ")[1]
             try:

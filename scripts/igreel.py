@@ -34,6 +34,15 @@ def direct_ready(cfg):
         and bool((load_json(path("ig", "setup.json")) or {}).get("ig_user_id"))
 
 
+DIRECT_ID = "direct"  # booked.json の instagram.id に入れる印（Buffer の予約番号の代わり）
+
+
+def reel_direct_ready(cfg):
+    """おでかけリールをインスタへ直接出すか（config の reel_ig_direct。曲は付けない＝動画の音のまま）"""
+    return bool(cfg.get("reel_ig_direct")) and os.path.exists(path("ig", "page_token.enc")) \
+        and bool((load_json(path("ig", "setup.json")) or {}).get("ig_user_id"))
+
+
 def call(method, url, token, params=None, data=None, headers=None, timeout=120):
     params = dict(params or {})
     if token:
@@ -235,8 +244,84 @@ def make_container(cfg, token, ig, k, due):
     return c["id"], None
 
 
+def wait_container(cid, token):
+    """入れ物ができるのを待つ（最大5分）。戻り値：最後の状態"""
+    st = {}
+    for _ in range(30):
+        st = call("GET", cid, token, {"fields": "status_code,status"})
+        if st.get("status_code") in ("FINISHED", "ERROR", "EXPIRED") or st.get("error"):
+            break
+        time.sleep(10)
+    return st
+
+
+def reel_container(token, ig, video_url, cap):
+    """公開の URL の動画で、リールの入れ物を作る（曲は付けない）。戻り値：(container_id, エラー)"""
+    c = call("POST", f"{ig}/media", token, {
+        "media_type": "REELS", "video_url": video_url, "caption": cap, "share_to_feed": "true"})
+    if c.get("id"):
+        return c["id"], None
+    return None, f"入れ物を作れない：{json.dumps(c.get('error') or c, ensure_ascii=False)[:200]}"
+
+
+def run_outing(token, now=None):
+    """12/25〜 book.py が「直接」で予約したおでかけリールを、時刻に出す。
+    2回失敗したら印を failed にして予約を外す → Buffer にインスタの枠が残っていれば、次の回に book.py が今までどおり出す。"""
+    now = now or now_jst()
+    day = now.date().isoformat()
+    state_p = path("state", "booked.json")
+    state = load_json(state_p) or {}
+    top = state.get(f"{day} おでかけリール") or {}
+    rec = top.get("instagram") or {}
+    if rec.get("id") != DIRECT_ID or rec.get("seen") or not top.get("url"):
+        return 0
+    due = datetime.fromisoformat(f"{day}T{rec['at']}").replace(tzinfo=JST)
+    if (due - now).total_seconds() / 60 > BEFORE_MIN:
+        return 0
+    ig = load_json(path("ig", "setup.json"))["ig_user_id"]
+
+    def ng(why):
+        rec["direct_tries"] = rec.get("direct_tries", 0) + 1
+        rec["error"] = why[:200]
+        rec.pop("container", None)
+        append_log(day, f"おでかけリール instagram 直接×（{rec['direct_tries']}回目）：{why[:150]}")
+        if rec["direct_tries"] >= 2:
+            rec["direct"] = "failed"
+            rec.pop("id", None)
+        save_json(state_p, state)
+        return 0
+
+    if not rec.get("container") or rec.get("container_url") != top["url"]:
+        cid, err = reel_container(token, ig, top["url"], rec["texts"][0])
+        if err:
+            return ng(err)
+        rec.update(container=cid, container_url=top["url"])
+        save_json(state_p, state)
+    st = wait_container(rec["container"], token)
+    if st.get("status_code") != "FINISHED":
+        if st.get("status_code") in ("ERROR", "EXPIRED") or st.get("error"):
+            return ng(f"インスタが動画を受け付けない：{json.dumps(st, ensure_ascii=False)}")
+        return 0  # まだ用意中。次の回で出す
+    mins = (due - now_jst()).total_seconds() / 60
+    if mins > WAIT_MAX:
+        return 0
+    if mins > 0:
+        time.sleep(mins * 60)
+    p = call("POST", f"{ig}/media_publish", token, {"creation_id": rec["container"]})
+    if not p.get("id"):
+        return ng(f"公開できない：{json.dumps(p.get('error') or p, ensure_ascii=False)}")
+    link = call("GET", p["id"], token, {"fields": "permalink"}).get("permalink")
+    rec.update(seen="出た", direct="published", media_id=p["id"], permalink=link)
+    rec.pop("error", None)
+    append_log(day, f"おでかけリール instagram 出た（直接） {link or ''}".rstrip())
+    save_json(state_p, state)
+    return 0
+
+
 def run(now=None):
     cfg = load_json(path("config.json")) or {}
+    if reel_direct_ready(cfg) and os.environ.get("IG_PAGE_TOKEN", "").strip():
+        run_outing(os.environ["IG_PAGE_TOKEN"].strip(), now)
     if not direct_ready(cfg):
         print("インスタ直接投稿は未設定（config の ig_direct・ig/page_token.enc・ig/setup.json）")
         return 0
