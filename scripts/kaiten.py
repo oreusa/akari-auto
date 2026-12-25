@@ -1077,7 +1077,8 @@ def items_all():
     def _autobad(x):
         if x.get("src") != "prtimes": return False
         pt = re.sub(r"\s", "", x.get("pt", ""))
-        if any(m and len(m) >= 4 and m in pt for m in _man.get(x.get("d"), [])): return True
+        nn = re.sub(r"\s", "", x.get("n", ""))  # 12/25 建物の名前（トナリエ久里浜パーク）が題にあるだけで、中の店（おたからやトナリエ久里浜店）まで落ちていた → 「〇〇店」と名前が決まっている行は、名前どうしが重なる時だけ
+        if any(m and len(m) >= 4 and m in pt and (m in nn or not nn.endswith("店")) for m in _man.get(x.get("d"), [])): return True
         return "リニューアル" in pt and not re.search(r"オープン|開店|出店|開業|OPEN", pt)
     items = [x for x in items if not _autobad(x)]
     return items
