@@ -1,6 +1,6 @@
-# HPの在庫（12/25 05:52 機械が数えた）
+# HPの在庫（12/26 00:45 機械が数えた）
 
-判定：× 新しい施設（もうすぐ・できた）が関東であと20件、開けないリンク35件、重なり1件
+判定：× 新しい施設（もうすぐ・できた）が関東であと19件、開けないリンク36件、重なり1件
 
 集め係・夜の回は、×の欄から埋める。数は投稿した物とHPだけの物を合わせた、今HPに並んでいる数。
 
@@ -8,14 +8,14 @@
 
 | 都県 | 開催中 | これから | 最低限（上限なし） |
 |---|---|---|---|
-| 東京 | 89 ○ | 111 ○ | 開催中25以上・これから10以上 |
-| 神奈川 | 39 ○ | 117 ○ | 開催中12以上・これから5以上 |
-| 埼玉 | 32 ○ | 55 ○ | 開催中12以上・これから5以上 |
-| 千葉 | 22 ○ | 80 ○ | 開催中12以上・これから5以上 |
-| 茨城 | 22 ○ | 33 ○ | 開催中10以上・これから5以上 |
-| 栃木 | 19 ○ | 30 ○ | 開催中10以上・これから5以上 |
-| 群馬 | 20 ○ | 19 ○ | 開催中10以上・これから5以上 |
-| 新しい施設（関東全体） | もうすぐ0・できた0 | × | 合わせて20 |
+| 東京 | 86 ○ | 105 ○ | 開催中25以上・これから10以上 |
+| 神奈川 | 41 ○ | 113 ○ | 開催中12以上・これから5以上 |
+| 埼玉 | 28 ○ | 54 ○ | 開催中12以上・これから5以上 |
+| 千葉 | 20 ○ | 79 ○ | 開催中12以上・これから5以上 |
+| 茨城 | 21 ○ | 32 ○ | 開催中10以上・これから5以上 |
+| 栃木 | 19 ○ | 29 ○ | 開催中10以上・これから5以上 |
+| 群馬 | 18 ○ | 19 ○ | 開催中10以上・これから5以上 |
+| 新しい施設（関東全体） | もうすぐ0・できた1 | × | 合わせて20 |
 
 ## 商品
 
@@ -24,43 +24,22 @@
 
 ## 足りない物
 
-- × 新しい施設（もうすぐ・できた）が関東であと20件
+- × 新しい施設（もうすぐ・できた）が関東であと19件
 
 ## 3日以内に終わる（代わりを先に探す）
 
-- ARK HILLS CHRISTMAS 2026
-- BALLPARK Xmas YOKOHAMA KANNAI 2026
-- COCOON CITY Christmas Market 2026
-- MIDTOWN YAESU CHRISTMAS 2026
-- ROPPONGI HILLS CHRISTMAS 66プラザ・毛利庭園イルミネーション
-- SHIBUYA SKY Sparkling View
-- きらくやまイルミネーション2026
-- けやきひろば クリスマスマーケット2026
-- ふなばしアンデルセン公園 クリスマスマーケット
-- エリック・カールと いのちの色 ―同じ世界で、ちがう色―
-- ミニ門松づくり
-- ムーミン谷のクリスマス 2026
-- メッツァの北欧クリスマス2026
+- お台場レインボー花火2026 最終日
+- キッズシアター「ムーミン谷とウィンターワンダーランド」
 - モモコグミカンパニー写真展「死にぎわ」
-- ロマンチックしナイト2026
-- 六本木ヒルズ けやき坂イルミネーション
-- 千葉ポートタワー クリスマススノーファンタジー2026
-- 地図と測量の科学館 冬休みイベント
 - 宇宙の不思議2026 コスモイルミネーション
 - 小湊鐵道イルミネーション2026
 - 岩下の新生姜ミュージアム New Ginger Christmas 2026
 - 平塚市美術館 休館前の特別イベント
-- 有明ガーデンクリスマス2026
-- 東京クリスマスマーケット2026 in 芝公園
 - 栃木県立美術館 松本哲男展
 - 根岸森林公園の紅葉
-- 横浜アンパンマンこどもミュージアム クリスマス
 - 没後70年 マリー・ローランサン展
-- 竹光プロジェクト2026 竹あかりライトアップ
 - 第五回ふるさと東京応援祭 in SHIBUYA Christmas
-- 船橋競馬場 Christmas Market 2026
-- 行幸通りイルミネーション 2026
-- 鉄道博物館のクリスマス
+- 終わらないクリスマスからの脱出
 - 霞ケ浦ふれあいランド虹の塔 クリスマスライトアップ
 - 青の洞窟 SHIBUYA
 
@@ -68,26 +47,28 @@
 
 - 新春の書道・いけばな・盆栽展（成田スカイタウン）：http://www.narita-bungei-skytown.jp/event/detail/489（https でない）
 - 秩父deワインフェア：https://www.seibu-leisure.co.jp/matsuri/info/chichibudewinefair/index.html（404）
+- エリック・カールと いのちの色 ―同じ世界で、ちがう色―：https://shinagawa-kanko.or.jp/event/shinasuillc2026/（404）
 - Fly to the Moon: 月をめぐる5つの物語：https://www.haramuseum.or.jp/jp/arc/exhibition/2275/（URLError）
 - 偕楽園 もみじ谷ライトアップ：https://ibaraki-kairakuen.jp/news/detail?id=5899（404）
 - 没後150年 藤枝太郎英義の刀剣美：https://www.town.tamamura.lg.jp/docs/2026100800010/（404）
-- 小石川後楽園 深山光葉を楽しむ：https://www.tokyo-park.or.jp/special/koishikawa_lightingup/index.html（404）
-- 2026にゃん、少し犬フェス：https://www.city.funabashi.lg.jp/shisetsu/toshokankominkan/0002/0003/0003/p149667.html（404）
 - 第49回 八街市産業まつり：https://www.city.yachimata.lg.jp/soshiki/19/44995.html（404）
+- 2026にゃん、少し犬フェス：https://www.city.funabashi.lg.jp/shisetsu/toshokankominkan/0002/0003/0003/p149667.html（404）
 - 港町バル in クリスマスマーケット：https://www.choshikanko.com/event/0414/（404）
+- 宝徳寺 秋の床もみじ特別公開：https://www.houtokuji.jp/reflection-autumn.html（URLError）
 - 足立区生物園 冬のホタル観賞会：https://www.city.adachi.tokyo.jp/k-iji/event/seibutsuen_huyuhotaru.html（404）
 - Crystal Garden 2026-2027（アイガーデンエア）：https://edmont.metropolitan.jp/topics/Crystalgarden2026-2027.html（URLError）
-- 志木駅東口駅前イルミネーション：https://kanko-shiki.com/archives/5214（URLError）
 - 放送30周年記念TVアニメ「名探偵コナン」展 横浜会場：https://l-tike.com/ntvzero/event/tvconanten-30th_yokohama.html（TimeoutError）
+- 志木駅東口駅前イルミネーション：https://kanko-shiki.com/archives/5214（URLError）
+- 行幸通りイルミネーション 2026：https://www.marunouchi.com/lp/brightholiday2026/illumination/marunouchi_illumination_2026.pdf（404）
 - さいたま水族館 冬のイルミネーション：https://parks.or.jp/suizokukan/event/009/009401.html（404）
-- 玉原高原スノーシューハイク：https://event.montbell.jp/plan/disp_access.php?event_no=S10S02（URLError）
-- おひなさまと浮世絵の源氏絵：https://www.seikado.or.jp/exhibition/schedule/（URLError）
-- 見浜園の紅葉：https://www.seibu-la.co.jp/makuhari/facility.html（TimeoutError）
+- 有明ガーデンクリスマス2026：https://ariake.shopping-sumitomo-rd.com/event/5080/（404）
 - 企画展「埼玉の古代窯業」：https://www.town.yorii.saitama.jp/site/rekishikan/r8aki-kikaku.html（404）
-- わたしの森のクリスマス：https://www.city.mito.lg.jp/site/shinrinkoen/136148.html（404）
-- ところざわサクラタウン「クリスマスマルシェ」：https://tokorozawa-sakuratown.com/event_all/christmasmarche2026.html（TimeoutError）
+- おひなさまと浮世絵の源氏絵：https://www.seikado.or.jp/exhibition/schedule/（URLError）
 - 行田くりすます・まーけっと：https://www.gyoda-kankoukyoukai.jp/33606（404）
-- 第3回みさとわんわんフェスティバル：https://www.seibu-la.co.jp/misato-yoshikawa/event/202609091619095286.html（TimeoutError）
+- わたしの森のクリスマス：https://www.city.mito.lg.jp/site/shinrinkoen/136148.html（404）
+- ところざわサクラタウン「クリスマスマルシェ」：https://tokorozawa-sakuratown.com/event_all/christmasmarche2026.html（ConnectionResetError）
+- 第45回 上野・東照宮 冬ぼたん：https://uenobotanen.com/schedule/winter/（URLError）
+- 歴史講座 黒磯地区の史跡・文化財：https://www.city.nasushiobara.tochigi.jp/soshikikarasagasu/shogaigakushuka_toyorakominkan/kominkan/1/r8jigyo/24691.html（404）
 - 西区キャンドルアート 2026：https://www.city.yokohama.lg.jp/nishi/event-bosyu/kanko/candle.html（404）
 - 地図と測量の科学館 冬休みイベント：https://www.gsi.go.jp/MUSEUM/（URLError）
 - 第50回 塞の神 どんど焼き：https://kunimachi.jp/event/第50回-塞の神-どんど焼き/（UnicodeEncodeError）
@@ -99,7 +80,6 @@
 - ぐんまこどもの国 冬のいきもの探し：https://gunma-kodomonokuni.jp/xo_event/自然と遊ぼう！-19/（UnicodeEncodeError）
 - 銀座スイーツコレクション 2027：https://www.mistore.jp/shopping/event/ginza_e/sweets_collection_51（TimeoutError）
 - サロン・デュ・ショコラ 2027 東京会場：https://www.mistore.jp/shopping/feature/foods_f3/salon_du_chocolat_f_1（TimeoutError）
-- 酒処 鍋小屋2027（横浜赤レンガ倉庫）：https://www.yokohama-akarenga.jp/event/nabe-goya/（404）
 - 東京ディズニーリゾートのお正月 2027：https://www.tokyodisneyresort.jp/treasure/newyear2027/tdl/（TimeoutError）
 
 ## 同じ物が2つ（1つ消す）
@@ -108,4 +88,4 @@
 
 ## 今朝、終わったので消した物
 
-- なし
+- 小石川後楽園 深山光葉を楽しむ
