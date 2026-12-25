@@ -199,6 +199,8 @@ def buffer_create(channel_id, service, thread, due_utc, topic=None, draft=False,
     elif service == "instagram":
         t = ig_type or ("reel" if video else "post")
         meta["instagram"] = {"type": t, "shouldShareToFeed": t != "story", "isAiGenerated": True}
+    elif service == "tiktok":
+        meta["tiktok"] = {"isAiGenerated": True}
     if (image or video or images) and service == "twitter" and ai:  # HPの画面を撮った絵（ai=False）には「AIで作った」を付けない
         meta["twitter"]["isAiGenerated"] = True
     inp = {
@@ -210,7 +212,7 @@ def buffer_create(channel_id, service, thread, due_utc, topic=None, draft=False,
         "metadata": {k: v for k, v in meta.items() if v} or None,
         "source": "akari-auto",
     }
-    if video and service in ("instagram", "twitter", "threads"):  # 11/17 リールの動画を X・Threads にも
+    if video and service in ("instagram", "twitter", "threads", "tiktok"):  # 11/17 リールの動画を X・Threads にも
         inp["assets"] = [{"video": {"url": video}}]
     elif images:
         inp["assets"] = [{"image": {"url": u, "metadata": {"altText": alt or "4コマ漫画"}}} for u in images]

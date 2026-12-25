@@ -42,6 +42,14 @@ def main():
     ig = load_json(path("ig", "setup.json"))["ig_user_id"]
     now = now_jst()
     day = os.environ.get("DAY") or now.date().isoformat()
+    made = load_json(path("reel", "out", f"{day}.json")) or {}
+    if made.get("url") and os.environ.get("DRY") == "true":  # 12/25 おでかけリール：入れ物が作れるかだけ見る（公開しない）
+        cid, err = igreel.reel_container(token, ig, made["url"], load_json(path("reel", f"{day}.json"))["caption"])
+        st = igreel.wait_container(cid, token) if cid else {}
+        out = {"day": day, "at": now.strftime("%Y-%m-%d %H:%M"), "error": err, "status": st.get("status_code"), "dry": True}
+        save_json(path("state", "ig_test.json"), out)
+        print(json.dumps(out, ensure_ascii=False))
+        return 0 if st.get("status_code") == "FINISHED" else 1
     k = load_json(path("koma4", f"{day}.json"))
     if not k or not k.get("video_url"):
         print(f"{day} の4コマ動画が無い")
