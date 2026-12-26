@@ -1,6 +1,6 @@
-# HPの在庫（12/27 00:45 機械が数えた）
+# HPの在庫（12/27 04:43 機械が数えた）
 
-判定：× 新しい施設（もうすぐ・できた）が関東であと18件、開けないリンク11件
+判定：× 新しい施設（もうすぐ・できた）が関東であと18件、開けないリンク14件
 
 集め係・夜の回は、×の欄から埋める。数は投稿した物とHPだけの物を合わせた、今HPに並んでいる数。
 
@@ -46,14 +46,17 @@
 
 - 新春の書道・いけばな・盆栽展（成田スカイタウン）：http://www.narita-bungei-skytown.jp/event/detail/489（https でない）
 - Fly to the Moon: 月をめぐる5つの物語：https://www.haramuseum.or.jp/jp/arc/exhibition/2275/（URLError）
+- 宝徳寺 秋の床もみじ特別公開：https://www.houtokuji.jp/reflection-autumn.html（URLError）
 - Crystal Garden 2026-2027（アイガーデンエア）：https://edmont.metropolitan.jp/topics/Crystalgarden2026-2027.html（URLError）
 - 志木駅東口駅前イルミネーション：https://kanko-shiki.com/archives/5214（URLError）
+- 玉原高原スノーシューハイク：https://event.montbell.jp/plan/disp_access.php?event_no=S10S02（URLError）
 - おひなさまと浮世絵の源氏絵：https://www.seikado.or.jp/exhibition/schedule/（URLError）
 - キッズシアター「ムーミン谷とウィンターワンダーランド」：https://www.city.hitachi.lg.jp/shisetsu/kanko_bunka/1003958/1020616.html（404）
 - 歴史講座 黒磯地区の史跡・文化財：https://www.city.nasushiobara.tochigi.jp/soshikikarasagasu/shogaigakushuka_toyorakominkan/kominkan/1/r8jigyo/24691.html（404）
-- サロン・デュ・ショコラ 2027 東京会場：https://www.mistore.jp/shopping/feature/foods_f3/salon_du_chocolat_f_1（TimeoutError）
 - 銀座スイーツコレクション 2027：https://www.mistore.jp/shopping/event/ginza_e/sweets_collection_51（TimeoutError）
+- サロン・デュ・ショコラ 2027 東京会場：https://www.mistore.jp/shopping/feature/foods_f3/salon_du_chocolat_f_1（TimeoutError）
 - 水上高原スキーリゾート キッズパーク：https://www.minakamikogen200.jp/news/6661（404）
+- 森のたき火カフェ（和光樹林公園）：https://www.seibu-green.co.jp/wako-jurin/（TimeoutError）
 - 東京ディズニーリゾートのお正月 2027：https://www.tokyodisneyresort.jp/treasure/newyear2027/tdl/（TimeoutError）
 
 ## 同じ物が2つ（1つ消す）
@@ -62,4 +65,4 @@
 
 ## 今朝、終わったので消した物
 
-- 佐久山御殿山紅葉まつり
+- なし
