@@ -128,7 +128,8 @@ def gate(urls, now):
         for u, r in zip(todo, ex.map(_open_ok, todo)):
             if not r["ok"] and book.get(u, {}).get("ok") and book[u].get("by") == "browser" and book[u].get("at", "") >= old:
                 continue  # 機械の簡単な開き方では断られても、ブラウザで開けたページは載せる（無印良品など）
-            book[u] = r | {"at": today}
+            mae = book.get(u, {}).get("mita") or (book[u].get("at", "") if book.get(u, {}).get("ok") else "")  # 最後に本当に開けた日
+            book[u] = r | {"at": today} | ({"mita": today if r["ok"] else mae} if r["ok"] or mae else {})
     book = {u: v for u, v in book.items() if v.get("at", "") >= (now - timedelta(days=14)).date().isoformat()}
     with open(fp, "w", encoding="utf-8") as fh:
         json.dump(book, fh, ensure_ascii=False, indent=1, sort_keys=True)
@@ -146,6 +147,15 @@ def gate(urls, now):
             _KAE[it["url"]] = s
             bad.discard(it["url"])
             print("差し替えて載せる（公式の番地が変わった）:", it["title"], s)
+    # 12/27 夜中に1回つながらなかっただけで、伊勢丹のサロン・デュ・ショコラやたてもの園の正月が一覧と検索から消えていた
+    # → 「ページがない」と返ってきたのでなく、つながらない・相手の不調（5xx）だけの時は、14日以内に開けたか公式と確かめてあれば載せたままにする
+    kagiri = (now - timedelta(days=14)).date().isoformat()
+    tashika = {(v or {}).get("src"): (v or {}).get("day") or "" for v in (load_json(path("data", "odekake_more.json"), {}) or {}).get("rows", {}).values()}
+    for u in sorted(bad):
+        if re.match(r"4\d\d", str(book[u].get("why") or "")): continue
+        if max(book[u].get("mita", ""), tashika.get(u, "")) >= kagiri:
+            bad.discard(u)
+            print("つながらないが載せたまま（最近たしかめた物）:", u, book[u].get("why"))
     _HOLD.update(bad)
     for u in sorted(_HOLD):
         print("載せない（確かめで×）:", u, book[u].get("why"), book[u].get("sec"))
