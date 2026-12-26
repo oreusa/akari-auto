@@ -21313,41 +21313,6 @@
       }
     ]
   },
-  "川口市立科学館サイエンスクラブ「数理」": {
-    "v": 2,
-    "t": "2026-12-23",
-    "ll": [
-      35.82705,
-      139.71964
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "WALLABY HOUSE",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D153451",
-        "km": 2.3,
-        "r": 4.55,
-        "rc": 348,
-        "min": 3970
-      },
-      {
-        "n": "イーホテルワラビ",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1288",
-        "km": 2.7,
-        "r": 4.18,
-        "rc": 2599,
-        "min": 5000
-      },
-      {
-        "n": "西川口ステーションホテル ステイラウンジ",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D19390",
-        "km": 1.7,
-        "r": 4.06,
-        "rc": 1685,
-        "min": 4500
-      }
-    ]
-  },
   "東京モーターサイクルショー2027": {
     "v": 2,
     "t": "2026-12-23",
@@ -24502,6 +24467,111 @@
         "r": 4.05,
         "rc": 66,
         "min": 5740
+      }
+    ]
+  },
+  "ロココファーム（いちご狩り施設1/5グランドオープン）": {
+    "v": 2,
+    "t": "2026-12-26",
+    "ll": [
+      35.32859,
+      139.37349
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "MARSOL C.S.Beach hotel",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D191826",
+        "km": 2.4,
+        "r": 4.83,
+        "rc": 11,
+        "min": 10000
+      },
+      {
+        "n": "miss morgan hotel",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177510",
+        "km": 2.4,
+        "r": 4.25,
+        "rc": 131,
+        "min": 7220
+      },
+      {
+        "n": "ホテルルートイン平塚駅北口",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D191791",
+        "km": 2.3,
+        "r": 4.19,
+        "rc": 438,
+        "min": 6400
+      }
+    ]
+  },
+  "いちごパレットひたちなか（観光いちご農園）": {
+    "v": 2,
+    "t": "2026-12-26",
+    "ll": [
+      36.36604,
+      140.59012
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "オーシャンフロント お宿 浜田館",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D76873",
+        "km": 3.2,
+        "r": 4.64,
+        "rc": 129,
+        "min": 14100
+      },
+      {
+        "n": "シーサイド原屋",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D151222",
+        "km": 2.2,
+        "r": 4.6,
+        "rc": 190,
+        "min": 5940
+      },
+      {
+        "n": "年間民宿 黒勢鮨",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D109139",
+        "km": 2.8,
+        "r": 4.34,
+        "rc": 151,
+        "min": 8250
+      }
+    ]
+  },
+  "Hello！LeafArtWorldinYokohamaリト＠葉っぱ切り絵展4thSeason": {
+    "v": 2,
+    "t": "2026-12-26",
+    "ll": [
+      35.45509,
+      139.63145
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ウェスティンホテル横浜",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183942",
+        "km": 0.5,
+        "r": 4.73,
+        "rc": 163,
+        "min": 17160
+      },
+      {
+        "n": "ゲストハウスFUTARENO-横浜野毛みなとみらいの宿-",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D162892",
+        "km": 0.8,
+        "r": 4.73,
+        "rc": 42,
+        "min": 3700
+      },
+      {
+        "n": "三井ガーデンホテル横浜みなとみらいプレミア",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184792",
+        "km": 0.3,
+        "r": 4.68,
+        "rc": 1070,
+        "min": 6762
       }
     ]
   }
