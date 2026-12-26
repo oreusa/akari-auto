@@ -109,7 +109,7 @@ def li_card(cat, li, tab, src):
     pu = txt(first(r'<span class="pu">(.*?)</span>', li))
     df = txt(first(r'<span class="df[^"]*">(.*?)</span>', li))
     mt = txt(first(r'<span class="mt">(.*?)</span>', li))
-    price, _, rate = mt.partition("★")
+    price, _, rate = mt.replace("レビューはまだありません", "").partition("★")
     rate = ("★" + rate.strip()) if rate else ""
     pm = re.search(r"平均より\s*(\d+)%\s*安い", df)
     return dict(tab=tab, cat=cat, top=pu or src, big=df, title=nm, sub=price.strip(), href=href, pr=True,

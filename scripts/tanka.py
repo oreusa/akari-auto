@@ -389,6 +389,9 @@ except Exception as _e:
     print("夜の種類を読めなかった", repr(_e))
 
 
+def hoshi(r, k):
+    """12/26 レビューがまだ無い品に「★0.00　レビュー0件」と出て、悪い品に見えていた"""
+    return f'★{r["av"]:.{k}f}　レビュー{r["rc"]:,}件' if r["rc"] else "レビューはまだありません"
 def esc(s):
     return html.escape(str(s or ""), quote=True)
 
@@ -843,7 +846,7 @@ def yh_card(r, unit):
             + (f'<img class="ph" src="{esc(r["img"])}" alt="" loading="lazy" referrerpolicy="no-referrer">' if r.get("img") else "")
             + f'<span class="rk az" style="background:#FF0033">Y</span><span class="tx"><span class="nm">{esc(r["name"])}</span>'
             f'<span class="pu">{unit}あたり <b>{yen(r["per"])}円</b></span>'
-            f'<span class="mt">{r["price"]:,}円（送料無料・{esc(r["amt"])}）　★{r["av"]:.2f}　レビュー{r["rc"]:,}件</span>'
+            f'<span class="mt">{r["price"]:,}円（送料無料・{esc(r["amt"])}）　{hoshi(r, 2)}</span>'
             f'<span class="go">Yahoo!ショッピングで見る →</span></span></a></li>')
 
 
@@ -852,7 +855,7 @@ def amz_card(r, unit):
         '<span class="pu">値段はAmazonのページで（Amazonはページを開かないと値段が出ない物があります）</span>'
     return (f'<li class="it"><a class="cd" href="{esc(r["url"])}" rel="sponsored noopener" target="_blank" data-k="amz:{esc(r["asin"])}">'
             f'<span class="rk az">A</span><span class="tx"><span class="nm">{esc(r["name"])}</span>{pu}'
-            f'<span class="mt">{esc(r["amt"])}　★{r["av"]:.1f}　レビュー{r["rc"]:,}件</span>'
+            f'<span class="mt">{esc(r["amt"])}　{hoshi(r, 1)}</span>'
             f'<span class="go">Amazonで見る →</span></span></a></li>')
 
 
@@ -879,7 +882,7 @@ def card(r, i, unit, avg):
     return (f'<li class="it"><a class="cd" href="{esc(r["url"])}" rel="sponsored noopener" target="_blank" data-k="{esc(r["name"][:30])}" data-bd="{esc(r.get("bd") or "")}">'
             f'<span class="rk">{i}</span>{img}<span class="tx"><span class="nm">{esc(r["name"])}</span>'
             f'<span class="pu">{unit}あたり <b>{yen(r["per"])}円</b></span>{diff}'
-            f'<span class="mt">{r["price"]:,}円（送料込み・{esc(r["amt"])}）　★{r["av"]:.2f}　レビュー{r["rc"]:,}件</span>'
+            f'<span class="mt">{r["price"]:,}円（送料込み・{esc(r["amt"])}）　{hoshi(r, 2)}</span>'
             + (f'<span class="df">発送：{esc(r["ship"])}（すぐには届きません）</span>' if r.get("ship") else "")
             + f'<span class="go">楽天で届く日・値段を見る →</span></span></a></li>')
 

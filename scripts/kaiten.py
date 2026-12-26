@@ -908,7 +908,7 @@ def store_page(x, shell, near, nb=None):
             f'<a class="s" href="https://www.google.com/maps/search/?api=1&amp;query={q}" target="_blank" rel="noopener" data-k="1店｜地図アプリ">{_mlab}</a>'
             '<button type="button" class="s" id="sh" data-k="1店｜送る">LINEなどで送る</button></div>'
             f'<div class="sp-map"><iframe loading="lazy" title="{E(x["n"])}の地図" src="https://maps.google.com/maps?q={q}&amp;z=16&amp;output=embed" referrerpolicy="no-referrer-when-downgrade"></iframe></div>'
-            f'<p class="sp-chk">日付・場所・時間は、{E(srcname)}の発表をもとに {chk.year}年{chk.month}月{chk.day}日に確かめました。変わることがあるので、出かける前に公式の発表をご確認ください。</p>')
+            f'<p class="sp-chk">日付・場所・時間は、{E(srcname)}をもとに {chk.year}年{chk.month}月{chk.day}日に確かめました。変わることがあるので、出かける前に公式の発表をご確認ください。</p>')
     # 12/4 そのお店だけの中身（公式の発表の紹介・行き方・同じ建物／近くで同じ時期に開くお店・街のページ・よくある質問）
     st, mins, bld, city2, _ = where_parts(x)
     fut = bool(fz) or d > TODAY
@@ -928,7 +928,7 @@ def store_page(x, shell, near, nb=None):
         if tmv and x["k"] != "close":
             sents.append(f"営業時間は「{tmv}」と発表されています。")
         body += (f'<section class="sp-sec"><h2>{E(x["n"])}はどんなお店？</h2><p class="sp-pt">{E("".join(sents[:4]))}</p>'
-                 f'<p class="sp-chk">「」の中は、{E(srcname)}の発表の文をそのまま引いています。</p></section>')
+                 f'<p class="sp-chk">「」の中は、{E(srcname)}に書いてある文です。</p></section>')
     if st or bld:
         arows = []
         if st:
@@ -939,7 +939,7 @@ def store_page(x, shell, near, nb=None):
             arows.append(("住所", E(PF + pl2)))
         dq = urllib.parse.quote(re.sub(r"（.*?）|「|」", " ", x["n"]) + " " + (pl2 or x["p"]))
         body += (f'<section class="sp-sec"><h2>行き方</h2><dl class="sp-dl">' + "".join(f"<dt>{a}</dt><dd>{b}</dd>" for a, b in arows) + "</dl>"
-                 f'<p class="sp-chk">駅と建物は、{E(srcname)}の発表に書かれた物です。</p>'
+                 f'<p class="sp-chk">駅と建物は、{E(srcname)}に書かれた物です。</p>'
                  f'<p class="sp-more"><a href="https://www.google.com/maps/dir/?api=1&amp;destination={dq}" target="_blank" rel="noopener" data-k="1店｜行き方">いる場所からの道順を地図アプリで見る →</a></p></section>')
     sb, sc = nb or ([], [])
     def _ls(ys):  # 12/11 ほかの店は全文のカードではなく、日と名前だけの短いリンク（そのページだけの字の割合を上げる）

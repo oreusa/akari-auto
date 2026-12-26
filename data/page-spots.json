@@ -459,18 +459,6 @@
       "opennote": "月曜休館（祝日は開館）"
     },
     {
-      "title": "秩父deワインフェア",
-      "pref": "埼玉",
-      "place": "西武秩父駅前温泉 祭の湯",
-      "when": "10/1〜11/29",
-      "start": "2026-10-01",
-      "ends": "2026-11-29T20:00",
-      "free": false,
-      "note": "秩父市｜秩父の3ワイナリーを飲み比べ1,100円",
-      "url": "https://www.seibu-leisure.co.jp/matsuri/info/chichibudewinefair/index.html",
-      "checked": "2026-10-29"
-    },
-    {
       "title": "うつのみやイルミネーション 2026",
       "pref": "栃木",
       "place": "オリオンスクエア",
@@ -799,20 +787,6 @@
       "checked": "2026-11-02"
     },
     {
-      "title": "エリック・カールと いのちの色 ―同じ世界で、ちがう色―",
-      "pref": "東京",
-      "place": "しながわ水族館 品川区",
-      "when": "7/25〜12/25",
-      "start": "2026-07-25",
-      "ends": "2026-12-25T17:00",
-      "free": false,
-      "note": "「はらぺこあおむし」の絵本と生きものを並べた特別展。入館料は大人1,350円・小中学生600円・幼児300円",
-      "url": "https://shinagawa-kanko.or.jp/event/shinasuillc2026/",
-      "checked": "2026-11-02",
-      "days": "wd:013456h",
-      "opennote": "火曜休館（祝日・長い休みの日は公式で確認）"
-    },
-    {
       "title": "草間彌生美術館 パァーッと光が出て、キラキラッていろんなものが見えてくる。",
       "pref": "東京",
       "place": "草間彌生美術館 新宿区",
@@ -1050,30 +1024,6 @@
       "checked": "2026-11-03"
     },
     {
-      "title": "小石川後楽園 深山光葉を楽しむ",
-      "pref": "東京",
-      "place": "小石川後楽園",
-      "when": "11/13〜11/24",
-      "start": "2026-11-13",
-      "ends": "2026-11-24T21:00",
-      "free": false,
-      "note": "文京区｜紅葉のライトアップ。18:00〜21:00、当日1,200円（小学生以下無料）",
-      "url": "https://www.tokyo-park.or.jp/special/koishikawa_lightingup/index.html",
-      "checked": "2026-11-03"
-    },
-    {
-      "title": "偕楽園 もみじ谷ライトアップ",
-      "pref": "茨城",
-      "place": "偕楽園 水戸市",
-      "when": "11/7〜11/29",
-      "start": "2026-11-07",
-      "ends": "2026-11-29T21:00",
-      "free": false,
-      "note": "水戸市｜日没〜21:00。色づきで期間が変わることがあります",
-      "url": "https://ibaraki-kairakuen.jp/news/detail?id=5899",
-      "checked": "2026-11-03"
-    },
-    {
       "title": "ZEN NIGHT KAMAKURA 2026",
       "pref": "神奈川",
       "place": "建長寺",
@@ -1168,20 +1118,6 @@
       "note": "高崎市｜11/14・15・21〜23・28・29、16:00ごろ点灯",
       "url": "https://yamatokuen.com",
       "checked": "2026-11-06"
-    },
-    {
-      "title": "没後150年 藤枝太郎英義の刀剣美",
-      "pref": "群馬",
-      "place": "玉村町文化センター",
-      "when": "10/8〜12/20",
-      "start": "2026-10-08",
-      "ends": "2026-12-20T16:00",
-      "free": true,
-      "note": "玉村町｜入館無料。10:00〜16:00、月曜休み",
-      "url": "https://www.town.tamamura.lg.jp/docs/2026100800010/",
-      "checked": "2026-11-09",
-      "days": "wd:023456h",
-      "opennote": "月曜休館（12月は月〜水休み）"
     },
     {
       "title": "冬渡祭",
@@ -1380,18 +1316,6 @@
       "note": "みどり市｜一般200円・小中学生50円。月曜休館",
       "url": "https://www.city.midori.gunma.jp/conodont",
       "checked": "2026-11-14"
-    },
-    {
-      "title": "放送30周年記念TVアニメ「名探偵コナン」展 横浜会場",
-      "pref": "神奈川",
-      "place": "横浜赤レンガ倉庫1号館",
-      "when": "11/14〜12/6",
-      "start": "2026-11-14",
-      "ends": "2026-12-06T18:30",
-      "free": false,
-      "note": "横浜市中区｜前売一般2,000円・未就学児無料。10:00〜18:30",
-      "url": "https://l-tike.com/ntvzero/event/tvconanten-30th_yokohama.html",
-      "checked": "2026-11-16"
     },
     {
       "title": "ららぽーと柏の葉 20th Anniversary with セサミストリート",
@@ -1634,30 +1558,6 @@
       "checked": "2026-11-24"
     },
     {
-      "title": "2026にゃん、少し犬フェス",
-      "pref": "千葉",
-      "place": "船橋市宮本公民館",
-      "when": "11/28",
-      "start": "2026-11-28",
-      "ends": "2026-11-28T15:00",
-      "free": true,
-      "note": "船橋市｜1日だけ。10:00〜15:00。缶バッジ作りは無料（先着50名）。ペット同伴は不可",
-      "url": "https://www.city.funabashi.lg.jp/shisetsu/toshokankominkan/0002/0003/0003/p149667.html",
-      "checked": "2026-11-24"
-    },
-    {
-      "title": "第49回 八街市産業まつり",
-      "pref": "千葉",
-      "place": "八街市立八街中学校",
-      "when": "11/29",
-      "start": "2026-11-29",
-      "ends": "2026-11-29T15:00",
-      "free": true,
-      "note": "八街市｜1日だけ。9:00〜15:00。荒天中止",
-      "url": "https://www.city.yachimata.lg.jp/soshiki/19/44995.html",
-      "checked": "2026-11-24"
-    },
-    {
       "title": "六義園 紅葉と大名庭園のライトアップ（夜間特別観賞）",
       "pref": "東京",
       "place": "六義園",
@@ -1667,18 +1567,6 @@
       "free": false,
       "note": "文京区｜18:00〜20:30、入園は19:30まで。前売1,000円（ネットだけ）・当日1,200円（窓口は現金だけ）・障害者手帳500円・小学生以下は無料。ネットの前売券は受付でスマホの画面を見せて係の人が操作します（印刷やスクリーンショットでは入れません）",
       "url": "https://www.tokyo-park.or.jp/park/rikugien/news/2026/rikugiengardens.html",
-      "checked": "2026-11-25"
-    },
-    {
-      "title": "港町バル in クリスマスマーケット",
-      "pref": "千葉",
-      "place": "銚子駅前シンボルロード",
-      "when": "12/6（日）13:00〜19:00",
-      "start": "2026-12-06",
-      "ends": "2026-12-06T19:00",
-      "free": false,
-      "note": "銚子市｜13:00〜19:00。銚子駅前シンボルロード東側。雨の日は中止（銚子プラザホテルの「ばるくじ」だけ行います）。料金は公式ページで",
-      "url": "https://www.choshikanko.com/event/0414/",
       "checked": "2026-11-25"
     },
     {
@@ -1765,19 +1653,6 @@
       "url": "https://www.nikko-kankou.org/public/event/1210",
       "checked": "2026-12-22",
       "days": "wd:056"
-    },
-    {
-      "title": "足立区生物園 冬のホタル観賞会",
-      "pref": "東京",
-      "place": "足立区生物園 東京都足立区",
-      "when": "11/28〜12/20の土日",
-      "start": "2026-11-28",
-      "ends": "2026-12-20T21:00",
-      "free": false,
-      "note": "足立区｜冬に光るホタルを見る会。18:00〜21:00（20分ごとに9回・最後は20:40から）。各回先着40人で申し込みは要りません。入園料は高校生以上300円・小中学生150円",
-      "url": "https://www.city.adachi.tokyo.jp/k-iji/event/seibutsuen_huyuhotaru.html",
-      "checked": "2026-11-26",
-      "days": "wd:06"
     },
     {
       "title": "ウジェーヌ・ブーダン展 印象派の父 ─ 光を求めて",
@@ -2516,18 +2391,6 @@
       "opennote": "2026/11/20〜2027/1/24。屋外は毎日、タワーの中は月・火（祝日は開館）と12/28〜1/5が休み"
     },
     {
-      "title": "ところざわサクラタウン「クリスマスマルシェ」",
-      "pref": "埼玉",
-      "place": "中央広場・SAKU-Lab（東所沢和田3-31-3）",
-      "when": "12/12",
-      "start": "2026-12-12",
-      "ends": "2026-12-12T23:00",
-      "free": true,
-      "note": "中央広場・SAKU-Lab（東所沢和田3-31-3）。11:00〜17:00予定。入場無料、一部ワークショップ・別企画有料",
-      "url": "https://tokorozawa-sakuratown.com/event_all/christmasmarche2026.html",
-      "checked": "2026-12-02"
-    },
-    {
       "title": "表参道 ディオール イルミネーション 2026",
       "pref": "東京",
       "place": "表参道（神宮橋〜表参道交差点）",
@@ -2562,18 +2425,6 @@
       "free": false,
       "note": "けやきひろば（新都心10番地）。17:00〜24:00",
       "url": "https://www.saitama-arena.co.jp/event/illumination2026/outline/",
-      "checked": "2026-12-02"
-    },
-    {
-      "title": "行幸通りイルミネーション 2026",
-      "pref": "東京",
-      "place": "行幸通り",
-      "when": "11/27〜12/25",
-      "start": "2026-11-27",
-      "ends": "2026-12-25T23:00",
-      "free": false,
-      "note": "東京駅前から皇居外苑への行幸通り・中央街路樹。16:00〜24:00",
-      "url": "https://www.marunouchi.com/lp/brightholiday2026/illumination/marunouchi_illumination_2026.pdf",
       "checked": "2026-12-02"
     },
     {
@@ -2682,18 +2533,6 @@
       "free": true,
       "note": "ホテルカデンツァ東京 アトリウム・屋外特設会場。両日17:00〜21:00。入場無料",
       "url": "https://www.h-cadenza.jp/page20",
-      "checked": "2026-12-03"
-    },
-    {
-      "title": "行田くりすます・まーけっと",
-      "pref": "埼玉",
-      "place": "水城公園（行田市水城公園2305）",
-      "when": "12/12",
-      "start": "2026-12-12",
-      "ends": "2026-12-12T23:00",
-      "free": false,
-      "note": "水城公園（行田市水城公園2305）。雨天開催、荒天中止",
-      "url": "https://www.gyoda-kankoukyoukai.jp/33606",
       "checked": "2026-12-03"
     },
     {
@@ -2926,18 +2765,6 @@
       "checked": "2026-12-06"
     },
     {
-      "title": "さいたま水族館 冬のイルミネーション",
-      "pref": "埼玉",
-      "place": "庭池",
-      "when": "12/12",
-      "start": "2026-12-12",
-      "ends": "2026-12-12T23:00",
-      "free": false,
-      "note": "庭池。16:00〜20:00、大人500円・小人200円。夜は北側駐車場。",
-      "url": "https://parks.or.jp/suizokukan/event/009/009401.html",
-      "checked": "2026-12-06"
-    },
-    {
       "title": "冬景色 ―押絵羽子板とともに",
       "pref": "神奈川",
       "place": "鎌倉市鏑木清方記念美術館",
@@ -3019,18 +2846,6 @@
       "free": true,
       "note": "台東区｜9:00〜19:30（最終日19:00まで）。羽子板の露店が並ぶ年末の市",
       "url": "https://www.gotokyo.org/jp/kanko/taito/event/hagoita.html",
-      "checked": "2026-12-07"
-    },
-    {
-      "title": "有明ガーデンクリスマス2026",
-      "pref": "東京",
-      "place": "有明ガーデン",
-      "when": "12/19〜12/25",
-      "start": "2026-12-19",
-      "ends": "2026-12-25T21:00",
-      "free": true,
-      "note": "江東区｜サンタとじゃんけん大会 12/25 17:30〜（小学生以下・先着100名・無料）、うたとおはなし会 12/21・25",
-      "url": "https://ariake.shopping-sumitomo-rd.com/event/5080/",
       "checked": "2026-12-07"
     },
     {
@@ -3154,18 +2969,6 @@
       "checked": "2026-12-08"
     },
     {
-      "title": "わたしの森のクリスマス",
-      "pref": "茨城",
-      "place": "水戸市森林公園",
-      "when": "12/12",
-      "start": "2026-12-12",
-      "ends": "2026-12-12T16:00",
-      "free": true,
-      "note": "水戸市｜10:00〜16:00、無料（一部有料）。木工クラフト・ツリー点灯式",
-      "url": "https://www.city.mito.lg.jp/site/shinrinkoen/136148.html",
-      "checked": "2026-12-08"
-    },
-    {
       "title": "天然寺の除夜の鐘",
       "pref": "神奈川",
       "place": "町屋町5-1、金沢八景駅徒歩10分",
@@ -3212,18 +3015,6 @@
       "note": "鴨川市｜閉館後の水族館を飼育員と探検。大人1,800円・小中学生1,100円・4歳以上の幼児700円、電話予約は当日16時まで・各日100名",
       "url": "https://www.kamogawa-seaworld.jp/event/event_info/16472/",
       "checked": "2026-12-22"
-    },
-    {
-      "title": "企画展「埼玉の古代窯業」",
-      "pref": "埼玉",
-      "place": "鉢形城歴史館",
-      "when": "〜12/20",
-      "start": "2026-11-07",
-      "ends": "2026-12-20T16:30",
-      "free": false,
-      "note": "寄居町｜立正大学博物館と共催。一般200円・中学生以下無料、9:30〜16:30",
-      "url": "https://www.town.yorii.saitama.jp/site/rekishikan/r8aki-kikaku.html",
-      "checked": "2026-12-09"
     },
     {
       "title": "長瀞 冬の花物語2027",
@@ -4865,25 +4656,13 @@
     {
       "title": "Hello！ Leaf Art World in Yokohama リト＠葉っぱ切り絵展 4th Season",
       "pref": "神奈川",
-      "place": "クロスパティオ 神奈川県横浜市西区みなとみらい",
+      "place": "クロスパティオ 神奈川県横浜市西区みなとみらい2-2-1",
       "when": "11/28〜3/14",
       "start": "2026-11-28",
       "ends": "2027-03-14T18:00",
       "free": false,
       "note": "横浜市西区｜葉っぱ切り絵の展示。当日一般700円・小学生400円・未就学児無料。火水休（祝日は開館）、12/29〜1/3休",
       "url": "https://www.hama-midorinokyokai.or.jp/cross-patio/details/hello-leaf-art-world-in-yokohama-4th-season.php",
-      "checked": "2026-12-18"
-    },
-    {
-      "title": "西区キャンドルアート 2026",
-      "pref": "神奈川",
-      "place": "グランモール公園 美術の広場 横浜市西区",
-      "when": "12/19",
-      "start": "2026-12-19",
-      "ends": "2026-12-19T19:00",
-      "free": true,
-      "note": "横浜市西区｜小学生のメッセージキャンドルなど。17:00〜19:00、無料。雨天中止",
-      "url": "https://www.city.yokohama.lg.jp/nishi/event-bosyu/kanko/candle.html",
       "checked": "2026-12-18"
     },
     {
@@ -5163,18 +4942,6 @@
       "free": true,
       "note": "つくば市｜アプリ「YAMASTA」で2コースを巡るデジタルスタンプラリー",
       "url": "https://yamasta.yamakei.co.jp/info/tsukuba.html",
-      "checked": "2026-12-22"
-    },
-    {
-      "title": "地図と測量の科学館 冬休みイベント",
-      "pref": "茨城",
-      "place": "国土地理院 地図と測量の科学館",
-      "when": "12/25",
-      "start": "2026-12-25",
-      "ends": "2026-12-25T16:00",
-      "free": false,
-      "note": "つくば市｜地図かるた。9:30〜16:00（12:00〜13:00除く）",
-      "url": "https://www.gsi.go.jp/MUSEUM/",
       "checked": "2026-12-22"
     },
     {
@@ -6014,7 +5781,7 @@
       "ends": "2027-01-11T17:00",
       "free": false,
       "note": "国立市｜国立市の谷保第三公園（NHK学園前）で、第50回を迎える「塞の神どんど焼き」です。",
-      "url": "https://kunimachi.jp/event/第50回-塞の神-どんど焼き/",
+      "url": "https://kunimachi.jp/event/%E7%AC%AC50%E5%9B%9E-%E5%A1%9E%E3%81%AE%E7%A5%9E-%E3%81%A9%E3%82%93%E3%81%A9%E7%84%BC%E3%81%8D/",
       "checked": "2026-12-22"
     },
     {
@@ -6098,7 +5865,7 @@
       "ends": "2027-01-14T17:00",
       "free": false,
       "note": "藤沢市｜源義経をまつる白旗神社で、古いお札やしめ飾り、門松を積み上げてたき、神々に感謝を伝えます。",
-      "url": "https://www.shirahata-jinja.jp/blog/雑誌掲載/タウンニュース藤沢%E3%80%8011月6日金号に湯立神楽の記-2/",
+      "url": "https://www.shirahata-jinja.jp/blog/%E9%9B%91%E8%AA%8C%E6%8E%B2%E8%BC%89/%E3%82%BF%E3%82%A6%E3%83%B3%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E8%97%A4%E6%B2%A2%E3%80%8011%E6%9C%886%E6%97%A5%E9%87%91%E5%8F%B7%E3%81%AB%E6%B9%AF%E7%AB%8B%E7%A5%9E%E6%A5%BD%E3%81%AE%E8%A8%98-2/",
       "checked": "2026-12-22"
     },
     {
@@ -6544,7 +6311,7 @@
       "ends": "2027-01-31T17:00",
       "free": false,
       "note": "栃木市｜2月14日当日ではなく、その2週間前に贈り物を作れる体験です。",
-      "url": "https://www.florence.jp/events/バレンタインハーバリウム/",
+      "url": "https://www.florence.jp/events/%E3%83%90%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%A4%E3%83%B3%E3%83%8F%E3%83%BC%E3%83%90%E3%83%AA%E3%82%A6%E3%83%A0/",
       "checked": "2026-12-23"
     },
     {
@@ -6556,7 +6323,7 @@
       "ends": "2027-02-07T17:00",
       "free": false,
       "note": "足立区｜バレンタインに手作りを贈りたいけれど、お菓子以外を選びたい人向け。",
-      "url": "https://www.adachiku-oukatei.jp/events/event/2026/12/06/フラワーケーキ作り-2/",
+      "url": "https://www.adachiku-oukatei.jp/events/event/2026/12/06/%E3%83%95%E3%83%A9%E3%83%AF%E3%83%BC%E3%82%B1%E3%83%BC%E3%82%AD%E4%BD%9C%E3%82%8A-2/",
       "checked": "2026-12-23"
     },
     {
@@ -6628,7 +6395,7 @@
       "ends": "2027-01-01T17:00",
       "free": false,
       "note": "つくば市｜屋上で見る券は4:50から先着100人、1人1,000円。",
-      "url": "https://mt-tsukuba.com/２０２７年【元旦】早朝、コマ展望台店屋上の開/",
+      "url": "https://mt-tsukuba.com/%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97%E5%B9%B4%E3%80%90%E5%85%83%E6%97%A6%E3%80%91%E6%97%A9%E6%9C%9D%E3%80%81%E3%82%B3%E3%83%9E%E5%B1%95%E6%9C%9B%E5%8F%B0%E5%BA%97%E5%B1%8B%E4%B8%8A%E3%81%AE%E9%96%8B/",
       "checked": "2026-12-23"
     },
     {
@@ -6640,7 +6407,7 @@
       "ends": "2027-01-01T17:00",
       "free": false,
       "note": "銚子市｜6:15出航・約90分",
-      "url": "https://choshi-iruka-watching.co.jp/2026/11/01/【２０２７年初日の出クルーズ】予約受付開始！/",
+      "url": "https://choshi-iruka-watching.co.jp/2026/11/01/%E3%80%90%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97%E5%B9%B4%E5%88%9D%E6%97%A5%E3%81%AE%E5%87%BA%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%BA%E3%80%91%E4%BA%88%E7%B4%84%E5%8F%97%E4%BB%98%E9%96%8B%E5%A7%8B%EF%BC%81/",
       "checked": "2026-12-23"
     },
     {
@@ -6904,7 +6671,7 @@
       "ends": "2027-01-23T17:00",
       "free": true,
       "note": "太田市｜冬の公園でどんな生き物が見つかるか、親子で探します。",
-      "url": "https://gunma-kodomonokuni.jp/xo_event/自然と遊ぼう！-19/",
+      "url": "https://gunma-kodomonokuni.jp/xo_event/%E8%87%AA%E7%84%B6%E3%81%A8%E9%81%8A%E3%81%BC%E3%81%86%EF%BC%81-19/",
       "checked": "2026-12-23"
     },
     {
@@ -7124,7 +6891,7 @@
       "checked": "2026-12-23"
     },
     {
-      "title": "川口市立科学館 サイエンスクラブ「数理」",
+      "title": "サイエンスクラブ「数理」（川口市立科学館）",
       "pref": "埼玉",
       "place": "川口市立科学館 埼玉県川口市上青木3-12-18",
       "when": "2/27",
@@ -9744,13 +9511,36 @@
     {
       "title": "いちごパレットひたちなか（観光いちご農園）",
       "pref": "茨城",
-      "place": "いちごパレットひたちなか 茨城県ひたちなか市部田野",
+      "place": "いちごパレットひたちなか 茨城県ひたちなか市部田野128",
       "kind": "shop",
       "open": "2026-12-25",
       "free": false,
       "note": "ひたちなか市｜旧ICHIGO HOUSE.が新しい名前で再スタート。11品種のいちご狩り40分食べ放題、大人2,700円。9:00〜15:30、月曜休、予約優先",
       "url": "https://www.ichigo-palette.com/",
       "checked": "2026-12-25"
+    },
+    {
+      "title": "ロココファーム（いちご狩り施設 1/5グランドオープン）",
+      "pref": "神奈川",
+      "place": "ロココファーム 神奈川県茅ヶ崎市中島913",
+      "kind": "shop",
+      "open": "2027-01-05",
+      "free": false,
+      "note": "茅ヶ崎市｜新しいいちご狩り施設。1/5〜5月下旬、9:30・11:00・13:00の回、asoviewで事前予約。1〜4月の休日は大人3,500円",
+      "url": "https://lococo-farm.com/",
+      "checked": "2026-12-26"
+    },
+    {
+      "title": "ねずみくんのチョッキ あそべる！ミュージアム",
+      "pref": "東京",
+      "place": "麻布台ヒルズギャラリー 東京都港区虎ノ門5-8-1",
+      "when": "1/10〜4/4",
+      "start": "2027-01-10",
+      "ends": "2027-04-04T18:00",
+      "free": false,
+      "note": "港区｜絵本の世界で遊べる展示。10:00〜18:00、会期中無休。WEBチケット一般2,100円・こども（1歳〜小学生）800円",
+      "url": "https://anime-nezumikun-asoberu.jp/",
+      "checked": "2026-12-26"
     }
   ]
 }

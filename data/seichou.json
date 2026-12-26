@@ -1,10 +1,10 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "now": {
-  "views": 2893,
-  "come": 656,
+  "views": 2975,
+  "come": 635,
   "post": 0,
-  "ask": 95,
+  "ask": 68,
   "cost": 0,
   "open": 0,
   "sent": 0,
@@ -12,10 +12,10 @@
   "days": 7
  },
  "prev": {
-  "views": 1838,
-  "come": 506,
+  "views": 1920,
+  "come": 566,
   "post": 0,
-  "ask": 129,
+  "ask": 156,
   "cost": 0,
   "open": 1,
   "sent": 0,
@@ -23,9 +23,9 @@
   "days": 7
  },
  "kino": {
-  "day": "2026-12-24",
-  "views": 381,
-  "come": 59,
+  "day": "2026-12-25",
+  "views": 407,
+  "come": 73,
   "post": 0,
   "ask": 0,
   "open": 0,
@@ -38,20 +38,20 @@
    "n": 23
   },
   {
-   "name": "th-iedo-1218a",
-   "n": 21
+   "name": "x-sokuhou-1223s2",
+   "n": 23
   },
   {
    "name": "x-sokuhou-1223s1",
    "n": 21
   },
   {
-   "name": "x-sokuhou-1223s2",
-   "n": 21
-  },
-  {
    "name": "th-dekiru-1222s1",
    "n": 20
+  },
+  {
+   "name": "th-dekiru-1222s2",
+   "n": 19
   }
  ],
  "weak": "来た人が相談・査定まで行かない",
