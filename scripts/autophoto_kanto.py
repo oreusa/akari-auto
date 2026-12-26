@@ -33,9 +33,12 @@ def save(url, name):
     w, h = im.size; s0 = min(w, h); im.crop(((w - s0) // 2, (h - s0) // 2, (w - s0) // 2 + s0, (h - s0) // 2 + s0)).resize((200, 200)).save(os.path.join(PH, "t", f), "WEBP", quality=74)
     return f
 
+# 通称と正式な名前がまるで違う寺（ウィキデータの項目が正しいのを 12/26 に確かめた物だけ・場所が関東の外なら B.entity が使わない）
+TSUSHOU = {"高幡不動尊": "金剛寺", "西新井大師": "總持寺"}
+
 def pick(q, theme):
     e = B.entity(q); lab = (e or {}).get("label", "")
-    if not e or not lab or not (k(q) in k(lab) or k(lab) in k(q)): return None
+    if not e or not lab or not (k(q) in k(lab) or k(lab) in k(q) or lab.startswith(TSUSHOU.get(q, "\0"))): return None
     c = None
     if e.get("cat"):
         try:
@@ -83,12 +86,12 @@ try:
             q2 = {"川崎大師": "平間寺", "西新井大師": "總持寺 (足立区)", "高幡不動尊": "高幡不動尊金剛寺", "佐野厄除け大師": "惣宗寺",
                   "日光二荒山神社（山内）": "日光二荒山神社", "川越大師 喜多院": "喜多院", "靖國神社": "靖国神社", "川越氷川神社": "川越氷川神社"}.get(q, q)
             c = None
-            for q3 in [q2] + {"高幡不動尊": ["金剛寺 (日野市)", "高幡不動"], "西新井大師": ["總持寺", "西新井大師總持寺"], "川越氷川神社": ["氷川神社 (川越市)", "氷川神社"],
+            for q3 in ([q] if q in TSUSHOU else []) + [q2] + {"高幡不動尊": ["金剛寺 (日野市)", "高幡不動"], "西新井大師": ["西新井大師總持寺"], "川越氷川神社": ["氷川神社 (川越市)"],
                               "靖國神社": ["靖國神社"]}.get(q, []):
-                c = pick(q3, B.theme_of(q3)) or (pick(re.sub(r"\s*\(.*?\)", "", q3), B.theme_of(q3)) if "(" in q3 else None)
+                c = pick(q3, B.theme_of(q3))   # 12/26 かっこを外した名前（「氷川神社」「金剛寺」）でも探していた→別の場所の写真が付く元なのでやめた
                 if c: break
             if not c: print("写真なし", q, q2); continue
-            f = save(c["thumb"], "venue:" + q)
+            f = save(c["thumb"], "venue2:" + q)   # 12/26 まちがいの写真と同じ名前の絵にしない（前の絵が端末に残る）
             VP[q] = {"img": f, "cr": f'{(c.get("artist") or "撮影者")[:40]}（{c["license"]}・Wikimedia Commons）', "page": c["page"], "auto": 1, "d": T}
             got += 1; print("写真", q, "←", c["title"][:60])
         except Exception as ex:
