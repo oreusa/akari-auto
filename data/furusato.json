@@ -1,14 +1,14 @@
 {
-  "at": "2026-12-27 20:23",
+  "at": "2026-12-27 20:51",
   "cats": [
     {
       "key": "rice",
       "title": "お米",
       "unit": "kg",
       "seen": 180,
-      "read": 9,
-      "ok": 8,
-      "avg": 6.2,
+      "read": 8,
+      "ok": 7,
+      "avg": 6.6,
       "page": true,
       "top": [
         {
@@ -173,10 +173,10 @@
       "key": "water",
       "title": "水",
       "unit": "L",
-      "seen": 179,
-      "read": 30,
+      "seen": 180,
+      "read": 28,
       "ok": 1,
-      "avg": 14.8,
+      "avg": 15.0,
       "page": false,
       "top": [
         {
