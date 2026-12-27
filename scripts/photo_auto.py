@@ -221,7 +221,8 @@ def main():
             out = os.path.join(R, "site", "card", f"card-{sp['name']}.jpg")
             if "作った 1 枚" in r.stdout and os.path.exists(out):
                 made[key] = {"url": RAW + f"card-{sp['name']}.jpg?v={int(time.time()) % 100000000:x}",
-                             "photo": sp.get("im", ""), "cr": sp.get("cr", ""), "head": sp["head"]}
+                             "photo": sp.get("im", ""), "cr": sp.get("cr", ""), "head": sp["head"],
+                             "kata": tool, "date": f"{sp.get('big') or ''}{sp.get('unit') or ''}"}
                 if fb:
                     made[key]["fallback"] = 1
                 print(f"表紙：{key} {sp.get('im', tool)}")
