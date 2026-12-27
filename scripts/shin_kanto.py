@@ -236,6 +236,7 @@ def items(ahead=14):
     mh = rd("site", "assets", "mihon.json") if os.path.exists(os.path.join(S, "assets", "mihon.json")) else {}
     phh = rd("site", "assets", "phh.json") if os.path.exists(os.path.join(S, "assets", "phh.json")) else {}
     geo = rd("data", "townnotes-geo.json")
+    _more = {re.sub(r"\s", "", k): v for k, v in rd("data", "odekake_more.json")["rows"].items()}
     byn = {norm(v.get("n")): v for v in mh.values()}
     byu = {}
     for v in mh.values(): byu.setdefault(v.get("u"), v)
@@ -298,6 +299,7 @@ def items(ahead=14):
             if m and m[1] >= .2: it["wm"] = 1
             b = PHB(it["im"])
             if b: it["vb"] = b
+        if it.get("f") and _KY.betsu((_more.get(re.sub(r"\s", "", t)) or {}).get("price")): del it["f"]; it["yen"] = "参加無料・入館料別"
         out.append(it)
     print("shin_kanto items", len(out), "photos", sum("im" in i for i in out), "map", sum("xy" in i for i in out), "live", len(live))
     return out
