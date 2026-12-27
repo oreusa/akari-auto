@@ -6,6 +6,9 @@
 page.yml の最後の方（投稿の画像を撮った後・skin_bake の前）で動かす。python3 scripts/shin_kanto.py"""
 # 12/11 月：ページの分野の表（kbn.json）を sora.js・shin.js・skin.js の頭の1行へ（5か所の写しをやめた）
 
+# 12/28 作る機械（GitHub）の時計は世界時。日本の0〜9時に作ると「きょう」が前の日になり、朝8:30のホームが前の日・前の週末のままだった → 日本の時計にそろえる
+import os as _tzo, time as _tzt
+_tzo.environ["TZ"] = "Asia/Tokyo"; _tzt.tzset()
 import datetime, json, os, re, unicodedata
 # 12/17 夜 C-3：「12/12・13・19・20・24の5日だけ」の催しを、間の日にも「きょう開いている」と出していた → 飛び飛びの日を読んで、その日だけにする
 _TS = None
