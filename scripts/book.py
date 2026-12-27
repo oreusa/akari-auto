@@ -272,6 +272,25 @@ def with_page(texts, service, cfg, slot="", due=None):
 
 
 
+def hp_saki(texts):
+    """返信に公式のURLとうちの1件ページのURLが並ぶ時は、うちのページだけにする（12/27 基本スレッド）。
+    11/27〜12/25 の関西：X は公式URLが先で 24,718回 見られて HP に来たのは139（1,000回に5.6人）。うちのページだけの Threads の開店は1,000回に27人、おでかけは42人。
+    公式への道は1件ページの「公式」ボタンにある。日付（M/D時点）は残す。広告のリンク・1件ページの無い投稿・数字の出典（/machi・/ranking）は変えない。"""
+    out = list(texts[:1])
+    for t in texts[1:]:
+        us = re.findall(r"https?://[^\s）」]+", t)
+        uchi = [u for u in us if re.match(r"https://(?:kansai|kanto)\.townnote\.app/(?:kaiten|o|hatsumode|toshikoshi|illumination|hatsuuri)/[\w-]+", u)]
+        soto = [u for u in us if "townnote" not in u]
+        if len(uchi) == 1 and soto and not re.search(r"rakuten|a8\.net|amazon|amzn|valuecommerce|moshimo|【PR】|#PR|広告", t):
+            for u in soto:
+                t = t.replace(u, "")
+            t = re.sub(r"のお知らせです(?=（\d)", "の発表から", t)
+            t = re.sub(r"の(?:公式)?ページです(?=（\d)", "の公式ページから", t)
+            t = "\n".join(ln.rstrip() for ln in t.split("\n") if ln.strip() and not re.fullmatch(r"\s*(?:公式|出典|くわしくは)?[：:]?\s*", ln))
+        out.append(t)
+    return out
+
+
 def tag_urls(texts, service, slot=""):
     """12/4 文に初めから1件ページのURLがある投稿は印（?f=t0715 等）が付いていなかった→どの投稿から来たか数えられるよう付ける。
     もう ?f= がある・文字数を超える時は付けない。"""
@@ -597,7 +616,7 @@ def run(now=None):
             elif str(post.get("image", "")).startswith("https://kanto.townnote.app/card/"):  # 11/13 月「表紙の1枚」：予定表の image（post_card.js が作った絵）を先に使う。予約できない時は下で絵なしに落ちる
                 img, img_mark = post["image"], 1
             for s in todo:
-                texts = with_page(xs if s == "twitter" else ths, s, cfg, slot, due)
+                texts = hp_saki(with_page(xs if s == "twitter" else ths, s, cfg, slot, due))
                 r = rec.setdefault(s, {"tries": 0})
                 r["tries"] = r.get("tries", 0) + 1
                 try:
