@@ -204,6 +204,8 @@ def main():
             # 12/27 owner「hpとSNSもだけど、改善点ありそう？」：関西と同じ GLOW の形を先に。作れない時だけ前の空の形
             glow = glow_card.build(post, day, slot)
             cs = [(sp, "post_news2.js") for sp in glow] + [(sp, "post_glass.js") for sp in card_specs(post, day, slot)]
+            # 12/27：大きな字「12.27まで」が幅に入らず、控えの形も全部落ちて絵なしで2本出た（09:45・15:15）→ 最後に大きな字なしで必ず作る
+            cs += [(dict(cs[-1][0], big=None, unit=""), "post_glass.js")] if cs else []
             if cs:
                 # 11/20 月：HPの絵がある枠も、予約の時にその絵が読めないと絵なしで出ていた（11/20 08:15・09:15・12:15・13:45）。
                 # 控えの表紙を作っておき、book.py は HPの絵が取れない時だけこれを使う（fallback）
