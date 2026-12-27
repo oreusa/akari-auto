@@ -1,6 +1,6 @@
-# HPの在庫（12/28 00:45 機械が数えた）
+# HPの在庫（12/28 05:03 機械が数えた）
 
-判定：× 新しい施設（もうすぐ・できた）が関東であと18件、開けないリンク21件
+判定：× 新しい施設（もうすぐ・できた）が関東であと18件、開けないリンク11件
 
 集め係・夜の回は、×の欄から埋める。数は投稿した物とHPだけの物を合わせた、今HPに並んでいる数。
 
@@ -36,25 +36,15 @@
 
 - 新春の書道・いけばな・盆栽展（成田スカイタウン）：http://www.narita-bungei-skytown.jp/event/detail/489（https でない）
 - Fly to the Moon: 月をめぐる5つの物語：https://www.haramuseum.or.jp/jp/arc/exhibition/2275/（URLError）
+- 神田カレー街食べ歩きスタンプラリー2026：https://visit-chiyoda.tokyo/app/event/detail/947（TimeoutError）
 - Crystal Garden 2026-2027（アイガーデンエア）：https://edmont.metropolitan.jp/topics/Crystalgarden2026-2027.html（URLError）
 - 志木駅東口駅前イルミネーション：https://kanko-shiki.com/archives/5214（URLError）
-- とちぎ アグリフェスタ2026：https://www.tochigi-kankou.or.jp/news/20445（URLError）
-- 青の洞窟 SHIBUYA：https://shibuya-aonodokutsu.jp/（URLError）
+- 玉原高原スノーシューハイク：https://event.montbell.jp/plan/disp_access.php?event_no=S10S02（URLError）
 - おひなさまと浮世絵の源氏絵：https://www.seikado.or.jp/exhibition/schedule/（URLError）
-- いちごの里 とちあいか狩り：https://www.itigo.co.jp/eventplus/ichigogari/（URLError）
-- 皆川城址イルミネーション：https://www.tochigi-kankou.or.jp/news/20740（URLError）
-- おさかなの足湯：https://www.parks.or.jp/suizokukan/event/009/009421.html（URLError）
-- 企画展 Xmas＆令和9年 未年 年賀状展：https://www.postalmuseum.jp/event/2026/11/nengajo2027.html（URLError）
-- 井頭観光いちご園 いちご狩り：https://www.ja-hagano.or.jp/product/ichigogari（URLError）
 - 銀座スイーツコレクション 2027：https://www.mistore.jp/shopping/event/ginza_e/sweets_collection_51（TimeoutError）
 - サロン・デュ・ショコラ 2027 東京会場：https://www.mistore.jp/shopping/feature/foods_f3/salon_du_chocolat_f_1（TimeoutError）
-- 江戸東京たてもの園でお正月：https://www.tatemonoen.jp/event/page/2027_newyear.php（URLError）
-- 寺尾どんど焼き＆マルシェ：https://www.tochigi-kankou.or.jp/news/20834（URLError）
-- 狭山湖とトラスト樹林地の冬鳥観察会：https://saitama-greenerytrust.com/event/2572（URLError）
-- 深川江戸資料館 正月特別開館：https://www.kcf.or.jp//fukagawa/event/detail/?id=9891（URLError）
-- 東京モーターサイクルショー2027：https://www.motorcycleshow.org/（URLError）
+- 森のたき火カフェ（和光樹林公園）：https://www.seibu-green.co.jp/wako-jurin/（TimeoutError）
 - 東京ディズニーリゾートのお正月 2027：https://www.tokyodisneyresort.jp/treasure/newyear2027/tdl/（TimeoutError）
-- 那須千本松牧場 いちご狩り 2027：https://www.senbonmatsu.com/strawberry/（URLError）
 
 ## 同じ物が2つ（1つ消す）
 
