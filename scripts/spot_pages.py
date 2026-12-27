@@ -431,7 +431,10 @@ def note_city(sp):
 def overlap(a, b):
     """日程が重なるか（日の分からない物は外す）"""
     if not (a["st"] and b["st"]): return False
-    return a["st"] <= (b["en"] or b["st"]) and b["st"] <= (a["en"] or a["st"])
+    lo, hi = max(a["st"], b["st"], TODAY), min(a["en"] or a["st"], b["en"] or b["st"])
+    if not (a["st"] <= (b["en"] or b["st"]) and b["st"] <= (a["en"] or a["st"])): return False
+    _k = lambda x: KAISAI.get(re.sub(r"\s+", "", x["name"]))
+    return lo > hi or KY.tomo(_k(a), _k(b), lo, hi)
 # 12/4 夜の回：同じ催しが2枚（重複 → 正）。2枚目は正のページへ canonical・サイトマップに入れない（関西 odekake_spot.py の SAME と同じ）
 SAME = {"79738df2": "a0f2dbd3", "69f9a5a0": "d5a37c41", "55a85516": "3861d926"}  # 上野スカイブリッジ・古代蓮の里
 urls = []
