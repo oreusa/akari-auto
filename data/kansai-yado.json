@@ -236,60 +236,6 @@
       }
     ]
   },
-  "好古園 紅葉会": {
-    "v": 2,
-    "t": "2026-12-21",
-    "ll": [
-      34.83781,
-      134.68981
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ホテルモントレ姫路",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D163181",
-        "km": 1.2,
-        "r": 4.46,
-        "rc": 3065,
-        "min": 5850
-      },
-      {
-        "n": "ダイワロイネットホテル姫路",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D167604",
-        "km": 1.0,
-        "r": 4.41,
-        "rc": 2032,
-        "min": 4950
-      },
-      {
-        "n": "ホテル日航姫路",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D39176",
-        "km": 1.4,
-        "r": 4.31,
-        "rc": 5523,
-        "min": 4370
-      }
-    ]
-  },
-  "室生寺 紅葉ライトアップ": {
-    "v": 2,
-    "t": "2026-12-21",
-    "ll": [
-      34.53783,
-      136.04218
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "民宿 むろう",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D141274",
-        "km": 0.7,
-        "r": 4.77,
-        "rc": 80,
-        "min": 8250
-      }
-    ]
-  },
   "有田みかんスタンプラリー": {
     "v": 2,
     "t": "2026-12-22",
@@ -842,41 +788,6 @@
         "r": 4.58,
         "rc": 103,
         "min": 2232
-      }
-    ]
-  },
-  "談山神社 紅葉まつり": {
-    "v": 2,
-    "t": "2026-12-21",
-    "ll": [
-      34.4659,
-      135.8587
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ホテル奈良さくらいの郷",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184470",
-        "km": 3.0,
-        "r": 4.48,
-        "rc": 194,
-        "min": 5100
-      },
-      {
-        "n": "多武峰観光ホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D14788",
-        "km": 0.3,
-        "r": 4.39,
-        "rc": 149,
-        "min": 10500
-      },
-      {
-        "n": "あすかの民宿 若葉",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D29965",
-        "km": 3.0,
-        "r": 3.77,
-        "rc": 151,
-        "min": 6600
       }
     ]
   },
@@ -2818,25 +2729,6 @@
         "r": 4.48,
         "rc": 959,
         "min": 7120
-      }
-    ]
-  },
-  "勝尾寺 錦秋の宵詣り2026": {
-    "v": 2,
-    "t": "2026-12-26",
-    "ll": [
-      34.86704,
-      135.49083
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "山荘 風の杜",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D162807",
-        "km": 3.2,
-        "r": 4.67,
-        "rc": 282,
-        "min": 20900
       }
     ]
   },
