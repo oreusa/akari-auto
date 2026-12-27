@@ -3,6 +3,7 @@
 頭（題・フォント・night.js・menu.js）は関東の紅葉ページ（site/koyo.html）から借り、中身と見た目はここで全部書く。夜の色は night.js が作る。
 使い方: python3 scripts/kaiten.py                  （page.yml で koyo.py のあと。失敗してもHPは出す）
         python3 scripts/kaiten.py add '{"d":"2026-11-20","k":"open","p":"東京","n":"名前","pt":"新しい点","pl":"場所","tm":"","u":"https://..."}' …"""
+import math
 import datetime, html, json, os, re, sys, urllib.parse
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 SITE = os.path.join(ROOT, "site")
@@ -731,11 +732,41 @@ def _bkey(b):
 
 
 
+_LL = None
+
+
+def machi_ll(p, pl2):
+    """住所の頭の市区町村の真ん中（緯度・経度）。土地のページの表 assets/towns.json から"""
+    global _LL
+    if _LL is None:
+        try: _LL = [(t["p"], t["n"], t["la"], t["lo"]) for t in json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "site", "assets", "towns.json"), encoding="utf-8")) if t.get("la")]
+        except Exception: _LL = []
+    c = [t for t in _LL if t[0] == p and pl2 and pl2.startswith(t[1])]
+    return max(c, key=lambda t: len(t[1])) if c else None
+
+
+def chikai_mise(x, pool, plc, km=15):
+    """これから開くお店を、市区町村の真ん中どうしの近い順に（12/27：小平市の店の下に、赤坂や芝浦の店を並べていた）"""
+    a = machi_ll(x["p"], plc(x))
+    if not a: return "", []
+    out = []
+    for y in pool:
+        b = machi_ll(y["p"], plc(y)) if y is not x and y.get("k") != "close" and y["d"] >= TODAY.isoformat() and y["n"] != x["n"] else None
+        if not b: continue
+        r = math.hypot((a[2] - b[2]) * 111, (a[3] - b[3]) * 91)
+        if r <= km: out.append((round(r / 3), y["d"], y["n"], y))
+    return a[1], [t[3] for t in sorted(out, key=lambda t: t[:3])]
+
+
 def quick_next(x, sb, sc, nb, pages, items):
     pick = [y for y in (sb + sc) if slug(y) in pages and y["d"] >= TODAY.isoformat()][:3]
     # 12/22 同じ市・区というだけで「近く」と呼び、都県の遠い店も足していた → 同じ建物か、市・区の名前で言う。市・区の店がある時は都県の店を混ぜない
     _ct = where_parts(x)[3]
     hd = "同じ建物で新しく開くお店" if pick and all(any(y is z for z in sb) for y in pick) else f'{(_ct if pick else "") or x["p"]}で新しく開くお店'
+    if len(pick) < 3 and "同じ建物" not in hd:
+        _cn, _cm = chikai_mise(x, [y for y in items if slug(y) in pages], lambda y: where_parts(y)[4])
+        _cm = [y for y in _cm if y not in pick][:3 - len(pick)]
+        if _cm: pick += _cm; hd = f"{_cn}と近くの街で新しく開くお店"
     if pick: nb = []
     for y in nb:
         if len(pick) >= 3: break
