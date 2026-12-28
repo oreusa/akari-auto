@@ -183,6 +183,28 @@ def wrap2(body, n=15):
     return best[1] if best else []
 
 
+def source_url(post):
+    """返信に書いた1つ目のURL（出典）"""
+    for texts in (post.get("threads"), post.get("x")):
+        for part in (texts or [])[1:]:
+            m = re.search(r"https?://\S+", part)
+            if m:
+                return m.group(0)
+    return ""
+
+
+def share_heads(posts):
+    """X だけの枠には絵の見出しが無く、店の話の絵が「暮らし」の3文字になっていた（12/29 07:16）→ 出典が同じ枠の見出しを使う"""
+    heads = {}
+    for post in posts:
+        url = source_url(post)
+        if url and post.get("card_head"):
+            heads.setdefault(url, post["card_head"])
+    for post in posts:
+        if not post.get("card_head") and source_url(post) in heads:
+            post["card_head"] = heads[source_url(post)]
+
+
 def main():
     now = datetime.now(JST)
     day = now.date().isoformat()
@@ -191,6 +213,7 @@ def main():
     booked = load("state/booked.json", {}) or {}
     made = load("data/photo-auto.json", {}) or {}
     todo = []
+    share_heads(sched.get("posts", []))
     for post in sched.get("posts", []):
         slot = post.get("slot", "")
         key = f"{day} {slot}"
