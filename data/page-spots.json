@@ -9615,6 +9615,31 @@
       "url": "https://store.hakabanogarou.jp/view/category/ct441",
       "checked": "2026-12-28",
       "opennote": "1/1・1/2休館"
+    },
+    {
+      "title": "『ジョジョの奇妙な冒険』カフェ in 渋谷PARCO",
+      "pref": "東京",
+      "place": "渋谷PARCO 6階 東京都渋谷区宇田川町15-1",
+      "when": "12/19〜3/1",
+      "start": "2026-12-19",
+      "ends": "2027-03-01T21:00",
+      "free": false,
+      "note": "渋谷区｜名場面のカレーやパフェが食べられるカフェ。10:00〜21:00、1/1・1/2休み",
+      "url": "https://prtimes.jp/main/html/rd/p/000004191.000003639.html",
+      "checked": "2026-12-28",
+      "opennote": "1/1・1/2休館"
+    },
+    {
+      "title": "『ジョジョの奇妙な冒険』×パルコグランバザール（関東のPARCO）",
+      "pref": "東京",
+      "place": "池袋・吉祥寺・調布・ひばりが丘・浦和・PARCO_ya上野・渋谷・錦糸町のPARCO",
+      "when": "1/2〜1/11",
+      "start": "2027-01-02",
+      "ends": "2027-01-11T21:00",
+      "free": true,
+      "note": "豊島区ほか｜パルコの冬の大セール。店ごとにちがうジョジョの絵のポスターと大きな熊手。渋谷は1/3、錦糸町は1/4から",
+      "url": "https://prtimes.jp/main/html/rd/p/000004210.000003639.html",
+      "checked": "2026-12-28"
     }
   ]
 }
