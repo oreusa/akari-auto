@@ -28,6 +28,9 @@ def week(a, b):
             if POST.match(src):
                 o["come"] += n
                 o["slots"][src] = o["slots"].get(src, 0) + n
+        # 12/28 夜：見えない欄（名前が hp）まで触るのは機械だけ。その日の機械の回数を、開いた数から引く
+        bot = sum(c for it in (v.get("click") or {}).values() for k, c in it.items() if k.endswith("申し込み｜欄｜hp"))
+        opened = 0
         for src, items in (v.get("click") or {}).items():
             n = sum(items.values())
             if POST.match(src):
@@ -35,16 +38,18 @@ def week(a, b):
             if src in SKIP_SRC:
                 continue
             for k, c in items.items():
-                if any(w in k for w in ASK):
+                # 12/28 夜：欄を触った数・表示・入口の記録まで「相談へ押された」に入り、7日で72（本当は1）と出ていた → 押した記録だけ数える。card は同じ押しの写しなので数えない
+                if any(w in k for w in ASK) and src not in ("入口", "card") and not re.search(r"(^|[|｜])(申し込み｜|表示：|入口[|｜])", k):
                     o["ask"] += c
                 if k.startswith("表示：解体・片付けの費用"):
                     o["cost"] += c
-                if k.endswith("表示：お申し込み"):
-                    o["open"] += c
+                if re.search(r"表示：お申し込み(（外から）)?$", k):
+                    opened += c
                 if k.endswith("申し込み｜送信"):
                     o["sent"] += c
                 if k.startswith(("buy", "goods", "tanka", "yado", "furusato")):
                     o["buy"] += c
+        o["open"] += max(0, opened - bot)
     return o
 
 
