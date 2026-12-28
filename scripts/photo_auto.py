@@ -7,6 +7,8 @@
 import json, os, re, subprocess, sys, tempfile, time
 from datetime import datetime, timedelta, timezone
 
+import glow_card
+
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JST = timezone(timedelta(hours=9))
 RAW = "https://raw.githubusercontent.com/oreusa/akari-auto/main/site/card/"
@@ -197,27 +199,32 @@ def main():
         pk = pick_for(post, day, picks) if "おでかけ" in str(post.get("series", "")) else None
         sp = spec_for(post, day, slot, pk) if pk else None
         if sp:
-            todo.append((key, sp, "post_glass.js", False))
+            todo.append((key, [(x, "post_glass.js") for x in sp], False))
         elif not str(post.get("image", "")).startswith("https://"):  # 11/19 owner「どしたの？画像なし」：絵の無い枠を残さない
-            cs = card_specs(post, day, slot)
+            # 12/27 owner「hpとSNSもだけど、改善点ありそう？」：関西と同じ GLOW の形を先に。作れない時だけ前の空の形
+            glow = glow_card.build(post, day, slot)
+            cs = [(sp, "post_news2.js") for sp in glow] + [(sp, "post_glass.js") for sp in card_specs(post, day, slot)]
+            # 12/27：大きな字「12.27まで」が幅に入らず、控えの形も全部落ちて絵なしで2本出た（09:45・15:15）→ 最後に大きな字なしで必ず作る
+            cs += [(dict(cs[-1][0], big=None, unit=""), "post_glass.js")] if cs else []
             if cs:
                 # 11/20 月：HPの絵がある枠も、予約の時にその絵が読めないと絵なしで出ていた（11/20 08:15・09:15・12:15・13:45）。
                 # 控えの表紙を作っておき、book.py は HPの絵が取れない時だけこれを使う（fallback）
                 # 11/20 owner「投稿の画像もね」：HPの絵より光とガラスの表紙を先に。くらべた話（PR）だけは商品の写真を先にして、表紙は控え
                 pr = ((post.get("threads") or [""])[0]).startswith("【くらべた")
-                todo.append((key, cs, "post_glass.js", has_pic(post) and pr))
+                todo.append((key, cs, has_pic(post) and pr))
     if "--need" in sys.argv:
         print("yes" if todo else "no")
         return 0
-    for key, tries, tool, fb in todo:
-        for sp in tries:
+    for key, tries, fb in todo:
+        for sp, tool in tries:
             with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
                 json.dump([sp], f, ensure_ascii=False)
             r = subprocess.run(["node", os.path.join(R, "scripts", tool), f.name], capture_output=True, text=True, timeout=120)
             out = os.path.join(R, "site", "card", f"card-{sp['name']}.jpg")
             if "作った 1 枚" in r.stdout and os.path.exists(out):
                 made[key] = {"url": RAW + f"card-{sp['name']}.jpg?v={int(time.time()) % 100000000:x}",
-                             "photo": sp.get("im", ""), "cr": sp.get("cr", ""), "head": sp["head"]}
+                             "photo": sp.get("im", ""), "cr": sp.get("cr", ""), "head": sp["head"],
+                             "kata": tool, "date": f"{sp.get('big') or ''}{sp.get('unit') or ''}"}
                 if fb:
                     made[key]["fallback"] = 1
                 print(f"表紙：{key} {sp.get('im', tool)}")

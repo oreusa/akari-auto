@@ -1,36 +1,39 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "now": {
-  "views": 2950,
-  "come": 650,
+  "views": 2890,
+  "come": 644,
   "post": 0,
-  "ask": 93,
+  "ask": 1,
   "cost": 0,
   "open": 0,
   "sent": 0,
   "buy": 0,
-  "days": 7
+  "days": 7,
+  "ue": 2
  },
  "prev": {
-  "views": 2103,
-  "come": 604,
+  "views": 2279,
+  "come": 587,
   "post": 0,
-  "ask": 162,
+  "ask": 11,
   "cost": 0,
-  "open": 1,
+  "open": 46,
   "sent": 0,
   "buy": 0,
-  "days": 7
+  "days": 7,
+  "ue": 0
  },
  "kino": {
-  "day": "2026-12-26",
-  "views": 375,
-  "come": 82,
+  "day": "2026-12-27",
+  "views": 370,
+  "come": 54,
   "post": 0,
-  "ask": 71,
+  "ask": 1,
   "open": 0,
   "sent": 0,
-  "buy": 0
+  "buy": 0,
+  "ue": 0
  },
  "slots": [
   {

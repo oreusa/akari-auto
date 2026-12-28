@@ -18,16 +18,21 @@ SKIP_SRC = ("okaimono", "menu", "x")  # 操作と試しの分
 
 def week(a, b):
     """a < 日 <= b の合計"""
-    o = {"views": 0, "come": 0, "cost": 0, "open": 0, "sent": 0, "post": 0, "ask": 0, "buy": 0, "slots": {}, "days": 0}
+    o = {"views": 0, "come": 0, "cost": 0, "open": 0, "sent": 0, "post": 0, "ask": 0, "buy": 0, "slots": {}, "days": 0, "ue": 0}
     for d, v in days.items():
         if not (a.isoformat() < d <= b.isoformat()):
             continue
         o["days"] += 1
         o["views"] += int(v.get("views", 0) or 0)
+        # 12/28 夜：1日500回（functions/_middleware.js の VIEW_MAX）で数えるのが止まる。その日の数は「500以上」で、途中から欠けている
+        o["ue"] += int(v.get("views", 0) or 0) >= 500
         for src, n in (v.get("view") or {}).items():
             if POST.match(src):
                 o["come"] += n
                 o["slots"][src] = o["slots"].get(src, 0) + n
+        # 12/28 夜：見えない欄（名前が hp）まで触るのは機械だけ。その日の機械の回数を、開いた数から引く
+        bot = sum(c for it in (v.get("click") or {}).values() for k, c in it.items() if k.endswith("申し込み｜欄｜hp"))
+        opened = 0
         for src, items in (v.get("click") or {}).items():
             n = sum(items.values())
             if POST.match(src):
@@ -35,16 +40,18 @@ def week(a, b):
             if src in SKIP_SRC:
                 continue
             for k, c in items.items():
-                if any(w in k for w in ASK):
+                # 12/28 夜：欄を触った数・表示・入口の記録まで「相談へ押された」に入り、7日で72（本当は1）と出ていた → 押した記録だけ数える。card は同じ押しの写しなので数えない
+                if any(w in k for w in ASK) and src not in ("入口", "card") and not re.search(r"(^|[|｜])(申し込み｜|表示：|入口[|｜])", k):
                     o["ask"] += c
                 if k.startswith("表示：解体・片付けの費用"):
                     o["cost"] += c
-                if k.endswith("表示：お申し込み"):
-                    o["open"] += c
+                if re.search(r"表示：お申し込み(（外から）)?$", k):
+                    opened += c
                 if k.endswith("申し込み｜送信"):
                     o["sent"] += c
                 if k.startswith(("buy", "goods", "tanka", "yado", "furusato")):
                     o["buy"] += c
+        o["open"] += max(0, opened - bot)
     return o
 
 
@@ -58,15 +65,16 @@ elif now["come"] < 50:
     weak, nxt = "投稿からHPに来る人が少ない", "投稿の2つ目の行き先を、その話の答えが出るページ（街・費用・地図）に替える"
 else:
     weak, nxt = "来た人が相談・査定まで行かない", "いちばん見られた入口の上に、次に押す所を1つだけ置く"
-out = {"date": today.isoformat(), "now": {k: now[k] for k in ("views", "come", "post", "ask", "cost", "open", "sent", "buy", "days")},
-       "prev": {k: prev[k] for k in ("views", "come", "post", "ask", "cost", "open", "sent", "buy", "days")},
-       "kino": {"day": end.isoformat(), **{k: kino[k] for k in ("views", "come", "post", "ask", "open", "sent", "buy")}},
+out = {"date": today.isoformat(), "now": {k: now[k] for k in ("views", "come", "post", "ask", "cost", "open", "sent", "buy", "days", "ue")},
+       "prev": {k: prev[k] for k in ("views", "come", "post", "ask", "cost", "open", "sent", "buy", "days", "ue")},
+       "kino": {"day": end.isoformat(), **{k: kino[k] for k in ("views", "come", "post", "ask", "open", "sent", "buy", "ue")}},
        "slots": [{"name": k, "n": n} for k, n in slots], "weak": weak, "next": nxt}
 json.dump(out, open(os.path.join(ROOT, "data", "seichou.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 L = [f"# 関東の成長の帳面（{today.isoformat()} 朝）", "",
      "毎朝、機械が作り直します。燈は夜の回の「2 育てる」でこれを先に読み、次の一手を1つだけやります。", "",
      "| 物差し | この7日 | 前の7日 |", "|---|---|---|",
      f"| HPが見られた数 | {now['views']} | {prev['views']} |",
+     f"| 500回で数え止まりになった日（この日の数は実際より少ない） | {now['ue']}日 | {prev['ue']}日 |",
      f"| 投稿からHPに来た数（11/11 夜から数え始め） | {now['come']} | {prev['come']} |",
      f"| 投稿から来て押した数 | {now['post']} | {prev['post']} |",
      f"| 相談・査定へ押された数 | {now['ask']} | {prev['ask']} |",

@@ -237,6 +237,29 @@ def prtimes(seen, have):
     return adds
 
 
+def jikan_zenbu(body, tm):
+    """12/28 営業時間が何行にも分かれた発表で1行目だけを拾い、「ランチだけ」「平日だけ」の時間が出ていた（わらやき屋・かっぱ寿司など15店）
+    → 続きの行（ディナー・土日祝・午後の部…）もつなぐ。長すぎる時は、欠けた時間を出すより空にする。"""
+    if not re.search(r"\d{1,2}\s*[:：時]", tm): return tm
+    han = r"\d{1,2}\s*[:：時]\s*\d{0,2}\s*分?\s*[~〜～\-–－―]\s*翌?\s*\d{1,2}\s*[:：時]"
+    atama = r"^[\[［【・■\s]*(?:平\s*日|全日|[月火水木金土日祝](?:[曜～〜~・、,\-/／:：\s\d]|祝|日)|ランチ|ディナー|モーニング|朝|昼|夜|第[一二三1-3]部|午[前後]|カフェ|バー|\d{1,2}\s*[:：]\s*\d{2}\s*[~〜～\-–－])"
+    for m in re.finditer(r"営業時間", body):
+        g = [s.strip() for s in body[m.end():m.end() + 260].split("\n")]
+        g[0] = re.sub(r"^[^\n\d]{0,4}?[:：]\s*", "", g[0]).lstrip(" 】」)）")
+        if not any(re.search(han, s) and tm[:12] in s for s in g[:3]): continue
+        out = []
+        for i, s in enumerate(g[:9]):
+            if not s or re.match(r"[（(]予定", s): continue
+            if out and "営業時間" in s: break
+            if re.search(han, s) and (not out or re.match(atama, s)):
+                out.append(re.sub(r"\s+", " ", re.sub(r"\s*(?:[（(][^（()）]*(?:L\.?\s?O|ラスト|最終)[^（()）]*[)）]|※.*$)", "", s)).strip(" ・"))
+            elif out and not re.match(r"[※（(]", s): break
+        if len(out) < 2: return tm
+        z = "／".join(dict.fromkeys(out))  # 同じ時間が2回書かれた発表がある
+        return z if len(z) <= 110 else ""
+    return tm
+
+
 def from_release(u, t, pub, h):
     i, j = h.find('id="press-release-body"'), h.find("このプレスリリースには")
     body = text(h[i:j] if i > 0 and j > i else h)
@@ -280,7 +303,9 @@ def from_release(u, t, pub, h):
     pl = addr[len(p):] if addr.startswith(p) else (addr or city)
     pl = re.split(r"\s{2,}|※", pl)[0].strip()[:48]
     st = ""
-    m = re.search(r"[「『]?([^\s「」『』、。:：]{1,14}?駅)[」』]?[^\n。]{0,24}?徒歩\s*(?:約)?\s*(\d{1,2})\s*分", z2h(body))
+    # 12/28 「①駅から徒歩3分」「4つの駅から徒歩3分」（後ろは天王寺の店の説明）を駅名にしていた → 駅の名前でない物は飛ばして次を見る
+    m = next((q for q in re.finditer(r"[「『]?([^\s「」『』、。:：]{1,14}?駅)[」』]?[^\n。]{0,24}?徒歩\s*(?:約)?\s*(\d{1,2})\s*分", z2h(body))
+              if not re.search(r"^(?:\d+|JR|ＪＲ)?駅$|つの駅|[①-⑳]|^(?:各|両|同|本|最寄り?|複数|近隣|主要)駅$", q.group(1))), None)
     if m:
         # 12/17 「最寄り駅は渋沢駅」の「は渋沢駅」を駅名にしていた → 頭の助詞を外す
         st = f"{re.sub(r'^(?:最寄り?駅?)?[はのがもでにへと]+', '', m.group(1))}から徒歩{m.group(2)}分"
@@ -289,6 +314,7 @@ def from_release(u, t, pub, h):
     m = re.search(r"営業時間[^\n\d]{0,12}?(?:[:：]|は)?\s*((?:\d{1,2}\s*[:：時]|24時間|平日|月)[^\n]{0,49})", z2h(body)) or re.search(r"営業時間\s*(?:[:：]|は)?\s*([^\n]{2,30}準ずる)", z2h(body))
     if m:
         tm = re.split(r"※|（L\.?O|\(L\.?O|[:：][^\s:：\d]{2,8}[:：]", m.group(1))[0].strip(" ・:：")[:40]
+    tm = jikan_zenbu(z2h(body), tm)
     k = kind_of(t)
     ds = [d for d in find_date(t, pub) if pub - datetime.timedelta(days=45) <= d <= pub + datetime.timedelta(days=400)]
     if not ds:
@@ -309,7 +335,9 @@ def from_release(u, t, pub, h):
     if "店" not in n:  # 12/23 「クラブピラティス」「セルフカフェ」だけでは、どこの店か分からない → 題に「名前…〇〇店」があれば、その店の名前まで入れる
         m = re.search(re.escape(n) + r"[」』]?(?:が|は)?[\s　]?([一-龥ァ-ヶー]{2,12}店)(?=[がはをに、。！!\s」』]|\d|$)", t)
         if m and not re.search(r"^(?:新|旗艦|路面|常設|直営|専門|号|初出|新規出)店$|百貨店|専門店", m.group(1)): n = n + " " + m.group(1)
-    pt = re.sub(r"【[^】]*】|\[[^\]]{1,12}\]|［[^］]{1,12}］|\s+", " ", t).strip()
+    # 12/28 「【群馬県前橋市初】に大型複合店…」「【中野坂上駅徒歩3分】の好立地！」はかっこごと消すと助詞から始まる文になる → 後ろが助詞ならかっこの中の言葉を残す
+    pt = re.sub(r"【([^】]*)】(?=[にのをがはでへ](?:[^ぁ-ん]|好))", r"\1", t)
+    pt = re.sub(r"【[^】]*】|\[[^\]]{1,12}\]|［[^］]{1,12}］|\s+", " ", pt).strip()
     if len(pt) > 110:  # 12/11 前は79字で切って「…」＝途中で切れた文がページに出ていた → 句の切れ目で切り「…」を付けない
         pt = re.sub(r"[、｜| ！!。][^、｜| ！!。]*$", "", pt[:110]) or pt[:110]
     # 11/20 「【所在地】〒…」の書き方で「】」が先頭に残っていた → 先頭の記号を落とす（末尾の「）」は残す）
@@ -323,7 +351,7 @@ def from_release(u, t, pub, h):
     tm = re.sub(r"^[>＞→\s]+", "", tm)
     tm = re.sub(r"[\s　・、■※]*(?:定休日|休業日|休館日|所在地|住所|アクセス|電話番号|TEL)\s*[:：]?\s*$", "", tm)  # 12/23 次の項目の見出しだけが後ろに残っていた
     tm = kakko(tm.lstrip("｜| "))
-    tm = re.sub(r"^(?:[\[［]|定休日\s*[:：]\s*(?=\d)|\(予定\)\s*[:：]?\s*)", "", tm)  # 12/22 「[17:00〜翌5:00」「定休日:10:00〜18:00」
+    tm = re.sub(r"^(?:[\[［](?!平|土)|定休日\s*[:：]\s*(?=\d)|\(予定\)\s*[:：]?\s*)", "", tm)  # 12/22 「[17:00〜翌5:00」「定休日:10:00〜18:00」
     x = {"d": ds[0].isoformat(), "k": k, "p": SHORT[p], "n": n, "pt": pt, "pl": re.sub(r"[・\s]*【\s*|\s*】", " ", re.sub(r"^[］】」）)、・\s]+", "", (pl + ("・" + st if st and st not in pl else "")))).strip()[:70],  # 12/17 PC の目視：「東京・］東京都中央区」
 
          "tm": tm, "u": u, "added": TODAY.isoformat(), "src": "prtimes", "auto": 1}

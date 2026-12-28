@@ -7,6 +7,7 @@ import os, re, json, html, hashlib, glob, datetime, urllib.parse, sys
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 S = os.path.join(R, "site")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import sakuhin
 import kyukan as KY  # 11/24 休館日（関西と同じ決まり）
 import spot_map  # 11/4 場所の地図（LIFE NOTE の地図と同じ絵）
 BASE = os.environ.get("LIFE_BASE") or "https://usagi-life-notes.pages.dev"
@@ -48,6 +49,10 @@ def iu(k, v):
     v = re.sub(r"(公式)(?:ページ|サイト)?(?:で確認|案内参照|の公式告知参照)$", r"公式ページで確かめてください", v)
     v = re.sub(r"^公式(?:ページ|サイト)?で確認(（[^）]*）)$", r"公式ページで確かめてください\1", v)
     v = re.sub(r"(変わ|違|異な|ちが)(る|う)(（[^）]*）)?$", lambda m: m[1] + ("ります" if m[2] == "る" else "います") + (m[3] or ""), v)   # 12/27「時期により変わるです」
+    m_ = re.search(r"る(（[^）]*）)?$", v)   # 12/27 「別に入園料が要るです」「料金だけで見られるです」→ ます の形に
+    if m_:
+        a, z = v[:m_.start()], m_[1] or ""
+        v = (a[:-1] + "します" if a.endswith("す") else a + "ます" if re.search(r"[えけせてねべめれきみじでげい]$", a) else a + "ります") + z
     owari = "" if re.search(r"(?:ます|です|ません|ください)(?:（[^）]*）)?$", v) else "です"
     if k and re.match(r"公式ページ", v): return f"{k}は、{v}{owari}。"
     atama = "" if not k or re.match(r"[^、。（(0-9]{1,14}は", v) else f"{k}は"
@@ -431,7 +436,10 @@ def note_city(sp):
 def overlap(a, b):
     """日程が重なるか（日の分からない物は外す）"""
     if not (a["st"] and b["st"]): return False
-    return a["st"] <= (b["en"] or b["st"]) and b["st"] <= (a["en"] or a["st"])
+    lo, hi = max(a["st"], b["st"], TODAY), min(a["en"] or a["st"], b["en"] or b["st"])
+    if not (a["st"] <= (b["en"] or b["st"]) and b["st"] <= (a["en"] or a["st"])): return False
+    _k = lambda x: KAISAI.get(re.sub(r"\s+", "", x["name"]))
+    return lo > hi or KY.tomo(_k(a), _k(b), lo, hi)
 # 12/4 夜の回：同じ催しが2枚（重複 → 正）。2枚目は正のページへ canonical・サイトマップに入れない（関西 odekake_spot.py の SAME と同じ）
 SAME = {"79738df2": "a0f2dbd3", "69f9a5a0": "d5a37c41", "55a85516": "3861d926"}  # 上野スカイブリッジ・古代蓮の里
 urls = []
@@ -549,6 +557,7 @@ for sp in spots:
         ads = True
         li = "".join(f'<li><a href="{e(h["u"])}" target="_blank" rel="noopener sponsored">{e(h["n"])}<span>{"すぐそば" if h.get("km", 1) < 0.1 else str(h.get("km")) + "km"}{"・★" + str(h["r"]) if h.get("r") else ""}{"・" + format(int(h["min"]), ",") + "円〜" if h.get("min") else ""}</span></a></li>' for h in Y[sp["key"]][:3])
         yh = f'<h2>近くの宿</h2><p class="cap">楽天トラベルの評価の高い宿を、ここからの近さで選びました（PR）</p><ul class="yl">{li}</ul>'
+    sh = sakuhin.dan(nm)  # 12/28 人気の作品の催しは、作品の漫画などを楽天でさがす広告リンクを1つ
     near = [o for o in spots if o is not sp and o["pref"] == p][:6]
     lbl = sp["place"].split(" ")[0] if sp["place"] else nm
     lbl = lbl if len(lbl) < 16 else nm
@@ -595,10 +604,10 @@ for sp in spots:
     page = head(title, desc, canon, {"@context": "https://schema.org", "@graph": graph}, pc)
     page += f"""<div class="head"><img src="/logo-s.png" width="60" height="60" alt="LIFE NOTE のロゴ"><div class="en">{SLUG[p].upper()} ─ ODEKAKE</div>
 <h1>{e(nm)}<span>{"" if re.search(r'20[23]\d', nm) else yr + " "}日程・場所</span></h1><p class="sub">{e(where)}</p><div class="upd">{UPD} 確認</div></div>
-<div class="big">{big}</div>{mapd}<p class="lead">{e(lead)}</p><div class="act">{act}</div>{ih}{xs}{yh}{xs2}
+<div class="big">{big}</div>{mapd}<p class="lead">{e(lead)}</p><div class="act">{act}</div>{ih}{xs}{sh}{yh}{xs2}
 <h2>{e(p)}のほかのおでかけ</h2>{"".join(card(o) for o in near)}{nx1(_city, mk)}{prefnav(p)}
 <a class="back" href="/odekake-{SLUG[p]}">{e(p)}おでかけリストへ</a><a class="back" href="/odekake" style="margin-top:14px">関東おでかけリストへ</a>
-<div class="note">日程や料金は変わることがあります。出かける前に、必ず公式ページで確かめてください。{"<br>「近くの宿」のリンクは広告です。" if ads else ""}</div>
+<div class="note">日程や料金は変わることがあります。出かける前に、必ず公式ページで確かめてください。{"<br>「近くの宿」のリンクは広告です。" if ads else ""}{"<br>「楽天市場」のリンクは広告です。" if sh else ""}</div>
 <div class="ft">LIFE NOTE ─ 関東おでかけリスト</div></div></body></html>
 """
     open(os.path.join(S, "o", sp["id"] + ".html"), "w", encoding="utf-8").write(page)

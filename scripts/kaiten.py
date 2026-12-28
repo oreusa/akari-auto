@@ -3,6 +3,7 @@
 頭（題・フォント・night.js・menu.js）は関東の紅葉ページ（site/koyo.html）から借り、中身と見た目はここで全部書く。夜の色は night.js が作る。
 使い方: python3 scripts/kaiten.py                  （page.yml で koyo.py のあと。失敗してもHPは出す）
         python3 scripts/kaiten.py add '{"d":"2026-11-20","k":"open","p":"東京","n":"名前","pt":"新しい点","pl":"場所","tm":"","u":"https://..."}' …"""
+import math
 import datetime, html, json, os, re, sys, urllib.parse
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 SITE = os.path.join(ROOT, "site")
@@ -254,7 +255,8 @@ def slug(x):
 import unicodedata as _ud
 def ptc(x):
     s = re.sub(r"[Ａ-Ｚａ-ｚ０-９＠]", lambda m: _ud.normalize("NFKC", m.group(0)), x.get("pt") or "").replace("\u3000", " ").strip()
-    s = re.sub(r"^[にがをへで][^。！!]{0,12}[！!。]\s*", "", s)
+    s = re.sub(r"^[にがをへでの][^。！!]{0,12}[！!。]\s*", "", s)
+    s = re.sub(r"^に(?=[一-龥])", "", s)  # 12/28 「に大型複合店「…」が」＝前の【群馬県前橋市初】が消えて助詞から始まっていた
     out = []
     for z in re.split(r"(?<=[。！!])\s*", s):
         if not z: continue
@@ -544,6 +546,11 @@ def shop_links(x):
 # 12/16 owner「アフィリエイトも全部やばい」：12/11 に外した通販リンクを「その店の品が本当に通販にある物だけ」で戻す（決めた語の表だけ・自動の店名検索はしない）。
 # 押された数は data-k「1店｜通販 楽天／Yahoo」で 7日見る（12/23）。0 なら外す。
 AFI_OK = [
+    # 12/28 owner「金銭的に…頑張れ」：人が来ているのに買える物が無かった、作品の公式の店
+    (r"ガンダムベース|GUNDAM BASE", "ガンダム プラモデル"), (r"ガンダムカードゲーム", "ガンダムカードゲーム"), (r"にしむらゆうじ", "にしむらゆうじ グッズ"),
+    (r"SQUARE ENIX|スクウェア・エニックス", "スクウェア・エニックス グッズ"), (r"PARIS SAINT-GERMAIN|パリ・サンジェルマン", "パリ・サンジェルマン グッズ"),
+    (r"どんぐり共和国|ジブリ", "スタジオジブリ グッズ"), (r"ディズニーストア|Disney", "ディズニー グッズ"), (r"レゴ|LEGO", "レゴ"), (r"POP MART|LABUBU", "LABUBU"),
+    (r"ユーリ!!! on ICE", "ユーリ!!! on ICE グッズ"), (r"ジョジョ|JOJO WORLD", "ジョジョの奇妙な冒険 グッズ"), (r"ドラゴンボール", "ドラゴンボール グッズ"),
     (r"ちいかわ", "ちいかわ グッズ"), (r"スヌーピー|PEANUTS", "スヌーピー グッズ"), (r"サンリオ|キティ|シナモロール|クロミ", "サンリオ グッズ"),
     (r"ポケモン|ポケットモンスター", "ポケモン グッズ"), (r"ミッフィー", "ミッフィー グッズ"), (r"大谷翔平", "大谷翔平 グッズ"),
     (r"テニスの王子様", "テニスの王子様 グッズ"), (r"MEDICOM TOY|メディコム", "メディコム・トイ"),
@@ -680,6 +687,7 @@ def official_quote(x):
     if ANNAI.search(d[:160]):
         return ""
     d = re.sub(r"^.{0,80}?のプレスリリース[（(][^）)]{0,40}[）)]\s*", "", d)
+    d = re.sub(r"【([^】]{0,40})】(?=[にのをがはでへ](?:[^ぁ-ん]|好|コンセプト))", r"\1", d)  # 12/28 「【中野坂上駅徒歩3分】の好立地！」はかっこごと消すと「の好立地」から始まる
     d = re.sub(r"【[^】]{0,40}】|\[[^\]]{0,40}\]|<[^>]{0,40}>", " ", d)
     d = re.sub(r"\s+", " ", d).strip(" ・/／|｜")
     if len(d) < 15:
@@ -731,11 +739,41 @@ def _bkey(b):
 
 
 
+_LL = None
+
+
+def machi_ll(p, pl2):
+    """住所の頭の市区町村の真ん中（緯度・経度）。土地のページの表 assets/towns.json から"""
+    global _LL
+    if _LL is None:
+        try: _LL = [(t["p"], t["n"], t["la"], t["lo"]) for t in json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "site", "assets", "towns.json"), encoding="utf-8")) if t.get("la")]
+        except Exception: _LL = []
+    c = [t for t in _LL if t[0] == p and pl2 and pl2.startswith(t[1])]
+    return max(c, key=lambda t: len(t[1])) if c else None
+
+
+def chikai_mise(x, pool, plc, km=15):
+    """これから開くお店を、市区町村の真ん中どうしの近い順に（12/27：小平市の店の下に、赤坂や芝浦の店を並べていた）"""
+    a = machi_ll(x["p"], plc(x))
+    if not a: return "", []
+    out = []
+    for y in pool:
+        b = machi_ll(y["p"], plc(y)) if y is not x and y.get("k") != "close" and y["d"] >= TODAY.isoformat() and y["n"] != x["n"] else None
+        if not b: continue
+        r = math.hypot((a[2] - b[2]) * 111, (a[3] - b[3]) * 91)
+        if r <= km: out.append((round(r / 3), y["d"], y["n"], y))
+    return a[1], [t[3] for t in sorted(out, key=lambda t: t[:3])]
+
+
 def quick_next(x, sb, sc, nb, pages, items):
     pick = [y for y in (sb + sc) if slug(y) in pages and y["d"] >= TODAY.isoformat()][:3]
     # 12/22 同じ市・区というだけで「近く」と呼び、都県の遠い店も足していた → 同じ建物か、市・区の名前で言う。市・区の店がある時は都県の店を混ぜない
     _ct = where_parts(x)[3]
     hd = "同じ建物で新しく開くお店" if pick and all(any(y is z for z in sb) for y in pick) else f'{(_ct if pick else "") or x["p"]}で新しく開くお店'
+    if len(pick) < 3 and "同じ建物" not in hd:
+        _cn, _cm = chikai_mise(x, [y for y in items if slug(y) in pages], lambda y: where_parts(y)[4])
+        _cm = [y for y in _cm if y not in pick][:3 - len(pick)]
+        if _cm: pick += _cm; hd = f"{_cn}と近くの街で新しく開くお店"
     if pick: nb = []
     for y in nb:
         if len(pick) >= 3: break
@@ -836,6 +874,7 @@ def store_page(x, shell, near, nb=None):
     PF = {"東京": "東京都"}.get(x["p"], x["p"] + "県")
     pl2 = pl2[len(PF):] if pl2.startswith(PF) else pl2
     city = (re.match(r"(.{1,6}?[市区町村])", pl2) or [None, ""])[1] if pl2 else ""
+    if not city: city = (re.match(r"([^\s・駅]{1,6}[市区町村])(?=[\s・])", pl) or [None, ""])[1]  # 12/28 「中野区 中野坂上駅から…」は駅の案内といっしょに区まで消えて「東京都で」だけになっていた
     area = city if city.startswith(x["p"]) else PF + city
     q = urllib.parse.quote(re.sub(r"（.*?）|「|」", " ", x["n"]) + " " + (pl2 or x["p"]))
     # 12/17 夜【夜 HP見た】地図の行き先が違う店（OWNDAYS 下北沢＝閉店した旧店・Anker＝八重洲のミッドタウン・三軒茶屋＝駅の案内が混入）→ 番地まで分かる店は「住所（建物）＋店名」で、駅の案内・階・かっこは外す

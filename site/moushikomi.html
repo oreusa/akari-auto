@@ -180,7 +180,7 @@ try{var SEEN={},LAST="",SENT=false,F=document.querySelector("form");
  var ER=document.getElementById("er"),EP="";if(ER&&window.MutationObserver)new MutationObserver(function(){var t=(ER.textContent||"").slice(0,30);if(t&&t!==EP)c("申し込み｜止まった｜"+t);EP=t}).observe(ER,{childList:true,characterData:true,subtree:true});
  if(F)F.addEventListener("submit",function(){SENT=true;c("申し込み｜送信を押した")},true);
  window.addEventListener("pagehide",function(){if(!SENT&&LAST)c("申し込み｜離れた｜"+LAST)});}catch(e){}
-c("表示：お申し込み"+(document.referrer&&!/lifenote-kanto.pages/.test(document.referrer)?"（外から）":""));
+c("表示：お申し込み"+(document.referrer&&!/lifenote-kanto.pages/.test(document.referrer)&&document.referrer.indexOf(location.origin+'/')!==0?"（外から）":""));
 var f=document.getElementById("mf"),st=false;if(f){var go=function(){if(st)return;st=true;c("申し込み｜書きはじめ");};f.addEventListener("focusin",go);f.addEventListener("change",go); /* 11/11 iPhoneは丸ボタンを押してもfocusinが来ない → changeでも数える */
  f.addEventListener("click",function(e){var b=e.target&&e.target.closest?e.target.closest(".tknx"):null;if(b)c("申し込み｜次へ｜"+(+b.getAttribute("data-s")+1));});}
 /* 11/11 反響の種類はえらばない：買いたい・借りたい／片付け・解体 もご希望でえらべる */
@@ -202,7 +202,7 @@ fetch("/assets/towns.json").then(function(r){return r.json()}).then(function(d){
 var h=document.querySelector(".s3h h1"),l=document.querySelector(".s3l");if(h)h.textContent=H[0]+"のお申し込み";document.title=H[0]+"のお申し込み｜LIFE NOTE";
 if(l&&l.firstChild&&l.firstChild.nodeType===3)l.firstChild.nodeValue=H[1];}catch(e){}})();</script>
 <script>/* 11/11 名前なしで聞ける入口（実家ノートから ?lite=1）：はじめての方は、こちらを信用する理由がまだ無い → 書く物を減らし、約束を先に書く */
-(function(){try{if(!/[?&]lite=1/.test(location.search))return;var P=new URLSearchParams(location.search),f=document.getElementById("mf");if(!f)return;var bk=document.querySelector("a.back");if(bk){bk.href="/kaitai";bk.textContent=/\/kaitai/.test(document.referrer)?"費用の目安にもどる":"先に、費用の目安を見る";}
+(function(){try{if(!/[?&]lite=1/.test(location.search))return;var P=new URLSearchParams(location.search),f=document.getElementById("mf");if(!f)return;var bk=document.querySelector("a.back");if(bk){/* 12/27 市のページから来た人は、その市のページへもどす */var kr=/^https?:\/\/[^\/]+(\/kaitai[\w-]*)/.exec(document.referrer);bk.href=kr?kr[1]:"/kaitai";bk.textContent=kr?"費用の目安にもどる":"先に、費用の目安を見る";}
 document.documentElement.classList.add("lite");
 var O=false;try{O=localStorage.getItem("usagi_owner")==="1";}catch(e){}
 if(!O)try{navigator.sendBeacon&&navigator.sendBeacon("/c",JSON.stringify({k:"申し込み｜かんたん｜表示"}));}catch(e){}

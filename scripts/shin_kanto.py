@@ -6,6 +6,9 @@
 page.yml の最後の方（投稿の画像を撮った後・skin_bake の前）で動かす。python3 scripts/shin_kanto.py"""
 # 12/11 月：ページの分野の表（kbn.json）を sora.js・shin.js・skin.js の頭の1行へ（5か所の写しをやめた）
 
+# 12/28 作る機械（GitHub）の時計は世界時。日本の0〜9時に作ると「きょう」が前の日になり、朝8:30のホームが前の日・前の週末のままだった → 日本の時計にそろえる
+import os as _tzo, time as _tzt
+_tzo.environ["TZ"] = "Asia/Tokyo"; _tzt.tzset()
 import datetime, json, os, re, unicodedata
 # 12/17 夜 C-3：「12/12・13・19・20・24の5日だけ」の催しを、間の日にも「きょう開いている」と出していた → 飛び飛びの日を読んで、その日だけにする
 _TS = None
@@ -236,6 +239,7 @@ def items(ahead=14):
     mh = rd("site", "assets", "mihon.json") if os.path.exists(os.path.join(S, "assets", "mihon.json")) else {}
     phh = rd("site", "assets", "phh.json") if os.path.exists(os.path.join(S, "assets", "phh.json")) else {}
     geo = rd("data", "townnotes-geo.json")
+    _more = {re.sub(r"\s", "", k): v for k, v in rd("data", "odekake_more.json")["rows"].items()}
     byn = {norm(v.get("n")): v for v in mh.values()}
     byu = {}
     for v in mh.values(): byu.setdefault(v.get("u"), v)
@@ -298,6 +302,7 @@ def items(ahead=14):
             if m and m[1] >= .2: it["wm"] = 1
             b = PHB(it["im"])
             if b: it["vb"] = b
+        if it.get("f") and _KY.betsu((_more.get(re.sub(r"\s", "", t)) or {}).get("price")): del it["f"]; it["yen"] = "参加無料・入館料別"
         out.append(it)
     print("shin_kanto items", len(out), "photos", sum("im" in i for i in out), "map", sum("xy" in i for i in out), "live", len(live))
     return out
@@ -819,7 +824,8 @@ def main():
         OGP = {k: v for k, v in OGP.items() if isinstance(v, dict) and v.get("img") and _ogc[v["img"]] < 2 and not re.search(r"/(common|shared|share|icon|logo)[^/]*/|/(shop|logo|default|noimage|no_image|ogp_comimg)[^/]*\.(png|jpe?g|webp|gif)(\?|$)", v["img"], re.I)}
         def _intro(d, n):
             import unicodedata as _u
-            d = re.sub(r"【[^】]{0,40}】|\[[^\]]{0,40}\]", "", _u.normalize("NFKC", d or "")).strip()
+            # 12/28 「【暮らしのエッセンス】をコンセプトに」のように後ろが助詞なら、かっこの中の言葉を残す
+            d = re.sub(r"【[^】]{0,40}】|\[[^\]]{0,40}\]", "", re.sub(r"【([^】]*)】(?=[にのをがはでへ][^ぁ-ん])|【([^】]*)】(?=をコンセプト)", lambda m: m.group(1) or m.group(2), _u.normalize("NFKC", d or ""))).strip()
             d = re.sub(r"^.{0,80}?のプレスリリース[（(][^）)]{0,40}[）)]\s*", "", d)  # PR TIMES の「〇〇のプレスリリース（日時）」
             d = re.sub(r"^[^。]{0,160}?(株式会社|有限会社|合同会社|グループ|ホールディングス)[^。]{0,160}?は、", "", d)
             if len(d) < 20 or re.search(r"(?i)not found|404|ページが見つかりません|お探しのページ|ページは存在しません|エラーが発生|javascript|cookie|アクセスが集中|ログインしてください|ブラウザ", d): return ""  # 12/25 関西 lists.py と同じ（読み取り失敗の文は出さない）

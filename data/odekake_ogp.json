@@ -93,7 +93,7 @@
 "desc": "",
 "img": "",
 "site": "asobimare.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://atlia.jp/exhibition/8745/": {
 "desc": "川口市立アートギャラリー・アトリアは、JR川口駅東口より徒歩７分。地域ゆかりの展覧会や、ワークショップなどのアートイベントを開催し、ギャラリーの貸出も行っています。アートを身近に感じてもらえるよう、親しみやすい施設を目指しています。",
@@ -129,13 +129,13 @@
 "desc": "",
 "img": "",
 "site": "cgi.city.yokohama.lg.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=109352": {
 "desc": "",
 "img": "",
 "site": "cgi.city.yokohama.lg.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=111785": {
 "desc": "",
@@ -147,7 +147,7 @@
 "desc": "",
 "img": "",
 "site": "cgi.city.yokohama.lg.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=112011": {
 "desc": "",
@@ -219,6 +219,12 @@
 "site": "TOKYO TOWER Christmas Market 2",
 "tried": "2026-12-23"
 },
+"https://cinderellagray-gengaten.event-tenjikai.com/": {
+"desc": "「ウマ娘 シンデレラグレイ原画展」の公式サイト。2026年12月19日より東京・池袋サンシャインシティにて開催",
+"img": "https://cinderellagray-gengaten.event-tenjikai.com/assets/img/keyvisual_ogp3.png",
+"site": "「ウマ娘 シンデレラグレイ原画展」公式",
+"tried": "2026-12-28"
+},
 "https://cinnamorollpark.sanrio.co.jp/": {
 "desc": "シナモン、モカ、シフォン、カプチーノ、エスプレッソ、みるくが力を合わせてつくりあげた雲の上の遊び場「ふわふわんだーシナモロールパーク」",
 "img": "https://storage.googleapis.com/production-os-assets/assets/83fc7362-5df3-4135-ba7c-d82cd8255050",
@@ -289,6 +295,18 @@
 "site": "WORLD OF ERIC CARLE’S VERY IMM",
 "tried": "2026-12-23"
 },
+"https://event.amnibus.com/heroaca-yomiuriland/": {
+"desc": "",
+"img": "https://img.event.amnibus.com/wp-content/uploads/88583493a255980e7d58a61f8a89e5b7-1.jpg",
+"site": "AMNIBUS |",
+"tried": "2026-12-28"
+},
+"https://event.bandainamco-am.co.jp/cx/mgev-seedworld/": {
+"desc": "新作劇場版の公開を記念し、アニメ「機動戦士ガンダムSEED」シリーズの体験型イベント『機動戦士ガンダムSEED WORLD』が2027年1月15日(金)より、横浜、博多にて順次開催！作品の世界観に飛び込もう！",
+"img": "https://event.bandainamco-am.co.jp/cx/mgev-seedworld/images/ogp.jpg",
+"site": "バンダイナムコ Cross Store",
+"tried": "2026-12-28"
+},
 "https://event.gardenplace.jp/special/2026baccarat/": {
 "desc": "1999年から開催している「Baccarat ETERNAL LIGHTS」は、恵比寿の冬の風物詩として親しまれ、今年で27回目を迎えます。2026年のテーマは「灯る、きらめく」。高さ約5m、幅約3m、クリスタルパーツ総数8,500ピース、ライト総数250灯の世界最大級のシャンデリアが灯す輝きが、恵比寿のまちを華やかに包み込みます。",
 "img": "https://gardenplace.jp/theme/ygp/assets/img/ogp.png",
@@ -296,10 +314,8 @@
 "tried": "2026-12-11"
 },
 "https://event.montbell.jp/plan/disp_access.php?event_no=S10S02": {
-"desc": "",
-"img": "",
-"site": "モンベルウェブサイト",
-"tried": "2026-12-24"
+"err": "<urlopen error timed out>",
+"tried": "2026-12-27"
 },
 "https://farm.yukarigaoka.jp/": {
 "desc": "BBQやいちご狩りを楽しむならユーカリファームへGO！新鮮なお野菜も豊富に取り揃えた農産物直売所もございます！ 休日の日帰りにもピッタリ！家族やお友達とぜひ一緒に遊びに来てください！",
@@ -341,13 +357,13 @@
 "desc": "",
 "img": "",
 "site": "gakushu.city.saitama.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://gakushu.city.saitama.jp/search/searchdtl.aspx?ht=1&knd=1&ordtyp=0&pageNum=0&pageSiz=0&skbn=0&stdycd=62089": {
 "desc": "",
 "img": "",
 "site": "gakushu.city.saitama.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://gakushu.city.saitama.jp/search/searchdtl.aspx?ht=2&kwd=%E8%A6%AA%E5%AD%90&ordtyp=1&pageNum=1&pageSiz=10&skbn=0&stdycd=61704": {
 "desc": "",
@@ -359,19 +375,19 @@
 "desc": "",
 "img": "",
 "site": "gakushu.city.saitama.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://gakushu.city.saitama.jp/search/searchdtl.aspx?stdycd=62102": {
 "desc": "",
 "img": "",
 "site": "gakushu.city.saitama.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://gakushu.city.saitama.jp/sp/search/searchdtl.aspx?stdycd=62149": {
 "desc": "",
 "img": "",
 "site": "gakushu.city.saitama.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://gardenplace.jp/": {
 "desc": "東京都渋谷区および目黒区に跨る複合施設、恵比寿ガーデンプレイスの公式ホームページです。JR山手線地下鉄日比谷線恵比寿駅徒歩5分。緑あふれる施設内ではレストラン、映画、写真美術館、ビール博物館、ショッピングが楽しめます。",
@@ -509,6 +525,12 @@
 "site": "荏原 畠山美術館",
 "tried": "2026-12-22"
 },
+"https://heroaca-anime-10th-ex.com/information-tokyo": {
+"desc": "“ヒロアカ”アニメ10周年プロジェクト【僕のヒーローアカデミア The Animation 10th Anniversary】の特別企画、「『僕のヒーローアカデミア』TVアニメ10周年記念展 “OUR HERO”」が、2027年1月に東京、3月に大阪にて開催決定！",
+"img": "https://heroaca-anime-10th-ex.com/common/images/ogp01.png",
+"site": "『僕のヒーローアカデミア』TVアニメ10周年記念展 OUR ",
+"tried": "2026-12-28"
+},
 "https://hibiya.co.jp/news/post20261126-2/": {
 "desc": "左：富士山を望む菜の花の絶景 ※2025年1月26日撮影 右：冬季限定リースイルミネーション ※イメージ 株式会社日比谷花壇（本社：東京都港区、代表取締役社長：宮島浩彰）は、当社が代表企業を務めるエリアマネジメント横須賀共同事業体で受託し、管理運営を行う「長井海の手公園 ソレイユの丘」（所在地：神奈川県横須賀市長井4丁目）において、毎年人気を博す花「菜の花」が12月上旬より見頃を迎えることをお知ら…",
 "img": "https://hibiya.co.jp/cms_E6c4Yw8W/wp-content/uploads/2024/10/ogp-1200x630.png",
@@ -537,7 +559,7 @@
 "desc": "",
 "img": "",
 "site": "honmonji.jp",
-"tried": "2026-12-24"
+"tried": "2026-12-27"
 },
 "https://hoshun.jp/exhibitions/": {
 "desc": "",
@@ -561,7 +583,7 @@
 "desc": "",
 "img": "",
 "site": "すぎやまいちご園 | 神奈川県平塚市でいちご狩り",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://ichigo-town.com/ichigogari/": {
 "desc": "いちご狩りについて ●営業期間 令和9年1月3日（日）～令和9年5月30日（日） ●営業時間 10:00から14:30まで 【※最終受付時間は14:00】 ※いちごがなくなり次第、閉園となります。 ・平日、土日祝日ともに、午前10時・午前1",
@@ -572,8 +594,8 @@
 "https://icicles.woodroof.jp/guide/": {
 "desc": "",
 "img": "",
-"site": "icicles.woodroof.jp",
-"tried": "2026-12-25"
+"site": "秩父 三十槌の氷柱（みそつちのつらら） | 冬の観光名所「三",
+"tried": "2026-12-28"
 },
 "https://imohaku.com/2027winter/": {
 "desc": "さつまいもが美味しいこの季節!!日本最大級のさつまいもの祭典、「冬のさつまいも博」！！日本全国のさつまいも・やきいもファンの皆様、「冬のさつまいも博」を今年も開催します！秋に収穫を終えたさつまいもが、年を越し、最も甘味が乗ってくる２月、会場には日本全国から美味しいさつまいもややきいも、さつまいもスイーツ：フードが集まります！甘くて美味しい喜びが溢れる会場へ、皆様もぜひ、遊びに来てください！",
@@ -605,6 +627,12 @@
 "site": "（一社）伊勢原市観光協会　公式ホームページ",
 "tried": "2026-12-22"
 },
+"https://jujutsuten.com/": {
+"desc": "芥見下々『呪術廻戦』展公式サイト。25年春、グランフロント大阪にて開催決定!!",
+"img": "https://jujutsuten.com/wp-content/uploads/2025/06/ogimg.jpg",
+"site": "芥見下々『呪術廻戦』展",
+"tried": "2026-12-28"
+},
 "https://k-midori.net/event/%E3%80%901-15%E9%96%8B%E5%82%AC%E3%80%91%E3%82%AB%E3%82%B7%E3%83%8B%E3%83%AF%E3%83%BB%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AF%E3%81%AE%E7%94%B3%E8%BE%BC%E3%81%BF%E3%81%8C%E5%A7%8B%E3%81%BE%E3%82%8A/": {
 "desc": "柏市みどりの基金は、柏市にて行政・市民・企業と協力して、緑化活動や緑地保全を推進することを目的とし、事業を展開しています。",
 "img": "https://k-midori.net/wp-content/uploads/2025/01/news01.png",
@@ -627,7 +655,7 @@
 "desc": "",
 "img": "",
 "site": "kamakura-park.com",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://kamotabi.jp/news/detail/389": {
 "desc": "千葉県鴨川市 観光情報は【カモ旅】で！「【菜な畑ロード2027】1万坪の敷地いっぱいに咲く菜の花畑」です。",
@@ -657,7 +685,7 @@
 "desc": "",
 "img": "",
 "site": "kasukabe-hachiman.com",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://katori-jingu.or.jp/event/": {
 "desc": "1月 2月 3月 4月 5月 6月 7月 8月 9月 10月 11月 12月 月間恒例祭 日 時間 祭典の規模",
@@ -1035,6 +1063,12 @@
 "site": "ＫＩＴＴＥ丸の内",
 "tried": "2026-12-22"
 },
+"https://marunouchi.jp-kitte.jp/shop/event/item_eventnews.jsp?id=859": {
+"desc": "ＫＩＴＴＥ丸の内、TVアニメ「NARUTO-ナルト- 疾風伝」 ＫＩＴＴＥ 新春！忍の宴のページです。KITTE（キッテ）は、全国各地のご当地銘品を扱う食物販店をはじめ、日本のモノづくりへのこだわりと、日本ならではの美意識を感じさせるファッションや雑貨、地域で愛される老舗の味、地元で話題の飲食店舗など、心地よさ、奥深さ、愉しさを伝えるショップとレストラン、カフェが揃っています。",
+"img": "https://marunouchi.jp-kitte.jp/shop/caimage/photoeventnews?id=859&inc=0&m=640&r=100",
+"site": "ＫＩＴＴＥ丸の内",
+"tried": "2026-12-28"
+},
 "https://marunouchi.jp-kitte.jp/shop/white_kitte2026/": {
 "desc": "ＫＩＴＴＥ丸の内、ＷＨＩＴＥ ＫＩＴＴＥ ～笑顔おどる、クリスマス～のページです。",
 "img": "https://marunouchi.jp-kitte.jp/cmsdata/pr/hdt-whitekitte2026/ogp_image.jpg",
@@ -1106,7 +1140,7 @@
 "desc": "",
 "img": "",
 "site": "minato-kagaku.tokyo",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://minole.city.omitama.lg.jp/0466/info-0000012935-6.html": {
 "desc": "2月21日 第17回関八州太鼓まつり開催！ 第17回関八州太鼓まつり開催！ 第17回目を迎える今回は茨城初開催！ 静岡・神奈川・東京・埼玉・千葉・栃木・群馬・茨城の1都7県から、 各地域を代表する団体やジュニアチームなど、総勢16チームが小...",
@@ -1182,7 +1216,7 @@
 "desc": "",
 "img": "",
 "site": "musashinoreiwa.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://museum.bunka.ac.jp/": {
 "desc": "東京・新宿の服飾専門の博物館[文化学園服飾博物館]の公式サイトです。展示情報、デジタルアーカイブなどがご覧いただけます。",
@@ -1200,7 +1234,7 @@
 "desc": "",
 "img": "",
 "site": "nakamegurogt.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://namekan.jp/2026/12/04/%e9%9c%9e%e3%82%b1%e6%b5%a6%e3%81%b5%e3%82%8c%e3%81%82%e3%81%84%e3%83%a9%e3%83%b3%e3%83%89%e8%99%b9%e3%81%ae%e5%a1%94%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%83%a9%e3%82%a4%e3%83%88%e3%82%a2/": {
 "desc": "行方市の観光交流拠点である【霞ケ浦ふれあいランド】✨ ランドマークである「虹の塔」がクリスマス仕様にライトアップされます🔔🎄 会場ではキッチンカーの出店や楽しいスペシャルライブなどイベント盛り沢山💕 ✨✨光がつなぐクリスマスの魔法✨✨家族や友達とぜひ！！お越しください🥰 ■ライトアップ期間",
@@ -1221,8 +1255,10 @@
 "tried": "2026-12-05"
 },
 "https://navelpark.com/illumination2026/": {
-"err": "<urlopen error timed out>",
-"tried": "2026-12-25"
+"desc": "",
+"img": "",
+"site": "navelpark.com",
+"tried": "2026-12-28"
 },
 "https://nenshi-sanevent-gmesse.studio.site": {
 "desc": "開催期間:2026年12月29日から2027年1月7日。会場:Gメッセ群馬／展示ホールC。過去最大規模のサンリオキャラクターフェスが群馬県にやってくる!",
@@ -1326,7 +1362,7 @@
 "desc": "",
 "img": "",
 "site": "新宿中央公園",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://play2020.jp/article/kogumachan/": {
 "desc": "＊ご来場には、オンラインで日時指定券の購入が必要です。美術館の受付ではチケットを販売しておりませんのでご注意ください。 「100枚のホットケーキ」や「どろんこプール」で遊ぶ「こぐまちゃんえほん」の世界観を楽しめる体験型展...",
@@ -1370,11 +1406,29 @@
 "site": "PR TIMES",
 "tried": "2026-12-06"
 },
+"https://prtimes.jp/main/html/rd/p/000004191.000003639.html": {
+"desc": "株式会社パルコのプレスリリース（2026年12月4日 19時30分）2027年に放映開始15周年を迎えるアニメ『ジョジョの奇妙な冒険』のコラボカフェ開催決定！渋谷、心斎橋、名古屋PARCOで12月スタート。静岡では本企画のドリンクスタンドとカフェグッズショップ開催！",
+"img": "https://prcdn.freetls.fastly.net/release_image/3639/4191/3639-4191-84e740747453cc6418cefcbeced6b84c-1078x762.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+"site": "PR TIMES",
+"tried": "2026-12-28"
+},
+"https://prtimes.jp/main/html/rd/p/000004210.000003639.html": {
+"desc": "株式会社パルコのプレスリリース（2026年12月10日 12時00分）冬の大セール PARCO GRAND BAZAR15周年を迎える大人気アニメ『ジョジョの奇妙な冒険』とタイアップ！",
+"img": "https://prcdn.freetls.fastly.net/release_image/3639/4210/3639-4210-a4e6d61d563fbd3e92f45e3e1acf083b-1800x2540.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+"site": "PR TIMES",
+"tried": "2026-12-28"
+},
 "https://qsy-tqc.jp/event/": {
 "desc": "横浜みなとみらい駅直結、大型複合施設「クイーンズスクエア横浜」の公式サイトです。",
 "img": "",
 "site": "qsy-tqc.jp",
 "tried": "2026-12-23"
+},
+"https://rakuspa.com/kimetsunoyaiba5/": {
+"desc": "鬼滅の刃とのコラボ第5弾を開催！コラボグッズやコースターが貰えるコラボメニューなど！お見逃しなく！",
+"img": "https://rakuspa.com/kimetsunoyaiba5/ogp.jpg",
+"site": "RAKU SPA",
+"tried": "2026-12-28"
 },
 "https://realdgame.jp/s/christmas2026/": {
 "desc": "リアル脱出ゲーム1,500万人動員突破記念イベント『終わらないクリスマスからの脱出』の公式サイト。パシフィコ横浜にて、2026年12月26日(土)、27日(日)の2日間限定で開催。",
@@ -1416,7 +1470,7 @@
 "desc": "",
 "img": "",
 "site": "saitama-greenerytrust.com",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://saitama-rekimin.spec.ed.jp/taiken-ibento/ibentozyouhou?frame_id=3470": {
 "desc": "埼玉県立歴史と民俗の博物館のホームページです。",
@@ -1440,7 +1494,7 @@
 "desc": "",
 "img": "",
 "site": "sakitama-muse.spec.ed.jp",
-"tried": "2026-12-24"
+"tried": "2026-12-27"
 },
 "https://samukawajinjya.jp/festival/": {
 "desc": "神社の年間の祭典についてご案内します。古来唯一、八方除の相模國一之宮 寒川神社公式サイトです。寒川神社は、古くより八方除の守護神として信仰されています。",
@@ -1524,7 +1578,7 @@
 "desc": "",
 "img": "",
 "site": "shonan-city.com",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://shonan.terracemall.com/illumination2026/": {
 "desc": "15周年を記念した参加型ツリー。湘南への愛着や未来への想いをハート型オーナメントに込め、皆さまの想いで特別な景色をつくり上げます。",
@@ -1574,6 +1628,12 @@
 "site": "白井そろばん博物館",
 "tried": "2026-12-23"
 },
+"https://store.hakabanogarou.jp/view/category/ct441": {
+"desc": "墓場の画廊「シティーハンター」グッズ販売ページ。大人気のCITY HUNTER商品を幅広くラインナップ。",
+"img": "",
+"site": "墓場の画廊 ONLINE STORE",
+"tried": "2026-12-28"
+},
 "https://sunshinecity.jp/event/": {
 "desc": "東京・池袋のサンシャインシティでは毎日様々なイベント/展示会を開催しています。アニメ/キャラクター、音楽、アート/カルチャーなど楽しく体験できる魅力いっぱいのイベントを開催中です。",
 "img": "https://sunshinecity.jp/themes/sunshine/resource/common/images/ogp_koushiki.png",
@@ -1605,6 +1665,12 @@
 "img": "https://t-doitsumura.co.jp/wp/wp-content/uploads/2023/04/og-img.jpg",
 "site": "東京ドイツ村 | 千葉県袖ケ浦市にある花と緑のテーマパーク",
 "tried": "2026-12-26"
+},
+"https://t-kazuki-ten.com/": {
+"desc": "高橋和希原画展公式サイト。2026年冬に東京で開催決定!!",
+"img": "https://t-kazuki-ten.com/wp-content/uploads/2026/08/0d4521f6cc8ffc193819f774e4b14549.jpg",
+"site": "高橋和希原画展 YU-GI-OH! ART WORKS",
+"tried": "2026-12-28"
 },
 "https://tachikawaillumination.com": {
 "desc": "11.1SUN - 1.17SUN 立川駅北口サンサンロードで開催する2026たちかわイルミネーション。点灯式・フォトキャンペーン・周遊クーポン・ウィンターマーケットの情報をお届けします。",
@@ -2042,13 +2108,13 @@
 "desc": "",
 "img": "",
 "site": "体験博物館 千葉県立房総のむら - 体験博物館 千葉県立房総",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.chiba-muse.or.jp/MURA/exhibition/page-1520320390787/page-1520145900036/": {
 "desc": "",
 "img": "",
 "site": "体験博物館 千葉県立房総のむら - 体験博物館 千葉県立房総",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.chiba-muse.or.jp/NATURAL/event/events/event-18115/": {
 "desc": "■深海の生きものをみてみよう 深海の環境と生物についてスライド・映像で紹介し、その後実物標本を触ったり、観察し",
@@ -2084,7 +2150,7 @@
 "desc": "",
 "img": "",
 "site": "秩父神社 | 埼玉県秩父市の秩父神社公式サイト。秩父地方の総",
-"tried": "2026-12-24"
+"tried": "2026-12-27"
 },
 "https://www.chichibu-railway.co.jp/blog/news/sl2026/": {
 "desc": "秩父鉄道では、2026年のSLパレオエクスプレスの運行を3月20日（金・祝）から開始します。 2026年「SLパレオエクスプレス」運行について 運行期間 2026年3月20日（金・祝）～12月6日（日）の土日祝日中心 → […]",
@@ -2222,7 +2288,7 @@
 "desc": "",
 "img": "",
 "site": "千葉市",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.chiba.jp/kyoiku/shogaigakushu/bunkazai/maizoubunkazai/r8-tokubetsu.html": {
 "desc": "",
@@ -2234,13 +2300,13 @@
 "desc": "",
 "img": "",
 "site": "千葉市",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.chiba.jp/shobo/somu/somu/r9dezomeshiki.html": {
 "desc": "",
 "img": "",
 "site": "千葉市",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.chiba.jp/sogoseisaku/shichokoshitsu/kohokocho/dayori26/1201-18.html": {
 "desc": "",
@@ -2258,13 +2324,13 @@
 "desc": "",
 "img": "",
 "site": "調布市",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.chofu.lg.jp/100070/p060190.html": {
 "desc": "",
 "img": "",
 "site": "調布市",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.choshi.chiba.jp/kanko/page110005.html": {
 "desc": "千葉県銚子市の公式ホームページです。行政サービスや施設の案内、イベント情報、市長の部屋、広報ちょうしなどをご案内しています。",
@@ -2276,7 +2342,7 @@
 "desc": "",
 "img": "",
 "site": "city.edogawa.tokyo.jp",
-"tried": "2026-12-24"
+"tried": "2026-12-27"
 },
 "https://www.city.edogawa.tokyo.jp/documents/58244/r901-1211.pdf#page=2": {
 "desc": "",
@@ -2288,21 +2354,21 @@
 "desc": "",
 "img": "https://www.city.fuchu.tokyo.jp/images/ogp.png",
 "site": "city.fuchu.tokyo.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/oshitate/donndoyakinotudoi.html": {
 "desc": "",
 "img": "",
 "shared": 1,
 "site": "city.fuchu.tokyo.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/yotuya/setubunnotudoi.html": {
 "desc": "",
 "img": "",
 "shared": 1,
 "site": "city.fuchu.tokyo.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.fujioka.gunma.jp/": {
 "desc": "藤岡市公式ホームページです。市政情報、くらしの情報、観光情報などを掲載しています。",
@@ -2320,7 +2386,7 @@
 "desc": "",
 "img": "",
 "site": "city.fujisawa.kanagawa.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.fujisawa.kanagawa.jp/syoubou/syouboudezomesiki.html": {
 "desc": "令和9年藤沢市消防出初式",
@@ -2365,10 +2431,9 @@
 },
 "https://www.city.funabashi.lg.jp/kurashi/shoubou/001/p121321.html": {
 "desc": "",
-"img": "",
-"shared": 1,
+"img": "https://www.city.funabashi.lg.jp/share/imgs/main-ogimg.png",
 "site": "船橋市ホームページ",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.funabashi.lg.jp/shisetsu/bunka/0001/0006/0001/p036786.html?fapp=1": {
 "desc": "",
@@ -2444,7 +2509,7 @@
 "desc": "",
 "img": "",
 "site": "茨城県神栖市",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.kanuma.tochigi.jp/0761/info-0000011692-0.html": {
 "desc": "屋台のまち中央公園 もみじまつり前日光県立自然公園内の横根高原や古峰ヶ原高原から始まった 紅葉が、いよいよクライマックスを迎えます。鹿沼市街地の紅葉の名所「屋台のまち中央公園」の掬翠園では、11月21日（土曜日）から11月29日（日曜日）ま...",
@@ -2468,13 +2533,13 @@
 "desc": "",
 "img": "",
 "site": "柏市",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.kashiwa.lg.jp/kosodateshien/haguhagu/event/jc/eirakudai/r8/01tako.html": {
 "desc": "",
 "img": "",
 "site": "柏市",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.katsuura.lg.jp/site/hinamatsuri/": {
 "desc": "かつうらビッグひな祭り 勝浦ビッグひな祭り 雛祭り ひな祭り ビッグひな祭り",
@@ -2564,7 +2629,7 @@
 "desc": "",
 "img": "",
 "site": "city.koshigaya.saitama.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.koto.lg.jp/380291/ekokkuru/event/r8/1/270109_ekokaruta.html": {
 "desc": "",
@@ -2576,19 +2641,19 @@
 "desc": "",
 "img": "",
 "site": "江東区",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.koto.lg.jp/380291/ekokkuru/event/r8/1/270123_huyunohoshizorakannboukai.html": {
 "desc": "",
 "img": "",
 "site": "江東区",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.koto.lg.jp/380291/ekokkuru/event/r8/1/270123_wakuwakukiyozumi.html": {
 "desc": "",
 "img": "",
 "site": "江東区",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.koto.lg.jp/380291/ekokkuru/event/r8/1/270130_mizubedebirdwatching.html": {
 "desc": "",
@@ -2612,7 +2677,7 @@
 "desc": "",
 "img": "",
 "site": "江東区",
-"tried": "2026-12-24"
+"tried": "2026-12-27"
 },
 "https://www.city.machida.tokyo.jp/kurashi/touroku/shisetsu/04/news/morukkutaikenkai.html": {
 "desc": "",
@@ -2630,13 +2695,13 @@
 "desc": "",
 "img": "",
 "site": "city.matsudo.chiba.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.matsudo.chiba.jp/shisetsu-guide/kaikan_hole/shiminkaikan/event.html": {
 "desc": "",
 "img": "",
 "site": "city.matsudo.chiba.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.matsudo.chiba.jp/tojo/annai.html": {
 "desc": "",
@@ -2714,7 +2779,7 @@
 "desc": "",
 "img": "",
 "site": "小田原市",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.ota.gunma.jp/page/1029706.html": {
 "desc": "太田市立大隅俊平美術館 行事・王朝装束着装実演をご紹介しています。当行事では、十二単の着装の様子を解説付きで見学できます。",
@@ -2792,7 +2857,7 @@
 "desc": "",
 "img": "",
 "site": "埼玉県さいたま市役所公式ホームページ",
-"tried": "2026-12-24"
+"tried": "2026-12-27"
 },
 "https://www.city.sano.lg.jp/": {
 "desc": "",
@@ -2816,13 +2881,13 @@
 "desc": "",
 "img": "",
 "site": "世田谷区",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.setagaya.lg.jp/02059/37210.html": {
 "desc": "",
 "img": "",
 "site": "世田谷区",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.setagaya.lg.jp/kuhou/oshirase20261125/p01.html": {
 "desc": "区のおしらせ「せたがや」令和8年11月25日号",
@@ -2846,7 +2911,7 @@
 "desc": "",
 "img": "",
 "site": "city.sumida.lg.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.tachikawa.lg.jp/": {
 "desc": "立川市",
@@ -2870,7 +2935,7 @@
 "desc": "",
 "img": "",
 "site": "city.takasaki.gunma.jp",
-"tried": "2026-12-24"
+"tried": "2026-12-27"
 },
 "https://www.city.tochigi.lg.jp/site/museum-tcam/92628.html": {
 "desc": "",
@@ -2882,7 +2947,7 @@
 "desc": "",
 "img": "",
 "site": "city.tochigi.lg.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.tochigi.lg.jp/site/museum-tclm/94232.html": {
 "desc": "栃木市立文学館 企画展 吉屋信子 宇野千代 女流作家 NHK 朝ドラ ブラッサム",
@@ -2906,7 +2971,7 @@
 "desc": "",
 "img": "",
 "site": "city.tsuchiura.lg.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.tsukuba.lg.jp/kankobunka/event/23952.html": {
 "desc": "木のおもちゃのやさしい手ざわりやぬくもりに、親子でふれてみませんか。つくば市のおもちゃ広場では、お子さんと保護者の方が、さまざまな木のおもちゃで自由に遊べます。見て、さわって、動かして、遊ぶ中で、木の楽しさや心地よさを自然に感じられる時間です。親子でゆったり過ごしながら、お子さんの「やってみたい」を広げてみませんか。はじめての方もお気軽にご参加ください。",
@@ -2942,31 +3007,31 @@
 "desc": "",
 "img": "",
 "site": "city.yokohama.lg.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/shobo/2026/1015dezome2027.html": {
 "desc": "",
 "img": "",
 "site": "city.yokohama.lg.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.yokohama.lg.jp/hodogaya/event-bosyu/eco/hodogayaasaichi.html": {
 "desc": "",
 "img": "",
 "site": "city.yokohama.lg.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.yokohama.lg.jp/kanko-bunka/kanko-event/eventannai/kyoku-sagasu/shobo/minamidezome2027.html": {
 "desc": "",
 "img": "",
 "site": "city.yokohama.lg.jp",
-"tried": "2026-12-24"
+"tried": "2026-12-27"
 },
 "https://www.city.yokohama.lg.jp/kohoku/shokai/bunkakanko/kanbaikai/r8kanbaikai.html": {
 "desc": "",
 "img": "",
 "site": "city.yokohama.lg.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.yokohama.lg.jp/nishi/event-bosyu/kanko/candle.html": {
 "desc": "",
@@ -2978,13 +3043,13 @@
 "desc": "",
 "img": "",
 "site": "city.yokosuka.kanagawa.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.city.yokosuka.kanagawa.jp/event/2756/202610191342.html": {
 "desc": "",
 "img": "",
 "site": "横須賀市",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.civic.jp/event.php?code=498&f=2&mode=detail": {
 "desc": "イベント一覧のページです。",
@@ -3272,7 +3337,7 @@
 },
 "https://www.haramuseum.or.jp/jp/arc/exhibition/2275/": {
 "err": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
-"tried": "2026-12-24"
+"tried": "2026-12-27"
 },
 "https://www.heirinji.or.jp/": {
 "desc": "埼玉県新座市にある平林寺は専門の道場をもつ関東の代表的な禅寺です。正式名称は「金鳳山 平林禅寺」といい、臨済宗 妙心寺派の別格本山であり、武蔵野の面影を残す13万坪の境内を有しています。",
@@ -3629,8 +3694,10 @@
 "tried": "2026-12-24"
 },
 "https://www.kcf.or.jp//fukagawa/event/detail/?id=9891": {
-"err": "<urlopen error timed out>",
-"tried": "2026-12-25"
+"desc": "",
+"img": "",
+"site": "kcf.or.jp",
+"tried": "2026-12-28"
 },
 "https://www.keionet.com/info/shinjuku/ekiben2027/": {
 "desc": "2027年1/6(水)→24(日)開催！全国選りすぐりの駅弁とご当地グルメが一堂に集結する人気イベントの最新情報をお届けします。",
@@ -3648,13 +3715,13 @@
 "desc": "",
 "img": "",
 "site": "kodomonokuni.org",
-"tried": "2026-12-24"
+"tried": "2026-12-27"
 },
 "https://www.kodomonokuni.org/event_topics/detail.html?id=100": {
 "desc": "",
 "img": "",
 "site": "kodomonokuni.org",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.kodomonotomo-ten.com/outline": {
 "desc": "1956年の創刊以来、子どもたちの心に豊かな想像力を届けてきた月刊絵本「こどものとも」が、2026年に創刊70周年を迎えました。これを記念し特別な展覧会を開催いたします。",
@@ -3788,6 +3855,12 @@
 "site": "水上高原ホテル２００＜公式＞",
 "tried": "2026-12-24"
 },
+"https://www.minakamikogen200.jp/news/6666": {
+"desc": "＜水上高原スキーリゾート ゲレンデオープンのお知らせ＞12月18日(金)のオープンを予定しておりましたが、暖冬の影響によりオープンを延期させていただいておりました。12月27日(日)より、ゲレンデをオープンいた…",
+"img": "https://www.minakamikogen200.jp/wp/wp-content/uploads/2026/12/1758551239a3ce553f9312d99942053e.jpg",
+"site": "水上高原ホテル２００＜公式＞",
+"tried": "2026-12-27"
+},
 "https://www.minna-no-illumi.com/": {
 "desc": "再生可能エネルギーで咲く冬の桜®︎。「目黒川みんなのイルミネーション」は、地域の使用済み食用油から生まれた灯りが、大崎・五反田の街をやさしく包みます。開催情報はこちら。",
 "img": "https://static.wixstatic.com/media/210de3_1f550a3e96af4ec7af77b32c3921d096~mv2.png/v1/fill/w_2500,h_1312,al_c/210de3_1f550a3e96af4ec7af77b32c3921d096~mv2.png",
@@ -3796,11 +3869,11 @@
 },
 "https://www.mistore.jp/shopping/event/ginza_e/sweets_collection_51": {
 "err": "The read operation timed out",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.mistore.jp/shopping/feature/foods_f3/salon_du_chocolat_f_1": {
 "err": "The read operation timed out",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.mitsui-museum.jp/exhibition/schedule.html": {
 "desc": "東京・日本橋にある美術館。国宝6点、重要文化財75点を含む、日本・東洋の美術工芸品約4,000点、切手類約13万点を所蔵。",
@@ -3830,13 +3903,13 @@
 "desc": "",
 "img": "",
 "site": "神奈川県立近代美術館 | The Museum of Mod",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.moma.pref.kanagawa.jp/exhibition/2026-matsumoto-yoko/": {
 "desc": "",
 "img": "",
 "site": "神奈川県立近代美術館 | The Museum of Mod",
-"tried": "2026-12-24"
+"tried": "2026-12-27"
 },
 "https://www.mori.art.museum/jp/exhibitions/marikomori/": {
 "desc": "「現代性」と「国際性」を理念に、現代アートの世界的動向を紹介する大型企画展や各種プログラムを開催。アジア太平洋地域を中心に世界の多様なアートを体験できる現代美術館です。",
@@ -3953,7 +4026,7 @@
 "desc": "",
 "img": "",
 "site": "横須賀市自然・人文博物館 |",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.nabe-gp.com/": {
 "desc": "「ふるさと鍋グランプリ®」は、全国各地の食材やご当地食文化を活かした“鍋”が一堂に集まる冬のグルメイベントです。地元の特産品や旬の食材をふんだんに使ったバラエティ豊かな鍋がずらりと並びます。会場では、来場者の皆さまの投票によってグランプリが決定！お気に入りの一杯にぜひ投票してください。家族や友人と、心も体も温まる“ふるさとの味めぐり”をお楽しみいただけます。地域の魅力再発見、美味しさ満載のふるさと鍋グランプリに、ぜひご来場ください！",
@@ -3971,13 +4044,13 @@
 "desc": "",
 "img": "",
 "site": "nact.jp",
-"tried": "2026-12-23"
+"tried": "2026-12-27"
 },
 "https://www.nagatoro.gr.jp/2026/11/%E9%95%B7%E7%80%9E%E3%80%80%E5%86%AC%E3%81%AE%E8%8A%B1%E7%89%A9%E8%AA%9E2027%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/": {
 "desc": "",
 "img": "",
 "site": "nagatoro.gr.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.nasu-hh.com/": {
 "desc": "",
@@ -3989,7 +4062,7 @@
 "desc": "",
 "img": "",
 "site": "一般社団法人 那須烏山市観光協会",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.nat.museum.ibk.ed.jp/eventpage/9822": {
 "desc": "ミュージアムパーク茨城県自然博物館は「過去に学び、現在を識り、未来を測る」を基本理念に掲げ、新しいタイプの博物館を目指した自然史系博物館です。",
@@ -4013,19 +4086,19 @@
 "desc": "",
 "img": "",
 "site": "nfaj.go.jp",
-"tried": "2026-12-24"
+"tried": "2026-12-27"
 },
 "https://www.nihonminkaen.jp/event/oshogatsu": {
 "desc": "",
 "img": "",
 "site": "nihonminkaen.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.niiharu.jp/event/4445/": {
 "desc": "",
 "img": "",
 "site": "niiharu.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.nikko-kankou.org/event/1368": {
 "desc": "奥日光湯元温泉の冬の一大イベント！日光自然ガイド協議会による冬のアクティビティ体験会と、奥日光湯元温泉旅館協同組合による冬のおもてなし企画を用意して、奥日光湯元温泉のお客様をお迎えします。冬の湯元温泉で、楽しくお得に遊びましょう♪奥日光湯元温泉旅館協同組合加盟のお宿にご宿泊の方には、お得な特典がございます。◆アウトドアデイズ 日光2027参加チケット（1枚2,000円）をご購入いただくと、下記体験プログラム7種の中からお好きなものを1種お選びいただけます。（体験1回分・用具使用料込み）＜奥日光湯元温泉旅館協同組合加盟宿にお泊りのお客様は、キャッシュバック特典付き！＞アウトドアデイズ参加チケット",
@@ -4067,7 +4140,7 @@
 "desc": "",
 "img": "",
 "site": "nikko-nsm.co.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.ninomiya.or.jp/information/setubun2027-copy.html": {
 "desc": "令和9年報徳二宮神社の節分祭（みんなの豆まき）",
@@ -4109,7 +4182,7 @@
 "desc": "",
 "img": "",
 "site": "成田市観光協会",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.odaiba-decks.com/event/detail/125": {
 "desc": "デックス東京ビーチのイベントキャンペーンがご覧いただけます。",
@@ -4247,13 +4320,13 @@
 "desc": "",
 "img": "",
 "site": "千葉県",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.pref.chiba.lg.jp/bunshin/press/2026/20261218shogatsu.html": {
 "desc": "",
 "img": "",
 "site": "千葉県",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.pref.chiba.lg.jp/shousupo/press/2026/sskesports2026.html": {
 "desc": "",
@@ -4261,11 +4334,17 @@
 "site": "千葉県",
 "tried": "2026-12-05"
 },
+"https://www.pref.gunma.jp/site/houdou/785759.html": {
+"desc": "歴史博物館 展示 博物館 群馬 写真 映像 絵葉書 昭和",
+"img": "",
+"site": "pref.gunma.jp",
+"tried": "2026-12-28"
+},
 "https://www.pref.saitama.lg.jp/a0508/library-info/hureai0811-7-2.html": {
 "desc": "",
 "img": "",
 "site": "埼玉県",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.pref.saitama.lg.jp/a0508/library-info/hureai0901-1.html": {
 "desc": "",
@@ -4277,31 +4356,31 @@
 "desc": "",
 "img": "",
 "site": "埼玉県",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.pref.saitama.lg.jp/a0508/library-info/hureai0901-3.html": {
 "desc": "",
 "img": "",
 "site": "埼玉県",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.pref.saitama.lg.jp/f2216/library-info/r0901kawahaku03.html": {
 "desc": "",
 "img": "",
 "site": "埼玉県",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.pref.saitama.lg.jp/f2216/library-info/r0901kawahaku04.html": {
 "desc": "",
 "img": "",
 "site": "埼玉県",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.pref.saitama.lg.jp/f2216/library-info/r0901kawahaku05.html": {
 "desc": "",
 "img": "",
 "site": "埼玉県",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.pref.saitama.lg.jp/f2216/library-info/r0902kawahaku01.html": {
 "desc": "",
@@ -4313,13 +4392,13 @@
 "desc": "",
 "img": "",
 "site": "埼玉県",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.pref.saitama.lg.jp/g2209/library-info/202701_syougatu.html": {
 "desc": "",
 "img": "",
 "site": "埼玉県",
-"tried": "2026-12-24"
+"tried": "2026-12-27"
 },
 "https://www.pref.saitama.lg.jp/g2213/library-info/20261024.html": {
 "desc": "",
@@ -4331,7 +4410,7 @@
 "desc": "",
 "img": "",
 "site": "栃木県",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.pref.tochigi.lg.jp/c10/kouhou/kouhou/202610-12artm-kikaku.html": {
 "desc": "",
@@ -4385,13 +4464,13 @@
 "desc": "",
 "img": "",
 "site": "princehotels.co.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.railway-museum.jp/news/pdf/20261206_3.pdf": {
 "desc": "",
 "img": "",
 "site": "railway-museum.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.railway-museum.jp/news/pdf/20261208_1.pdf": {
 "desc": "",
@@ -4415,13 +4494,13 @@
 "desc": "",
 "img": "",
 "site": "rinnoji.or.jp",
-"tried": "2026-12-24"
+"tried": "2026-12-27"
 },
 "https://www.rinnoji.or.jp/event/january/03.html": {
 "desc": "",
 "img": "",
 "site": "rinnoji.or.jp",
-"tried": "2026-12-24"
+"tried": "2026-12-27"
 },
 "https://www.rise.sc/eventnews/detail/index_cd-001500.html": {
 "desc": "本物の氷を張った、期間限定の屋外スケートリンク「二子玉川ライズ スケートガーデン」が今年も開催します！ 今年は、リンクのデザインをアートディレクター・グラフィックデザイナーの増子勇作氏が担当し、ツリーやイルミネーションと同じ、シャンパンゴールドカラーを基調とた...",
@@ -4475,7 +4554,7 @@
 "desc": "",
 "img": "",
 "site": "saitama-arena.co.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.samukawa-kankou.jp/news/%E5%AF%92%E5%B7%9D%E7%8D%85%E5%AD%90%E8%88%9E%E3%81%AE%E4%BC%9A%E3%80%8C%E6%96%B0%E6%98%A5%E7%8D%85%E5%AD%90%E8%88%9E%E7%94%BA%E5%86%85%E3%82%81%E3%81%90%E3%82%8A%E3%80%8D/": {
 "desc": "新しい年の「無病息災」「五穀豊穣」を願い、寒川獅子舞の会が町内8か所をめぐります。 寒川獅子舞の",
@@ -4505,7 +4584,7 @@
 "desc": "",
 "img": "",
 "site": "sankeien.or.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.sayamaski.jp/": {
 "desc": "西武球場前駅徒歩約3分。狭山スキー場は、雪山へ出かける前の足慣らしやシーズン前トレーニングにも最適な屋内型スキー場。天候に左右されず、スキー・スノーボードや雪遊びを快適に楽しめます。",
@@ -4536,8 +4615,10 @@
 "tried": "2026-12-11"
 },
 "https://www.senbonmatsu.com/strawberry/": {
-"err": "<urlopen error timed out>",
-"tried": "2026-12-24"
+"desc": "入場･駐車場無料！ 豊かな自然と歴史、こだわりの乳製品",
+"img": "https://www.senbonmatsu.com/assets/img/common/og_image.png",
+"site": "那須千本松牧場",
+"tried": "2026-12-27"
 },
 "https://www.senmaida.com/": {
 "desc": "",
@@ -4665,7 +4746,7 @@
 "desc": "",
 "img": "",
 "site": "takaotozan.co.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.takasaki.fm/hikari/": {
 "desc": "高崎光のページェント2026 - 群馬県高崎市の冬のイルミネーションイベント",
@@ -4675,11 +4756,11 @@
 },
 "https://www.takashimaya.co.jp/store/special/amour/": {
 "err": "The read operation timed out",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.takashimaya.co.jp/tamagawa/sc/feature/2026_christmas/index.html": {
 "err": "The read operation timed out",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.tamaplaza-terrace.com/event/detail/index_cd-002428.html": {
 "desc": "たまプラーザ テラスのステーションコートに、大きなクリスマスツリーが登場！ 館内各所ではイルミネーションが点灯します。 今年はたまプラーザ テラスと東急百貨店 たまプラーザ店が初めて共同でクリスマス装飾を実施。 赤と緑をメインにした華やかな飾り付けで、たまプラ...",
@@ -4797,13 +4878,13 @@
 "desc": "",
 "img": "",
 "site": "tochigi-kankou.or.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.tochigi-kankou.or.jp/news/20834": {
 "desc": "",
 "img": "",
 "site": "tochigi-kankou.or.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.tochigiji.or.jp/event/e15352/": {
 "err": "HTTP Error 401: Unauthorized",
@@ -4868,7 +4949,7 @@
 "desc": "",
 "img": "",
 "site": "tokyo-park.or.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.tokyo-park.or.jp/event_search/9_2_2.html": {
 "desc": "",
@@ -4886,25 +4967,25 @@
 "desc": "",
 "img": "",
 "site": "tokyo-park.or.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.tokyo-park.or.jp/park/mukojima-hyakkaen/news/2026/umematsuri.html": {
 "desc": "",
 "img": "",
 "site": "tokyo-park.or.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.tokyo-park.or.jp/park/oizumi-chuo/news/2026/park_info_12.html": {
 "desc": "",
 "img": "",
 "site": "tokyo-park.or.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.tokyo-park.or.jp/park/oyamadairi/news/2026/25.html": {
 "desc": "",
 "img": "",
 "site": "tokyo-park.or.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.tokyo-park.or.jp/park/rikugien/news/2026/rikugiengardens.html": {
 "desc": "",
@@ -4926,49 +5007,49 @@
 "desc": "",
 "img": "",
 "site": "tokyo-park.or.jp",
-"tried": "2026-12-24"
+"tried": "2026-12-27"
 },
 "https://www.tokyo-park.or.jp/special/shogatsu/hamarikyu.html": {
 "desc": "",
 "img": "",
 "site": "tokyo-park.or.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.tokyo-park.or.jp/special/shogatsu/iwasaki.html": {
 "desc": "",
 "img": "",
 "site": "tokyo-park.or.jp",
-"tried": "2026-12-24"
+"tried": "2026-12-27"
 },
 "https://www.tokyo-park.or.jp/special/shogatsu/jindai.html": {
 "desc": "",
 "img": "",
 "site": "tokyo-park.or.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.tokyo-park.or.jp/special/shogatsu/kiyosumi.html": {
 "desc": "",
 "img": "",
 "site": "tokyo-park.or.jp",
-"tried": "2026-12-24"
+"tried": "2026-12-27"
 },
 "https://www.tokyo-park.or.jp/special/shogatsu/koishikawa.html": {
 "desc": "",
 "img": "",
 "site": "tokyo-park.or.jp",
-"tried": "2026-12-24"
+"tried": "2026-12-27"
 },
 "https://www.tokyo-park.or.jp/special/shogatsu/sibarikyu.html": {
 "desc": "",
 "img": "",
 "site": "tokyo-park.or.jp",
-"tried": "2026-12-24"
+"tried": "2026-12-27"
 },
 "https://www.tokyo-park.or.jp/special/shogatsu/tonogayato.html": {
 "desc": "",
 "img": "",
 "site": "tokyo-park.or.jp",
-"tried": "2026-12-24"
+"tried": "2026-12-27"
 },
 "https://www.tokyo-skytree.jp/press/post/733/": {
 "desc": "東京スカイツリータウンでは、２０２６年１２月２６日（土）～２０２７年１月７日（木）の期間、様々なお正",
@@ -5050,7 +5131,7 @@
 "desc": "",
 "img": "",
 "site": "tokyotower.co.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.tokyowanferry.com/hatuhinode/": {
 "desc": "東京湾フェリーは、久里浜から金谷まで約40分の東京湾横断快適クルージングができます。",
@@ -5062,7 +5143,7 @@
 "desc": "",
 "img": "",
 "site": "tokyu-dept.co.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.tomioka-silk.jp/_event/detail/id=2314": {
 "desc": "富岡市のイベントや観光スポットの他、写真や動画でみる富岡の情報が満載。",
@@ -5098,7 +5179,7 @@
 "desc": "",
 "img": "",
 "site": "town.ibaraki-yachiyo.lg.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.town.kyonan.chiba.jp/soshiki/10/2452.html": {
 "desc": "【鋸南町・南房総の観光スポット】鋸南町・南房総の観光スポット・イベント、宿泊情報などをご紹介しています。",
@@ -5442,7 +5523,7 @@
 },
 "https://www.yaesu.tokyo-midtown.com/": {
 "err": "HTTP Error 503: Service Unavailable",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://www.yaesu.tokyo-midtown.com/special/xmas/": {
 "desc": "MIDTOWN YAESU CHRISTMAS 2026を開催！",
@@ -5543,6 +5624,12 @@
 "site": "yomiuriland.com",
 "tried": "2026-12-05"
 },
+"https://www.yomiuriland.com/sp/2026/pokemon-yomiuriland/": {
+"desc": "ポケットモンスターとよみうりランド&HANA・BIYORIがコラボレーション！楽しいイベント盛りだくさん！2026年12月28日～2027年2月27日！詳細はコチラ！",
+"img": "https://www.yomiuriland.com/sp/2026/pokemon-yomiuriland/assets/images/ogp.jpg",
+"site": "カントー地方のポケモン大集合！ in よみうりランド&HAN",
+"tried": "2026-12-28"
+},
 "https://www.yugawara.or.jp/event/2725/": {
 "desc": "2027/2/3（水）五所神社 節分祭 鬼は外！ 福は内！迎春の厄払い行事「節分」",
 "img": "",
@@ -5640,7 +5727,7 @@
 "desc": "",
 "img": "",
 "site": "yunishigawa-mizunosato.jp",
-"tried": "2026-12-25"
+"tried": "2026-12-28"
 },
 "https://yuttari-saitama.pref.saitama.lg.jp/": {
 "desc": "埼玉県には、個性豊かな日帰り温泉や注目のサウナ施設がたくさん！温泉やサウナ、観光名所や美味しい地元グルメを巡る日帰り旅へ出かけてみませんか？",
