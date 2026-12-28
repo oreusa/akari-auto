@@ -21842,41 +21842,6 @@
       }
     ]
   },
-  "玉原高原スノーシューハイク": {
-    "v": 2,
-    "t": "2026-12-24",
-    "ll": [
-      36.77831,
-      139.07299
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "森のペンション つつみ・すくえあ",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D147467",
-        "km": 0.2,
-        "r": 5.0,
-        "rc": 12,
-        "min": 11000
-      },
-      {
-        "n": "ペンション ハートレストクラブ 1959",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D2461",
-        "km": 0.4,
-        "r": 4.95,
-        "rc": 225,
-        "min": 11000
-      },
-      {
-        "n": "It’s Tea-time!",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D165845",
-        "km": 0.3,
-        "r": 4.94,
-        "rc": 182,
-        "min": 9000
-      }
-    ]
-  },
   "第48回せたがや梅まつり": {
     "v": 2,
     "t": "2026-12-24",
@@ -24131,6 +24096,33 @@
         "r": 4.53,
         "rc": 232,
         "min": 17020
+      }
+    ]
+  },
+  "冬の特別収蔵品展「歴博に眠る写真・映像・絵はがき」": {
+    "v": 2,
+    "t": "2026-12-28",
+    "ll": [
+      36.2991,
+      139.07823
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ホテルルートインコート藤岡",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D13449",
+        "km": 1.9,
+        "r": 4.07,
+        "rc": 623,
+        "min": 6000
+      },
+      {
+        "n": "グランマーチBase高崎",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D199308",
+        "km": 2.6,
+        "r": 4.03,
+        "rc": 59,
+        "min": 4000
       }
     ]
   }
