@@ -9640,6 +9640,56 @@
       "note": "豊島区ほか｜パルコの冬の大セール。店ごとにちがうジョジョの絵のポスターと大きな熊手。渋谷は1/3、錦糸町は1/4から",
       "url": "https://prtimes.jp/main/html/rd/p/000004210.000003639.html",
       "checked": "2026-12-28"
+    },
+    {
+      "title": "劇場版『薬屋のひとりごと 亡妃の秘宝』カフェ 池袋",
+      "pref": "東京",
+      "place": "BOX cafe&space グランドスケープ池袋店 東京都豊島区東池袋1-30-3 地下1階",
+      "when": "12/11〜1/17",
+      "start": "2026-12-11",
+      "ends": "2027-01-17T21:15",
+      "free": false,
+      "note": "豊島区｜包子とスープのプレートや杏仁のデザート。予約660円。12/30〜1/3休み",
+      "url": "https://kusuriya-hihocafe.ltr-online.com/lp/kusuriya-hihocafe-s006",
+      "checked": "2026-12-29",
+      "opennote": "12/30〜1/3休み"
+    },
+    {
+      "title": "ハイキュー!! ボールと一緒カフェ 原宿",
+      "pref": "東京",
+      "place": "BOX cafe&space キュープラザ原宿店 東京都渋谷区神宮前6-28-6 3階",
+      "when": "12/24〜2/7",
+      "start": "2026-12-24",
+      "ends": "2027-02-07T21:15",
+      "free": false,
+      "note": "渋谷区｜日向や影山など6人のプレートがならぶカフェ。予約880円（うち550円は食事券）。12/30〜1/3休み",
+      "url": "https://haikyu-ball.ltr-online.com/lp/haikyu-ball-s004",
+      "checked": "2026-12-29",
+      "opennote": "12/30〜1/3休み"
+    },
+    {
+      "title": "「進撃の巨人」POP UP STORE in 池袋ロフト",
+      "pref": "東京",
+      "place": "池袋ロフト11階 東京都豊島区南池袋1-28-1",
+      "when": "1/8〜1/24",
+      "start": "2027-01-08",
+      "ends": "2027-01-24T18:00",
+      "free": true,
+      "note": "豊島区｜「進撃の巨人」のグッズの店。2,000円買うごとにポストカード1枚。日曜・祝日は20:00まで",
+      "url": "https://event.amnibus.com/shingeki-loft-vol3/",
+      "checked": "2026-12-29"
+    },
+    {
+      "title": "リラックマ×鬼滅の刃 POP UP SHOP 有楽町マルイ",
+      "pref": "東京",
+      "place": "有楽町マルイ8階 東京都千代田区有楽町2-7-1",
+      "when": "1/9〜1/24",
+      "start": "2027-01-09",
+      "ends": "2027-01-24T19:00",
+      "free": false,
+      "note": "千代田区｜リラックマと「鬼滅の刃」のグッズの店。1/9〜11と、1/12からの昼すぎまでは事前の申し込みがいる",
+      "url": "https://rilakkuma-anime.com/rilakkuma-kimetsu/",
+      "checked": "2026-12-29"
     }
   ]
 }
