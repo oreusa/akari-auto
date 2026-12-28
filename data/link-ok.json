@@ -301,6 +301,13 @@
   "sec": 0.8,
   "why": ""
  },
+ "https://event.amnibus.com/shingeki-loft-vol3/": {
+  "at": "2026-12-29",
+  "mita": "2026-12-29",
+  "ok": true,
+  "sec": 0.6,
+  "why": ""
+ },
  "https://event.bandainamco-am.co.jp/cx/mgev-seedworld/": {
   "at": "2026-12-28",
   "mita": "2026-12-28",
@@ -485,6 +492,13 @@
   "at": "2026-12-24",
   "ok": true,
   "sec": 0.8,
+  "why": ""
+ },
+ "https://haikyu-ball.ltr-online.com/lp/haikyu-ball-s004": {
+  "at": "2026-12-29",
+  "mita": "2026-12-29",
+  "ok": true,
+  "sec": 0.7,
   "why": ""
  },
  "https://harunavi.jp/ilumi": {
@@ -2545,7 +2559,7 @@
  "https://kanko-shiki.com/archives/5214": {
   "at": "2026-12-29",
   "ok": false,
-  "sec": 15.4,
+  "sec": 15.5,
   "why": "<urlopen error timed out>"
  },
  "https://kashimajingu.jp/event/%e5%b9%b4%e9%96%93%e3%81%ae%e7%a5%ad%e5%85%b8%e3%83%bb%e8%a1%8c%e4%ba%8b/": {
@@ -2665,6 +2679,13 @@
   "at": "2026-12-27",
   "ok": true,
   "sec": 0.8,
+  "why": ""
+ },
+ "https://kusuriya-hihocafe.ltr-online.com/lp/kusuriya-hihocafe-s006": {
+  "at": "2026-12-29",
+  "mita": "2026-12-29",
+  "ok": true,
+  "sec": 0.9,
   "why": ""
  },
  "https://kuzaidan.or.jp/province/event/mamemaki2027/": {
@@ -3271,6 +3292,13 @@
   "ok": true,
   "sec": 1.0,
   "why": ""
+ },
+ "https://rilakkuma-anime.com/rilakkuma-kimetsu/": {
+  "at": "2026-12-29",
+  "mita": "2026-12-29",
+  "ok": true,
+  "sec": 0.1,
+  "why": "403"
  },
  "https://saitama-greenerytrust.com/event/2572": {
   "at": "2026-12-27",
