@@ -229,8 +229,9 @@ def texts(x, n_slot, mmdd):
         th.append(f"時間は{tm}です。")
     th.append(q)
     src_name = x["n"]
-    x_thread = [f"{src_name}のお知らせです（{mmdd[:2].lstrip('0')}/{mmdd[2:].lstrip('0')}時点）\n{x['u']}\n\n場所・日にち・時間は：{SITE}{slug(x)}?f=x-sokuhou-{mmdd}s{n_slot}"]
-    th_thread = [f"{src_name}のお知らせです（{mmdd[:2].lstrip('0')}/{mmdd[2:].lstrip('0')}時点）\n{x['u']}\n\n場所と時間は\n{SITE}{slug(x)}?f=th-dekiru-{mmdd}s{n_slot}"]
+    # 12/28 公式のURLは予約の時（book.py の hp_saki）に外れるのに、予定表には残り、同じ発表の別の店を続けて出すと点検が「同じページ」で止まった → 出る文と同じ形で書く。元は moto に残す
+    x_thread = [f"{src_name}の発表から（{mmdd[:2].lstrip('0')}/{mmdd[2:].lstrip('0')}時点）\n場所・日にち・時間は：{SITE}{slug(x)}?f=x-sokuhou-{mmdd}s{n_slot}"]
+    th_thread = [f"{src_name}の発表から（{mmdd[:2].lstrip('0')}/{mmdd[2:].lstrip('0')}時点）\n場所と時間は\n{SITE}{slug(x)}?f=th-dekiru-{mmdd}s{n_slot}"]
     return "\n".join(xl), x_thread, "\n".join(th), th_thread
 
 
@@ -284,7 +285,7 @@ def main(argv):
     a, _, b = nm.partition(" ")
     head = (a + "<br><em>" + b + "</em>") if b and len(a) <= 16 else nm
     posts.append({"slot": hhmm(t), "topic": x["p"], "place": "-", "series": "開店速報", "name": nm, "start": x["d"],
-                  "card_head": head, "x": [x_text] + x_thread, "threads": [th_text] + th_thread})
+                  "card_head": head, "moto": x["u"], "x": [x_text] + x_thread, "threads": [th_text] + th_thread})
     posts.sort(key=lambda r: r.get("slot") or "")
     with open(p, "w", encoding="utf-8") as f:
         json.dump(doc, f, ensure_ascii=False, indent=1)
