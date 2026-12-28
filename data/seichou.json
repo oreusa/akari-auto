@@ -1,8 +1,8 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "now": {
-  "views": 2890,
-  "come": 644,
+  "views": 2882,
+  "come": 655,
   "post": 0,
   "ask": 1,
   "cost": 0,
@@ -13,23 +13,23 @@
   "ue": 2
  },
  "prev": {
-  "views": 2279,
-  "come": 587,
+  "views": 2394,
+  "come": 576,
   "post": 0,
-  "ask": 11,
+  "ask": 9,
   "cost": 0,
-  "open": 46,
+  "open": 44,
   "sent": 0,
   "buy": 0,
   "days": 7,
   "ue": 0
  },
  "kino": {
-  "day": "2026-12-27",
-  "views": 370,
-  "come": 54,
+  "day": "2026-12-28",
+  "views": 349,
+  "come": 63,
   "post": 0,
-  "ask": 1,
+  "ask": 0,
   "open": 0,
   "sent": 0,
   "buy": 0,
@@ -37,12 +37,12 @@
  },
  "slots": [
   {
-   "name": "th-iedo-1222a",
+   "name": "x-sokuhou-1223s2",
    "n": 23
   },
   {
-   "name": "x-sokuhou-1223s2",
-   "n": 23
+   "name": "th-iedo-1222a",
+   "n": 22
   },
   {
    "name": "x-sokuhou-1223s1",
