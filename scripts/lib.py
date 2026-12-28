@@ -351,6 +351,10 @@ RAKUTEN_TRIP = ""
 _RK = {"t0": 0.0, "fail": 0}
 
 
+# 楽天では「販売中」でも、商品名で「年内完売・1月1日初売り」と断っている物がある（12/28 買いまわりの2番目に出ていた）
+_IMA_KAENAI = re.compile(r"年内(?:分|の分)?(?:は|の販売は)?(?:完売|終了)|完売(?:しました|中)|売り切れ(?:中|ました|ています)|\d{1,2}月\d{1,2}日[^\s】]{0,8}(?:初売り|販売開始|販売再開)")
+
+
 def _rakuten_search(params):
     global RAKUTEN_TRIP
     if RAKUTEN_TRIP:
@@ -387,7 +391,10 @@ def _rakuten_search(params):
     if status != 200:
         return None, f"楽天API {status}: {txt[:150]}"
     items = json.loads(txt).get("Items") or []
-    return [it.get("Item", it) for it in items], ""
+    items = [it.get("Item", it) for it in items]
+    if params.get("availability") == 1:
+        items = [it for it in items if not _IMA_KAENAI.search(it.get("itemName") or "")]
+    return items, ""
 
 
 def _plain_url(it):
