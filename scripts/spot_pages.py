@@ -7,6 +7,7 @@ import os, re, json, html, hashlib, glob, datetime, urllib.parse, sys
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 S = os.path.join(R, "site")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import sakuhin
 import kyukan as KY  # 11/24 休館日（関西と同じ決まり）
 import spot_map  # 11/4 場所の地図（LIFE NOTE の地図と同じ絵）
 BASE = os.environ.get("LIFE_BASE") or "https://usagi-life-notes.pages.dev"
@@ -556,6 +557,7 @@ for sp in spots:
         ads = True
         li = "".join(f'<li><a href="{e(h["u"])}" target="_blank" rel="noopener sponsored">{e(h["n"])}<span>{"すぐそば" if h.get("km", 1) < 0.1 else str(h.get("km")) + "km"}{"・★" + str(h["r"]) if h.get("r") else ""}{"・" + format(int(h["min"]), ",") + "円〜" if h.get("min") else ""}</span></a></li>' for h in Y[sp["key"]][:3])
         yh = f'<h2>近くの宿</h2><p class="cap">楽天トラベルの評価の高い宿を、ここからの近さで選びました（PR）</p><ul class="yl">{li}</ul>'
+    sh = sakuhin.dan(nm)  # 12/28 人気の作品の催しは、作品の漫画などを楽天でさがす広告リンクを1つ
     near = [o for o in spots if o is not sp and o["pref"] == p][:6]
     lbl = sp["place"].split(" ")[0] if sp["place"] else nm
     lbl = lbl if len(lbl) < 16 else nm
@@ -602,10 +604,10 @@ for sp in spots:
     page = head(title, desc, canon, {"@context": "https://schema.org", "@graph": graph}, pc)
     page += f"""<div class="head"><img src="/logo-s.png" width="60" height="60" alt="LIFE NOTE のロゴ"><div class="en">{SLUG[p].upper()} ─ ODEKAKE</div>
 <h1>{e(nm)}<span>{"" if re.search(r'20[23]\d', nm) else yr + " "}日程・場所</span></h1><p class="sub">{e(where)}</p><div class="upd">{UPD} 確認</div></div>
-<div class="big">{big}</div>{mapd}<p class="lead">{e(lead)}</p><div class="act">{act}</div>{ih}{xs}{yh}{xs2}
+<div class="big">{big}</div>{mapd}<p class="lead">{e(lead)}</p><div class="act">{act}</div>{ih}{xs}{sh}{yh}{xs2}
 <h2>{e(p)}のほかのおでかけ</h2>{"".join(card(o) for o in near)}{nx1(_city, mk)}{prefnav(p)}
 <a class="back" href="/odekake-{SLUG[p]}">{e(p)}おでかけリストへ</a><a class="back" href="/odekake" style="margin-top:14px">関東おでかけリストへ</a>
-<div class="note">日程や料金は変わることがあります。出かける前に、必ず公式ページで確かめてください。{"<br>「近くの宿」のリンクは広告です。" if ads else ""}</div>
+<div class="note">日程や料金は変わることがあります。出かける前に、必ず公式ページで確かめてください。{"<br>「近くの宿」のリンクは広告です。" if ads else ""}{"<br>「楽天市場」のリンクは広告です。" if sh else ""}</div>
 <div class="ft">LIFE NOTE ─ 関東おでかけリスト</div></div></body></html>
 """
     open(os.path.join(S, "o", sp["id"] + ".html"), "w", encoding="utf-8").write(page)

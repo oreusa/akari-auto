@@ -4,7 +4,7 @@
 #   ・この7日の schedule/*.json に同じ店名が無い・まだ機械で出していない（state/sokuhou_auto.json）
 # を1本だけ選び、きょうの schedule/D.json の posts に「開店速報」として足す（絵は card_head から photo_auto.py が作る）（文は kansai.json の公式の事実だけで組む）。
 # 1時間に1本・1日6本（12/14 から3→6）・07:30〜21:30・ほかの X と Threads の枠の前後20分はあける（dasu.md ②）。
-# 選ぶ順：知られた名前の店（YUMEI）→ 大きな施設・駅 → 開店が近い順。知られた名前でない店は1日1本まで（12/27）。
+# 選ぶ順：知られた名前の店（YUMEI）→ 大きな施設・駅 → 開店が近い順。知られた名前でない店は出さない（12/28。X の見られた数の真ん中が 28 で、1日1本でも全体を下げていた）。
 # 絵は card_head から photo_auto.py が作る。
 # 使い方：python3 tools/book/sokuhou_auto.py [--need] [--dry] [--now 2026-12-13T10:00]
 import hashlib, json, os, re, sys
@@ -33,7 +33,8 @@ YUMEI = re.compile(r"ちいかわ|サンリオ|ポケモン|ガシャポン|ジ�
                    r"マクドナルド|ケンタッキー|バーガーキング|ウェンディーズ|モスバーガー|サブウェイ|スターバックス|スタバ|タリーズ|コメダ|ドトール|ゴンチャ|ミスタードーナツ|クリスピー|サーティワン|シャトレーゼ|成城石井|久世福|"
                    r"松屋|すき家|吉野家|丸亀製麺|はなまる|餃子の王将|サイゼリヤ|ガスト|びっくりドンキー|鳥貴族|スシロー|くら寿司|はま寿司|杉玉|麺屋武蔵|一蘭|一風堂|魁力屋|しんぱち食堂|いきなりステーキ|ペッパーランチ|資さんうどん|かっぱ寿司|眼鏡市場|東横INN|"
                    r"ユニクロ|GU |ジーユー|無印良品|ニトリ|しまむら|西松屋|ダイソー|セリア|スリーコインズ|3COINS|ドン・?キホーテ|ロフト|ハンズ|コストコ|イケア|IKEA|ワークマン|OWNDAYS|Zoff|JINS|"
-                   r"ロピア|オーケー|ヤマダストアー|業務スーパー|まいばすけっと|トライアル|ライフ |万代|ベルク|ヤオコー|カルディ|セカンドストリート|ハードオフ|ブックオフ|ココトク|タイトー|ラウンドワン")
+                   r"ロピア|オーケー|ヤマダストアー|業務スーパー|まいばすけっと|トライアル|ライフ |万代|ベルク|ヤオコー|カルディ|セカンドストリート|ハードオフ|ブックオフ|ココトク|タイトー|ラウンドワン|"
+                   r"ジョジョ|コナン|鬼滅|呪術廻戦|ワンピース|ONE PIECE|H&M|ZARA|ナイキ|NIKE|アディダス|ゴディバ|リンツ|ブルーボトル|ネクステージ|ヨドバシ|ビックカメラ|ヤマダデンキ|ケーズデンキ|イトーヨーカドー|西友|カインズ|コーナン|chocoZAP")
 STATE = os.path.join(R, "state", "sokuhou_auto.json")
 
 
@@ -113,8 +114,6 @@ def pick(now, posts, sent):
     seen = recent_names(today)
     seen_today = recent_names(today, 1)
     cands = []
-    # きょう機械で出した、知られた名前ではない店の数
-    hosoi = sum(1 for v in sent.values() if isinstance(v, dict) and v.get("day") == today.strftime("%Y-%m-%d") and not YUMEI.search((v.get("n") or "") + " "))
     for x in items:
         if x.get("k") != "open" or not x.get("n") or not x.get("u") or not x.get("d") or x.get("fuzzy"):
             continue
@@ -168,7 +167,7 @@ def pick(now, posts, sent):
         # 強さ：3＝知られた名前で大きな施設・2＝知られた名前・1＝大きな施設か駅の店・0＝どちらでもない
         big = 1 if BIG.search(x["n"] + (x.get("pl") or "")) else 0
         yumei = 1 if YUMEI.search(x["n"] + " ") else 0
-        if not yumei and hosoi >= 1:
+        if not yumei:
             continue
         cands.append((-(2 * yumei + big), (dd - today).days, x["n"], x))
     cands.sort(key=lambda c: c[:3])
