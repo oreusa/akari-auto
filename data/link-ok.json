@@ -236,7 +236,7 @@
   "at": "2026-12-28",
   "mita": "2026-12-28",
   "ok": true,
-  "sec": 0.9,
+  "sec": 0.8,
   "why": ""
  },
  "https://cinnamorollpark.sanrio.co.jp/": {
@@ -286,6 +286,20 @@
   "at": "2026-12-27",
   "ok": true,
   "sec": 0.9,
+  "why": ""
+ },
+ "https://event.amnibus.com/heroaca-yomiuriland/": {
+  "at": "2026-12-28",
+  "mita": "2026-12-28",
+  "ok": true,
+  "sec": 0.6,
+  "why": ""
+ },
+ "https://event.bandainamco-am.co.jp/cx/mgev-seedworld/": {
+  "at": "2026-12-28",
+  "mita": "2026-12-28",
+  "ok": true,
+  "sec": 0.7,
   "why": ""
  },
  "https://event.gardenplace.jp/special/2026baccarat/": {
@@ -2401,7 +2415,7 @@
   "at": "2026-12-28",
   "mita": "2026-12-28",
   "ok": true,
-  "sec": 0.7,
+  "sec": 0.6,
   "why": ""
  },
  "https://hibiya.co.jp/news/post20261126-2/": {
@@ -3179,11 +3193,25 @@
   "sec": 0.3,
   "why": ""
  },
+ "https://prtimes.jp/main/html/rd/p/000004191.000003639.html": {
+  "at": "2026-12-28",
+  "mita": "2026-12-28",
+  "ok": true,
+  "sec": 0.4,
+  "why": ""
+ },
+ "https://prtimes.jp/main/html/rd/p/000004210.000003639.html": {
+  "at": "2026-12-28",
+  "mita": "2026-12-28",
+  "ok": true,
+  "sec": 0.4,
+  "why": ""
+ },
  "https://rakuspa.com/kimetsunoyaiba5/": {
   "at": "2026-12-28",
   "mita": "2026-12-28",
   "ok": true,
-  "sec": 0.8,
+  "sec": 1.1,
   "why": ""
  },
  "https://realdgame.jp/s/christmas2026/": {
@@ -3350,6 +3378,13 @@
   "sec": 6.0,
   "why": ""
  },
+ "https://store.hakabanogarou.jp/view/category/ct441": {
+  "at": "2026-12-28",
+  "mita": "2026-12-28",
+  "ok": true,
+  "sec": 1.4,
+  "why": ""
+ },
  "https://sunshinecity.jp/event/": {
   "at": "2026-12-27",
   "ok": true,
@@ -3385,7 +3420,7 @@
   "at": "2026-12-28",
   "mita": "2026-12-28",
   "ok": true,
-  "sec": 1.2,
+  "sec": 0.9,
   "why": ""
  },
  "https://tachikawaillumination.com": {
@@ -6546,6 +6581,13 @@
   "at": "2026-12-20",
   "ok": true,
   "sec": 0.9,
+  "why": ""
+ },
+ "https://www.yomiuriland.com/sp/2026/pokemon-yomiuriland/": {
+  "at": "2026-12-28",
+  "mita": "2026-12-28",
+  "ok": true,
+  "sec": 0.6,
   "why": ""
  },
  "https://www.yugawara.or.jp/event/2725/": {
