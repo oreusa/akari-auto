@@ -9,7 +9,8 @@
   "open": 0,
   "sent": 0,
   "buy": 0,
-  "days": 7
+  "days": 7,
+  "ue": 2
  },
  "prev": {
   "views": 2279,
@@ -20,7 +21,8 @@
   "open": 46,
   "sent": 0,
   "buy": 0,
-  "days": 7
+  "days": 7,
+  "ue": 0
  },
  "kino": {
   "day": "2026-12-27",
@@ -30,7 +32,8 @@
   "ask": 1,
   "open": 0,
   "sent": 0,
-  "buy": 0
+  "buy": 0,
+  "ue": 0
  },
  "slots": [
   {
