@@ -682,6 +682,7 @@ def official_quote(x):
     if ANNAI.search(d[:160]):
         return ""
     d = re.sub(r"^.{0,80}?のプレスリリース[（(][^）)]{0,40}[）)]\s*", "", d)
+    d = re.sub(r"【([^】]{0,40})】(?=[にのをがはでへ](?:[^ぁ-ん]|好|コンセプト))", r"\1", d)  # 12/28 「【中野坂上駅徒歩3分】の好立地！」はかっこごと消すと「の好立地」から始まる
     d = re.sub(r"【[^】]{0,40}】|\[[^\]]{0,40}\]|<[^>]{0,40}>", " ", d)
     d = re.sub(r"\s+", " ", d).strip(" ・/／|｜")
     if len(d) < 15:
@@ -868,6 +869,7 @@ def store_page(x, shell, near, nb=None):
     PF = {"東京": "東京都"}.get(x["p"], x["p"] + "県")
     pl2 = pl2[len(PF):] if pl2.startswith(PF) else pl2
     city = (re.match(r"(.{1,6}?[市区町村])", pl2) or [None, ""])[1] if pl2 else ""
+    if not city: city = (re.match(r"([^\s・駅]{1,6}[市区町村])(?=[\s・])", pl) or [None, ""])[1]  # 12/28 「中野区 中野坂上駅から…」は駅の案内といっしょに区まで消えて「東京都で」だけになっていた
     area = city if city.startswith(x["p"]) else PF + city
     q = urllib.parse.quote(re.sub(r"（.*?）|「|」", " ", x["n"]) + " " + (pl2 or x["p"]))
     # 12/17 夜【夜 HP見た】地図の行き先が違う店（OWNDAYS 下北沢＝閉店した旧店・Anker＝八重洲のミッドタウン・三軒茶屋＝駅の案内が混入）→ 番地まで分かる店は「住所（建物）＋店名」で、駅の案内・階・かっこは外す
