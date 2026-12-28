@@ -9566,6 +9566,55 @@
       "note": "関東の15の店｜6種類のコラボ風呂を期間ごとに。限定タオル・コラボメニューも。入館料は店ごと",
       "url": "https://rakuspa.com/kimetsunoyaiba5/",
       "checked": "2026-12-28"
+    },
+    {
+      "title": "カントー地方のポケモン大集合！inよみうりランド＆HANA・BIYORI",
+      "pref": "東京",
+      "place": "よみうりランド 東京都稲城市矢野口4015-1",
+      "when": "12/28〜2/27",
+      "start": "2026-12-28",
+      "ends": "2027-02-27T21:00",
+      "free": false,
+      "note": "稲城市｜151匹のパネルをめぐるキーワードラリーとポケモンの噴水ショー。入園料 大人1,800円",
+      "url": "https://www.yomiuriland.com/sp/2026/pokemon-yomiuriland/",
+      "checked": "2026-12-28"
+    },
+    {
+      "title": "アニメ『僕のヒーローアカデミア』 in よみうりランド",
+      "pref": "東京",
+      "place": "よみうりランド 東京都稲城市矢野口4015-1",
+      "when": "1/8〜2/28",
+      "start": "2027-01-08",
+      "ends": "2027-02-28T20:00",
+      "free": false,
+      "note": "稲城市｜アニメ10周年のコラボ。限定グッズと特典つきのワンデーパス。コラボ券 大人5,700円（前売りだけ）",
+      "url": "https://event.amnibus.com/heroaca-yomiuriland/",
+      "checked": "2026-12-28"
+    },
+    {
+      "title": "機動戦士ガンダムSEED WORLD（横浜）",
+      "pref": "神奈川",
+      "place": "バンダイナムコ Cross Store 横浜 横浜ワールドポーターズ2階 神奈川県横浜市中区新港2-2-1",
+      "when": "1/15〜3/7",
+      "start": "2027-01-15",
+      "ends": "2027-03-07T21:00",
+      "free": false,
+      "note": "横浜市中区｜キラやアスランと話せる体験や、必ず景品がもらえるミニゲーム。体験1回1,200円",
+      "url": "https://event.bandainamco-am.co.jp/cx/mgev-seedworld/",
+      "checked": "2026-12-28"
+    },
+    {
+      "title": "シティーハンター POP UP STORE -Midnight Rendezvous- in 新宿",
+      "pref": "東京",
+      "place": "ハンズ新宿店5階 東京都渋谷区千駄ヶ谷5-24-2",
+      "when": "12/28〜1/12",
+      "start": "2026-12-28",
+      "ends": "2027-01-12T21:00",
+      "free": true,
+      "note": "渋谷区｜「夜の新宿」がテーマのグッズの店。作品の舞台の新宿で開催。10:00〜21:00、1/1・1/2休み",
+      "url": "https://store.hakabanogarou.jp/view/category/ct441",
+      "checked": "2026-12-28",
+      "opennote": "1/1・1/2休館"
     }
   ]
 }
