@@ -1,6 +1,6 @@
-# HPの在庫（12/29 00:45 機械が数えた）
+# HPの在庫（12/29 09:18 機械が数えた）
 
-判定：× 新しい施設（もうすぐ・できた）が関東であと18件、開けないリンク11件
+判定：× 新しい施設（もうすぐ・できた）が関東であと18件、開けないリンク9件
 
 集め係・夜の回は、×の欄から埋める。数は投稿した物とHPだけの物を合わせた、今HPに並んでいる数。
 
@@ -8,7 +8,7 @@
 
 | 都県 | 開催中 | これから | 最低限（上限なし） |
 |---|---|---|---|
-| 東京 | 88 ○ | 109 ○ | 開催中25以上・これから10以上 |
+| 東京 | 90 ○ | 111 ○ | 開催中25以上・これから10以上 |
 | 神奈川 | 39 ○ | 113 ○ | 開催中12以上・これから5以上 |
 | 埼玉 | 27 ○ | 53 ○ | 開催中12以上・これから5以上 |
 | 千葉 | 21 ○ | 77 ○ | 開催中12以上・これから5以上 |
@@ -42,8 +42,6 @@
 - Crystal Garden 2026-2027（アイガーデンエア）：https://edmont.metropolitan.jp/topics/Crystalgarden2026-2027.html（URLError）
 - 志木駅東口駅前イルミネーション：https://kanko-shiki.com/archives/5214（URLError）
 - おひなさまと浮世絵の源氏絵：https://www.seikado.or.jp/exhibition/schedule/（URLError）
-- 動物のあしあとをつくろう：https://www.nat.museum.ibk.ed.jp/eventpage/9822（TimeoutError）
-- のぞいてみよう 宇宙ロケット！（旧題「くらやみで光る星空ロケット」）：https://www.nat.museum.ibk.ed.jp/eventpage/9825（TimeoutError）
 - 銀座スイーツコレクション 2027：https://www.mistore.jp/shopping/event/ginza_e/sweets_collection_51（TimeoutError）
 - サロン・デュ・ショコラ 2027 東京会場：https://www.mistore.jp/shopping/feature/foods_f3/salon_du_chocolat_f_1（TimeoutError）
 - 都立中央図書館の謎解き：https://www.library.metro.tokyo.lg.jp/guide/event/various/7669_20261111.html（TimeoutError）
