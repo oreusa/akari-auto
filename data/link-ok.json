@@ -2559,7 +2559,7 @@
  "https://kanko-shiki.com/archives/5214": {
   "at": "2026-12-29",
   "ok": false,
-  "sec": 15.5,
+  "sec": 15.4,
   "why": "<urlopen error timed out>"
  },
  "https://kashimajingu.jp/event/%e5%b9%b4%e9%96%93%e3%81%ae%e7%a5%ad%e5%85%b8%e3%83%bb%e8%a1%8c%e4%ba%8b/": {
@@ -2743,6 +2743,13 @@
   "at": "2026-12-17",
   "ok": true,
   "sec": 2.3,
+  "why": ""
+ },
+ "https://marimocraft.co.jp/event/bsd0108/": {
+  "at": "2026-12-29",
+  "mita": "2026-12-29",
+  "ok": true,
+  "sec": 1.8,
   "why": ""
  },
  "https://maruchiba.jp/event/detail_10836.html": {
@@ -2959,6 +2966,13 @@
   "mita": "2026-12-29",
   "ok": true,
   "sec": 0.5,
+  "why": ""
+ },
+ "https://matsuiyuseigengaten.anicarm.com/": {
+  "at": "2026-12-29",
+  "mita": "2026-12-29",
+  "ok": true,
+  "sec": 1.0,
   "why": ""
  },
  "https://megurogajoen.co.jp/exhibition2026": {
@@ -3418,6 +3432,13 @@
   "at": "2026-12-26",
   "ok": true,
   "sec": 1.1,
+  "why": ""
+ },
+ "https://sirotan-nonbiri-fuwafuwa.com/": {
+  "at": "2026-12-29",
+  "mita": "2026-12-29",
+  "ok": true,
+  "sec": 1.0,
   "why": ""
  },
  "https://snoopymuseum.tokyo/s/smt/news/detail/10350": {
@@ -5456,6 +5477,13 @@
   "sec": 0.8,
   "why": ""
  },
+ "https://www.nact.jp/exhibition_special/2026/shojomanga/": {
+  "at": "2026-12-29",
+  "mita": "2026-12-29",
+  "ok": true,
+  "sec": 1.4,
+  "why": ""
+ },
  "https://www.nagatoro.gr.jp/2026/11/%E9%95%B7%E7%80%9E%E3%80%80%E5%86%AC%E3%81%AE%E8%8A%B1%E7%89%A9%E8%AA%9E2027%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/": {
   "at": "2026-12-26",
   "ok": true,
@@ -5656,6 +5684,20 @@
   "at": "2026-12-27",
   "ok": true,
   "sec": 0.8,
+  "why": ""
+ },
+ "https://www.philter.co.jp/pani/kusuriya_3rd/": {
+  "at": "2026-12-29",
+  "mita": "2026-12-29",
+  "ok": true,
+  "sec": 0.7,
+  "why": ""
+ },
+ "https://www.philter.co.jp/pani/tougenanki2/": {
+  "at": "2026-12-29",
+  "mita": "2026-12-29",
+  "ok": true,
+  "sec": 0.7,
   "why": ""
  },
  "https://www.polamuseum.or.jp/sp/the-new-vision/": {
