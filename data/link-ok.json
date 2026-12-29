@@ -277,10 +277,10 @@
  },
  "https://edmont.metropolitan.jp/topics/Crystalgarden2026-2027.html": {
   "at": "2026-12-29",
-  "mita": "2026-12-25",
-  "ok": false,
-  "sec": 15.2,
-  "why": "<urlopen error timed out>"
+  "mita": "2026-12-29",
+  "ok": true,
+  "sec": 0.8,
+  "why": ""
  },
  "https://edotokyo-dentogeinosai.jp/program/hananooedonodentogeinosai2027/": {
   "at": "2026-12-27",
@@ -5404,6 +5404,13 @@
   "at": "2026-12-27",
   "ok": true,
   "sec": 1.3,
+  "why": ""
+ },
+ "https://www.mr-motegi.jp/fee_m/family-plan/family.html": {
+  "at": "2026-12-29",
+  "mita": "2026-12-29",
+  "ok": true,
+  "sec": 1.0,
   "why": ""
  },
  "https://www.mr-motegi.jp/season-event/winter/": {
