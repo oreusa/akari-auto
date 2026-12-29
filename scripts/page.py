@@ -1003,7 +1003,7 @@ def all_spots(items, now):
     def _age(e):
         m, d = (int(x) for x in e["day"].split("/"))
         return (now.date() - datetime(e.get("year", now.year), m, d).date()).days
-    out, seen = [], set()
+    out, seen, span = [], set(), {}
     # 関東だけ（10/26 オーナー「関東と関西は広すぎ。関東おでかけリスト」）
     # 同じ催しを2回出さない（10/25 オーナー「ごちゃごちゃして分かりにくい」：NAKED meets 二条城 が2枚、やきいもフェスが3枚）
     for e in [e for e in posted if _age(e) <= 1] + extra + [e for e in posted if _age(e) > 1]:
@@ -1018,8 +1018,15 @@ def all_spots(items, now):
         # 同じ名前、または同じ公式ページで名前の頭が同じ物（やきいもフェス TOKYO と TOKYO・OSAKA）。観光サイトの別の催しは名前の頭が違うので残る
         keys = {k for k in ((n0, reg), (u0, n0 if _betsu(e["title"]) else n0[:6], reg)) if k[0]}  # 「」の中がちがう回は、同じ公式ページでも別の催し
         keys = {k for k in keys if k[0]}
+        # 12/30 同じ公式ページで店を移る催し（薬屋の店 渋谷ロフト〜1/12 → 川崎ロフト1/21〜）の後の方が、だまって落ちていた
+        # → 名前がちがい、日が重ならないなら別の催し
+        s1, e1 = str(e.get("start") or "")[:10], str(e.get("ends") or "")[:10]
+        ku = (u0, n0 if _betsu(e["title"]) else n0[:6], reg)
+        if ku in seen and (n0, reg) not in seen and s1 and e1 and all(a and b and (e1 < a or b < s1) for a, b in span.get(ku, [])):
+            keys.discard(ku)
         if keys & seen:
             continue
+        span.setdefault(ku, []).append((s1, e1))
         seen |= keys
         out.append(e)
     return out
