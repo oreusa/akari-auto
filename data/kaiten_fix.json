@@ -1783,18 +1783,6 @@
    }
   },
   {
-   "u": "https://mitsui-shopping-park.com/lalaport/ebina/openrenewal/3701240.html",
-   "n": "期間限定 ららぽーと海老名",
-   "set": {
-    "n": "toroa ららぽーと海老名",
-    "n0": "toroa",
-    "end": "2027-01-11",
-    "g": "パン・スイーツ",
-    "pt": "ららぽーと海老名に、11/25〜1/11 だけ出るお店。",
-    "slug": "20261125-9ca1ed"
-   }
-  },
-  {
    "u": "https://mitsui-shopping-park.com/lalaport/ebina/openrenewal/3634444.html",
    "n": "LEPSIM",
    "set": {
@@ -1803,6 +1791,17 @@
     "pl": "海老名市扇町13-1（ららぽーと海老名）",
     "g": "服・雑貨",
     "slug": "20261113-68d3b1"
+   }
+  },
+  {
+   "u": "https://prtimes.jp/main/html/rd/p/000000583.000035774.html",
+   "n": "nishikawa shop",
+   "set": {
+    "n": "nishikawa shop 小田急百貨店新宿店",
+    "n0": "nishikawa shop",
+    "g": "くらし",
+    "slug": "20261218-9ec193",
+    "pt": "寝具の西川の店。首の形を測って作るまくらや、眠りの相談ができる。小田急百貨店新宿店の2階"
    }
   }
  ]
