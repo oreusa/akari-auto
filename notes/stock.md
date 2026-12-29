@@ -1,6 +1,6 @@
-# HPの在庫（12/30 00:45 機械が数えた）
+# HPの在庫（12/30 06:56 機械が数えた）
 
-判定：× 新しい施設（もうすぐ・できた）が関東であと18件、開けないリンク9件、重なり2件
+判定：× 新しい施設（もうすぐ・できた）が関東であと18件、開けないリンク18件、重なり2件
 
 集め係・夜の回は、×の欄から埋める。数は投稿した物とHPだけの物を合わせた、今HPに並んでいる数。
 
@@ -39,13 +39,22 @@
 
 - 新春の書道・いけばな・盆栽展（成田スカイタウン）：http://www.narita-bungei-skytown.jp/event/detail/489（https でない）
 - Fly to the Moon: 月をめぐる5つの物語：https://www.haramuseum.or.jp/jp/arc/exhibition/2275/（URLError）
-- Crystal Garden 2026-2027（アイガーデンエア）：https://edmont.metropolitan.jp/topics/Crystalgarden2026-2027.html（URLError）
 - 志木駅東口駅前イルミネーション：https://kanko-shiki.com/archives/5214（URLError）
+- 青の洞窟 SHIBUYA：https://shibuya-aonodokutsu.jp/（URLError）
 - おひなさまと浮世絵の源氏絵：https://www.seikado.or.jp/exhibition/schedule/（URLError）
-- サロン・デュ・ショコラ 2027 東京会場：https://www.mistore.jp/shopping/feature/foods_f3/salon_du_chocolat_f_1（TimeoutError）
+- 徳川将軍家の幕末・明治 天璋院篤姫とその時代：https://www.tokugawa.ne.jp/exhibition/cooperation/（URLError）
+- いちごの里 とちあいか狩り：https://www.itigo.co.jp/eventplus/ichigogari/（URLError）
+- 企画展 Xmas＆令和9年 未年 年賀状展：https://www.postalmuseum.jp/event/2026/11/nengajo2027.html（URLError）
+- 井頭観光いちご園 いちご狩り：https://www.ja-hagano.or.jp/product/ichigogari（URLError）
 - 銀座スイーツコレクション 2027：https://www.mistore.jp/shopping/event/ginza_e/sweets_collection_51（TimeoutError）
+- サロン・デュ・ショコラ 2027 東京会場：https://www.mistore.jp/shopping/feature/foods_f3/salon_du_chocolat_f_1（TimeoutError）
 - 都立中央図書館の謎解き：https://www.library.metro.tokyo.lg.jp/guide/event/various/7669_20261111.html（TimeoutError）
+- 深川江戸資料館 正月特別開館：https://www.kcf.or.jp//fukagawa/event/detail/?id=9891（URLError）
 - 東京ディズニーリゾートのお正月 2027：https://www.tokyodisneyresort.jp/treasure/newyear2027/tdl/（TimeoutError）
+- 『薬屋のひとりごと』POP UP STORE 〜宴〜 川崎ロフト：https://www.philter.co.jp/pani/kusuriya_3rd/（URLError）
+- 『桃源暗鬼』POP UP STORE 川崎ロフト：https://www.philter.co.jp/pani/tougenanki2/（URLError）
+- 『桃源暗鬼』POP UP STORE 渋谷ロフト：https://www.philter.co.jp/pani/tougenanki2/（URLError）
+- 『薬屋のひとりごと』POP UP STORE 〜宴〜 渋谷ロフト：https://www.philter.co.jp/pani/kusuriya_3rd/（URLError）
 
 ## 同じ物が2つ（1つ消す）
 
