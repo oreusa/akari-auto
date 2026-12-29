@@ -1015,6 +1015,7 @@ def store_page(x, shell, near, nb=None):
         body += f'<p class="sp-more"><a href="{mu}" data-k="1店｜この街の数字">{E(mk)}の家と土地の相場を見る →</a></p>'
     # 12/11 関西と同じ：店名で楽天・Yahoo を検索する広告リンク（shop_links）と、府県のほかの店のカードをやめた＝同じ文・広告だけのページの山に見える元
     body += __import__('kaiten_kan').link_of(x, _ALL, TODAY)  # 12/23 館のまとめへ
+    body += __import__('kaiten_kouji').link_of(pl2, TODAY)  # 12/29 同じ市・区の工事へ
     body += afi_links(x)   # 12/16 決めた語の表の店だけ戻す
     pk = {"東京": "tokyo", "神奈川": "kanagawa", "埼玉": "saitama", "千葉": "chiba", "茨城": "ibaraki", "栃木": "tochigi", "群馬": "gunma"}.get(x["p"])
     if pk:  # 下の「あわせて見る」は一覧と同じ物がそのまま付くので、ここは府県のおでかけへの1本だけ
@@ -1224,6 +1225,8 @@ def build():
             made.append(slug(x))
     import kaiten_kan as _kan  # 12/23 館ごとの開店・閉店まとめ（関西 tools/kaiten/kan.py の写し）
     _km = _kan.pages(items, TODAY, SPD, slug, shosai, E, BASE); made += _km; print("館のまとめ", _km)
+    import kaiten_kouji as _kouji  # 12/29 あの工事、何ができる？（役所の公開書類・data/kouji.json。関西 tools/kaiten/kouji.py の写し）
+    _kj = _kouji.pages(TODAY, SPD, E, BASE, ICON, machi_nums); made += _kj; print("あの工事", _kj)
     # 12/17 名前・日付を直す前に一度出した1店ページのアドレス → 案内だけ（noindex・正しいページへ）。表は data/kaiten_moved.json {"前のslug": "今のslug"}
     try:
         _mv = json.load(open(os.path.join(os.path.dirname(__file__), "..", "data", "kaiten_moved.json"), encoding="utf-8"))

@@ -315,7 +315,7 @@ MENUS = {
     "Odekake": [["関東おでかけ", "/odekake"], ["イルミネーション", "/illumination"], ["紅葉", "/koyo"], ["いまから行ける", "/ima"], ["泊まり", "/tomari"], ["初詣", "/hatsumode"], ["クリスマス", "/christmas"], ["ケーキ予約の締切", "/cake"], ["除夜の鐘・年越し", "/toshikoshi"], ["節分・豆まき", "/setsubun"], ["梅まつり", "/ume"], ["いちご狩り", "/ichigo"], ["ひなまつり", "/hina"], ["展覧会", "/tenrankai"], ["スケート・雪あそび", "/yuki"], ["バレンタイン", "/valentine"]],
     "Home & Land": [["家と土地の相場", "/fudosan-list"], ["地価ランキング", "/chika-kanto"], ["まちランキング", "/ranking"], ["家を売る前に", "/uru"], ["いくらで売れる？", "/ikura"], ["実家・空き家", "/jikka/"], ["解体の費用と補助金", "/kaitai"], ["年末年始のごみ・役所", "/nenmatsu"]],
     "Shopping": [["日用品の値段くらべ", "/okaimono"], ["本当に安い？", "/nesage"], ["お得な物", "/otoku"], ["ふるさと納税", "/furusato"], ["初売り・福袋", "/hatsuuri"]],
-    "New Shops": [["関東の開店・閉店", "/kaiten"]],
+    "New Shops": [["関東の開店・閉店", "/kaiten"], ["あの工事、何ができる？", "/kaiten/kouji"]],
 }
 # 12/25 季節の行事のページは、その季節の間だけ MENU に出す（決まりは scripts/shin_thema.py の KISETSU・関西と同じ）。下の HTML の一覧には全部残す
 import shin_thema as TM
@@ -662,11 +662,13 @@ def docs():
               "foot": "日付・場所は各社の公式の発表をもとにしています。出かける前に公式の発表をご確認ください。"}
         import copy as _cp
         for f in sorted(os.listdir(kd)):
-            if not re.match(r"^(?:\d{8}-[0-9a-f]+|kan-[a-z-]+)\.html$", f): continue
+            if not re.match(r"^(?:\d{8}-[0-9a-f]+|kan-[a-z-]+|kouji(?:-[a-z0-9-]+)?)\.html$", f): continue
             p_ = os.path.join(kd, f); d = Y.shop(p_)
             if not d: continue
             ti, de = Y.meta(p_)
-            write("kaiten/" + f, "/kaiten/" + f[:-5], ti, _cp.deepcopy(kc), d, "doc", de)
+            _kc = _cp.deepcopy(kc)
+            if f.startswith("kouji"): _kc["foot"] = "日付・広さ・時間は、役所が公開している届け出の書類をもとにした予定です。変わることがあります。"
+            write("kaiten/" + f, "/kaiten/" + f[:-5], ti, _kc, d, "doc", de)
             Y.keep_head(p_, p_); n += 1
         print("kaiten 1店: 新しい形", n)
     except Exception as e:
@@ -887,7 +889,8 @@ def main():
             write("kaiten.html", "/kaiten", "関東の開店・閉店ニュース｜新しいお店・閉まるお店を公式の発表で｜LIFE NOTE", c,
                   {"items": kt, "icons": ICONS, "page": {"h1": "関東の開店・閉店", "sub": "新しいお店・閉まるお店を、公式の発表で", "view": "list", "fav": 1, "id": "kaiten",
                                                          "K": {g: [g, GC[g]] for g in GC if any(x["k"] == g for x in kt)},
-                                                         "dl": f"毎日更新・<b>{len(kt)}</b>件", "tabs": [["soon", f"これから {cn['soon']}", "w", "soon"], ["done", f"開いた {cn['done']}", "w", "done"], ["close", f"閉まる {cn['close']}", "w", "close"]]}},
+                                                         "dl": f"毎日更新・<b>{len(kt)}</b>件", "tabs": [["soon", f"これから {cn['soon']}", "w", "soon"], ["done", f"開いた {cn['done']}", "w", "done"], ["close", f"閉まる {cn['close']}", "w", "close"]],
+                                                         "also": [["あの工事、何ができる？", "/kaiten/kouji"]]}},
                   "list", f"東京・神奈川・埼玉・千葉など関東の新しいお店・閉まるお店を、各社の公式の発表から毎日集めています。これから{cn['soon']}件・開いた{cn['done']}件・閉まる{cn['close']}件。")
             # 12/5 今週オープンのお店（関西 lists.py と同じ・きょうから7日・3店より少ない週は作らない）
             _t0 = datetime.date.today(); _t1 = _t0 + datetime.timedelta(days=6)
