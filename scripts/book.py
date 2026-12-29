@@ -491,7 +491,7 @@ def source_problem(texts):
 
 
 def chain_ok(post):
-    """チェーンの「〇〇店」は data/kaiten.json で shinki が「新規」の店と、閉店の店だけ出す（関東 sokuhou_auto.py と同じ）"""
+    """チェーンの「〇〇店」は data/kaiten.json で shinki が「新規」の店と、閉店・期間限定の店だけ出す（関東 sokuhou_auto.py と同じ）"""
     n = re.sub(r"[\s）)]+$", "", post.get("name") or "")
     if not re.search(r"店$", n):
         return True
@@ -501,7 +501,7 @@ def chain_ok(post):
         return True
     K = K if isinstance(K, list) else K.get("items", [])
     # 閉店の知らせに「新規」の印は付かない（12/29 グラニースミスの閉店が中止になる所だった）
-    return any((x.get("n") or "") == post.get("name") and (x.get("shinki") == "新規" or x.get("k") == "close") for x in K)
+    return any((x.get("n") or "") == post.get("name") and (x.get("shinki") == "新規" or x.get("k") in ("close", "pop")) for x in K)
 
 
 def choose(post, day, now):
