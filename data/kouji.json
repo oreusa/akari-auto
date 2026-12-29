@@ -5,7 +5,7 @@
    "id": "kita-toshima-4",
    "p": "東京",
    "yaku": "東京都",
-   "u": "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/r8_shinsetsu_0831",
+   "u": "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/r8_shinsetsu_1130",
    "city": "北区",
    "machi": "豊島4丁目",
    "ad": "北区豊島四丁目2番24ほか",
@@ -35,7 +35,7 @@
    "id": "ome-shinmachi-9",
    "p": "東京",
    "yaku": "東京都",
-   "u": "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/r8_shinsetsu_0831",
+   "u": "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/r8_shinsetsu_1130",
    "city": "青梅市",
    "machi": "新町9丁目",
    "ad": "青梅市新町九丁目1番地1ほか",
@@ -65,7 +65,7 @@
    "id": "nerima-nakamuraminami-1",
    "p": "東京",
    "yaku": "東京都",
-   "u": "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/r8_shinsetsu_0831",
+   "u": "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/r8_shinsetsu_1130",
    "city": "練馬区",
    "machi": "中村南1丁目",
    "ad": "練馬区中村南一丁目23番2",
@@ -338,6 +338,65 @@
     ]
    ],
    "seen": "2026-12-29"
+  },
+  {
+   "p": "東京",
+   "yaku": "東京都",
+   "u": "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/r8_shinsetsu_1130",
+   "kata": "スーパー",
+   "seen": "2026-12-29",
+   "id": "tachikawa-saiwaicho-1",
+   "city": "立川市",
+   "machi": "幸町1丁目",
+   "ad": "立川市幸町一丁目23番地の6",
+   "mise": "いなげや",
+   "na": "いなげや立川幸店",
+   "d": "2027-07-01",
+   "m2": 3380,
+   "car": 138,
+   "bike": 97,
+   "tm": "9:00〜22:45",
+   "cart": "8:30〜23:00",
+   "todoke": "2026-10-29",
+   "tate": "いなげや",
+   "memo": "スーパーのいなげやと、ほかの店が入る計画です。ほかの店の名前は、書類では「未定」です。売り場は合わせて3,380㎡、駐車場は138台あります。",
+   "qa": [
+    [
+     "いなげやのほかに何が入る？",
+     "書類には「株式会社いなげや ほか未定」とあります。名前はまだ公開されていません。"
+    ]
+   ],
+   "ekin": "泉体育館駅",
+   "eki": "多摩モノレール 泉体育館駅から、直線で約140m"
+  },
+  {
+   "p": "東京",
+   "yaku": "東京都",
+   "u": "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/r8_shinsetsu_1130",
+   "kata": "スーパー",
+   "seen": "2026-12-29",
+   "id": "higashimurayama-kumegawacho-1",
+   "city": "東村山市",
+   "machi": "久米川町1丁目",
+   "ad": "東村山市久米川町一丁目52番9",
+   "mise": "ベルク",
+   "na": "（仮称）ベルク東村山店",
+   "d": "2027-08-01",
+   "m2": 1959,
+   "car": 78,
+   "bike": 98,
+   "tm": "9:00〜0:00",
+   "cart": "8:30〜0:30",
+   "todoke": "2026-11-30",
+   "tate": "ベルク",
+   "memo": "スーパーのベルクです。売り場は1,959㎡。書類の時間は、朝9時から夜中の0時までです。駐車場は78台、自転車置き場は98台です。",
+   "qa": [
+    [
+     "書類はいつまで見られる？",
+     "東京都の表では、2026年12月7日から2027年4月7日までです。"
+    ]
+   ],
+   "eki": "西武線 東村山駅から、直線で約1.7km"
   }
  ]
 }
