@@ -1,8 +1,8 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "now": {
-  "views": 2882,
-  "come": 655,
+  "views": 2757,
+  "come": 575,
   "post": 0,
   "ask": 1,
   "cost": 0,
@@ -10,24 +10,24 @@
   "sent": 0,
   "buy": 0,
   "days": 7,
-  "ue": 2
+  "ue": 1
  },
  "prev": {
-  "views": 2394,
-  "come": 576,
+  "views": 2629,
+  "come": 641,
   "post": 0,
-  "ask": 9,
+  "ask": 8,
   "cost": 0,
-  "open": 44,
+  "open": 39,
   "sent": 0,
   "buy": 0,
   "days": 7,
-  "ue": 0
+  "ue": 1
  },
  "kino": {
-  "day": "2026-12-28",
-  "views": 349,
-  "come": 63,
+  "day": "2026-12-29",
+  "views": 375,
+  "come": 72,
   "post": 0,
   "ask": 0,
   "open": 0,
@@ -41,19 +41,19 @@
    "n": 23
   },
   {
-   "name": "th-iedo-1222a",
-   "n": 22
-  },
-  {
    "name": "x-sokuhou-1223s1",
    "n": 21
   },
   {
-   "name": "th-dekiru-1222s1",
+   "name": "x1516",
    "n": 20
   },
   {
-   "name": "th-dekiru-1222s2",
+   "name": "th-dekiru-1223s1",
+   "n": 19
+  },
+  {
+   "name": "x0916",
    "n": 19
   }
  ],
