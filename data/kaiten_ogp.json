@@ -4228,15 +4228,24 @@
 },
 "https://www.akindo-sushiro.co.jp/news/detail.php?id=4603": {
 "desc": "スシローの最新情報についてご紹介します。",
-"img": "https://www.akindo-sushiro.co.jp/shared/images/ogp.png?260319",
+"img": "",
+"shared": 1,
 "site": "株式会社あきんどスシロー",
 "tried": "2026-12-04"
 },
 "https://www.akindo-sushiro.co.jp/news/detail.php?id=4610": {
 "desc": "スシローの最新情報についてご紹介します。",
-"img": "https://www.akindo-sushiro.co.jp/shared/images/ogp.png?260319",
+"img": "",
+"shared": 1,
 "site": "株式会社あきんどスシロー",
 "tried": "2026-12-04"
+},
+"https://www.akindo-sushiro.co.jp/news/detail.php?id=4647": {
+"desc": "スシローの最新情報についてご紹介します。",
+"img": "",
+"shared": 1,
+"site": "株式会社あきんどスシロー",
+"tried": "2026-12-30"
 },
 "https://www.animate.co.jp/news/55179/": {
 "desc": "株式会社アニメイトは、2026年12月5日に新店舗「アニメイトダイバーシティ東京プラザ」をグランドオープンいたします。また、オープンを記念した様々な企画を解禁いたします。「アニメイトダイバーシティ東京プラザ」は、東京臨海副都心地区にある大型複合商業施設「ダイバーシティ東京 プラザ」の5階にオープン予定の、都内で約11年ぶりの新店舗です。フェスティバルゲートおよびZeppゲート近くの西アトリウムから...",
@@ -4320,6 +4329,12 @@
 "err": "URL can't contain control characters. '/stores/kamakura/ ／ https://prtimes.jp/ma",
 "tried": "2026-12-17"
 },
+"https://www.cinemasunshine.co.jp/theater/heiwajima/news/3970/": {
+"desc": "<p>シネマサンシャイン平和島は、2002年7月のオープン以来皆さまのご厚情に支えられ営業をしてまいりましたが、この度、<strong><u>2027年3月18日(木)</u></strong>をもちまして閉館させて頂く事になりました。</",
+"img": "",
+"site": "ニュース - 平和島",
+"tried": "2026-12-30"
+},
 "https://www.city.kawasaki.jp/templates/prs/530/0000191760.html": {
 "desc": "",
 "img": "https://www.city.kawasaki.jp/css/img/ogp_img.png",
@@ -4330,6 +4345,12 @@
 "desc": "「【埼玉県】ＤＣＭ行田店 2027年1月31日（日）閉店のお知らせ」の詳細です。ホームセンター国内大手「ＤＣＭ株式会社」の店舗についてのご案内をお知らせします。",
 "img": "",
 "site": "dcm-hc.co.jp",
+"tried": "2026-12-30"
+},
+"https://www.exitmelsa.jp/?post_type=what-new&p=36960": {
+"desc": "イグジットメルサのコンセプトは「カジュアルな、品格。」きちんとしたクオリティのあるモノ・コトを、じぶんらしく、ナチュラルに楽しむライフスタイルを提案します。さあ、毎日が新鮮で、心地よい人生を。ここは、いつもの日常からの出口。そして、新しいじぶんへの入り口です。",
+"img": "",
+"site": "EXITMELSA",
 "tried": "2026-12-30"
 },
 "https://www.future-brain.net/archives/newsrelease/2026%E5%B9%B412%E6%9C%885%E6%97%A5%E3%80%81%E3%80%90%E9%BA%BB%E5%B8%83%E5%8D%81%E7%95%AA%E3%80%91music-wellness-lounge%E3%80%8Cgovel%EF%BC%88%E3%82%B4%E3%83%BC%E3%83%B4%E3%82%A7%E3%83%AB%EF%BC%89": {
@@ -4344,11 +4365,23 @@
 "site": "hellowork.mhlw.go.jp",
 "tried": "2026-12-28"
 },
+"https://www.isetan.mistore.jp/common/foodtime-yokohama/news_list/news_detail03111.html": {
+"desc": "食から広がる発信型ライフスタイルストア FOOD & TIME ISETAN | YOKOHAMA",
+"img": "",
+"site": "isetan.mistore.jp",
+"tried": "2026-12-30"
+},
 "https://www.jrccd.co.jp/nonowa/news/kunitachi/23886/": {
 "desc": "nonowa（ノノワ）公式サイト、nonowa 国立のご案内です。「緑×人×街 つながる」 中央線からはじまる、新しいライフスタイルを提案します。",
 "img": "https://www.jrccd.co.jp/storage/img/news/tni1261026171811.png",
 "site": "jrccd.co.jp",
 "tried": "2026-12-07"
+},
+"https://www.kadokawa-cinema.jp/theaters/yurakucho/news/309/": {
+"desc": "<p>株式会社KADOKAWA（本社：東京都千代田区、取締役 代表執行役社長 CEO：夏野剛、以下 KADOKAWA）は、2027年1月24日（日）をもちまして「角川シネマ有楽町」の営業を終了し、閉館することを決定いたしました。2011年2",
+"img": "",
+"site": "ニュース - 角川シネマ有楽町",
+"tried": "2026-12-30"
 },
 "https://www.kushi-tanaka.com/news/entry/3397": {
 "desc": "串カツ田中 横須賀中央東口店が2026年11月30日(月)16：00～オープンいたします！【店舗情報】https://restaurant.kushi-tanaka.com/detail/0254/オープンを記念し、横須賀中央東口店では以下のキャンペーンを開催い",
