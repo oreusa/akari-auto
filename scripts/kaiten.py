@@ -566,6 +566,11 @@ AFI_OK = [
     (r"^Champion", "チャンピオン 服"), (r"リーボック|Reebok", "リーボック"), (r"アーノルド ?パーマー", "アーノルドパーマー"), (r"^WEGO", "WEGO"), (r"Hacoa", "Hacoa"),
     (r"^SM2", "SM2"), (r"^coen", "coen"), (r"AMOSTYLE|アモスタイル", "アモスタイル"), (r"moimoln", "moimoln"), (r"Hush Puppies", "ハッシュパピー 靴"), (r"ベルーナ", "ベルーナ"),
     (r"ブランシェス", "ブランシェス 子供服"), (r"デコホーム", "ニトリ デコホーム"),
+    # 12/31 1月に閉まる店のうち、品物が通販に多く出ているブランド
+    (r"^コロンビア ?スポーツウェア", "コロンビア 服"), (r"^HOKA", "HOKA 靴"), (r"^LOGOS SHOP", "LOGOS キャンプ用品"), (r"^HARUTA", "HARUTA 靴"), (r"^SPINGLE", "スピングルムーヴ"),
+    (r"^MEYER", "マイヤー 鍋"), (r"^アツギ", "アツギ"), (r"^INGNI", "INGNI"), (r"^RANDA", "RANDA"), (r"^NATURAL BEAUTY BASIC", "NATURAL BEAUTY BASIC"),
+    (r"^貴和製作所", "貴和製作所"), (r"^中川政七商店", "中川政七商店"), (r"^ニールズヤード", "ニールズヤードレメディーズ"), (r"^ジーンズメイト", "ジーンズメイト"),
+    (r"^ポポンデッタ", "鉄道模型 Nゲージ"), (r"^ダロワイヨ", "ダロワイヨ"), (r"^ホットマン", "ホットマン タオル"), (r"^AMPHI", "アンフィ ワコール"), (r"^AMO'S STYLE", "アモスタイル"),
 ]
 
 
@@ -579,7 +584,7 @@ def afi_links(x):
     ra = RAKU + urllib.parse.quote(f"https://search.rakuten.co.jp/search/mall/{q}/", safe="")
     ya = YVC + urllib.parse.quote(f"https://shopping.yahoo.co.jp/search?p={q}", safe="")
     shimaru = x.get("k") == "close"
-    na = E(re.sub(r" (グッズ|服|靴|子供服)$", "", q0))
+    na = E(re.sub(r" (グッズ|服|靴|子供服|キャンプ用品|鍋|タオル|ワコール|Nゲージ)$", "", q0))
     return (f'<section class="sp-sec sp-buy"><h2>{na}の品{"は、店が閉まった後も通販で" if shimaru else "を通販で見る"}</h2>'
             f'<p class="sp-chk">{"近くに店が無くなっても" if shimaru else "お店に行けない日も"}、関連の品を通販で探せます（店頭と同じ品とは限りません。広告のリンクです。紹介料をいただくことがあります）。</p>'
             # 12/30 sp-btn は1つ目しか形が付かず、文字が2つくっついて見えていた → 押せる1行に
@@ -1041,7 +1046,7 @@ def store_page(x, shell, near, nb=None):
     # 12/11 関西と同じ：店名で楽天・Yahoo を検索する広告リンク（shop_links）と、府県のほかの店のカードをやめた＝同じ文・広告だけのページの山に見える元
     body += __import__('kaiten_kan').link_of(x, _ALL, TODAY)  # 12/23 館のまとめへ
     body += __import__('kaiten_kouji').link_of(pl2, TODAY)  # 12/29 同じ市・区の工事へ
-    body += afi_links(x)   # 12/16 決めた語の表の店だけ戻す
+    if x.get("k") != "close": body += afi_links(x)   # 12/16 決めた語の表の店だけ戻す（12/31 閉まる店は、公式のボタンのすぐ下に出す。下の方に置いていて、だれにも押されなかった）
     pk = {"東京": "tokyo", "神奈川": "kanagawa", "埼玉": "saitama", "千葉": "chiba", "茨城": "ibaraki", "栃木": "tochigi", "群馬": "gunma"}.get(x["p"])
     if pk:  # 下の「あわせて見る」は一覧と同じ物がそのまま付くので、ここは府県のおでかけへの1本だけ
         body += f'<p class="sp-more"><a href="/odekake-{pk}" data-k="1店｜府県のおでかけ">{E(x["p"])}のおでかけ先も見る →</a></p>'
@@ -1245,7 +1250,7 @@ def build():
         shown = {slug(y) for y in sb + sc}
         nb = [y for y in live if y is not x and y["p"] == x["p"] and not is_chain(y) and bucket(y) in ("soon", "done") and slug(y) not in shown and slug(y) != slug(x)]
         nb.sort(key=lambda y: (bucket(y) != "soon", abs((datetime.date.fromisoformat(y["d"]) - datetime.date.fromisoformat(x["d"])).days)))
-        open(os.path.join(SPD, slug(x) + ".html"), "w", encoding="utf-8").write(store_page(x, s, [card(y) for y in nb[:5]], (sb, sc)).replace('<div class="sp-map">', quick_next(x, sb, sc, nb, pages, items) + '<div class="sp-map">', 1))
+        open(os.path.join(SPD, slug(x) + ".html"), "w", encoding="utf-8").write(store_page(x, s, [card(y) for y in nb[:5]], (sb, sc)).replace('<div class="sp-map">', (afi_links(x) if x.get("k") == "close" else "") + quick_next(x, sb, sc, nb, pages, items) + '<div class="sp-map">', 1))
         if slug(x) not in NOIDX:
             made.append(slug(x))
     import kaiten_kan as _kan  # 12/23 館ごとの開店・閉店まとめ（関西 tools/kaiten/kan.py の写し）
