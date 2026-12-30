@@ -1,1 +1,22 @@
-[]
+[
+ {
+  "day": "2026-12-31",
+  "slot": "12:15",
+  "svc": "threads",
+  "texts": [
+   "お台場の「TokyoBay Light Wish」は、きょう12/31（木）は全部中止です。\n天気が荒れる予報のためです。\nきょうだけの「100万個のシャボン玉」のショーも、この催しの中の一つでした。\n12/31が最後の日の予定だったので、今年はこれで終わりです。\n東京都の催しの公式ページで、12/30に発表されました。\n東京湾フェリーの、元日の初日の出クルーズも中止になりました。\n今夜、外の催しに行く人は、出かける前に公式ページを見てください。\nきょう、出かける予定はありますか。",
+   "「TokyoBay Light Wish」の公式ページです（12/31時点）\nhttps://tokyobay-light-wish.metro.tokyo.lg.jp/\n\n東京のほかのおでかけはこちら\nhttps://kanto.townnote.app/odekake-tokyo?f=t1215"
+  ],
+  "image": "https://raw.githubusercontent.com/oreusa/akari-auto/main/site/card/card-auto-1231-1216b.jpg"
+ },
+ {
+  "day": "2026-12-31",
+  "slot": "12:16",
+  "svc": "twitter",
+  "texts": [
+   "お台場の「TokyoBay Light Wish」は、きょう12/31は全部中止です\n天気が荒れる予報のため\n100万個のシャボン玉もなし\n出かける前に公式へ\n#お台場 #大みそか",
+   "公式ページです（12/31時点）\nhttps://tokyobay-light-wish.metro.tokyo.lg.jp/\n\n東京のほかのおでかけ：https://kanto.townnote.app/odekake-tokyo?f=x1216"
+  ],
+  "image": "https://raw.githubusercontent.com/oreusa/akari-auto/main/site/card/card-auto-1231-1216b.jpg"
+ }
+]
