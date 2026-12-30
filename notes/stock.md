@@ -1,4 +1,4 @@
-# HPの在庫（12/31 00:45 機械が数えた）
+# HPの在庫（12/31 06:41 機械が数えた）
 
 判定：× 新しい施設（もうすぐ・できた）が関東であと18件、開けないリンク9件
 
@@ -8,10 +8,10 @@
 
 | 都県 | 開催中 | これから | 最低限（上限なし） |
 |---|---|---|---|
-| 東京 | 93 ○ | 113 ○ | 開催中25以上・これから10以上 |
-| 神奈川 | 40 ○ | 113 ○ | 開催中12以上・これから5以上 |
+| 東京 | 92 ○ | 113 ○ | 開催中25以上・これから10以上 |
+| 神奈川 | 40 ○ | 112 ○ | 開催中12以上・これから5以上 |
 | 埼玉 | 26 ○ | 53 ○ | 開催中12以上・これから5以上 |
-| 千葉 | 21 ○ | 77 ○ | 開催中12以上・これから5以上 |
+| 千葉 | 21 ○ | 76 ○ | 開催中12以上・これから5以上 |
 | 茨城 | 19 ○ | 32 ○ | 開催中10以上・これから5以上 |
 | 栃木 | 19 ○ | 27 ○ | 開催中10以上・これから5以上 |
 | 群馬 | 20 ○ | 17 ○ | 開催中10以上・これから5以上 |
@@ -29,7 +29,6 @@
 ## 3日以内に終わる（代わりを先に探す）
 
 - ARTE TOKYO（東京国際文化芸術祭）
-- TokyoBay Light Wish
 - よこすかカウントダウン2027
 - 三崎マグロ「茜身」スタンプラリー2026
 - 大岩山毘沙門天 悪口（あくたい）まつり
@@ -42,8 +41,8 @@
 - Crystal Garden 2026-2027（アイガーデンエア）：https://edmont.metropolitan.jp/topics/Crystalgarden2026-2027.html（URLError）
 - 志木駅東口駅前イルミネーション：https://kanko-shiki.com/archives/5214（URLError）
 - おひなさまと浮世絵の源氏絵：https://www.seikado.or.jp/exhibition/schedule/（URLError）
-- 銀座スイーツコレクション 2027：https://www.mistore.jp/shopping/event/ginza_e/sweets_collection_51（TimeoutError）
 - サロン・デュ・ショコラ 2027 東京会場：https://www.mistore.jp/shopping/feature/foods_f3/salon_du_chocolat_f_1（TimeoutError）
+- 銀座スイーツコレクション 2027：https://www.mistore.jp/shopping/event/ginza_e/sweets_collection_51（TimeoutError）
 - 都立中央図書館の謎解き：https://www.library.metro.tokyo.lg.jp/guide/event/various/7669_20261111.html（TimeoutError）
 - 東京ディズニーリゾートのお正月 2027：https://www.tokyodisneyresort.jp/treasure/newyear2027/tdl/（TimeoutError）
 
@@ -53,17 +52,4 @@
 
 ## 今朝、終わったので消した物
 
-- 昭和記念公園 秋の夜散歩2026
-- 寳登山神社 ライトアップ×雲海
-- 月の石もみじ公園 紅葉ライトアップ
-- 成田山公園 紅葉まつり
-- レジェンドリサーチ in 日本橋＆八重洲
-- 2026 秋の人気番組展
-- MOMASコレクション 第2期
-- 徳明園 秋の紅葉 金のライトアップ
-- いわむらかずおの「カエルの絵本展」
-- ららぽーと柏の葉 20th Anniversary with セサミストリート
-- あーすフェスタかながわ2026
-- BAJA COAST JAM 2026
-- さいたま Organic City Fes. Vol.5（地元の有機農家のマルシェ）
-- 全肉祭in茨城
+- なし
