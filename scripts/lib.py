@@ -574,6 +574,23 @@ END_WORDS = ["このイベントは終了しました", "イベントは終了�
              "ページが見つかりません", "404 Not Found"]
 
 
+STOP_RE = re.compile(r"(?:中止|欠航|運休|延期)(?:の|について(?:の)?)お知らせ|(?:中止|欠航|運休|延期)と(?:させていただ[きく]|いたします|なりました)|を中止(?:いたし|し)(?:ます|ました)")
+
+
+def stopped(body, day):
+    """12/31 お台場の催しが前の日に「全エリア中止」になったのに、その投稿を予約する所だった。
+    中止を言い切る文のすぐ近くに、きょうかあすの日付がある時だけ True（「荒天の場合は中止」は数えない）"""
+    text = re.sub(r"\s+", "", re.sub(r"<[^>]+>", " ", body))
+    near = {(d.month, d.day) for d in (day, day + timedelta(days=1))}
+    for m in STOP_RE.finditer(text):
+        if re.search(r"場合|雨天時|荒天時", text[max(0, m.start() - 22):m.end() + 6]):
+            continue
+        around = text[max(0, m.start() - 60):m.end() + 160]
+        if near & {(int(a), int(b)) for a, b in re.findall(r"(\d{1,2})月(\d{1,2})日", around)}:
+            return True
+    return False
+
+
 def page_check(url):
     """出どころのページが開けるか、「終了」「ページがない」と出ていないかを確かめる。
 
@@ -595,6 +612,8 @@ def page_check(url):
             continue
         if w in body:
             return "ended", f"ページに「{w}」"
+    if stopped(body, datetime.now(JST).date()):
+        return "stopped", "ページに、きょうかあすの中止のお知らせ"
     return "ok", ""
 
 
