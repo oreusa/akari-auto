@@ -5322,6 +5322,12 @@
   "sec": 0.9,
   "why": ""
  },
+ "https://www.kcf.or.jp/fukagawa/event/detail/?id=9891": {
+  "at": "2026-12-30",
+  "ok": false,
+  "sec": 15.2,
+  "why": "<urlopen error timed out>"
+ },
  "https://www.keionet.com/info/shinjuku/ekiben2027/": {
   "at": "2026-12-27",
   "ok": true,
