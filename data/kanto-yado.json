@@ -25156,5 +25156,40 @@
         "min": 7231
       }
     ]
+  },
+  "深川江戸資料館正月特別開館": {
+    "v": 2,
+    "t": "2026-12-30",
+    "ll": [
+      35.68109,
+      139.80078
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "LYURO 東京清澄 by THE SHARE HOTELS",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D160831",
+        "km": 0.8,
+        "r": 4.48,
+        "rc": 301,
+        "min": 3777
+      },
+      {
+        "n": "ホテルマイステイズ清澄白河",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D28558",
+        "km": 0.6,
+        "r": 4.32,
+        "rc": 536,
+        "min": 3780
+      },
+      {
+        "n": "京成リッチモンドホテル東京門前仲町",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D171942",
+        "km": 1.0,
+        "r": 4.3,
+        "rc": 587,
+        "min": 5380
+      }
+    ]
   }
 }
