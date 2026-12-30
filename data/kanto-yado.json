@@ -25191,5 +25191,75 @@
         "min": 5380
       }
     ]
+  },
+  "『薬屋のひとりごと』POPUPSTORE〜宴〜川崎ロフト": {
+    "v": 2,
+    "t": "2026-12-30",
+    "ll": [
+      35.5314,
+      139.6958
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ホテルメトロポリタン川崎",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177946",
+        "km": 0.1,
+        "r": 4.65,
+        "rc": 639,
+        "min": 7630
+      },
+      {
+        "n": "スラッシュ川崎(slash 川崎)",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177428",
+        "km": 0.6,
+        "r": 4.55,
+        "rc": 428,
+        "min": 4085
+      },
+      {
+        "n": "天然温泉 扇浜の湯 ドーミーイン川崎(ドーミーイン・御宿野乃 ホテルズグループ)",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D176996",
+        "km": 0.7,
+        "r": 4.55,
+        "rc": 2578,
+        "min": 7231
+      }
+    ]
+  },
+  "『桃源暗鬼』POPUPSTORE渋谷ロフト": {
+    "v": 2,
+    "t": "2026-12-30",
+    "ll": [
+      35.66085,
+      139.69969
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "all day place shibuya",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183706",
+        "km": 0.3,
+        "r": 4.5,
+        "rc": 54,
+        "min": 11812
+      },
+      {
+        "n": "渋谷エクセルホテル東急",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D4778",
+        "km": 0.2,
+        "r": 4.35,
+        "rc": 1702,
+        "min": 13817
+      },
+      {
+        "n": "ホテル ダイヤモンド",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184642",
+        "km": 0.3,
+        "r": 4.27,
+        "rc": 18,
+        "min": 9150
+      }
+    ]
   }
 }
