@@ -1,6 +1,6 @@
 {
   "about": "関東イルミネーション2026-2027のまとめページ（site/illumination.html）の元。日程はウォーカープラスのイルミネーション特集と公式のお知らせで確かめた物だけ。url は主催者・施設の公式ページ（無い所は市町村・観光協会）。まとめサイトの URL は入れない。start が null は2026年の日程が発表前で、last に昨年の期間。far は遠出になる所（宿の小さなリンクを付ける）。集め係が週1回、発表前の物と新しい物を足す。",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "items": [
     {
       "pref": "東京",
@@ -766,14 +766,13 @@
     {
       "pref": "栃木",
       "name": "湯西川温泉 かまくら祭",
-      "start": null,
-      "end": null,
+      "start": "2027-01-29",
+      "end": "2027-02-28",
       "city": "日光市",
       "venue": "湯西川温泉街",
-      "free": false,
-      "url": "https://www.nikko-kankou.org/",
-      "far": true,
-      "last": "2026/1/30〜3/1"
+      "free": true,
+      "url": "https://www.nikko-kankou.org/spot/1210",
+      "far": true
     },
     {
       "pref": "群馬",
@@ -1710,14 +1709,13 @@
     },
     {
       "pref": "神奈川",
-      "name": "ラゾーナ川崎プラザ LAZONA WINTER MIRAGE",
-      "start": null,
-      "end": null,
+      "name": "ラゾーナ川崎プラザ LAZONA SPARKLE JOURNEY",
+      "start": "2026-11-30",
+      "end": "2027-02-14",
       "city": "川崎市幸区",
       "venue": "ラゾーナ川崎プラザ",
-      "free": false,
-      "url": "https://mitsui-shopping-park.com/lazona-kawasaki/",
-      "last": "2025/12/1〜2026/1/25"
+      "free": true,
+      "url": "https://mitsui-shopping-park.com/lazona-kawasaki/event/3681927.html"
     },
     {
       "pref": "神奈川",
