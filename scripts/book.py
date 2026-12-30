@@ -487,6 +487,8 @@ def source_problem(texts):
             st, why = page_check(u)
             if st in ("dead", "ended"):
                 return f"出どころ {u[:60]} が{why}"
+            if st == "stopped" and not any("中止" in x for x in texts):  # 中止を知らせる投稿は出す
+                return f"出どころ {u[:60]} が{why}"
     return ""
 
 
