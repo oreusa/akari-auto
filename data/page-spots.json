@@ -27,18 +27,6 @@
       "opennote": "大井競馬の開催日と12/24〜1/1は休み"
     },
     {
-      "title": "昭和記念公園 秋の夜散歩2026",
-      "pref": "東京",
-      "place": "国営昭和記念公園",
-      "when": "10/29〜11/29",
-      "start": "2026-10-29",
-      "ends": "2026-11-29T20:30",
-      "free": false,
-      "note": "立川。ライトアップは16:30〜20:30。入園は大人450円、中学生以下は無料",
-      "url": "https://www.showakinen-koen.jp/autumn-night-walk/",
-      "checked": "2026-10-24"
-    },
-    {
       "title": "六本木ヒルズ けやき坂イルミネーション",
       "pref": "東京",
       "place": "六本木ヒルズ けやき坂",
@@ -201,30 +189,6 @@
       "checked": "2026-10-26"
     },
     {
-      "title": "寳登山神社 ライトアップ×雲海",
-      "pref": "埼玉",
-      "place": "寳登山神社",
-      "when": "11/1〜11/29",
-      "start": "2026-11-01T17:00",
-      "ends": "2026-11-29T21:00",
-      "free": false,
-      "note": "長瀞町｜17:00〜21:00、長瀞駅から歩いて10分",
-      "url": "https://www.nagatoro.gr.jp/2026/09/%e9%95%b7%e7%80%9e%e7%b4%85%e8%91%89%e3%81%be%e3%81%a4%e3%82%8a2026%e6%97%a5%e7%a8%8b%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
-      "checked": "2026-10-26"
-    },
-    {
-      "title": "月の石もみじ公園 紅葉ライトアップ",
-      "pref": "埼玉",
-      "place": "月の石もみじ公園",
-      "when": "11/6〜11/29",
-      "start": "2026-11-06T16:00",
-      "ends": "2026-11-29T21:00",
-      "free": false,
-      "note": "長瀞町｜16:00〜21:00、大人500円・小学生以下無料、上長瀞駅から歩いて5分",
-      "url": "https://www.nagatoro.gr.jp/2026/09/%e9%95%b7%e7%80%9e%e7%b4%85%e8%91%89%e3%81%be%e3%81%a4%e3%82%8a2026%e6%97%a5%e7%a8%8b%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
-      "checked": "2026-10-26"
-    },
-    {
       "title": "棚田のあかり 大山千枚田",
       "pref": "千葉",
       "place": "大山千枚田",
@@ -235,19 +199,6 @@
       "note": "鴨川市｜棚田に灯りがともります。毎日、日没から3時間",
       "url": "https://www.senmaida.com/",
       "checked": "2026-11-06"
-    },
-    {
-      "title": "成田山公園 紅葉まつり",
-      "pref": "千葉",
-      "place": "成田山公園",
-      "when": "11/14〜11/29",
-      "start": "2026-11-14",
-      "ends": "2026-11-29T16:00",
-      "free": true,
-      "note": "成田市｜第27回。土日祝は10:00〜15:00に催しがあります",
-      "url": "https://maruchiba.jp/event/detail_10812.html",
-      "checked": "2026-11-09",
-      "opennote": "イベントは土日祝のみ"
     },
     {
       "title": "ARIAKE GARDEN Winter Illuminations",
@@ -270,17 +221,6 @@
       "ends": "2027-06-30T18:00",
       "note": "新宿区｜一般2,500円（平日）",
       "url": "https://wahhhp.com/gaudi",
-      "checked": "2026-10-28"
-    },
-    {
-      "title": "レジェンドリサーチ in 日本橋＆八重洲",
-      "pref": "東京",
-      "place": "日本橋三井タワー",
-      "when": "9/9〜11/29",
-      "start": "2026-09-09",
-      "ends": "2026-11-29T18:00",
-      "note": "中央区｜街のポケモンの立像は無料、謎解きキット3,300円",
-      "url": "https://mitsui-shopping-park.com/urban/legend-research/",
       "checked": "2026-10-28"
     },
     {
@@ -330,20 +270,6 @@
       "note": "横浜市中区｜体験キット付き2,800円。スマートフォンで街を歩くARで、体験は約70分（移動を含む）。当日の現地払いはPayPayのみ",
       "url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw13073",
       "checked": "2026-11-27"
-    },
-    {
-      "title": "2026 秋の人気番組展",
-      "pref": "神奈川",
-      "place": "横浜情報文化センター",
-      "when": "10/17〜11/29",
-      "start": "2026-10-17",
-      "ends": "2026-11-29T17:00",
-      "free": true,
-      "note": "横浜市中区｜入場無料。10:00〜17:00",
-      "url": "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw13428",
-      "checked": "2026-11-09",
-      "days": "wd:023456h",
-      "opennote": "月曜休館（祝日は開館）"
     },
     {
       "title": "横浜アンパンマンこどもミュージアム クリスマス",
@@ -867,20 +793,6 @@
       "opennote": "月曜休館（祝日は開館）"
     },
     {
-      "title": "MOMASコレクション 第2期",
-      "pref": "埼玉",
-      "place": "埼玉県立近代美術館 さいたま市浦和区",
-      "when": "9/5〜11/29",
-      "start": "2026-09-05",
-      "ends": "2026-11-29T17:30",
-      "free": false,
-      "note": "収蔵作品の展示。一般200円・高校生と大学生100円・中学生以下無料",
-      "url": "https://pref.spec.ed.jp/momas/2026momas02",
-      "checked": "2026-11-02",
-      "days": "wd:023456h",
-      "opennote": "月曜休館（祝日は開館）"
-    },
-    {
       "title": "三島由紀夫のアオハル ―中島飛行機からの出発―",
       "pref": "群馬",
       "place": "群馬県立土屋文明記念文学館 高崎市",
@@ -1096,18 +1008,6 @@
       "checked": "2026-11-06"
     },
     {
-      "title": "徳明園 秋の紅葉 金のライトアップ",
-      "pref": "群馬",
-      "place": "洞窟観音 徳明園",
-      "when": "11/14〜11/29の土日祝",
-      "start": "2026-11-14",
-      "ends": "2026-11-29T19:30",
-      "free": false,
-      "note": "高崎市｜11/14・15・21〜23・28・29、16:00ごろ点灯",
-      "url": "https://yamatokuen.com",
-      "checked": "2026-11-06"
-    },
-    {
       "title": "冬渡祭",
       "pref": "栃木",
       "place": "宇都宮二荒山神社",
@@ -1273,17 +1173,6 @@
       "checked": "2026-12-10"
     },
     {
-      "title": "いわむらかずおの「カエルの絵本展」",
-      "pref": "栃木",
-      "place": "いわむらかずお絵本の丘美術館",
-      "when": "9/12〜11/29",
-      "start": "2026-09-12",
-      "ends": "2026-11-29T16:00",
-      "note": "那珂川町｜10:00〜16:00。月曜・11/24休館",
-      "url": "https://ehonnooka.com/?p=11240",
-      "checked": "2026-11-13"
-    },
-    {
       "title": "企画展「創立100周年 上毛電気鉄道のあゆみ」",
       "pref": "群馬",
       "place": "みどり市大間々博物館 コノドント館",
@@ -1293,18 +1182,6 @@
       "note": "みどり市｜一般200円・小中学生50円。月曜休館",
       "url": "https://www.city.midori.gunma.jp/conodont",
       "checked": "2026-11-14"
-    },
-    {
-      "title": "ららぽーと柏の葉 20th Anniversary with セサミストリート",
-      "pref": "千葉",
-      "place": "ららぽーと柏の葉",
-      "when": "11/1〜11/29",
-      "start": "2026-11-01",
-      "ends": "2026-11-29T20:00",
-      "free": true,
-      "note": "柏市｜館内3か所のクイズスタンプラリー。11/29はエルモとクッキーモンスターのグリーティング",
-      "url": "https://mitsui-shopping-park.com/lalaport/kashiwa/cp/20thanniversary/",
-      "checked": "2026-11-16"
     },
     {
       "title": "ティム・バートンのラビリンス",
@@ -1364,18 +1241,6 @@
       "free": false,
       "note": "港区｜六本木ヒルズ森タワー52階。一般2,400円・4歳〜中学生1,100円、10:00〜22:00",
       "url": "https://tcv.roppongihills.com/jp/exhibitions/hoshinooujisama/index.html",
-      "checked": "2026-11-18"
-    },
-    {
-      "title": "あーすフェスタかながわ2026",
-      "pref": "神奈川",
-      "place": "地球市民かながわプラザ 横浜市栄区",
-      "when": "11/28・11/29",
-      "start": "2026-11-28",
-      "ends": "2026-11-29T16:00",
-      "free": true,
-      "note": "横浜市栄区｜世界の音楽・屋台・ワークショップ。入場無料、10:00〜16:00",
-      "url": "https://www.earthplaza.jp/earthfestakanagawa/",
       "checked": "2026-11-18"
     },
     {
@@ -1523,18 +1388,6 @@
       "checked": "2026-11-24"
     },
     {
-      "title": "BAJA COAST JAM 2026",
-      "pref": "千葉",
-      "place": "稲毛海浜公園 SUNSET BEACH PARK INAGE",
-      "when": "11/28〜11/29",
-      "start": "2026-11-28",
-      "ends": "2026-11-29T16:00",
-      "free": true,
-      "note": "千葉市美浜区｜砂浜でオフロード車のデモラン・キッチンカー。見学無料。11/28 10:00〜17:00・11/29 9:00〜16:00",
-      "url": "https://www.city.chiba.jp/keizainosei/keizai/promotion/event_baja2026.html",
-      "checked": "2026-11-24"
-    },
-    {
       "title": "六義園 紅葉と大名庭園のライトアップ（夜間特別観賞）",
       "pref": "東京",
       "place": "六義園",
@@ -1556,18 +1409,6 @@
       "free": false,
       "note": "北茨城市｜「だるまさん」の絵本作家の展覧会。一般710円・高校生470円・小中学生240円。9:30〜17:00、月曜休館（1/11は開館、1/12は休み）",
       "url": "https://www.tenshin.museum.ibk.ed.jp/viewer/info.html?id=302",
-      "checked": "2026-11-25"
-    },
-    {
-      "title": "さいたま Organic City Fes. Vol.5（地元の有機農家のマルシェ）",
-      "pref": "埼玉",
-      "place": "さいたま新都心公園",
-      "when": "11/28〜29 10:00〜15:00",
-      "start": "2026-11-28",
-      "ends": "2026-11-29T15:00",
-      "free": false,
-      "note": "さいたま市｜10:00〜15:00。場所は日で変わります（11月28日（土）は浦和駅東口駅前市民広場（PARCO前）・11月29日（日）はさいたま新都心公園）。荒天の時は中止（前日までに市のページでお知らせ）。11月29日は同じ駅のコクーンシティでクリスマスマーケットも開いています（天気で中止のことがあります）",
-      "url": "https://www.city.saitama.lg.jp/004/001/002/004/p134271.html",
       "checked": "2026-11-25"
     },
     {
@@ -1651,17 +1492,6 @@
       "ends": "2026-12-25T20:30",
       "note": "つくばみらい市｜16:30〜20:30。休館日と雨の日は点灯なし。12/13は豚汁のふるまいとクリスマスコンサート",
       "url": "https://www2.tm-shakyo.jp/2026/10/2026-2.html",
-      "checked": "2026-11-27"
-    },
-    {
-      "title": "全肉祭in茨城",
-      "pref": "茨城",
-      "place": "茨城県ひたちなか市新光町41-1",
-      "when": "11/28〜11/29",
-      "start": "2026-11-28",
-      "ends": "2026-11-29T21:00",
-      "note": "ひたちなか市｜肉料理の屋台が集まる。10:00〜21:00",
-      "url": "https://kihokumon.wixsite.com/zennikusai/ibaraki",
       "checked": "2026-11-27"
     },
     {
