@@ -61,10 +61,27 @@ SPOT_AHEAD = 14  # HPだけのおでかけは、始まる14日前から載せる
 SPOT_AHEAD_KOI = 100  # 12/22 自分で確かめた説明（data/odekake_more.json の note が60字以上）がある催しは、100日前から載せる（梅まつり・氷柱・いちご狩りは早くから探される。関東だけ123件が404だった）
 
 
+def _saigo(it, rows):
+    """催しの終わりの時刻。12/30：終わりが既定の 17:00 のままの催しが、最後の日の夕方にまだやっているのに「一覧から外れています」になっていた
+    （ムーミンの花火・明治の展示など73件）→ 確かめた時間（odekake_more.json の time）の方が遅ければ、そちらを終わりにする"""
+    e = it.get("ends") or ""
+    if len(e) < 16 or it.get("kind") == "shop":
+        return e
+    tm = str((rows.get(it.get("title", "")) or {}).get("time") or "")
+    if "最終日" in tm or "最後の日" in tm:
+        return e  # 最後の日だけ早く閉まる物は、書いてある終わりのまま
+    hm = max([f"{int(h):02d}:{m}" for h, m in re.findall(r"(?<!\d)(\d{1,2}):(\d\d)", tm) if int(h) < 24] or [""])
+    if "夜" in tm and max(hm, e[11:16]) < "20:00":
+        hm = "21:00"
+    return e[:11] + max(hm, e[11:16])
+
+
 def page_spots_ended(now):
     """HPだけのおでかけで、終わって30日以内の物（「終わったおでかけ」に1行で残す。10/26 月のやり方「終わったものは自動で消さず残す」）。"""
     out = []
+    rows = (load_json(path("data", "odekake_more.json"), {}) or {}).get("rows", {})
     for it in (load_json(path("data", "page-spots.json"), {}) or {}).get("items", []):
+        it["ends"] = _saigo(it, rows)
         e = _dt(it.get("ends"))
         if it.get("kind") != "shop" and e and now - timedelta(days=30) <= e < now:
             out.append({"title": it.get("title", ""), "name": it.get("title", ""), "ends": it["ends"], "place": it.get("place", ""),
@@ -172,9 +189,10 @@ def _page_spots(now, ended=None):
     """HPだけに載せるおでかけ（投稿しない物も、来た人が使えるように。10/24 オーナー「投稿前に入れといてもいい」）。
     夜の回が公式ページで日時・料金を確かめて data/page-spots.json に書く。終わった物・まだ先の物（説明の無い物は14日より前、ある物は100日より前）は出さない。"""
     out = []
-    _koi = {re.sub(r"\s+", "", k) for k, v in ((load_json(path("data", "odekake_more.json"), {}) or {}).get("rows", {})).items()
-            if len((v or {}).get("note") or "") >= 60}
+    _rows = (load_json(path("data", "odekake_more.json"), {}) or {}).get("rows", {})
+    _koi = {re.sub(r"\s+", "", k) for k, v in _rows.items() if len((v or {}).get("note") or "") >= 60}
     for it in (load_json(path("data", "page-spots.json"), {}) or {}).get("items", []):
+        it["ends"] = _saigo(it, _rows)
         try:
             if it.get("ends") and datetime.fromisoformat(it["ends"]).replace(tzinfo=JST) < now:
                 continue
