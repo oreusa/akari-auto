@@ -154,7 +154,7 @@ def pages(today, spd, esc, base, icons, machi_nums):
             # 12/31 よくある質問の後ろでは、半分の人が届く前に帰っていた → 「どんな店になる？」のすぐ後へ
             secs.insert(2 if x.get("kaiten") else 1, _sec(f"{re.sub(r'^(?:大阪|京都|神戸|堺|横浜|川崎|さいたま|千葉|相模原)市(?=.+区)', '', k)}の家と土地は、いまいくら？",
                 (f'<p class="sp-pt">{esc(num)}街全体の数字です。</p>' if num else "")
-                + f'<p class="sp-more"><a href="{SELL_A8}" target="_blank" rel="nofollow sponsored noopener" data-k="あの工事｜いくらで売れる">近くに家や土地がある方へ：いくらで売れるか、無料で調べる（外部の査定サイト・広告） →</a></p>'
+                + f'<p class="sp-chk">近くに家や土地がある方は、いまの値段を無料で調べられます（外部の査定サイトへ移ります。広告です）。</p><p class="sp-more oki"><a href="{SELL_A8}" target="_blank" rel="nofollow sponsored noopener" data-k="あの工事｜いくらで売れる">いくらで売れるか、無料で調べる（広告） →</a></p>'
                 + f'<p class="sp-more"><a href="{u}" data-k="あの工事｜街の相場">街の相場をくわしく見る →</a></p>'))
         secs.append(f'<p class="sp-chk">{chui}書類は{_j(_d(x["seen"]))}に確かめました。</p>')
         q = "".join(["https://www.google.com/maps/search/?api=1&amp;query=", __import__("urllib.parse").parse.quote({"東京": "東京都"}.get(x["p"], x["p"] + "県") + re.split(r"の一部|ほか", x["ad"])[0])])
