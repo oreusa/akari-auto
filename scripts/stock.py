@@ -130,7 +130,9 @@ def dead_links(now, timeout=8, deadline=300):
 def dupes():
     seen, out = {}, []
     for it in (load_json(path("data", "page-spots.json"), {}) or {}).get("items", []):
-        k = re.sub(r"\W", "", it.get("title", "")).lower()[:14]
+        # 12/30 頭の14文字だけで見ていたので、会場を移る催し（川崎ロフト→渋谷ロフト）を「二重」と出し、集め係が題を変えて
+        # ページの住所まで変わった → 会場もおなじ時だけ二重とする
+        k = (re.sub(r"\W", "", it.get("title", "")).lower()[:14], re.sub(r"\W", "", it.get("place", ""))[:4])
         if k in seen:
             out.append(it.get("title", ""))
         seen[k] = 1
