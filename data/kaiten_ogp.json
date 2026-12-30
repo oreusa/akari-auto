@@ -161,6 +161,10 @@
 "site": "グラニースミス",
 "tried": "2026-12-22"
 },
+"https://ikebukuro.books-sanseido.co.jp/news/7501": {
+"err": "<urlopen error timed out>",
+"tried": "2026-12-30"
+},
 "https://kisarazu.aeonmall.jp/news/renewal/c671e065-ef58-43c2-a311-31c9cd54cb68": {
 "desc": "12月10日（木）NEW OPEN！",
 "img": "https://image-cdn.aeonmall.jp/uploads/248a2d64-45af-4dd8-899d-8af6f8b2a40d.jpg?width=1200&height=630&fit=bounds&canvas=1200,630&bg-color=ffffff",
