@@ -2600,7 +2600,7 @@
  "https://kanko-shiki.com/archives/5214": {
   "at": "2027-01-01",
   "ok": false,
-  "sec": 15.4,
+  "sec": 15.5,
   "why": "<urlopen error timed out>"
  },
  "https://kashimajingu.jp/event/%e5%b9%b4%e9%96%93%e3%81%ae%e7%a5%ad%e5%85%b8%e3%83%bb%e8%a1%8c%e4%ba%8b/": {
@@ -5160,10 +5160,10 @@
  },
  "https://www.human.ac.jp/cooperation_research/regional_cooperation/artfestival/": {
   "at": "2027-01-01",
-  "mita": "2026-12-28",
-  "ok": false,
-  "sec": 15.4,
-  "why": "<urlopen error _ssl.c:1063: The handshake operation timed ou"
+  "mita": "2027-01-01",
+  "ok": true,
+  "sec": 17.4,
+  "why": ""
  },
  "https://www.hunter.co.jp/winter/": {
   "at": "2026-12-31",
@@ -5504,7 +5504,7 @@
  "https://www.library.metro.tokyo.lg.jp/guide/event/various/7669_20261111.html": {
   "at": "2027-01-01",
   "ok": false,
-  "sec": 13.1,
+  "sec": 11.3,
   "why": "503"
  },
  "https://www.machikawa.co.jp/2026/11/05/10968/": {
@@ -5595,7 +5595,7 @@
  "https://www.mizunokagaku.jp/event/270117_kids_science_rekishi/": {
   "at": "2027-01-01",
   "ok": false,
-  "sec": 0.7,
+  "sec": 0.6,
   "why": "503"
  },
  "https://www.modernart.museum.ibk.ed.jp/viewer/info.html?id=517": {
