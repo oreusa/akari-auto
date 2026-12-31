@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-31 17:51",
+  "at": "2026-12-31 18:04",
   "since": "2026-11-01",
   "tracked": 273,
   "days": 45,
@@ -62,6 +62,20 @@
     }
   ],
   "ups": [
+    {
+      "title": "ドッグフード",
+      "name": "犬 糖尿病 療法食 ヒルズ w/d 3kg 小粒 体重管理 糖尿ケア 低カロリー 高食物繊維…",
+      "price": 17160,
+      "base": 8580.0,
+      "pct": 100,
+      "days": 14,
+      "rc": 1862,
+      "av": 4.69,
+      "shop": "Pet館〜ペット館〜",
+      "plain": "https://item.rakuten.co.jp/dog-kan/10016215/",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/g00pr3zo.m2lhf6dd.g00pr3zo.m2lhg773/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdog-kan%2F9217510%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdog-kan%2Fi%2F10016215%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
+      "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/dog-kan/cabinet/hills/9219965.jpg?_ex=300x300"
+    },
     {
       "title": "プロテイン",
       "name": "ホエイプロテイン100 プレーン味 1kg×3袋 乳化剤不使用 rBST…",
@@ -159,20 +173,6 @@
       "plain": "https://item.rakuten.co.jp/anker/10002310/",
       "url": "https://hb.afl.rakuten.co.jp/hgc/g00rr09o.m2lhf7b5.g00rr09o.m2lhg715/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fanker%2Fa1688%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fanker%2Fi%2F10002310%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
       "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/anker/cabinet/tmb/a1/a1688_normal.jpg?_ex=300x300"
-    },
-    {
-      "title": "モバイルバッテリー",
-      "name": "Anker Power Bank (10000mAh, 22.5W)…",
-      "price": 3490,
-      "base": 2990.0,
-      "pct": 17,
-      "days": 14,
-      "rc": 2438,
-      "av": 4.52,
-      "shop": "アンカー・ダイレクト楽天市場店",
-      "plain": "https://item.rakuten.co.jp/anker/10001908/",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/g00rr09o.m2lhf7b5.g00rr09o.m2lhg715/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fanker%2Fa1257%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fanker%2Fi%2F10001908%2F&rafcid=wsc_i_is_62eb2d20-1a68-4e30-ac55-616851718e4c",
-      "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/anker/cabinet/tmb/a1/a1257_normal.jpg?_ex=300x300"
     }
   ]
 }
