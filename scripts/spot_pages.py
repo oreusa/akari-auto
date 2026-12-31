@@ -237,7 +237,7 @@ for _f, _pc in (("illumi.json", "#B7862A"), ("koyo.json", "#C0532B")):
 def _peak_end(t):
     mm = re.findall(r"(\d+)月(上旬|初旬|中旬|下旬|末)?", t or "")
     if not mm: return ""
-    mo, k = int(mm[-1][0]), mm[-1][1]; y = D0.year if mo >= 6 or D0.month < 6 else D0.year + 1
+    mo, k = int(mm[-1][0]), mm[-1][1]; y = D0.year + (1 if mo < 6 <= D0.month else -1 if mo >= 6 > D0.month else 0)  # 1/1 年が変わると、終わった秋の見頃が次の秋（2027-11）の予定に化けた → 1〜5月は、秋は去年の事
     if k in ("下旬", "末", ""): return (datetime.date(y + mo // 12, mo % 12 + 1, 1) - datetime.timedelta(days=1)).isoformat()
     return datetime.date(y, mo, 10 if k in ("上旬", "初旬") else 20).isoformat()
 try: _ms = json.load(open(os.path.join(R, "data", "meisho.json"), encoding="utf-8")).get("items", [])
