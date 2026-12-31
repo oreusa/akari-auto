@@ -906,41 +906,6 @@
       }
     ]
   },
-  "ハルカス300×名探偵コナン": {
-    "v": 2,
-    "t": "2026-12-26",
-    "ll": [
-      34.64598,
-      135.51352
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "大阪マリオット都ホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D144947",
-        "km": 0.1,
-        "r": 4.7,
-        "rc": 1237,
-        "min": 20380
-      },
-      {
-        "n": "旅の宿 葆光荘",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D39317",
-        "km": 0.3,
-        "r": 4.67,
-        "rc": 556,
-        "min": 5500
-      },
-      {
-        "n": "アンダの森 大阪天王寺タワー",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D146107",
-        "km": 0.3,
-        "r": 4.62,
-        "rc": 2567,
-        "min": 6900
-      }
-    ]
-  },
   "ALL OF EVANGELION（エヴァ30周年展）": {
     "v": 2,
     "t": "2026-12-26",
@@ -1388,76 +1353,6 @@
       }
     ]
   },
-  "嵯峨野トロッコ列車 光の幻想列車": {
-    "v": 2,
-    "t": "2026-12-26",
-    "ll": [
-      35.01856,
-      135.68076
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "MR.T MACHIYA 談山(旧:谷町君 星屋 談山旅館)",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D182039",
-        "km": 0.6,
-        "r": 5.0,
-        "rc": 34,
-        "min": 8983
-      },
-      {
-        "n": "MUNI KYOTO",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D179755",
-        "km": 0.6,
-        "r": 4.89,
-        "rc": 32,
-        "min": 23950
-      },
-      {
-        "n": "ホーム・ステイ・椛 嵐山 京都",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D168472",
-        "km": 0.2,
-        "r": 4.8,
-        "rc": 18,
-        "min": 5787
-      }
-    ]
-  },
-  "企画展「あっちもこっちもスズキさん」": {
-    "v": 2,
-    "t": "2026-12-26",
-    "ll": [
-      34.98755,
-      135.74788
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "RESI STAY HOTEL SUN CHLORELLA",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D180142",
-        "km": 0.2,
-        "r": 5.0,
-        "rc": 34,
-        "min": 13125
-      },
-      {
-        "n": "KYOMACHIYA 京都七条大宮",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178743",
-        "km": 0.2,
-        "r": 5.0,
-        "rc": 10,
-        "min": 3900
-      },
-      {
-        "n": "Umekoji Potel KYOTO(梅小路ポテル京都)",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178586",
-        "km": 0.2,
-        "r": 4.65,
-        "rc": 1164,
-        "min": 6647
-      }
-    ]
-  },
   "ジュエリーは、誰を夢みる": {
     "v": 2,
     "t": "2026-12-26",
@@ -1509,41 +1404,6 @@
         "r": 4.02,
         "rc": 2044,
         "min": 7350
-      }
-    ]
-  },
-  "ドイツ祭り2026 Beer & Wine Fest": {
-    "v": 2,
-    "t": "2026-12-26",
-    "ll": [
-      34.71506,
-      135.19234
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "二宮旅館",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D106178",
-        "km": 1.9,
-        "r": 4.68,
-        "rc": 130,
-        "min": 3500
-      },
-      {
-        "n": "ホテルピエナ神戸",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D214",
-        "km": 1.8,
-        "r": 4.59,
-        "rc": 5486,
-        "min": 3500
-      },
-      {
-        "n": "神戸北野ホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D5506",
-        "km": 2.1,
-        "r": 4.58,
-        "rc": 839,
-        "min": 20590
       }
     ]
   },
@@ -1991,41 +1851,6 @@
         "r": 4.46,
         "rc": 339,
         "min": 5180
-      }
-    ]
-  },
-  "OSAKA光のルネサンス 中之島イルミネーションストリート": {
-    "v": 2,
-    "t": "2026-12-26",
-    "ll": [
-      34.69828,
-      135.50032
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "Zentis Osaka(ゼンティス大阪)",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D180526",
-        "km": 0.5,
-        "r": 4.68,
-        "rc": 225,
-        "min": 11165
-      },
-      {
-        "n": "CANDEO HOTELS(カンデオホテルズ)大阪ザ・タワー",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D189020",
-        "km": 0.3,
-        "r": 4.51,
-        "rc": 412,
-        "min": 7600
-      },
-      {
-        "n": "住友不動産ホテル ヴィラフォンテーヌグランド大阪梅田",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184013",
-        "km": 0.4,
-        "r": 4.42,
-        "rc": 274,
-        "min": 7578
       }
     ]
   },
@@ -12786,41 +12611,6 @@
       }
     ]
   },
-  "六甲山 年納め・つきたてお餅を味わう会 2026（六甲山サイレンスリゾート）": {
-    "v": 2,
-    "t": "2026-12-30",
-    "ll": [
-      34.75612,
-      135.22742
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ネイチャーライブ六甲",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D187207",
-        "km": 0.1,
-        "r": 4.94,
-        "rc": 37,
-        "min": 40000
-      },
-      {
-        "n": "ホテル神戸六甲迎賓館",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D180057",
-        "km": 0.4,
-        "r": 4.77,
-        "rc": 60,
-        "min": 15609
-      },
-      {
-        "n": "リネスト 六甲",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D196102",
-        "km": 0.7,
-        "r": 4.6,
-        "rc": 14,
-        "min": 24000
-      }
-    ]
-  },
   "六甲山 初日の出（六甲山サイレンスリゾート 絶景テラス）": {
     "v": 2,
     "t": "2026-12-30",
@@ -12856,76 +12646,6 @@
       }
     ]
   },
-  "ラーメンEXPO 2026 最後の6幕（万博公園）": {
-    "v": 2,
-    "t": "2026-12-30",
-    "ll": [
-      34.81202,
-      135.53019
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "南千里クリスタルホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D790",
-        "km": 2.8,
-        "r": 3.72,
-        "rc": 2099,
-        "min": 4400
-      },
-      {
-        "n": "茨木セントラルホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D15297",
-        "km": 2.7,
-        "r": 3.61,
-        "rc": 1198,
-        "min": 7790
-      },
-      {
-        "n": "ホテルクレスト いばらき",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D8176",
-        "km": 2.8,
-        "r": 3.51,
-        "rc": 2117,
-        "min": 6000
-      }
-    ]
-  },
-  "ふたつの万博をめぐる光の旅（EXPO'70パビリオン）": {
-    "v": 2,
-    "t": "2026-12-30",
-    "ll": [
-      34.81202,
-      135.53019
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "南千里クリスタルホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D790",
-        "km": 2.8,
-        "r": 3.72,
-        "rc": 2099,
-        "min": 4400
-      },
-      {
-        "n": "茨木セントラルホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D15297",
-        "km": 2.7,
-        "r": 3.61,
-        "rc": 1198,
-        "min": 7790
-      },
-      {
-        "n": "ホテルクレスト いばらき",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D8176",
-        "km": 2.8,
-        "r": 3.51,
-        "rc": 2117,
-        "min": 6000
-      }
-    ]
-  },
   "NHK VR「サムライの見た夢 幻の豊臣大坂城」": {
     "v": 2,
     "t": "2026-12-30",
@@ -12958,41 +12678,6 @@
         "r": 4.45,
         "rc": 1640,
         "min": 3600
-      }
-    ]
-  },
-  "うさまる展（大丸梅田店）": {
-    "v": 2,
-    "t": "2026-12-30",
-    "ll": [
-      34.70191,
-      135.49645
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "大阪ステーションホテル、オートグラフ コレクション",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D191802",
-        "km": 0.3,
-        "r": 4.83,
-        "rc": 222,
-        "min": 21737
-      },
-      {
-        "n": "ウォルドーフ・アストリア大阪",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D193524",
-        "km": 0.5,
-        "r": 4.77,
-        "rc": 19,
-        "min": 33348
-      },
-      {
-        "n": "ザ・リッツ・カールトン大阪",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D16413",
-        "km": 0.5,
-        "r": 4.68,
-        "rc": 2669,
-        "min": 30360
       }
     ]
   },
@@ -17388,6 +17073,41 @@
         "r": 4.35,
         "rc": 2657,
         "min": 4987
+      }
+    ]
+  },
+  "尼崎えびす神社 十日えびす大祭": {
+    "v": 2,
+    "t": "2026-12-31",
+    "ll": [
+      34.71961,
+      135.413
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ホテルヴィスキオ尼崎byGRANVIA",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D1607",
+        "km": 2.3,
+        "r": 4.42,
+        "rc": 2433,
+        "min": 4025
+      },
+      {
+        "n": "東横INN阪神尼崎駅前",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D108399",
+        "km": 0.3,
+        "r": 4.29,
+        "rc": 455,
+        "min": 5460
+      },
+      {
+        "n": "ワイズホテル 阪神尼崎駅前",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D161094",
+        "km": 0.4,
+        "r": 4.18,
+        "rc": 1619,
+        "min": 3650
       }
     ]
   }
