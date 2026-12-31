@@ -1,6 +1,6 @@
-# HPの在庫（01/01 00:45 機械が数えた）
+# HPの在庫（01/01 06:33 機械が数えた）
 
-判定：× 新しい施設（もうすぐ・できた）が関東であと18件、開けないリンク14件
+判定：× 新しい施設（もうすぐ・できた）が関東であと18件、開けないリンク11件
 
 集め係・夜の回は、×の欄から埋める。数は投稿した物とHPだけの物を合わせた、今HPに並んでいる数。
 
@@ -56,14 +56,11 @@
 - 志木駅東口駅前イルミネーション：https://kanko-shiki.com/archives/5214（URLError）
 - おひなさまと浮世絵の源氏絵：https://www.seikado.or.jp/exhibition/schedule/（URLError）
 - 生け花アレンジメント教室 冬＆春：https://www.city.kawaguchi.lg.jp/soshiki/04010/020/8/6/gyojiyotei/5871.html（404）
-- 第45回 上野・東照宮 冬ぼたん：https://uenobotanen.com/schedule/winter/（URLError）
 - チョコレートパラダイス2027：https://www.sogo-seibu.jp/ikebukuro/topics/7f-fashion-goods-renewal（404）
-- 小谷野果樹園 いちご狩り：https://koyano.to/（TimeoutError）
 - 銀座スイーツコレクション 2027：https://www.mistore.jp/shopping/event/ginza_e/sweets_collection_51（TimeoutError）
 - サロン・デュ・ショコラ 2027 東京会場：https://www.mistore.jp/shopping/feature/foods_f3/salon_du_chocolat_f_1（TimeoutError）
 - 都立中央図書館の謎解き：https://www.library.metro.tokyo.lg.jp/guide/event/various/7669_20261111.html（TimeoutError）
 - 東京ディズニーリゾートのお正月 2027：https://www.tokyodisneyresort.jp/treasure/newyear2027/tdl/（TimeoutError）
-- ひなまつり2027 人間総合科学大学 岩槻：https://www.human.ac.jp/cooperation_research/regional_cooperation/artfestival/（URLError）
 
 ## 同じ物が2つ（1つ消す）
 
@@ -71,10 +68,4 @@
 
 ## 今朝、終わったので消した物
 
-- 横濱中華街 美食節 2026
-- 鉄道でつなぐ 開運六社めぐり
-- 長瀞紅葉まつり2026
-- ウルトラマルチバース 地球防衛大作戦 in 横浜赤レンガ倉庫
-- マザー牧場 秋限定イベント
-- 筑波山の紅葉
-- 竜神峡 紅葉まつり
+- なし
