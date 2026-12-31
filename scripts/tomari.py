@@ -120,10 +120,10 @@ def hotel(c, h):
     d = c.get("sat")
     u = dated(h["u"], d)
     lab = f"{d.month}/{d.day}（{WD[d.weekday()]}）の空室" if d and u != h["u"] else "空室を見る"
-    return (f'<li><a href="{E(u)}" target="_blank" rel="noopener sponsored" data-y="宿｜{E(c["t"][:16])}｜{E(h["n"])}">'
+    return (f'<li><a href="{E(u)}" target="_blank" rel="nofollow noopener sponsored" data-y="宿｜{E(c["t"][:16])}｜{E(h["n"])}">'
             f'<span class="hn">{E(h["n"])}</span><span class="hm"><b>{rv}</b>{rc}・{km}</span><span class="hp"><span class="hy">{pr}</span><span class="hv">{lab}</span></span></a>'
             # 11/11 売上の調査帳 11/10 B1：土曜の空室が満室だと、そこで止まっていた。同じ宿で別の日を選べる入口を添える
-            + (f'<a class="ho" href="{E(h["u"])}" target="_blank" rel="noopener sponsored" data-y="宿ほかの日｜{E(c["t"][:16])}｜{E(h["n"])}">満室なら、ほかの日を選ぶ ›</a>' if u != h["u"] else "")
+            + (f'<a class="ho" href="{E(h["u"])}" target="_blank" rel="nofollow noopener sponsored" data-y="宿ほかの日｜{E(c["t"][:16])}｜{E(h["n"])}">満室なら、ほかの日を選ぶ ›</a>' if u != h["u"] else "")
             + '</li>')
 
 

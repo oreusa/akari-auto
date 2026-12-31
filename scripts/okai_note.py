@@ -110,7 +110,7 @@ def main():
                 low.append((name, it, mk[1], k))
             url = it.get("url") or afl(it["plain"])
             im = it.get("img") or ""
-            rr += (f'<a class="nb-nr{" b" if i == 0 else ""}" href="{E(url, quote=True)}" rel="sponsored noopener" target="_blank" data-k="値段帳｜{E(name)}｜{E(it["bd"])}">'
+            rr += (f'<a class="nb-nr{" b" if i == 0 else ""}" href="{E(url, quote=True)}" rel="nofollow sponsored noopener" target="_blank" data-k="値段帳｜{E(name)}｜{E(it["bd"])}">'
                    f'<span class="nb-ni">{f"<img src={chr(34)}{E(im, quote=True)}{chr(34)} alt={chr(34)}{chr(34)} loading={chr(34)}lazy{chr(34)} referrerpolicy={chr(34)}no-referrer{chr(34)}>" if im else ""}</span>'
                    f'<span class="nb-nt"><b>{E(it["bd"])}</b><small>{E(str(it.get("amt") or ""))}・レビュー{int(it.get("rc") or 0):,}件</small>'
                    f'<i class="nb-nm {mk[0]}">{E(mk[1])}</i></span>'

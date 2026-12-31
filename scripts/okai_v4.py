@@ -403,7 +403,7 @@ function upd(){var m=/(\d{4})-(\d\d)-(\d\d) (\d\d:\d\d)/.exec(AT||"");return m?(
 function nmok(o){if(!st.n)return true;var t=nz(o.n+" "+o.a);return st.n.split(" ").every(function(w){w=nz(w);return !w||t.indexOf(w)>=0;});}
 function list(c){return c.o.filter(function(o){return (!st.p||o.p<=st.p)&&nmok(o)&&st.c.every(function(t){return o.tg.indexOf(t)>=0;});});}
 function ctxt(){var a=st.c.slice();if(st.n)a.unshift(st.n);if(st.p)a.push("総額"+st.p.toLocaleString()+"円以下");return a;}
-function buyBtn(o){return '<a class="btn" href="'+esc(o.url)+'" rel="sponsored noopener" target="_blank" data-k="v4:'+esc(o.n.slice(0,20))+'">この商品を'+esc(o.w)+'で見る</a>';}
+function buyBtn(o){return '<a class="btn" href="'+esc(o.url)+'" rel="nofollow sponsored noopener" target="_blank" data-k="v4:'+esc(o.n.slice(0,20))+'">この商品を'+esc(o.w)+'で見る</a>';}
 function card(c,o,lab,why){return '<section><span class="lab '+(lab==="最安"?"c":"r")+'">'+lab+'<small>'+(lab==="最安"?(st.c.length||st.p?"この条件の中で":"全部の中で")+"・送料込み・"+unitTxt(c,o):"名の知れたメーカーの中で安い")+'</small></span>'+
  '<div class="it">'+pic(o,84)+'<div><div class="nm">'+esc(o.n)+'</div>'+attrs(c,o)+'</div></div>'+
  '<div class="pp"><span><b class="big">'+yen(o.u)+'</b>円<span style="font-size:12px">／'+unitTxt(c,o).replace("あたり","")+'</span></span><span class="tot">総額 <b class="n">'+o.p.toLocaleString()+'</b>円（送料込み）<br>'+esc(o.s)+'・'+esc(o.w)+'</span></div>'+
@@ -461,7 +461,7 @@ function render(){
  /* 11/10 見本の形：写真つきの安い順の一覧（はじめは10件。おすすめが11番目より下なら、その1件も出す） */
  var N0=10,SH=st.all?L:L.slice(0,N0),bi=L.indexOf(br);
  function rrow(o){var i=L.indexOf(o),sm=o.same.map(function(j){return c.o[j];}).filter(function(x){return L.indexOf(x)>=0&&x.p<o.p;})[0],kk=o===ch?"v4:":o===br?"v4r:":"v4l:";
-  return '<li><a href="'+esc(o.url)+'" rel="sponsored noopener" target="_blank" data-k="'+kk+esc(o.n.slice(0,20))+'"><span class="no">'+(i+1)+'</span>'+pic(o,62)+'<div class="tx"><p class="nm">'+(o===br?'<span class="rb">おすすめ</span>':'')+esc(o.n)+'</p><p class="pz"><b>'+yen(o.u)+'</b>円/'+esc(unitTxt(c,o).replace("あたり",""))+'　<span>総額 '+o.p.toLocaleString()+'円</span></p><p class="sh">'+esc(o.s.slice(0,18))+'・'+esc(o.w)+(+o.rc?'・★'+o.av+'（'+(+o.rc).toLocaleString()+'件）':'')+'</p>'+(o.sh?'<p class="sp">発送：'+esc(o.sh)+'</p>':'')+(sm?'<p class="sm">同じ物が'+esc(sm.w)+'で'+(o.p-sm.p).toLocaleString()+'円安い</p>':'')+'</div><span class="go">見る</span></a></li>';}
+  return '<li><a href="'+esc(o.url)+'" rel="nofollow sponsored noopener" target="_blank" data-k="'+kk+esc(o.n.slice(0,20))+'"><span class="no">'+(i+1)+'</span>'+pic(o,62)+'<div class="tx"><p class="nm">'+(o===br?'<span class="rb">おすすめ</span>':'')+esc(o.n)+'</p><p class="pz"><b>'+yen(o.u)+'</b>円/'+esc(unitTxt(c,o).replace("あたり",""))+'　<span>総額 '+o.p.toLocaleString()+'円</span></p><p class="sh">'+esc(o.s.slice(0,18))+'・'+esc(o.w)+(+o.rc?'・★'+o.av+'（'+(+o.rc).toLocaleString()+'件）':'')+'</p>'+(o.sh?'<p class="sp">発送：'+esc(o.sh)+'</p>':'')+(sm?'<p class="sm">同じ物が'+esc(sm.w)+'で'+(o.p-sm.p).toLocaleString()+'円安い</p>':'')+'</div><span class="go">見る</span></a></li>';}
  h+='<ol class="rkl">'+SH.map(rrow).join("")+(!st.all&&bi>=N0?'<li class="gap" aria-hidden="true">⋮</li>'+rrow(br):'')+'</ol>';
  if(br&&br!==ch)h+='<p class="rbn"><span class="rb">おすすめ</span>は、名の知れたメーカーでいちばん安い物です。</p>';
  if(!st.all&&L.length>N0)h+='<button type="button" class="rkm" id="v4all">残り'+(L.length-N0)+'件も見る</button>';
@@ -476,7 +476,7 @@ function render(){
    (r2?'<p class="m">おすすめ（'+esc(br.cnt>1?br.cnt+"個入り":br.a)+'）なら 1か月 約'+Math.round(r2.per).toLocaleString()+'円・1回買うと'+mtxt(r2)+'</p>':'')+
    '<p class="w">使う量はご自分で選んでください（1個あたりの値段×使う量の目安）。</p></section>';}
  h+='<details class="kw"><summary><span>くらべ方・注意<br><small>どこの何件をくらべたか・相場の出し方</small></span></summary>'+K+'</details>';
- h+='<div class="na"><b>順位に入れていない物</b><br>Amazon：送料込みの値段がお店のページでしか分からないため、順位に入れていません。'+(c.amz.length?'<br>'+c.amz.slice(0,2).map(function(a){return '<a href="'+esc(a.url)+'" rel="sponsored noopener" target="_blank">'+esc(a.n||c.nm)+'（Amazonで見る）</a>';}).join("<br>"):"")+'</div>';
+ h+='<div class="na"><b>順位に入れていない物</b><br>Amazon：送料込みの値段がお店のページでしか分からないため、順位に入れていません。'+(c.amz.length?'<br>'+c.amz.slice(0,2).map(function(a){return '<a href="'+esc(a.url)+'" rel="nofollow sponsored noopener" target="_blank">'+esc(a.n||c.nm)+'（Amazonで見る）</a>';}).join("<br>"):"")+'</div>';
  main.innerHTML=h;bind();my();
  /* 見た時の値段を覚える（いつもの物だけ。次に来た時の値動き用） */
  if(MY[c.k]&&!MY[c.k].now){}
@@ -654,7 +654,7 @@ def furui_pages(cats, made, head, base):
         h = re.sub(r'<meta property="og:url"[^>]*>', f'<meta property="og:url" content="{base}/okaimono-{k}">', h)
         h = re.sub(r'<meta property="og:title"[^>]*>', f'<meta property="og:title" content="{E(title)}">', h)
         h = h.replace('href="logo.png"', 'href="/logo.png"')
-        rows = "".join(f'<li><a href="{E(o["url"])}" rel="sponsored noopener" target="_blank" data-k="kp:{E(nm)}">'
+        rows = "".join(f'<li><a href="{E(o["url"])}" rel="nofollow sponsored noopener" target="_blank" data-k="kp:{E(nm)}">'
                        f'<div class="tx"><p class="nm">{E(o["n"])}</p><p class="pz"><b>{_yen(o["u"])}</b>円/{E(unit)}　<span>総額 {o["p"]:,}円</span></p>'
                        f'<p class="sh">{E(o["s"][:18])}・{E(o["w"])}</p></div><span class="go">見る</span></a></li>' for o in L)
         others = "".join(f'<a class="ch" href="/okaimono-{x["k"]}" style="text-decoration:none;display:inline-block">{E(x["nm"])}</a>' for x in cats if x["k"] in made)
@@ -707,7 +707,7 @@ def cat_pages(at, cats, head):
         h = re.sub(r'<meta property="og:title"[^>]*>', f'<meta property="og:title" content="{E(title)}">', h)
         h = h.replace('href="logo.png"', 'href="/logo.png"')
         rows = "".join(
-            f'<li><a href="{E(o["url"])}" rel="sponsored noopener" target="_blank" data-k="kp:{E(nm)}{i + 1}位">'
+            f'<li><a href="{E(o["url"])}" rel="nofollow sponsored noopener" target="_blank" data-k="kp:{E(nm)}{i + 1}位">'
             f'<span class="no">{i + 1}</span>' + (f'<img src="{E(o["img"])}" alt="" width="62" height="62" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" style="border-radius:8px;flex:none">' if o.get("img") else "")
             + f'<div class="tx"><p class="nm">{E(o["n"])}</p><p class="pz"><b>{_yen(o["u"])}</b>円/{E(unit)}　<span>総額 {o["p"]:,}円</span></p>'
             f'<p class="sh">{E(o["s"][:18])}・{E(o["w"])}' + (f'・★{o["av"]}（{int(o["rc"]):,}件）' if o.get("rc") else "") + '</p></div><span class="go">見る</span></a></li>' for i, o in enumerate(L))
@@ -721,7 +721,7 @@ def cat_pages(at, cats, head):
 <h1>{E(nm)}の最安<br>送料込み・{E(unit)}あたりの安い順</h1>
 <p class="lead">楽天の送料込み<b class="n">{c["seen"]:,}</b>件{yh}から　<span class="n">{E(up)}</span> 更新（1日2回）</p>{save}
 <ol class="rkl">{rows}</ol>
-{furu.get(c["k"], "")}<p style="margin:10px 16px 0"><a href="https://www.amazon.co.jp/s?k={quote(nm)}&amp;tag={AMZ}" rel="sponsored noopener" target="_blank" data-k="kp:Amazon {E(nm)}" style="display:block;text-align:center;border:1px solid var(--ink,#222);border-radius:10px;padding:11px;font-weight:700;font-size:14px;color:inherit;text-decoration:none">Amazonでも{E(nm)}の値段を見る</a></p>
+{furu.get(c["k"], "")}<p style="margin:10px 16px 0"><a href="https://www.amazon.co.jp/s?k={quote(nm)}&amp;tag={AMZ}" rel="nofollow sponsored noopener" target="_blank" data-k="kp:Amazon {E(nm)}" style="display:block;text-align:center;border:1px solid var(--ink,#222);border-radius:10px;padding:11px;font-weight:700;font-size:14px;color:inherit;text-decoration:none">Amazonでも{E(nm)}の値段を見る</a></p>
 <p class="kij" style="margin:6px 16px 0">Amazonは、送料込みの値段がお店のページでしか分からないため、上の順位には入れていません。</p>
 <dl class="ev"><dt>比べ方</dt><dd>送料込みの値段 ÷ 量（{E(unit)}あたり）。名の知れたメーカーの物だけを、お店ごとに1つずつ。</dd><dt>注意</dt><dd>北海道・沖縄・離島は送料が別にかかることがあります。量は商品名から読んでいるので、買う前にお店のページで確かめてください。</dd></dl>
 <h3>ほかの種類</h3><div class="chs" style="flex-wrap:wrap">{others}</div>

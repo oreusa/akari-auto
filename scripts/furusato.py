@@ -114,7 +114,7 @@ def num(v):
 def card(r, i, unit, avg):
     img = f'<img src="{esc(r["img"])}" alt="" width="84" height="84" loading="lazy" onerror="this.remove()">' if r["img"] else ""
     diff = f'<span class="df">比べた全部の平均の {r["per"] / avg:.1f}倍</span>' if avg and r["per"] > avg * 1.1 else ""
-    return (f'<li class="it"><a class="cd" href="{esc(r["url"])}" rel="sponsored noopener" target="_blank" data-k="{esc(r["name"][:30])}">'
+    return (f'<li class="it"><a class="cd" href="{esc(r["url"])}" rel="nofollow sponsored noopener" target="_blank" data-k="{esc(r["name"][:30])}">'
             f'<span class="rk">{i}</span>{img}<span class="tx"><span class="nm">{esc(r["name"])}</span>'
             f'<span class="pu">寄付1万円あたり <b>{num(r["per"])}{unit}</b></span>{diff}'
             f'<span class="mt">寄付{r["price"]:,}円（{esc(r["amt"])}）　{esc(r["shop"][:16])}　★{r["av"]:.2f}　レビュー{r["rc"]:,}件</span>'

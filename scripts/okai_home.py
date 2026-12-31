@@ -231,7 +231,7 @@ function row(k,mine){var c=C[k],s=sig(c);if(!s)return "";var o=s.o,lf="";
  return '<article class="oh-it '+s.cls+'"><button type="button" class="oh-ph" data-go="'+k+'" aria-label="'+esc(c.nm)+'をくらべる">'+(o.img?'<img src="'+esc(o.img)+'" alt="" loading="lazy" referrerpolicy="no-referrer">':'')+'<span class="oh-ic">'+ic(k)+'</span></button>'+
   '<div class="oh-b" data-go="'+k+'" role="link" tabindex="0"><span class="oh-t"><b>'+esc(c.nm)+'</b>'+(s.lab?'<i class="oh-sg">'+s.lab+'</i>':'')+lf+'</span>'+
   '<span class="oh-pz"><b>'+yen(o.u)+'</b>円/'+esc(ohut(c,o))+'<small>'+esc(s.sub)+'</small></span><span class="oh-nm">'+esc(o.n)+'　総額'+o.p.toLocaleString()+'円</span></div>'+
-  '<a class="oh-go" href="'+esc(o.url)+'" rel="sponsored noopener" target="_blank" data-k="oh:'+esc(o.n.slice(0,20))+'">'+esc(o.w)+'<br>で見る</a></article>';}
+  '<a class="oh-go" href="'+esc(o.url)+'" rel="nofollow sponsored noopener" target="_blank" data-k="oh:'+esc(o.n.slice(0,20))+'">'+esc(o.w)+'<br>で見る</a></article>';}
 function strip(){var h='<div class="oh-st"><span class="en">'+esc(upd())+'</span><span>楽天・Yahoo!の送料込み '+D.cats.reduce(function(a,c){return a+c.seen;},0).toLocaleString()+'件</span>';
  if(SALE){var now=Date.now(),st0=new Date(SALE.start+":00+09:00"),en=new Date(SALE.end+":00+09:00"),on=now>=st0;
   var dd=Math.ceil(((on?en:st0)-now)/864e5);h+='<a href="/kaimawari">'+esc(SALE.name)+(on?' 開催中<b>あと'+dd+'日</b>':' '+md(SALE.start)+'〜'+(SALE.tbd?'（予定）':'')+'<b>あと'+dd+'日</b>')+'</a>';}

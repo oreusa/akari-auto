@@ -842,7 +842,7 @@ def yahoo_rows(cat):
 
 
 def yh_card(r, unit):
-    return (f'<li class="it"><a class="cd" href="{esc(r["url"])}" rel="sponsored noopener" target="_blank" data-k="yh" data-bd="{esc(r.get("bd") or "")}">'
+    return (f'<li class="it"><a class="cd" href="{esc(r["url"])}" rel="nofollow sponsored noopener" target="_blank" data-k="yh" data-bd="{esc(r.get("bd") or "")}">'
             + (f'<img class="ph" src="{esc(r["img"])}" alt="" loading="lazy" referrerpolicy="no-referrer">' if r.get("img") else "")
             + f'<span class="rk az" style="background:#FF0033">Y</span><span class="tx"><span class="nm">{esc(r["name"])}</span>'
             f'<span class="pu">{unit}あたり <b>{yen(r["per"])}円</b></span>'
@@ -853,7 +853,7 @@ def yh_card(r, unit):
 def amz_card(r, unit):
     pu = f'<span class="pu">{unit}あたり <b>{yen(r["per"])}円</b>（{r["price"]:,}円で計算・送料はページで）</span>' if r["per"] else \
         '<span class="pu">値段はAmazonのページで（Amazonはページを開かないと値段が出ない物があります）</span>'
-    return (f'<li class="it"><a class="cd" href="{esc(r["url"])}" rel="sponsored noopener" target="_blank" data-k="amz:{esc(r["asin"])}">'
+    return (f'<li class="it"><a class="cd" href="{esc(r["url"])}" rel="nofollow sponsored noopener" target="_blank" data-k="amz:{esc(r["asin"])}">'
             f'<span class="rk az">A</span><span class="tx"><span class="nm">{esc(r["name"])}</span>{pu}'
             f'<span class="mt">{esc(r["amt"])}　{hoshi(r, 1)}</span>'
             f'<span class="go">Amazonで見る →</span></span></a></li>')
@@ -879,7 +879,7 @@ def ship_note(text):
 def card(r, i, unit, avg):
     img = f'<img src="{esc(r["img"])}" alt="" width="84" height="84" loading="lazy" onerror="this.remove()">' if r["img"] else ""
     diff = f'<span class="df">比べた全部の平均より {round((1 - r["per"] / avg) * 100)}% 安い</span>' if avg and r["per"] < avg * 0.95 else ""
-    return (f'<li class="it"><a class="cd" href="{esc(r["url"])}" rel="sponsored noopener" target="_blank" data-k="{esc(r["name"][:30])}" data-bd="{esc(r.get("bd") or "")}">'
+    return (f'<li class="it"><a class="cd" href="{esc(r["url"])}" rel="nofollow sponsored noopener" target="_blank" data-k="{esc(r["name"][:30])}" data-bd="{esc(r.get("bd") or "")}">'
             f'<span class="rk">{i}</span>{img}<span class="tx"><span class="nm">{esc(r["name"])}</span>'
             f'<span class="pu">{unit}あたり <b>{yen(r["per"])}円</b></span>{diff}'
             f'<span class="mt">{r["price"]:,}円（送料込み・{esc(r["amt"])}）　{hoshi(r, 2)}</span>'
