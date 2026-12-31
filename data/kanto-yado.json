@@ -25059,5 +25059,40 @@
         "min": 4400
       }
     ]
+  },
+  "フランクミュラー×ハローキティPOPUP（銀座三越）": {
+    "v": 2,
+    "t": "2026-12-31",
+    "ll": [
+      35.67158,
+      139.76559
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ACホテル・バイ・マリオット東京銀座",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D179292",
+        "km": 0.3,
+        "r": 5.0,
+        "rc": 33,
+        "min": 31625
+      },
+      {
+        "n": "MUJI HOTEL GINZA",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D181069",
+        "km": 0.2,
+        "r": 4.71,
+        "rc": 183,
+        "min": 22539
+      },
+      {
+        "n": "天然温泉 七宝の湯 ドーミーインPREMIUM銀座",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D182801",
+        "km": 0.4,
+        "r": 4.54,
+        "rc": 233,
+        "min": 15007
+      }
+    ]
   }
 }
