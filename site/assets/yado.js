@@ -4,10 +4,10 @@
 var T={}; /* チケット：アソビューの紹介リンクができたらここに */
 var Y={};
 function run(){document.querySelectorAll("a.cd").forEach(function(c){var t=c.querySelector(".nm");if(!t)return;var L=T[t.textContent.trim()];var H=Y[t.textContent.replace(/\s+/g,"")];if((!L&&!H)||c.dataset.yk)return;c.dataset.yk=1;L=L||[];
-var d=document.createElement("div");d.className="yk";L.forEach(function(x){var a=document.createElement("a");a.href=x[1];a.target="_blank";a.rel="noopener sponsored";a.textContent=x[0];if(x[2])a.className=x[2];d.appendChild(a);});
+var d=document.createElement("div");d.className="yk";L.forEach(function(x){var a=document.createElement("a");a.href=x[1];a.target="_blank";a.rel="nofollow noopener sponsored";a.textContent=x[0];if(x[2])a.className=x[2];d.appendChild(a);});
 var w=c.closest(".cw")||c;d._c=c;
 if(H){var b=document.createElement("a");b.href="#";b.className="inn";b.textContent="近くの宿";d.appendChild(b);
-var u=document.createElement("ul");u.className="ykl";u.hidden=true;H.forEach(function(h){var li=document.createElement("li");var a=document.createElement("a");a.href=h.u;a.target="_blank";a.rel="noopener sponsored";a.addEventListener("click",function(){ck("宿｜"+t.textContent.trim()+"｜"+h.n);});
+var u=document.createElement("ul");u.className="ykl";u.hidden=true;H.forEach(function(h){var li=document.createElement("li");var a=document.createElement("a");a.href=h.u;a.target="_blank";a.rel="nofollow noopener sponsored";a.addEventListener("click",function(){ck("宿｜"+t.textContent.trim()+"｜"+h.n);});
 var m=document.createElement("span");m.className="nm";m.textContent=h.n;a.appendChild(m);var s2=document.createElement("span");s2.className="mt";s2.textContent=(h.km<0.1?"すぐそば":h.km+"km")+(h.r?"・★"+h.r:"")+(h.min?"・"+Number(h.min).toLocaleString()+"円〜":"");a.appendChild(s2);li.appendChild(a);u.appendChild(li);});
 var li=document.createElement("li");li.className="src";li.textContent="楽天トラベルの評価3.5以上・ここからの近さ（PR）";u.appendChild(li);
 b.addEventListener("click",function(e){e.preventDefault();e.stopPropagation();if(!u.dataset.op)ck("宿を開く｜"+t.textContent.trim());u.dataset.op=u.dataset.op?"":"1";b.classList.toggle("op",!!u.dataset.op);sync();});

@@ -157,16 +157,16 @@ def plan(sale, groups):
     steps.append(("始まったら買う", f"{md(st)}から{md(en)}まで。2店で2倍、10店で10倍（11店からも10倍）。買う順番は関係ありません。"))
     steps.append(("ポイントを待つ", f"買いまわりで増える分は上限7,000ポイント（期間限定）。" + (f"もらえるのは{esc(sale['points_day'])}です。" if sale.get("points_day") else "")))
     li = "".join(f'<li><b>{i}. {t}</b><span>{d}</span></li>' for i, (t, d) in enumerate(steps, 1))
-    links = f'<a class="entry nofilt" href="{esc(aff(sale.get("url") or ""))}" rel="sponsored noopener" target="_blank" data-k="エントリー2">楽天でエントリーする →</a>'
+    links = f'<a class="entry nofilt" href="{esc(aff(sale.get("url") or ""))}" rel="nofollow sponsored noopener" target="_blank" data-k="エントリー2">楽天でエントリーする →</a>'
     if sale.get("coupon_url"):
-        links += f'<a class="cpn nofilt" href="{esc(aff(sale["coupon_url"]))}" rel="sponsored noopener" target="_blank" data-k="クーポン">開始2時間のクーポンを取る →</a>'
+        links += f'<a class="cpn nofilt" href="{esc(aff(sale["coupon_url"]))}" rel="nofollow sponsored noopener" target="_blank" data-k="クーポン">開始2時間のクーポンを取る →</a>'
     box = f'<section class="pl"><h2>{esc(ev)}の回り方</h2><ol>{li}</ol>{links}</section>'
     s10 = set10(groups)
     if len(s10) >= 2:
         tot = sum(e["price"] for _, e in s10)
         n = len(s10)
         pt = min(7000, tot * (n - 1) // 100)
-        rows = "".join(f'<li><a class="r" href="{esc(e["url"])}" rel="sponsored noopener" target="_blank" data-k="10店｜{esc(e["name"][:24])}"><i>{k}</i><span>{esc(e["name"])}<small>{esc(g)}・{esc(e["shop"])}</small></span><b>{e["price"]:,}円</b></a></li>'
+        rows = "".join(f'<li><a class="r" href="{esc(e["url"])}" rel="nofollow sponsored noopener" target="_blank" data-k="10店｜{esc(e["name"][:24])}"><i>{k}</i><span>{esc(e["name"])}<small>{esc(g)}・{esc(e["shop"])}</small></span><b>{e["price"]:,}円</b></a></li>'
                        for k, (g, e) in enumerate(s10, 1))
         box += (f'<section class="pl s10"><h2>{n}店で{n}倍にする例</h2><p class="sm">下のジャンルから、別々のお店の物を{n}個えらびました。毎日なくなる物だけです。</p><ol>{rows}</ol>'
                 f'<p class="tot">合計 <b>{tot:,}円</b>（送料込み） → 買いまわりで増える分 <b>{pt:,}</b>ポイントの目安</p>'
@@ -189,7 +189,7 @@ def plan(sale, groups):
 
 def card(e):
     img = f'<img src="{esc(e["img"])}" alt="" width="84" height="84" loading="lazy" onerror="this.remove()">' if e["img"] else ""
-    return (f'<li class="it"><a class="cd" href="{esc(e["url"])}" rel="sponsored noopener" target="_blank" data-k="{esc(e["name"][:30])}">'
+    return (f'<li class="it"><a class="cd" href="{esc(e["url"])}" rel="nofollow sponsored noopener" target="_blank" data-k="{esc(e["name"][:30])}">'
             f'{img}<span class="tx"><span class="nm">{esc(e["name"])}</span>'
             f'<span class="mt"><b>{e["price"]:,}円</b>（送料込み）　★{e["av"]:.2f}　レビュー{e["rc"]:,}件</span>'
             f'<span class="sh">{esc(e["shop"])}</span><span class="go">楽天で見る →</span></span></a></li>')
@@ -205,7 +205,7 @@ def render(groups, now, sale):
         aid = os.environ.get("RAKUTEN_AFFILIATE_ID")
         mu = sale.get("url") or "https://event.rakuten.co.jp/campaign/point-up/marathon/"
         eu = f"https://hb.afl.rakuten.co.jp/hgc/{aid}/?pc={urllib.parse.quote(mu, safe='')}&m={urllib.parse.quote(mu, safe='')}" if aid else mu
-        head += (f'<a class="entry nofilt" href="{esc(eu)}" rel="sponsored noopener" target="_blank" data-k="エントリー">楽天でエントリーする →</a>'
+        head += (f'<a class="entry nofilt" href="{esc(eu)}" rel="nofollow sponsored noopener" target="_blank" data-k="エントリー">楽天でエントリーする →</a>'
                  '<p class="note">エントリーを忘れずに（期間中にエントリーすれば、エントリー前の買い物も対象です）</p>')
         # 11/11 sales.json の note は中の人のメモ（名前や段取りが入る）。お客さんのページには出さない。予定の時だけ決まった1行を出す
         if sale.get("note"):

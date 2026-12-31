@@ -342,7 +342,7 @@ for f in glob.glob(os.path.join(S, "o", "*.html")):
     if '<div class="big">' not in _t: os.remove(f); continue
     _t = _t.replace('<div class="big">', _bn + '<div class="big">', 1)
     _t = re.sub(r'(<span>いまは</span><b[^>]*>)[^<]*(</b>)', r'\1終わりました\2', _t, count=1)
-    _t = re.sub(r'<a class="g" href="[^"]*" target="_blank" rel="noopener sponsored">[^<]*</a>', '', _t)
+    _t = re.sub(r'<a class="g" href="[^"]*" target="_blank" rel="(?:nofollow )?noopener sponsored">[^<]*</a>', '', _t)
     _t = _t.replace("まで開かれます。", "まで開かれました。").replace("に開かれます。", "に開かれました。")
     _t = re.sub(r'<script type="application/ld\+json">.*?</script>', '', _t, flags=re.S)
     if 'name="robots"' not in _t: _t = _t.replace('</title>', '</title><meta name="robots" content="noindex,follow">', 1)
@@ -555,7 +555,7 @@ for sp in spots:
     yh, ads = "", False
     if Y.get(sp["key"]):
         ads = True
-        li = "".join(f'<li><a href="{e(h["u"])}" target="_blank" rel="noopener sponsored">{e(h["n"])}<span>{"すぐそば" if h.get("km", 1) < 0.1 else str(h.get("km")) + "km"}{"・★" + str(h["r"]) if h.get("r") else ""}{"・" + format(int(h["min"]), ",") + "円〜" if h.get("min") else ""}</span></a></li>' for h in Y[sp["key"]][:3])
+        li = "".join(f'<li><a href="{e(h["u"])}" target="_blank" rel="nofollow noopener sponsored">{e(h["n"])}<span>{"すぐそば" if h.get("km", 1) < 0.1 else str(h.get("km")) + "km"}{"・★" + str(h["r"]) if h.get("r") else ""}{"・" + format(int(h["min"]), ",") + "円〜" if h.get("min") else ""}</span></a></li>' for h in Y[sp["key"]][:3])
         yh = f'<h2>近くの宿</h2><p class="cap">楽天トラベルの評価の高い宿を、ここからの近さで選びました（PR）</p><ul class="yl">{li}</ul>'
     sh = sakuhin.dan(nm)  # 12/28 人気の作品の催しは、作品の漫画などを楽天でさがす広告リンクを1つ
     near = [o for o in spots if o is not sp and o["pref"] == p][:6]

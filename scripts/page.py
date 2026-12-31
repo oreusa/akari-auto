@@ -430,7 +430,7 @@ def sale_box():
             sub = "まだの方は、買う前にエントリーを。1,000円以上を何店で買うかでポイントが増えます"
         # 11/1 オーナー「キレそう」：赤い大きな箱が月とちがい、リストが下に押された → 月の「関連ページ」と同じ白い箱に小さくまとめる
         return (f'<section class="sbox" id="sale"><div class="sb-x"><p class="sb-t">{name}</p>'
-                f'<p class="sb-w">{html.escape(when)}</p></div><a class="buy sb-go nofilt" href="{url}" rel="sponsored noopener" target="_blank">エントリー<span>→</span></a>'
+                f'<p class="sb-w">{html.escape(when)}</p></div><a class="buy sb-go nofilt" href="{url}" rel="nofollow sponsored noopener" target="_blank">エントリー<span>→</span></a>'
                 f'<p class="sb-s">{html.escape(sub)}<span>（楽天アフィリエイトの広告）</span></p></section>')
     return ""
 
@@ -911,7 +911,7 @@ def compare(e):
     reason = f'<p class="why">{esc(e["reason"])}</p>' if e.get("reason") else ""
     if e.get("but"):  # 10/25 オーナー「内容ペラペラ」：負けた所も見せる
         reason += f'<p class="why but">{esc(e["but"])}</p>'
-    btn = f'<a class="buy" href="{esc(e["url"])}" rel="sponsored noopener">{go_label(e)}{ARROW}</a>'
+    btn = f'<a class="buy" href="{esc(e["url"])}" rel="nofollow sponsored noopener">{go_label(e)}{ARROW}</a>'
     sample = '<p class="smp">見本：本番は楽天で販売中を確かめたPRリンクになります</p>' if e.get("sample") else ""
     img = _img(e)  # 写真は見出しの横に出す（10/26 オーナー「商品や宿とかの画像消えてるね。もったいない」：たたんだ中に入れて見えなくなっていた）
     yen = f'<span class="yen">税込 {int(e["price"]):,}円〜</span>' if e.get("price") else ""  # 10/30 オーナー「見やすいように」：押す前に値段が分かるように
@@ -935,21 +935,21 @@ def pick(e):
             f'<div class="cho">{_img(e)}<div class="tx"><span class="lb">選んだのは</span><b>{phr(e["name"])}</b>'
             f'<div class="meta">{"".join(meta)}</div></div></div>{lis}'
             f'<div class="ft2">'
-            f'<a class="buy" href="{esc(e["url"])}" rel="sponsored noopener">{go_label(e)}{ARROW}</a></div>{sample}</article>')
+            f'<a class="buy" href="{esc(e["url"])}" rel="nofollow sponsored noopener">{go_label(e)}{ARROW}</a></div>{sample}</article>')
 
 
 def sale(e):
     when, name = _split_title(e["title"].replace("AIが比べた", "", 1).strip("、 "))
     when = re.sub(r"^(?:今日|明日|あす)\s*", "", when or "")  # 11/1 月：投稿した日の「あす」がHPに残って、11/1 に「あす10/28」と出ていた
     when = _wd(when, e["year"]) if when else _wd(e["day"], e["year"]) + "調べ"
-    btn = f'<a class="buy" href="{esc(e["url"])}" rel="sponsored noopener">楽天で見る{ARROW}</a>'
+    btn = f'<a class="buy" href="{esc(e["url"])}" rel="nofollow sponsored noopener">楽天で見る{ARROW}</a>'
     return (f'<article class="card cmp"><div class="d"><span class="when">{esc(when)}</span></div>'
             f'<div class="t">{phr(name)}</div><div class="ft2">{btn}</div></article>')
 
 
 def a8card(e):
     note = f'<p class="why">{esc(e["note"])}</p>' if e.get("note") else ""
-    btn = f'<a class="buy" href="{esc(e["url"])}" rel="sponsored noopener">申し込みページへ{ARROW}</a>'
+    btn = f'<a class="buy" href="{esc(e["url"])}" rel="nofollow sponsored noopener">申し込みページへ{ARROW}</a>'
     return (f'<article class="card cmp"><div class="d"><span class="when">予約・申し込み</span></div>'
             f'<div class="t">{phr(e["name"])}</div>{note}<div class="ft2">{btn}</div></article>')
 
@@ -1621,7 +1621,7 @@ function run(){{document.querySelectorAll("#odekake .card.it,#wsec .card.it").fo
 var nm=t.textContent.replace(/\\s+/g,""),H=Y[nm];if(!H)return;c.dataset.yk=1;
 var d=document.createElement("div");d.className="yk";d._c=c;var b=document.createElement("a");b.href="#";b.className="inn";b.textContent="近くの宿";d.appendChild(b);
 var u=document.createElement("ul");u.className="ykl";u._c=c;
-H.forEach(function(h){{var li=document.createElement("li"),a=document.createElement("a");a.href=h.u;a.target="_blank";a.rel="noopener sponsored";
+H.forEach(function(h){{var li=document.createElement("li"),a=document.createElement("a");a.href=h.u;a.target="_blank";a.rel="nofollow noopener sponsored";
 a.addEventListener("click",function(){{ck("宿｜"+nm.slice(0,16)+"｜"+h.n);}});
 var m=document.createElement("span");m.className="nm";m.textContent=h.n;a.appendChild(m);
 var s2=document.createElement("span");s2.className="mt";s2.textContent=(h.km<0.1?"すぐそば":h.km+"km")+(h.r?"・★"+h.r:"")+(h.min?"・"+Number(h.min).toLocaleString()+"円〜":"");a.appendChild(s2);li.appendChild(a);u.appendChild(li);}});

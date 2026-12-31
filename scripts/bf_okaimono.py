@@ -104,7 +104,7 @@ def block(items, title_small):
         sub = "・".join(x for x in [it.get("cp"), it.get("t")] if x and x not in ("不明", "まだ"))
         star = f"・★{E(it['av'])}（{E(it['rc'])}件）" if it.get("av") and it["av"] != "不明" else ""
         rows.append(
-            f'<li><a href="{E(link(it))}" rel="sponsored noopener" target="_blank" data-k="kp:BF {E(it.get("kind",""))}">'
+            f'<li><a href="{E(link(it))}" rel="nofollow sponsored noopener" target="_blank" data-k="kp:BF {E(it.get("kind",""))}">'
             f'<div class="tx"><p class="nm">{E(it["n"])}' + (f'　<small>{E(it["q"])}</small>' if it.get("q") and it["q"] not in it["n"] else "") + '</p>'
             f'<p class="pz"><b>{E(it["p"])}</b>' + (f'　<span>{E(sub)}</span>' if sub else "") + '</p>'
             f'<p class="sh">{shop}{star}・{E(seen)} に確かめた</p></div><span class="go">見る</span></a></li>')

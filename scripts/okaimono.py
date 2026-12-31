@@ -304,7 +304,7 @@ def others(c, shop):
     if not name:
         return ""
     return ('<span class="kot">'
-            f'<a class="kyh" href="{E(amazon_url(name))}" rel="sponsored noopener" target="_blank">Amazon<i>›</i></a>'
+            f'<a class="kyh" href="{E(amazon_url(name))}" rel="nofollow sponsored noopener" target="_blank">Amazon<i>›</i></a>'
             f'<a class="kyh" href="{E(yahoo_url(name))}" rel="{"sponsored " if MOSHIMO_YAHOO else ""}noopener" target="_blank">Yahoo!<i>›</i></a></span>')
 
 
@@ -314,7 +314,7 @@ def card_html(c, col, i=0):
     比べて選んだ物は大きな写真のカード：見出し・選んだ理由・「ただし」（正直な弱み）・評価。
     PRの札はカードに付けず、ページの上に1行（mybest と同じ。11/2 オーナー「PRっぽくない方が読まれる」）。"""
     pc = col.get(c["cat"], "#8C7B6E")
-    rel = "sponsored noopener" if c["pr"] else "noopener"
+    rel = "nofollow sponsored noopener" if c["pr"] else "noopener"
     e = f' data-e="{E(c["e"])}"' if c.get("e") else ""
     u = real_url(c["href"])
     yh = "yahoo" in u.lower() or "valuecommerce" in u or "moshimo" in u
@@ -439,7 +439,7 @@ def pick_row(c, i, col):
     u = real_url(c["href"])
     yh = "yahoo" in u.lower() or "valuecommerce" in u or "moshimo" in u
     shop = "楽天トラベル" if "travel.rakuten" in u else ("Yahoo!ショッピング" if yh else ("楽天" if c["pr"] else "公式ページ"))
-    rel = "sponsored noopener" if c["pr"] else "noopener"
+    rel = "nofollow sponsored noopener" if c["pr"] else "noopener"
     im = (f'<img src="{E(c["img"])}" alt="" loading="lazy" referrerpolicy="no-referrer">' if c.get("img")
           else f'<i class="ph0" style="--pc:{pc}">{BAG}</i>')
     why, but, rate = c.get("sub") or "", c.get("but") or "", c.get("rate") or ""
@@ -490,7 +490,7 @@ def build(od, ix):
         go = first(r'<a class="[^"]*\bsb-go\b[^"]*" href="([^"]+)"', sale)
         nm, wh = txt(first(r'<p class="sb-t">(.*?)</p>', sale)), txt(first(r'<p class="sb-w">(.*?)</p>', sale))
         if go.startswith("https://"):
-            top = (f'<a class="ilk" href="{go}" rel="sponsored noopener" target="_blank" data-k="上の入口｜セールのエントリー">{E(nm)}　エントリー<span>→</span></a>'
+            top = (f'<a class="ilk" href="{go}" rel="nofollow sponsored noopener" target="_blank" data-k="上の入口｜セールのエントリー">{E(nm)}　エントリー<span>→</span></a>'
                    f'<p class="ilks">{E(wh)}</p>')
         else:
             top = ""

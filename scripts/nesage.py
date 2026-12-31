@@ -122,7 +122,7 @@ def card(r, kind):
         tag = f'<span class="pu">ふだん {r["base"]:,.0f}円 → 今 <b>{r["price"]:,}円</b></span><span class="df">{r["pct"]}% 安い・{r["days"]}日分の記録でいちばん安い</span>'
     else:
         tag = f'<span class="pu">ふだん {r["base"]:,.0f}円 → 今 <b class="hi">{r["price"]:,}円</b></span><span class="df up">{r["pct"]}% 高い。急がなくてよさそう</span>'
-    return (f'<li class="it"><a class="cd" href="{esc(r["url"])}" rel="sponsored noopener" target="_blank" data-k="{esc(kind + ":" + r["name"][:28])}">'
+    return (f'<li class="it"><a class="cd" href="{esc(r["url"])}" rel="nofollow sponsored noopener" target="_blank" data-k="{esc(kind + ":" + r["name"][:28])}">'
             f'{img}<span class="tx"><span class="ct">{esc(r["title"])}</span><span class="nm">{esc(r["name"])}</span>{tag}'
             f'<span class="mt">送料込み　★{r["av"]:.2f}　レビュー{r["rc"]:,}件</span>'
             f'<span class="go">楽天で見る →</span></span></a></li>')
