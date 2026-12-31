@@ -25024,5 +25024,40 @@
         "min": 9150
       }
     ]
+  },
+  "MOMASコレクション（モネ没後100年によせて／雪月風花を愛でる）": {
+    "v": 2,
+    "t": "2026-12-31",
+    "ll": [
+      35.87089,
+      139.64384
+    ],
+    "w": 1,
+    "h": [
+      {
+        "n": "ホテルメトロポリタンさいたま新都心",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D161189",
+        "km": 2.8,
+        "r": 4.63,
+        "rc": 1565,
+        "min": 6250
+      },
+      {
+        "n": "ビジネスホテル 豊泉閣",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D104530",
+        "km": 1.8,
+        "r": 4.58,
+        "rc": 432,
+        "min": 5315
+      },
+      {
+        "n": "DERME神明Hotel&Weekly",
+        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D178747",
+        "km": 3.2,
+        "r": 4.57,
+        "rc": 192,
+        "min": 4400
+      }
+    ]
   }
 }
