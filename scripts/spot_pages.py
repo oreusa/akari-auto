@@ -43,6 +43,21 @@ _PR = re.compile(r"\d[\d,]*円|無料")
 _NT = re.compile(r"休み|休館|休園|休室|予約|日時指定|先着|要ります|変わります|中止|整理券|駅から|歩いて|撮影|入れません")
 # 12/5 夜の行のメモには書き手向けの決まり（「〜と書かない」「断定しない」等）が混ざる→その文はお客さんに出さない
 _MEMO_NG = re.compile(r"(と|とは)書かない|断定しない|追記候補|個別URL|既報|と区別|記事への|要確認|固定ではない|公式には.{0,3}まで")
+# 1/1 検索で来る人は「名前＋屋台・福男・交通規制・整理券」で探すのに、題は「時間・料金・日程・場所」だけだった → よくある質問に答えがある言葉だけ、題に足す（2つまで）
+def _dai_kotoba():
+    try: rows = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "yoru_tsuika.json"), encoding="utf-8"))["rows"]
+    except Exception: return {}
+    o = {}
+    for r in rows:
+        qs = " ".join(q[0] for q in (r.get("faq") or []) if isinstance(q, (list, tuple)) and q)
+        w = [k for k in ("屋台", "福男選び", "交通規制", "整理券") if k in qs]
+        if w: o[re.sub(r"\s+", "", r["name"])] = w[:2]
+    return o
+
+
+DAI_KOTOBA = _dai_kotoba()
+
+
 def iu(k, v):
     """12/24 時間・料金を文にする。「時間は6:30から入場できますです」「料金はお参りは無料です」のような二重の言い方を作らない（関西・関東で同じ）"""
     v = v.strip().rstrip("。")
@@ -491,6 +506,7 @@ for sp in spots:
     if mo.get("time"): mo = {**mo, "time": time_only(mo["time"], sp["st"], sp["en"])}
     if mo.get("time") and not jikan_ok(mo["time"]): mo = {k: v for k, v in mo.items() if k != "time"}
     has = [x for x, k in (("時間", "time"), ("料金", "price"), ("駐車場", "park")) if mo.get(k)]
+    has = has[:1] + DAI_KOTOBA.get(re.sub(r"\s+", "", nm), []) + has[1:]
     if mo.get("time"): lead += iu('時間', mo['time'])
     if mo.get("price"): lead += iu('料金', mo['price'])
     if mo.get("park"): lead += KY.park_bun(mo["park"])
