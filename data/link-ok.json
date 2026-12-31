@@ -5113,7 +5113,7 @@
   "at": "2027-01-01",
   "mita": "2026-12-28",
   "ok": false,
-  "sec": 0.8,
+  "sec": 0.7,
   "why": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
  },
  "https://www.hgp.co.jp/karuizawa/plan/winter/": {
@@ -5504,7 +5504,7 @@
  "https://www.library.metro.tokyo.lg.jp/guide/event/various/7669_20261111.html": {
   "at": "2027-01-01",
   "ok": false,
-  "sec": 14.2,
+  "sec": 10.8,
   "why": "503"
  },
  "https://www.machikawa.co.jp/2026/11/05/10968/": {
@@ -5595,7 +5595,7 @@
  "https://www.mizunokagaku.jp/event/270117_kids_science_rekishi/": {
   "at": "2027-01-01",
   "ok": false,
-  "sec": 0.4,
+  "sec": 0.7,
   "why": "503"
  },
  "https://www.modernart.museum.ibk.ed.jp/viewer/info.html?id=517": {
@@ -6293,7 +6293,7 @@
  "https://www.setabun.or.jp/exhibition/20261003-20270207_yamazakimari.html": {
   "at": "2027-01-01",
   "ok": false,
-  "sec": 0.6,
+  "sec": 1.0,
   "why": "503"
  },
  "https://www.setagayaartmuseum.or.jp/exhibition/special/detail.php?id=sp00232": {
