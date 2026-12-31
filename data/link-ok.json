@@ -2612,7 +2612,7 @@
  "https://kanko-shiki.com/archives/5214": {
   "at": "2026-12-31",
   "ok": false,
-  "sec": 15.4,
+  "sec": 15.5,
   "why": "<urlopen error timed out>"
  },
  "https://kashimajingu.jp/event/%e5%b9%b4%e9%96%93%e3%81%ae%e7%a5%ad%e5%85%b8%e3%83%bb%e8%a1%8c%e4%ba%8b/": {
@@ -5528,7 +5528,7 @@
   "at": "2026-12-31",
   "mita": "2026-12-27",
   "ok": false,
-  "sec": 11.5,
+  "sec": 15.4,
   "why": "503"
  },
  "https://www.machikawa.co.jp/2026/11/05/10968/": {
@@ -5601,14 +5601,14 @@
   "at": "2026-12-31",
   "mita": "2026-12-27",
   "ok": false,
-  "sec": 15.2,
+  "sec": 15.1,
   "why": "The read operation timed out"
  },
  "https://www.mistore.jp/shopping/feature/foods_f3/salon_du_chocolat_f_1": {
   "at": "2026-12-31",
   "mita": "2026-12-27",
   "ok": false,
-  "sec": 15.2,
+  "sec": 15.1,
   "why": "The read operation timed out"
  },
  "https://www.mitsui-museum.jp/exhibition/schedule.html": {
@@ -5622,7 +5622,7 @@
   "at": "2026-12-31",
   "mita": "2026-12-27",
   "ok": false,
-  "sec": 0.5,
+  "sec": 0.6,
   "why": "503"
  },
  "https://www.modernart.museum.ibk.ed.jp/viewer/info.html?id=517": {
@@ -6320,7 +6320,7 @@
   "at": "2026-12-31",
   "mita": "2026-12-27",
   "ok": false,
-  "sec": 0.9,
+  "sec": 1.0,
   "why": "503"
  },
  "https://www.setagayaartmuseum.or.jp/exhibition/special/detail.php?id=sp00232": {
