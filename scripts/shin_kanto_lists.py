@@ -19,6 +19,9 @@ ALSO = [["関東のおでかけ・イベント", "/odekake"], ["関東のイル�
 CENTERS, FAR_KM = [(35.6812, 139.7671), (35.6896, 139.7006), (35.4658, 139.6223)], 25
 
 
+HATSU_HI = "三が日" if __import__("datetime").datetime.now(__import__("datetime").timezone(__import__("datetime").timedelta(hours=9))).strftime("%Y%m%d%H") >= "2027010106" else "大晦日・三が日"
+
+
 def _dist(a, b, c, d):
     r = math.pi / 180
     return 6371 * math.hypot((d - b) * r * math.cos((a + c) / 2 * r), (c - a) * r)
@@ -125,9 +128,9 @@ def build(write, cfg, IT, il, ky, ICONS, KINDS, R, S, TD, PREF, FULL, SLUG):
             print("hatsumode 1件ページ", len(_dt0))
         if len(hm) >= 5:
             n27 = sum(1 for r in rows if r[5] == "2027年")
-            ode("hatsumode.html", "/hatsumode", f"関東の初詣2027｜大晦日・三が日の時間と交通規制（{len(hm)}か所）｜LIFE NOTE",
+            ode("hatsumode.html", "/hatsumode", f"関東の初詣2027｜{HATSU_HI}の時間と交通規制（{len(hm)}か所）｜LIFE NOTE",
                 f"関東7都県の初詣{len(hm)}か所の、大晦日と三が日の参拝時間・交通規制・駐車場を、各寺社の公式ページからまとめました。",
-                {"h1": "関東の初詣", "sub": f"2027年・大晦日と三が日・{len(hm)}か所", "dl": f"2027年の案内が出た所 <b>{n27}</b>か所",
+                {"h1": "関東の初詣", "sub": f"2027年・{HATSU_HI}・{len(hm)}か所", "dl": f"2027年の案内が出た所 <b>{n27}</b>か所",
                  "K": {"yo": ["夜通し参れる", "#4B4FC4"], "car": ["車で行ける", "#1D7A46"], "den": ["電車・バスで", "#1B5E8C"], "hatsu": ["初詣", "#A23B3B", 1]}, "cnt": "か所", "unit": "初詣",
                  "note": "時間と交通規制は、各寺社の公式ページの案内です。2027年の案内がまだの所は、昨年・例年の案内を載せ、出たら書き換えます。出かける前に公式で確かめてください。" + runpy.run_path(os.path.join(R, "scripts", "hatsu_chips.py"))["shuya"](os.path.join(R, "data", "shuya.tsv"))}, hm, "/hatsumode")
 
