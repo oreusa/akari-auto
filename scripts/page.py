@@ -1020,7 +1020,7 @@ def all_spots(items, now):
 
     def _age(e):
         m, d = (int(x) for x in e["day"].split("/"))
-        return (now.date() - datetime(e.get("year", now.year), m, d).date()).days
+        return (now.date() - datetime(e.get("year", now.year - (m - now.month > 6)), m, d).date()).days
     out, seen, span = [], set(), {}
     # 関東だけ（10/26 オーナー「関東と関西は広すぎ。関東おでかけリスト」）
     # 同じ催しを2回出さない（10/25 オーナー「ごちゃごちゃして分かりにくい」：NAKED meets 二条城 が2枚、やきいもフェスが3枚）
@@ -1171,7 +1171,7 @@ def render(items, ended, now, cfg):
             if not m:
                 return None
             try:
-                return datetime(now.year, int(m[1]), int(m[2]), tzinfo=JST).date()
+                return datetime(now.year - (int(m[1]) - now.month > 6), int(m[1]), int(m[2]), tzinfo=JST).date()
             except ValueError:
                 return None
         soon = [e for e in shops if _open_day(e) and _open_day(e) > now.date()]

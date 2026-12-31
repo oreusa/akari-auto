@@ -54,7 +54,7 @@ def _open_day(e, now):
         return d.date()
     m = re.search(r"(\d{1,2})/(\d{1,2})(?:（.）)?\s*(?:に)?開店", (e.get("name") or "") + e.get("title", ""))
     try:
-        return datetime(now.year, int(m[1]), int(m[2]), tzinfo=JST).date() if m else None
+        return datetime(now.year - (int(m[1]) - now.month > 6), int(m[1]), int(m[2]), tzinfo=JST).date() if m else None
     except ValueError:
         return None
 
