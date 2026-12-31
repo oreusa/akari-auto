@@ -1,1 +1,57 @@
-[]
+[
+ {
+  "day": "2026-12-31",
+  "slot": "12:15",
+  "svc": "threads",
+  "texts": [
+   "お台場の「TokyoBay Light Wish」は、きょう12/31（木）は全部中止です。\n天気が荒れる予報のためです。\nきょうだけの「100万個のシャボン玉」のショーも、この催しの中の一つでした。\n12/31が最後の日の予定だったので、今年はこれで終わりです。\n東京都の催しの公式ページで、12/30に発表されました。\n横須賀の「よこすかカウントダウン2027」も中止で、0時の花火はありません。\n東京湾フェリーの、元日の初日の出クルーズも中止になりました。\n今夜、外の催しに行く人は、出かける前に公式ページを見てください。\nきょう、出かける予定はありますか。",
+   "「TokyoBay Light Wish」の公式ページです（12/31時点）\nhttps://tokyobay-light-wish.metro.tokyo.lg.jp/\n\n東京のほかのおでかけはこちら\nhttps://kanto.townnote.app/odekake-tokyo?f=t1215"
+  ],
+  "topic": "東京",
+  "image": "https://raw.githubusercontent.com/oreusa/akari-auto/main/site/card/card-auto-1231-1215b.jpg"
+ },
+ {
+  "day": "2026-12-31",
+  "slot": "12:16",
+  "svc": "twitter",
+  "texts": [
+   "お台場と横須賀の年越しの催しは、今夜どちらも中止です\n天気が荒れる予報のため\n横須賀は0時の花火もなし\n出かける前に公式へ\n#お台場 #横須賀",
+   "「よこすかカウントダウン2027」の公式ページです（12/31時点）\nhttps://www.cocoyoko.net/event/countdown.html\n\n神奈川のほかのおでかけ：https://kanto.townnote.app/odekake-kanagawa?f=x1216"
+  ],
+  "topic": "東京",
+  "image": "https://raw.githubusercontent.com/oreusa/akari-auto/main/site/card/card-auto-1231-1216b.jpg"
+ },
+ {
+  "day": "2026-12-31",
+  "slot": "15:15",
+  "svc": "threads",
+  "texts": [
+   "今夜の「よこすかカウントダウン2027」は、中止になりました。0時の花火も上がりません。\n12/31の夜から元日にかけて、雨と風が強まる予報のためです。\nステージも屋台もふくめて、全部中止です。\n横須賀市の観光の公式ページで発表されました。\nお台場の「TokyoBay Light Wish」も、きょうは中止です。\n今夜、外で年を越す人は、出かける前に行き先の公式ページを見てください。\n今夜は、どこで年を越しますか。",
+   "「よこすかカウントダウン2027」の公式ページです（12/31時点）\nhttps://www.cocoyoko.net/event/countdown.html\n\n中止のお知らせと、ほかのおでかけはこちら\nhttps://kanto.townnote.app/o/03070e7c?f=t1515"
+  ],
+  "topic": "神奈川",
+  "image": "https://raw.githubusercontent.com/oreusa/akari-auto/main/site/card/card-auto-1231-1515b.jpg"
+ },
+ {
+  "day": "2026-12-31",
+  "slot": "18:15",
+  "svc": "threads",
+  "texts": [
+   "明治神宮は、今夜は門を閉めません。元日の夕方6時半まで、夜通しお参りできます。\nきょう12/31（木）は朝6:40に門が開き、そのまま元日の18:30まで開いています。\n1/2と1/3は、6:40〜18:00です。\n公式には「予定」と書かれていて、変わる事があります。\n三が日は、車で境内に入れません。\n原宿駅や明治神宮前駅から歩いて行けます。\n年が明けてすぐと、朝と、どちらにお参りしますか。",
+   "明治神宮「初詣」の公式ページです（12/30時点）\nhttps://www.meijijingu.or.jp/hatsumoude/\n\n明治神宮の時間と交通規制はこちら\nhttps://kanto.townnote.app/hatsumode/123fdc?f=t1815"
+  ],
+  "topic": "東京",
+  "image": "https://raw.githubusercontent.com/oreusa/akari-auto/main/site/card/card-auto-1231-1815b.jpg"
+ },
+ {
+  "day": "2026-12-31",
+  "slot": "18:16",
+  "svc": "twitter",
+  "texts": [
+   "明治神宮は、今夜は門を閉めません\n元日の夕方6時半まで、夜通しお参りできます\n雨と風が強まる予報です。傘を\n初詣は何時に行く？\n#明治神宮 #初詣",
+   "明治神宮の公式ページです（12/30時点）\nhttps://www.meijijingu.or.jp/hatsumoude/\n\n時間と交通規制：https://kanto.townnote.app/hatsumode/123fdc?f=x1816"
+  ],
+  "topic": "東京",
+  "image": "https://raw.githubusercontent.com/oreusa/akari-auto/main/site/card/card-auto-1231-1816b.jpg"
+ }
+]
