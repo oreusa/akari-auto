@@ -19,6 +19,7 @@ YAKUSHO = [  # 新しい届け出の一覧がある所
     ("神奈川県", "https://www.pref.kanagawa.jp/docs/m2w/daiten/geppou.html"),
     ("横浜市", "https://www.city.yokohama.lg.jp/business/keizai/horei/horitsu/rittihou/joukyou/joukyou.html"),
     ("千葉県", "https://www.pref.chiba.lg.jp/keishi/daiten/todokede/todokede-koukoku.html"),
+    ("埼玉県", "https://www.pref.saitama.lg.jp/a0802/daiten/hp/todokedegaiyou.html"),
     ("さいたま市", "https://www.city.saitama.lg.jp/005/002/010/008/p129903.html"),
 ]
 from shin_yari import SELL_A8  # 関東の「いくらで売れる」は提携の査定
