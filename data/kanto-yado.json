@@ -8815,41 +8815,6 @@
       }
     ]
   },
-  "筑波山初日の出早朝運転": {
-    "v": 2,
-    "t": "2026-12-29",
-    "ll": [
-      36.21786,
-      140.10034
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "筑波山温泉 筑波山ホテル 青木屋",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D13479",
-        "km": 0.7,
-        "r": 4.39,
-        "rc": 493,
-        "min": 13310
-      },
-      {
-        "n": "亀の井ホテル 筑波山",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D38574",
-        "km": 0.7,
-        "r": 4.22,
-        "rc": 1168,
-        "min": 11420
-      },
-      {
-        "n": "筑波温泉ホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D182422",
-        "km": 1.1,
-        "r": 4.18,
-        "rc": 572,
-        "min": 5000
-      }
-    ]
-  },
   "KITTE丸の内屋外スケートリンク": {
     "v": 2,
     "t": "2026-12-29",
@@ -10077,76 +10042,6 @@
       }
     ]
   },
-  "鋸山ロープウェー初日の出の早朝営業": {
-    "v": 2,
-    "t": "2026-12-29",
-    "ll": [
-      35.1739,
-      139.83644
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "ビーチテラス房総",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D192245",
-        "km": 2.5,
-        "r": 5.0,
-        "rc": 10,
-        "min": 23738
-      },
-      {
-        "n": "Villa はまかなや",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184717",
-        "km": 1.5,
-        "r": 4.86,
-        "rc": 10,
-        "min": 6000
-      },
-      {
-        "n": "BAYSIDE KANAYA(ベイサイド金谷)",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D183577",
-        "km": 1.6,
-        "r": 4.68,
-        "rc": 249,
-        "min": 16000
-      }
-    ]
-  },
-  "地球の丸く見える丘展望館初日の出の早朝開館": {
-    "v": 2,
-    "t": "2026-12-29",
-    "ll": [
-      35.70643,
-      140.85336
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "旅館 あしか荘",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D5704",
-        "km": 2.2,
-        "r": 4.89,
-        "rc": 33,
-        "min": 10500
-      },
-      {
-        "n": "ペンション ヴィラコモンズ",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D78219",
-        "km": 2.8,
-        "r": 4.47,
-        "rc": 173,
-        "min": 5000
-      },
-      {
-        "n": "犬吠埼温泉 黒潮の湯 ホテルルートイン銚子駅西",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184687",
-        "km": 3.7,
-        "r": 4.38,
-        "rc": 792,
-        "min": 5925
-      }
-    ]
-  },
   "偕楽園初日の出の早朝開園": {
     "v": 2,
     "t": "2026-12-29",
@@ -10249,41 +10144,6 @@
         "r": 4.44,
         "rc": 263,
         "min": 3596
-      }
-    ]
-  },
-  "東京シティビュー初日の出特別営業2027": {
-    "v": 2,
-    "t": "2026-12-29",
-    "ll": [
-      35.66021,
-      139.7292
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "HOTEL みなと-MINATO-",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184904",
-        "km": 0.5,
-        "r": 4.62,
-        "rc": 26,
-        "min": 27000
-      },
-      {
-        "n": "三井ガーデンホテル六本木プレミア",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D177558",
-        "km": 0.6,
-        "r": 4.62,
-        "rc": 194,
-        "min": 9555
-      },
-      {
-        "n": "ザ・リッツ・カールトン東京",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D64045",
-        "km": 0.7,
-        "r": 4.58,
-        "rc": 121,
-        "min": 48914
       }
     ]
   },
@@ -14260,76 +14120,6 @@
       }
     ]
   },
-  "筑波山コマ展望台初日の出の屋上開放": {
-    "v": 2,
-    "t": "2026-12-29",
-    "ll": [
-      36.2254,
-      140.10672
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "筑波山温泉 筑波山ホテル 青木屋",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D13479",
-        "km": 1.6,
-        "r": 4.39,
-        "rc": 493,
-        "min": 13310
-      },
-      {
-        "n": "亀の井ホテル 筑波山",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D38574",
-        "km": 1.7,
-        "r": 4.22,
-        "rc": 1168,
-        "min": 11420
-      },
-      {
-        "n": "筑波温泉ホテル",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D182422",
-        "km": 2.0,
-        "r": 4.18,
-        "rc": 572,
-        "min": 5000
-      }
-    ]
-  },
-  "銚子海洋研究所初日の出クルーズ": {
-    "v": 2,
-    "t": "2026-12-29",
-    "ll": [
-      35.70713,
-      140.84041
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "旅館 あしか荘",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D5704",
-        "km": 3.0,
-        "r": 4.89,
-        "rc": 33,
-        "min": 10500
-      },
-      {
-        "n": "ペンション ヴィラコモンズ",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D78219",
-        "km": 3.3,
-        "r": 4.47,
-        "rc": 173,
-        "min": 5000
-      },
-      {
-        "n": "犬吠埼温泉 黒潮の湯 ホテルルートイン銚子駅西",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D184687",
-        "km": 3.0,
-        "r": 4.38,
-        "rc": 792,
-        "min": 5925
-      }
-    ]
-  },
   "高道祖地区どんど焼き": {
     "v": 2,
     "t": "2026-12-29",
@@ -15183,41 +14973,6 @@
         "r": 3.73,
         "rc": 125,
         "min": 5400
-      }
-    ]
-  },
-  "民家園に親しむ元日開園": {
-    "v": 2,
-    "t": "2026-12-29",
-    "ll": [
-      35.62498,
-      139.62058
-    ],
-    "w": 1,
-    "h": [
-      {
-        "n": "JR東日本ホテルメッツ溝ノ口",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D5007",
-        "km": 3.0,
-        "r": 4.58,
-        "rc": 2338,
-        "min": 4700
-      },
-      {
-        "n": "東急ステイ用賀",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D41705",
-        "km": 1.2,
-        "r": 4.45,
-        "rc": 1146,
-        "min": 6000
-      },
-      {
-        "n": "二子玉川エクセルホテル東急",
-        "u": "https://hb.afl.rakuten.co.jp/hgc/58b50f43.00cd84ff.58b50f44.4872e82d/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fhs%2FdQ4dX%2F%3Ff_no%3D147553",
-        "km": 1.8,
-        "r": 4.32,
-        "rc": 558,
-        "min": 9891
       }
     ]
   },
