@@ -320,7 +320,7 @@ MENUS = {
 # 12/25 季節の行事のページは、その季節の間だけ MENU に出す（決まりは scripts/shin_thema.py の KISETSU・関西と同じ）。下の HTML の一覧には全部残す
 import shin_thema as TM
 MENUS_ALL = dict(MENUS)
-MENUS["Odekake"] = TM.menu(MENUS["Odekake"], TD)
+MENUS["Odekake"] = TM.menu(MENUS["Odekake"], TD); MENUS["Shopping"] = TM.menu(MENUS["Shopping"], TD)
 
 
 # 11/20 関西（usagi tools/shin/build.py の FIT）と同じ：写真ごとに 明るさ・赤や橙・緑・幅 を量り、ページに合う写真を先に
