@@ -37,7 +37,8 @@ def _basho(x): return re.sub(r"^(横浜|さいたま|川崎|千葉|相模原)市
 
 
 def haya(x):
-    """書類の日が、届け出の8か月後（＝開いてよい最初の日）と同じなら True"""
+    """書類の日が、届け出の8か月後（＝開いてよい最初の日）と同じなら True。plan＝届け出の前の計画書（兵庫県の部会の議案書）で、月までしか無い物"""
+    if x.get("plan"): return False
     t = _d(x["todoke"]); m = t.month + 7; y, m = t.year + m // 12, m % 12 + 1
     hajime = datetime.date(y, m, 1) + datetime.timedelta(days=t.day - 1)
     return (_d(x["d"]) - hajime).days <= 3
@@ -135,12 +136,13 @@ def pages(today, spd, esc, base, icons, machi_nums):
         # kou の h＝会社の発表ではなく、専門メディアの記事で分かった日（12/26 オーケー若江岩田：書類は 1/23・記事は 5月）。「発表」と書かない
         kh = (kou or {}).get("h")
         if kh: lead = f"{b}には、{nani}ができる予定です。開くのは{kou['t']}の見込みと、{kou['k']}が伝えています。{x['yaku']}への届け出では、早くて{_j(d)}（{W[d.weekday()]}）から開けます。"
+        elif kou and kou.get("s"): lead = f"{b}には、{nani}ができる予定です。開くのは{kou['t']}と、{x['yaku']}が公開している計画の書類に書いてあります。"
         elif kou: lead = f"{b}には、{nani}ができます。{kou['k']}が「{kou['t']}に開業」と発表しています。広さや駐車場は、{x['yaku']}が公開している書類で分かりました。"
         elif sg: lead = f"{b}には、{nani}ができる予定です。{x['yaku']}への届け出では、{_j(d)}から店を開けられます。正式な開店日は、まだ見つけられていません。"
         elif today > d: lead = f"{b}には、{nani}ができる予定です。{x['yaku']}が公開している書類の予定日（{_j(d)}）は過ぎました。開いたかどうかは、店の公式ページでご確認ください。"
         if x.get("ekin"): lead = f"{x['ekin']}の近く、" + lead
         hiro = f"{x['m2']:,}㎡（テニスコート約{men:.0f}面分）"
-        rows = [("できる物", esc(x["mise"] if x.get("nani") else f"{x['mise']}（{x['kata']}）")), ("いつ", f'{esc(kou["t"])}の{"見込み" if kh else "予定"}（<a href="{esc(kou["u"])}" target="_blank" rel="noopener" data-k="あの工事｜会社の発表">{"伝えた記事" if kh else "発表のくわしい内容"} ↗</a>）' if kou else esc(f"正式な日はまだ分かっていません（届け出では{_j(d)}から開けます）" if sg else (f"早くて {_j(d)}（{W[d.weekday()]}）" if hy else f"{_j(d)}（{W[d.weekday()]}）の予定"))), ("場所", esc(x["p"] + "・" + x["ad"]))]
+        rows = [("できる物", esc(x["mise"] if x.get("nani") else f"{x['mise']}（{x['kata']}）")), ("いつ", f'{esc(kou["t"])}の{"見込み" if kh else "予定"}（<a href="{esc(kou["u"])}" target="_blank" rel="noopener" data-k="あの工事｜会社の発表">{"伝えた記事" if kh else "発表のくわしい内容"} ↗</a>）' if kou and not kou.get("s") else f'{esc(kou["t"])}の予定' if kou else esc(f"正式な日はまだ分かっていません（届け出では{_j(d)}から開けます）" if sg else (f"早くて {_j(d)}（{W[d.weekday()]}）" if hy else f"{_j(d)}（{W[d.weekday()]}）の予定"))), ("場所", esc(x["p"] + "・" + x["ad"]))]
         if x.get("eki"): rows.append(("駅から", esc(x["eki"])))
         if x.get("tm"): rows.append(("営業時間", esc(x["tm"] + "の予定")))
         rows.append(("売り場の広さ", esc(hiro)))
@@ -148,12 +150,12 @@ def pages(today, spd, esc, base, icons, machi_nums):
         if x.get("bike") and not x.get("car"): rows.append(("自転車置き場", f"{x['bike']}台"))
         sho = [("書類の店名", esc(x["na"]))]  # 12/31 書類だけの事は下の段へ（関西 kouji.py と同じ）
         if x.get("tate"): sho.append(("建てる会社", esc(x["tate"])))
-        sho.append(("届け出た日", esc(_j(td))))
+        sho.append(("計画書を出した日" if x.get("plan") else "届け出た日", esc(_j(td))))
         rows += [("元の書類", f'<a href="{esc(x["u"])}" target="_blank" rel="noopener" data-k="あの工事｜元の書類">{esc(x["yaku"])}の公開書類 ↗</a>'
                   + (f'　<a href="{esc(x["u2"])}" target="_blank" rel="noopener" data-k="あの工事｜くわしい書類">くわしい届出書 ↗</a>' if x.get("u2") else ""))]
         secs = [_sec(f"どんな店になる？", f'<p class="sp-pt">{esc(x["memo"])}</p>')]
         qa = [(f"{x['ekin'] + 'の近くの' if x.get('ekin') else b + 'の'}工事は何ができる？", f"{nani.translate(str.maketrans('', '', '「」'))}です。{x['yaku']}が公開している書類で分かります。"),
-              ("いつ開く？", f"{kou['t']}の見込みです。{kou['k']}が伝えています。会社の正式な開店日はまだ見つけられていません。役所の書類では、早くて{_j(d)}から開けます。" if kh else f"{kou['t']}の予定です。{kou['k']}が発表しています。役所の書類では、早くて{_j(d)}から開けます。" if kou else f"正式な開店日は、まだ見つけられていません。届け出では{_j(d)}から開けますが、その日に開くとは決まっていません。" if sg else f"早くて{_j(d)}です。届け出から8か月たつまで開けない決まりで、これはその最初の日です。正式な開店日は、会社の発表を待ってください。" if hy else f"書類では{_j(d)}の予定です。変わることがあります。")]
+              ("いつ開く？", f"{kou['t']}の見込みです。{kou['k']}が伝えています。会社の正式な開店日はまだ見つけられていません。役所の書類では、早くて{_j(d)}から開けます。" if kh else f"{kou['t']}の予定です。{x['yaku']}が公開している計画の書類に書いてあります。会社の正式な開店日は、まだ見つけられていません。" if kou and kou.get("s") else f"{kou['t']}の予定です。{kou['k']}が発表しています。" if x.get("plan") else f"{kou['t']}の予定です。{kou['k']}が発表しています。役所の書類では、早くて{_j(d)}から開けます。" if kou else f"正式な開店日は、まだ見つけられていません。届け出では{_j(d)}から開けますが、その日に開くとは決まっていません。" if sg else f"早くて{_j(d)}です。届け出から8か月たつまで開けない決まりで、これはその最初の日です。正式な開店日は、会社の発表を待ってください。" if hy else f"書類では{_j(d)}の予定です。変わることがあります。")]
         if x.get("car"): qa.append(("車で行ける？", f"駐車場は{x['car']}台の予定です。" + (("24時間使えます。" if x["cart"] == "24時間" else f"使えるのは{x['cart']}です。") if x.get("cart") else "")))
         qa += [tuple(q) for q in x.get("qa", [])]
         secs.append(_sec("よくある質問", '<dl class="sp-dl">' + "".join(f"<dt>{esc(q)}</dt><dd>{esc(a)}</dd>" for q, a in qa) + "</dl>"))
