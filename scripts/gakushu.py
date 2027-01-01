@@ -301,7 +301,8 @@ DS = {"city": 0, "hp": 0, "michi": 0, "come": 1, "post-threads": 1, "post-twitte
       "lead": 2, "okai": 2, "money": 3}
 _nn = {}; hikae = []; _act = []
 for o in orders:
-    if DS.get(o["item"], 0) > dan + 1: o["hold"] = f"いまの段は「{DAN_N[dan]}」。この指令は「{DAN_N[min(3, DS[o['item']])]}」の段の物"; hikae.append(o)
+    # 1/1 Google の登録が0の間（11/22〜）、相談と買い物の指令がずっと控えに回っていた（夜の見つけ）→ お金に近い物は段で止めない
+    if o["item"] not in ("lead", "okai", "money") and DS.get(o["item"], 0) > dan + 1: o["hold"] = f"いまの段は「{DAN_N[dan]}」。この指令は「{DAN_N[min(3, DS[o['item']])]}」の段の物"; hikae.append(o)
     elif _nn.get(o["to"], 0) >= 3: o["hold"] = "1日3本まで"; hikae.append(o)
     else: _act.append(o); _nn[o["to"]] = _nn.get(o["to"], 0) + 1
 orders = _act
