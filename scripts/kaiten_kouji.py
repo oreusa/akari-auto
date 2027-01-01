@@ -136,6 +136,15 @@ def _tochi_meyasu(u, k):
     man = float(m[1].replace(",", ""))
     return f"{k}の家が建つ土地は、平均で1㎡{man:g}万円です。100㎡（約30坪）なら、約{round(man * 100, -1 if man >= 10 else 0):,.0f}万円の計算です（令和8年地価公示の平均。売れる値段とはちがいます）。"
 
+def _tochi_hyou(ty, num, k=""):
+    """1/2 表の中に「近くの土地」の1行。押されるのは最初の画面のボタンばかり（1店ページの「公式の発表」18回・ほかは全部あわせて約10回）
+    なのに、土地の話は画面2つ下にしか無かった。数字はすぐ下の段と同じ物。数字が無い街は出さない"""
+    m = re.search(r"^(.+?駅の近く).*?1㎡([\d.]+)万円", ty or "") or re.search(r"^(.+?)の家が建つ土地は、平均で1㎡([\d.]+)万円", ty or "")
+    if m: return f"1㎡ {m[2]}万円（{m[1]}{'の1か所' if m[1].endswith('近く') else 'の平均'}・2026年の地価公示）"
+    m = re.search(r"前の年から([+\-−]?[\d.]+%)", num or "")
+    return f"住宅地の値段は前の年から{m[1]}（{k}の平均・2026年の地価公示）" if m and k else ""
+
+
 
 def pages(today, spd, esc, base, icons, machi_nums):
     xs = live(today); made = []
@@ -182,6 +191,8 @@ def pages(today, spd, esc, base, icons, machi_nums):
         sho = [("書類の店名", esc(x["na"]))]  # 12/31 書類だけの事は下の段へ（関西 kouji.py と同じ）
         if x.get("tate"): sho.append(("建てる会社", esc(x["tate"])))
         sho.append(("計画書を出した日" if x.get("plan") else "届け出た日", esc(_j(td))))
+        _k0, _u0, _n0 = machi_nums(x["ad"]); _th = _tochi_hyou(_tochi_meyasu(_u0, _k0) if _u0 else "", _n0, _k0)
+        if _u0 and _th: rows.append(("近くの土地の値段", f'{esc(_th)}<br><a href="{SELL_A8}" target="_blank" rel="nofollow sponsored noopener" data-k="あの工事｜表の土地">うちならいくら？ 無料で調べる（広告） →</a>'))
         rows += [("元の書類", f'<a href="{esc(x["u"])}" target="_blank" rel="noopener" data-k="あの工事｜元の書類">{esc(x["yaku"])}の公開書類 ↗</a>'
                   + (f'　<a href="{esc(x["u2"])}" target="_blank" rel="noopener" data-k="あの工事｜くわしい書類">くわしい届出書 ↗</a>' if x.get("u2") else ""))]
         secs = [_sec("どう変わる？" if x.get("shi") else "どんな店になる？", f'<p class="sp-pt">{esc(x["memo"])}</p>')]
