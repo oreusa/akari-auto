@@ -116,10 +116,10 @@
   "why": ""
  },
  "https://artaquarium.jp/news/detail/202610028336/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.0,
+  "sec": 1.3,
   "why": ""
  },
  "https://asobimare.jp/tokyo/pdf/clender202612.pdf": {
@@ -157,10 +157,10 @@
   "why": ""
  },
  "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=109352": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.1,
+  "sec": 0.8,
   "why": ""
  },
  "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=111785": {
@@ -211,24 +211,24 @@
   "why": ""
  },
  "https://chocotabi-saitama.jp/event/131990/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 2.2,
+  "sec": 1.6,
   "why": ""
  },
  "https://chocotabi-saitama.jp/event/158624/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 2.6,
+  "sec": 2.1,
   "why": ""
  },
  "https://chocotabi-saitama.jp/event/162455/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 2.6,
+  "sec": 2.0,
   "why": ""
  },
  "https://choshi-iruka-watching.co.jp/2026/11/01/%E3%80%90%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97%E5%B9%B4%E5%88%9D%E6%97%A5%E3%81%AE%E5%87%BA%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%BA%E3%80%91%E4%BA%88%E7%B4%84%E5%8F%97%E4%BB%98%E9%96%8B%E5%A7%8B%EF%BC%81/": {
@@ -293,11 +293,11 @@
   "why": ""
  },
  "https://edmont.metropolitan.jp/topics/Crystalgarden2026-2027.html": {
-  "at": "2026-12-29",
+  "at": "2027-01-02",
   "mita": "2026-12-29",
-  "ok": true,
-  "sec": 0.8,
-  "why": ""
+  "ok": false,
+  "sec": 15.2,
+  "why": "<urlopen error timed out>"
  },
  "https://edotokyo-dentogeinosai.jp/program/hananooedonodentogeinosai2027/": {
   "at": "2026-12-31",
@@ -321,10 +321,10 @@
   "why": ""
  },
  "https://event.amnibus.com/shingeki-loft-vol3/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.6,
+  "sec": 0.5,
   "why": ""
  },
  "https://event.bandainamco-am.co.jp/cx/mgev-seedworld/": {
@@ -521,10 +521,10 @@
   "why": ""
  },
  "https://haikyu-ball.ltr-online.com/lp/haikyu-ball-s004": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.7,
+  "sec": 1.0,
   "why": ""
  },
  "https://harunavi.jp/ilumi": {
@@ -2493,10 +2493,10 @@
   "why": ""
  },
  "https://honmonji.jp/news/schedule.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.9,
+  "sec": 1.0,
   "why": ""
  },
  "https://hoshun.jp/exhibitions/": {
@@ -2598,17 +2598,16 @@
   "why": ""
  },
  "https://kanko-shiki.com/archives/5214": {
-  "at": "2027-01-01",
-  "by": "browser",
+  "at": "2027-01-02",
   "ok": false,
-  "sec": 15.0,
-  "why": "Page.goto: Timeout 15000ms exceeded."
+  "sec": 15.7,
+  "why": "<urlopen error timed out>"
  },
  "https://kashimajingu.jp/event/%e5%b9%b4%e9%96%93%e3%81%ae%e7%a5%ad%e5%85%b8%e3%83%bb%e8%a1%8c%e4%ba%8b/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.8,
+  "sec": 0.9,
   "why": ""
  },
  "https://kasukabe-hachiman.com/news/r9shogatu/": {
@@ -2619,8 +2618,8 @@
   "why": ""
  },
  "https://katori-jingu.or.jp/event/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
   "sec": 1.1,
   "why": ""
@@ -2667,10 +2666,10 @@
   "why": ""
  },
  "https://kodomonokuni.or.jp/event/winter_mikketa/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.8,
+  "sec": 2.5,
   "why": ""
  },
  "https://kodomonokuni.org/sports/skate.html": {
@@ -2736,10 +2735,10 @@
   "why": ""
  },
  "https://kusuriya-hihocafe.ltr-online.com/lp/kusuriya-hihocafe-s006": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.9,
+  "sec": 1.1,
   "why": ""
  },
  "https://kuzaidan.or.jp/province/event/mamemaki2027/": {
@@ -2798,45 +2797,45 @@
   "why": ""
  },
  "https://marimocraft.co.jp/event/bsd0108/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.7,
+  "sec": 1.8,
   "why": ""
  },
  "https://maruchiba.jp/event/detail_10836.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.1,
+  "sec": 1.4,
   "why": ""
  },
  "https://maruchiba.jp/event/detail_10837.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.1,
+  "sec": 1.3,
   "why": ""
  },
  "https://maruchiba.jp/event/detail_10838.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.2,
+  "sec": 1.6,
   "why": ""
  },
  "https://maruchiba.jp/event/detail_10841.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.1,
+  "sec": 1.3,
   "why": ""
  },
  "https://maruchiba.jp/event/detail_10888.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.2,
+  "sec": 1.5,
   "why": ""
  },
  "https://maruchiba.jp/event/detail_10893.html": {
@@ -2854,10 +2853,10 @@
   "why": "404"
  },
  "https://maruchiba.jp/event/detail_11174.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.1,
+  "sec": 1.3,
   "why": ""
  },
  "https://maruchiba.jp/event/detail_11447.html": {
@@ -2874,24 +2873,24 @@
   "why": ""
  },
  "https://maruchiba.jp/event/detail_11512.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
+  "ok": true,
+  "sec": 1.3,
+  "why": ""
+ },
+ "https://maruchiba.jp/event/detail_11530.html": {
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
   "sec": 1.1,
   "why": ""
  },
- "https://maruchiba.jp/event/detail_11530.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
-  "ok": true,
-  "sec": 1.2,
-  "why": ""
- },
  "https://maruchiba.jp/event/detail_11680.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.0,
+  "sec": 1.1,
   "why": ""
  },
  "https://maruchiba.jp/event/detail_11711.html": {
@@ -2902,24 +2901,24 @@
   "why": ""
  },
  "https://maruchiba.jp/event/detail_11795.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.9,
+  "sec": 1.3,
   "why": ""
  },
  "https://maruchiba.jp/event/detail_11796.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
   "sec": 1.1,
   "why": ""
  },
  "https://maruchiba.jp/event/detail_11802.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.2,
+  "sec": 1.6,
   "why": ""
  },
  "https://maruchiba.jp/event/detail_13412.html": {
@@ -2930,17 +2929,17 @@
   "why": ""
  },
  "https://maruchiba.jp/event/detail_13448.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
   "sec": 1.1,
   "why": ""
  },
  "https://maruchiba.jp/event/detail_13461.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.0,
+  "sec": 1.3,
   "why": ""
  },
  "https://maruchiba.jp/event/detail_13481.html": {
@@ -2951,22 +2950,22 @@
   "why": ""
  },
  "https://maruchiba.jp/event/detail_13488.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.2,
+  "sec": 1.1,
   "why": ""
  },
  "https://maruchiba.jp/event/detail_13490.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.0,
+  "sec": 1.3,
   "why": ""
  },
  "https://maruchiba.jp/event/detail_13491.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
   "sec": 1.1,
   "why": ""
@@ -3020,15 +3019,15 @@
   "why": ""
  },
  "https://matsudoeki.net/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.5,
+  "sec": 0.4,
   "why": ""
  },
  "https://matsuiyuseigengaten.anicarm.com/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
   "sec": 1.0,
   "why": ""
@@ -3087,8 +3086,8 @@
   "why": ""
  },
  "https://midorinoportal.pref.saitama.lg.jp/event/kitmoto_syashinten_202701/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
   "sec": 1.3,
   "why": ""
@@ -3136,10 +3135,10 @@
   "why": ""
  },
  "https://mmag.pref.gunma.jp/exhibition/exhibition-7218": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.8,
+  "sec": 1.7,
   "why": ""
  },
  "https://montakanawa.jp/programs/feelthesound2026/": {
@@ -3259,10 +3258,10 @@
   "why": ""
  },
  "https://oarai-isosakijinja.net/gyouji/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.1,
+  "sec": 0.4,
   "why": ""
  },
  "https://odasho.org/20270116_dondoyaki/": {
@@ -3307,10 +3306,10 @@
   "why": ""
  },
  "https://play2020.jp/article/kogumachan/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.0,
+  "sec": 1.2,
   "why": ""
  },
  "https://prtimes.jp/a/?c=2198&f=d2198-714-ef9182cea0fd67e94854092597cde5bb.pdf&r=714": {
@@ -3334,10 +3333,10 @@
   "why": ""
  },
  "https://prtimes.jp/main/html/rd/p/000000177.000082301.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.5,
+  "sec": 0.7,
   "why": ""
  },
  "https://prtimes.jp/main/html/rd/p/000000207.000039931.html": {
@@ -3402,8 +3401,8 @@
   "why": ""
  },
  "https://rilakkuma-anime.com/rilakkuma-kimetsu/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
   "sec": 0.1,
   "why": "403"
@@ -3430,10 +3429,10 @@
   "why": ""
  },
  "https://sajin.meikyu.net/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.2,
+  "sec": 1.1,
   "why": ""
  },
  "https://sakitama-muse.spec.ed.jp/wysiwyg/file/download/1/4516#page=1": {
@@ -3444,17 +3443,17 @@
   "why": ""
  },
  "https://samukawajinjya.jp/festival/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.7,
+  "sec": 0.9,
   "why": ""
  },
  "https://samukawajinjya.jp/info/370.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.7,
+  "sec": 0.8,
   "why": ""
  },
  "https://sawaraokami.com/": {
@@ -3465,10 +3464,10 @@
   "why": ""
  },
  "https://sayamaski.jp/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.9,
+  "sec": 1.1,
   "why": ""
  },
  "https://sen-oku.or.jp/tokyo/": {
@@ -3493,10 +3492,10 @@
   "why": ""
  },
  "https://shibukawa-foundation.or.jp/202610/machinakairumi.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 2.4,
+  "sec": 1.4,
   "why": ""
  },
  "https://shibuya-aonodokutsu.jp/": {
@@ -3539,10 +3538,10 @@
   "why": ""
  },
  "https://sirotan-nonbiri-fuwafuwa.com/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.8,
+  "sec": 0.7,
   "why": ""
  },
  "https://snoopymuseum.tokyo/s/smt/news/detail/10350": {
@@ -4012,10 +4011,10 @@
   "why": ""
  },
  "https://www.chichibu-jinja.or.jp/saiten/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.5,
+  "sec": 1.3,
   "why": ""
  },
  "https://www.chigasaki-museum.jp/exhibition/11052/": {
@@ -4050,12 +4049,6 @@
   "mita": "2026-12-30",
   "ok": true,
   "sec": 1.4,
-  "why": ""
- },
- "https://www.city.abiko.chiba.jp/event/event_moyooshi/tegalantern.html": {
-  "at": "2026-12-18",
-  "ok": true,
-  "sec": 1.7,
   "why": ""
  },
  "https://www.city.adachi.tokyo.jp/k-iji/event/seibutsuen_huyuhotaru.html": {
@@ -4093,10 +4086,10 @@
   "why": ""
  },
  "https://www.city.atsugi.kanagawa.jp/soshiki/seishonenka/kagakukan/events/20153.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.6,
+  "sec": 2.3,
   "why": ""
  },
  "https://www.city.bunkyo.lg.jp/bunka/kanko/event/matsuri/ume.html": {
@@ -4169,17 +4162,17 @@
   "why": ""
  },
  "https://www.city.chofu.lg.jp/100070/p060188.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.3,
+  "sec": 0.4,
   "why": ""
  },
  "https://www.city.chofu.lg.jp/100070/p060190.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.6,
+  "sec": 0.3,
   "why": ""
  },
  "https://www.city.choshi.chiba.jp/kanko/page110005.html": {
@@ -4203,10 +4196,10 @@
   "why": ""
  },
  "https://www.city.fuchu.tokyo.jp/art/tenrankai/kikakuten/2026_Postal-Art.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.5,
+  "sec": 2.1,
   "why": ""
  },
  "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/oshitate/donndoyakinotudoi.html": {
@@ -4245,15 +4238,15 @@
   "why": ""
  },
  "https://www.city.funabashi.lg.jp/funakkonavi/event/8180/8779/05/p128808.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.7,
+  "sec": 0.9,
   "why": ""
  },
  "https://www.city.funabashi.lg.jp/funakkonavi/event/8180/8779/05/p128850.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
   "sec": 0.9,
   "why": ""
@@ -4358,10 +4351,10 @@
   "why": ""
  },
  "https://www.city.kashiwa.lg.jp/kosodateshien/haguhagu/event/jc/eirakudai/r8/01tako.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.6,
+  "sec": 0.8,
   "why": ""
  },
  "https://www.city.katsuura.lg.jp/site/hinamatsuri/": {
@@ -4379,10 +4372,10 @@
   "why": ""
  },
  "https://www.city.kawagoe.saitama.jp/museum/1013715/1015163.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.4,
+  "sec": 0.3,
   "why": ""
  },
  "https://www.city.kawagoe.saitama.jp/museum/1013715/1017688.html": {
@@ -4475,24 +4468,24 @@
   "why": ""
  },
  "https://www.city.koto.lg.jp/380291/ekokkuru/event/r8/1/270110_kasaifuyudori.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.6,
+  "sec": 1.3,
   "why": ""
  },
  "https://www.city.koto.lg.jp/380291/ekokkuru/event/r8/1/270123_huyunohoshizorakannboukai.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.0,
+  "sec": 2.3,
   "why": ""
  },
  "https://www.city.koto.lg.jp/380291/ekokkuru/event/r8/1/270123_wakuwakukiyozumi.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.2,
+  "sec": 0.7,
   "why": ""
  },
  "https://www.city.koto.lg.jp/380291/ekokkuru/event/r8/1/270130_mizubedebirdwatching.html": {
@@ -4713,10 +4706,10 @@
   "why": ""
  },
  "https://www.city.sumida.lg.jp/eventcalendar/kankyo_chiiki/hosizorakansatsu.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.9,
+  "sec": 2.2,
   "why": ""
  },
  "https://www.city.tachikawa.lg.jp/event/e-moyooshi/1028619.html": {
@@ -4748,10 +4741,10 @@
   "why": ""
  },
  "https://www.city.tochigi.lg.jp/site/museum-tclm/94232.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.2,
+  "sec": 0.3,
   "why": ""
  },
  "https://www.city.tochigi.lg.jp/site/museum-tclm/95115.html": {
@@ -4775,10 +4768,10 @@
   "why": ""
  },
  "https://www.city.tsukuba.lg.jp/kankobunka/event/23952.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.5,
+  "sec": 2.5,
   "why": ""
  },
  "https://www.city.tsukuba.lg.jp/library/information/event/index.html": {
@@ -4835,12 +4828,6 @@
   "mita": "2026-12-30",
   "ok": true,
   "sec": 0.6,
-  "why": ""
- },
- "https://www.city.yokohama.lg.jp/nishi/event-bosyu/kanko/candle.html": {
-  "at": "2026-12-18",
-  "ok": true,
-  "sec": 2.0,
   "why": ""
  },
  "https://www.city.yokosuka.kanagawa.jp/0880/kouryukai/documents/ecotourr9_01.pdf#page=1": {
@@ -4974,10 +4961,10 @@
   "why": ""
  },
  "https://www.flower-park.jp/harmony-of-light/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.2,
+  "sec": 1.5,
   "why": ""
  },
  "https://www.flower-park.jp/news-column/newyear2027/": {
@@ -4988,10 +4975,10 @@
   "why": ""
  },
  "https://www.flowerpark.or.jp/news-column/newyearfes2027/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.2,
+  "sec": 1.5,
   "why": ""
  },
  "https://www.fuchu-cpf.or.jp/museum/1000077/1007950.html": {
@@ -5077,8 +5064,8 @@
   "why": ""
  },
  "https://www.gsj.jp/Muse/event/archives/20261027_event.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
   "sec": 0.4,
   "why": ""
@@ -5201,10 +5188,10 @@
   "why": ""
  },
  "https://www.ichigo-palette.com/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.1,
+  "sec": 0.9,
   "why": ""
  },
  "https://www.ikiiki-zaidan.or.jp/kodaihasu/event/premium_26.html": {
@@ -5283,45 +5270,45 @@
   "why": ""
  },
  "https://www.kanagawa-kankou.or.jp/event/7317": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.5,
+  "sec": 1.7,
   "why": ""
  },
  "https://www.kanagawa-kankou.or.jp/event/7396": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.4,
+  "sec": 2.1,
   "why": ""
  },
  "https://www.kanagawa-kankou.or.jp/event/7469": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.4,
+  "sec": 1.8,
   "why": ""
  },
  "https://www.kanagawa-kankou.or.jp/event/7495": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.6,
+  "sec": 2.2,
   "why": ""
  },
  "https://www.kanagawa-kankou.or.jp/event/7497": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.4,
+  "sec": 1.9,
   "why": ""
  },
  "https://www.kanagawa-kankou.or.jp/event/7900": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.4,
+  "sec": 2.6,
   "why": ""
  },
  "https://www.kanagawa-kankou.or.jp/event/7931": {
@@ -5332,24 +5319,24 @@
   "why": ""
  },
  "https://www.kanagawa-kankou.or.jp/event/7938": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
+  "ok": true,
+  "sec": 1.8,
+  "why": ""
+ },
+ "https://www.kanagawa-kankou.or.jp/event/7941": {
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
   "sec": 1.5,
   "why": ""
  },
- "https://www.kanagawa-kankou.or.jp/event/7941": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
-  "ok": true,
-  "sec": 1.6,
-  "why": ""
- },
  "https://www.kanagawa-kankou.or.jp/event/7944": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.6,
+  "sec": 1.9,
   "why": ""
  },
  "https://www.kanagawa-kankou.or.jp/plan/7932": {
@@ -5409,10 +5396,10 @@
   "why": ""
  },
  "https://www.kawasakidaishi.com/event/jan/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.8,
+  "sec": 1.0,
   "why": ""
  },
  "https://www.kcf.or.jp//fukagawa/event/detail/?id=9891": {
@@ -5436,10 +5423,10 @@
   "why": ""
  },
  "https://www.kodomonokuni.org/calendar/?year=2026&month=12": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.1,
+  "sec": 1.3,
   "why": ""
  },
  "https://www.kodomonokuni.org/event_topics/detail.html?id=100": {
@@ -5489,12 +5476,6 @@
   "sec": 1.2,
   "why": ""
  },
- "https://www.library.city.sakura.lg.jp/viewer/info.html?g=4&id=983": {
-  "at": "2026-12-18",
-  "ok": true,
-  "sec": 1.0,
-  "why": ""
- },
  "https://www.library.kitamoto.saitama.jp/event/?id=377": {
   "at": "2026-12-31",
   "mita": "2026-12-31",
@@ -5503,10 +5484,9 @@
   "why": ""
  },
  "https://www.library.metro.tokyo.lg.jp/guide/event/various/7669_20261111.html": {
-  "at": "2027-01-01",
-  "by": "browser",
+  "at": "2027-01-02",
   "ok": false,
-  "sec": 14.0,
+  "sec": 12.7,
   "why": "503"
  },
  "https://www.machikawa.co.jp/2026/11/05/10968/": {
@@ -5597,10 +5577,9 @@
   "why": ""
  },
  "https://www.mizunokagaku.jp/event/270117_kids_science_rekishi/": {
-  "at": "2027-01-01",
-  "by": "browser",
+  "at": "2027-01-02",
   "ok": false,
-  "sec": 0.5,
+  "sec": 0.6,
   "why": "503"
  },
  "https://www.modernart.museum.ibk.ed.jp/viewer/info.html?id=517": {
@@ -5694,17 +5673,17 @@
   "why": ""
  },
  "https://www.mr-motegi.jp/fee_m/family-plan/family.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.0,
+  "sec": 1.1,
   "why": ""
  },
  "https://www.mr-motegi.jp/season-event/winter/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.2,
+  "sec": 1.1,
   "why": ""
  },
  "https://www.mt-nokogiri.co.jp/pc/topics.php?cateid=1&infoid=1151": {
@@ -5750,10 +5729,10 @@
   "why": ""
  },
  "https://www.nact.jp/exhibition_special/2026/shojomanga/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.2,
+  "sec": 1.4,
   "why": ""
  },
  "https://www.nagatoro.gr.jp/2026/11/%E9%95%B7%E7%80%9E%E3%80%80%E5%86%AC%E3%81%AE%E8%8A%B1%E7%89%A9%E8%AA%9E2027%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/": {
@@ -5945,10 +5924,10 @@
   "why": ""
  },
  "https://www.ookunitamajinja.or.jp/matsuri/2-setsubun.php": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.9,
+  "sec": 1.0,
   "why": ""
  },
  "https://www.pacifico.co.jp/": {
@@ -5986,17 +5965,17 @@
   "why": ""
  },
  "https://www.philter.co.jp/pani/kusuriya_3rd/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.8,
+  "sec": 0.7,
   "why": ""
  },
  "https://www.philter.co.jp/pani/tougenanki2/": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.8,
+  "sec": 0.7,
   "why": ""
  },
  "https://www.polamuseum.or.jp/sp/the-new-vision/": {
@@ -6091,8 +6070,8 @@
   "why": ""
  },
  "https://www.pref.saitama.lg.jp/g2209/library-info/202612_saitamatokouku.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
   "sec": 1.6,
   "why": ""
@@ -6173,15 +6152,15 @@
   "why": ""
  },
  "https://www.rinnoji.or.jp/event/february/01.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.6,
+  "sec": 0.7,
   "why": ""
  },
  "https://www.rinnoji.or.jp/event/january/03.html": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
   "sec": 1.3,
   "why": ""
@@ -6191,12 +6170,6 @@
   "mita": "2026-12-30",
   "ok": true,
   "sec": 0.7,
-  "why": ""
- },
- "https://www.riviera.co.jp/area/zushi/event/christmas-restaurant/": {
-  "at": "2026-12-18",
-  "ok": true,
-  "sec": 1.3,
   "why": ""
  },
  "https://www.riviera.co.jp/area/zushi/event/newyear/": {
@@ -6296,10 +6269,9 @@
   "why": ""
  },
  "https://www.setabun.or.jp/exhibition/20261003-20270207_yamazakimari.html": {
-  "at": "2027-01-01",
-  "by": "browser",
+  "at": "2027-01-02",
   "ok": false,
-  "sec": 0.7,
+  "sec": 1.0,
   "why": "503"
  },
  "https://www.setagayaartmuseum.or.jp/exhibition/special/detail.php?id=sp00232": {
@@ -6378,10 +6350,10 @@
   "why": ""
  },
  "https://www.sogo-seibu.jp/omiya/topics/chiikawa-2612": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.3,
+  "sec": 1.6,
   "why": ""
  },
  "https://www.sogo-seibu.jp/yokohama/topics/valentine-2027": {
@@ -6493,10 +6465,10 @@
   "why": ""
  },
  "https://www.tobuws.co.jp/storage/pdfs/6aaa33343de05.pdf": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 1.2,
+  "sec": 1.3,
   "why": ""
  },
  "https://www.tobuzoo.com/": {
@@ -6713,8 +6685,8 @@
   "why": ""
  },
  "https://www.tomioka-silk.jp/_event/detail/id=2314": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
   "sec": 0.6,
   "why": ""
@@ -6775,115 +6747,115 @@
   "why": ""
  },
  "https://www.trip-kamakura.com/event/detail.php?id=100": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.5,
+  "sec": 0.6,
   "why": ""
  },
  "https://www.trip-kamakura.com/event/detail.php?id=101": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.5,
+  "sec": 0.8,
   "why": ""
  },
  "https://www.trip-kamakura.com/event/detail.php?id=102": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.6,
+  "sec": 0.8,
   "why": ""
  },
  "https://www.trip-kamakura.com/event/detail.php?id=103": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.7,
+  "sec": 0.8,
   "why": ""
  },
  "https://www.trip-kamakura.com/event/detail.php?id=106": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
+  "ok": true,
+  "sec": 0.8,
+  "why": ""
+ },
+ "https://www.trip-kamakura.com/event/detail.php?id=107": {
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
   "sec": 0.6,
   "why": ""
  },
- "https://www.trip-kamakura.com/event/detail.php?id=107": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
-  "ok": true,
-  "sec": 0.7,
-  "why": ""
- },
  "https://www.trip-kamakura.com/event/detail.php?id=108": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.5,
+  "sec": 1.0,
   "why": ""
  },
  "https://www.trip-kamakura.com/event/detail.php?id=109": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
   "sec": 0.8,
   "why": ""
  },
  "https://www.trip-kamakura.com/event/detail.php?id=92": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.7,
+  "sec": 0.8,
   "why": ""
  },
  "https://www.trip-kamakura.com/event/detail.php?id=93": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.7,
+  "sec": 1.1,
   "why": ""
  },
  "https://www.trip-kamakura.com/event/detail.php?id=94": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
   "sec": 1.0,
   "why": ""
  },
  "https://www.trip-kamakura.com/event/detail.php?id=95": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
   "sec": 0.6,
   "why": ""
  },
  "https://www.trip-kamakura.com/event/detail.php?id=96": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.5,
+  "sec": 1.1,
   "why": ""
  },
  "https://www.trip-kamakura.com/event/detail.php?id=97": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.7,
+  "sec": 0.8,
   "why": ""
  },
  "https://www.trip-kamakura.com/event/detail.php?id=98": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.5,
+  "sec": 0.8,
   "why": ""
  },
  "https://www.trip-kamakura.com/event/detail.php?id=99": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.7,
+  "sec": 1.1,
   "why": ""
  },
  "https://www.tsuchiura-kankou.jp/whats_new/%e7%ac%ac34%e5%9b%9e%e5%9c%9f%e6%b5%a6%e3%82%a6%e3%82%a4%e3%83%b3%e3%82%bf%e3%83%bc%e3%83%95%e3%82%a7%e3%82%b9%e3%83%86%e3%82%a3%e3%83%90%e3%83%ab/": {
@@ -6968,45 +6940,45 @@
   "why": ""
  },
  "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw10239": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
-  "ok": true,
-  "sec": 0.8,
-  "why": ""
- },
- "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw11463": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
-  "ok": true,
-  "sec": 0.8,
-  "why": ""
- },
- "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw11819": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
-  "ok": true,
-  "sec": 0.7,
-  "why": ""
- },
- "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw12186": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
-  "ok": true,
-  "sec": 0.6,
-  "why": ""
- },
- "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw12442": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
   "sec": 0.9,
   "why": ""
  },
- "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw12467": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+ "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw11463": {
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.6,
+  "sec": 0.7,
+  "why": ""
+ },
+ "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw11819": {
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
+  "ok": true,
+  "sec": 1.0,
+  "why": ""
+ },
+ "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw12186": {
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
+  "ok": true,
+  "sec": 0.8,
+  "why": ""
+ },
+ "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw12442": {
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
+  "ok": true,
+  "sec": 1.0,
+  "why": ""
+ },
+ "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw12467": {
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
+  "ok": true,
+  "sec": 1.0,
   "why": ""
  },
  "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw12729": {
@@ -7016,17 +6988,17 @@
   "why": ""
  },
  "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw13145": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.9,
+  "sec": 0.8,
   "why": ""
  },
  "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw13567": {
-  "at": "2026-12-29",
-  "mita": "2026-12-29",
+  "at": "2027-01-02",
+  "mita": "2027-01-02",
   "ok": true,
-  "sec": 0.7,
+  "sec": 0.9,
   "why": ""
  },
  "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw4848": {
