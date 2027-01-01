@@ -1,6 +1,6 @@
 {
   "day": "2026-12-31",
-  "fetchedAt": "2027-01-01T06:33+09:00",
+  "fetchedAt": "2027-01-02T00:45+09:00",
   "posts": [
     {
       "service": "threads",
@@ -29,9 +29,9 @@
       "metrics": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 3.33,
+        "engagementRate": 2.63,
         "reposts": 0,
-        "impressions": 30,
+        "impressions": 38,
         "clicks": 0
       }
     },
@@ -79,9 +79,9 @@
       "metrics": {
         "reactions": 0,
         "comments": 1,
-        "engagementRate": 2.22,
+        "engagementRate": 2.07,
         "reposts": 0,
-        "impressions": 225,
+        "impressions": 242,
         "clicks": 0
       }
     },
@@ -112,9 +112,9 @@
       "metrics": {
         "reactions": 1,
         "comments": 1,
-        "engagementRate": 5.65,
+        "engagementRate": 3.28,
         "reposts": 1,
-        "impressions": 124,
+        "impressions": 244,
         "clicks": 0
       }
     },
@@ -177,11 +177,11 @@
       "url": "https://x.com/1753799832798629888/status/2138519527050604798",
       "img": 1,
       "metrics": {
-        "reactions": 0,
+        "reactions": 1,
         "comments": 1,
-        "engagementRate": 7.89,
+        "engagementRate": 7.14,
         "reposts": 0,
-        "impressions": 38,
+        "impressions": 70,
         "clicks": 0
       }
     },
@@ -211,10 +211,10 @@
       "img": 1,
       "metrics": {
         "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
+        "comments": 1,
+        "engagementRate": 2.05,
         "reposts": 0,
-        "impressions": 0,
+        "impressions": 342,
         "clicks": 0
       }
     },
@@ -261,10 +261,10 @@
       "img": 1,
       "metrics": {
         "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
+        "comments": 1,
+        "engagementRate": 1.56,
         "reposts": 0,
-        "impressions": 0,
+        "impressions": 384,
         "clicks": 0
       }
     },
@@ -279,12 +279,12 @@
         "reactions": 0,
         "comments": 0,
         "engagementRate": 0,
-        "views": 15,
+        "views": 123,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 1.08,
-        "averageTimeWatched": 4.65,
-        "reach": 14
+        "totalTimeWatched": 2.91,
+        "averageTimeWatched": 1.49,
+        "reach": 122
       }
     },
     {
@@ -314,9 +314,9 @@
       "metrics": {
         "reactions": 0,
         "comments": 0,
-        "engagementRate": 0,
+        "engagementRate": 0.72,
         "reposts": 0,
-        "impressions": 74,
+        "impressions": 138,
         "clicks": 0
       }
     }
