@@ -811,6 +811,7 @@ def main():
         SL.KI = lambda rows: TM.menu(rows, TD)
         SL.THEMA = TM.pages("関東", "LIFE NOTE", [x for x in items(400) if x.get("o")], rd("data", "odekake_more.json").get("rows"), TD)
         SL.build(write, cfg, IT, il, ky, ICONS, KINDS, R, S, TD, PREF, FULL, SLUG)
+        print("終わった行事のまとめ", TM.owatta(S, TD, {x[0] for x in SL.THEMA}))
     except Exception as e:
         print("shin_kanto: 初詣・泊まり・まちランキングは前のまま", repr(e))
 
