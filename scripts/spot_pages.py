@@ -174,6 +174,24 @@ def _og_intro(d, nm):
 
 def e(x): return html.escape(x, quote=True)
 def txt(x): return html.unescape(re.sub("<[^>]+>", "", x)).strip()
+def dai_hi(sp, ds, today, yure):
+    """1/1 夜：検索で来る人は「名前＋いつ」で探すのに、題は「日程」の2文字だけだった → 日付が決まっている催しは、題に日付を出す（関西・関東で同じ）。
+    あいまいな日・とびとびの日・終わった催しは「日程」のまま"""
+    s, n = sp.get("st") or "", sp.get("en") or ""
+    if yure or not re.fullmatch(r"\d{4}-\d\d-\d\d", s) or re.search(r"予定|ごろ|頃|例年|未定|発表前", sp.get("dline") or ""): return "日程"
+    md = lambda d: f"{int(d[5:7])}/{int(d[8:10])}"
+    w = lambda d: "月火水木金土日"[datetime.date.fromisoformat(d).weekday()]
+    nokori = [d for d in ds if d >= today]
+    if len(ds) > 1 and not nokori: return "日程"
+    if len(ds) > 1 and len(nokori) == 1: return f"{md(nokori[0])}（{w(nokori[0])}）"
+    if len(ds) > 1 and len(nokori) <= 3: return "・".join(md(d) for d in nokori)
+    if len(ds) > 3 and (datetime.date.fromisoformat(ds[-1]) - datetime.date.fromisoformat(ds[0])).days + 1 != len(ds): return "日程"
+    if not n or n == s: return f"{md(s)}（{w(s)}）" if s >= today else "日程"
+    if n < today: return "日程"
+    if (datetime.date.fromisoformat(n) - datetime.date.fromisoformat(s)).days <= 31: return f"{md(s)}〜{md(n)}"
+    return f"{md(n)}まで" if s <= today else f"{md(s)}から"
+
+
 def jd(d):
     d = datetime.date.fromisoformat(d); return f"{d.month}月{d.day}日（{W[d.weekday()]}）"
 
@@ -513,7 +531,7 @@ for sp in spots:
     if mo.get("park"): lead += KY.park_bun(mo["park"])
     if mo.get("note"): mo["note"] = _memo_clean(mo["note"])
     if mo.get("note"): lead += mo["note"]
-    title = f"{nm if re.search(r'20[23]\d', nm) else nm + " " + yr}｜{'・'.join(has) + '・' if has else ''}日程・場所{'' if len(has) > 1 else ('・入場無料' if sp['free'] else '・アクセス')}（{fu}{city_of(sp)}）｜LIFE NOTE"
+    title = f"{nm if re.search(r'20[23]\d', nm) else nm + " " + yr}｜{dai_hi(sp, _ds, TODAY, bool(_mt))}・{'・'.join(has) + '・' if has else ''}場所{'' if len(has) > 1 else ('・入場無料' if sp['free'] else '・アクセス')}（{fu}{city_of(sp)}）｜LIFE NOTE"
     desc = f"{nm}（{where}）の{yr}年の日程は{when}。{'入場無料。' if sp['free'] else ''}{(midashi('時間', mo['time']) + '。') if mo.get('time') else ''}{(midashi('料金', mo['price']) + '。') if mo.get('price') else ''}公式ページ、地図、近くの宿をまとめました。{UPD}確認。"
     canon = f"{BASE}/o/{SAME.get(sp['id'], sp['id'])}"
     ev = {"@type": "Event", "name": nm, "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled",
