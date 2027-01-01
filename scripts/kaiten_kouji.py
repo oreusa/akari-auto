@@ -126,6 +126,17 @@ def _chikaku(k, today, spd):
     return [(x, sl) for _, _, x, sl in sorted(out, key=lambda v: v[:2])[:4]]
 
 
+def _tochi_meyasu(u, k):
+    """1/1 その市区の、家が建つ土地の値段（国の地価公示の平均。街のページ /machi/… に出している数字をそのまま）。関西 kouji.py は駅の近くの1か所（データが大阪と兵庫だけ）。
+    半分まで読む人が多いのに「いくらで売れる」は0＝聞く前に見える答えが無かった"""
+    try: h = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../site", u.lstrip("/") + ".html"), encoding="utf-8").read()
+    except OSError: return ""
+    m = re.search(r"住宅地の平均価格（1㎡）\D{0,80}?(?:#\w{6}\D{0,9})?([\d,.]+)万円", re.sub(r"<[^>]+>", "", h))
+    if not m: return ""
+    man = float(m[1].replace(",", ""))
+    return f"{k}の家が建つ土地は、平均で1㎡{man:g}万円です。100㎡（約30坪）なら、約{round(man * 100, -1 if man >= 10 else 0):,.0f}万円の計算です（令和8年地価公示の平均。売れる値段とはちがいます）。"
+
+
 def pages(today, spd, esc, base, icons, machi_nums):
     xs = live(today); made = []
     if not xs: return made
@@ -188,7 +199,8 @@ def pages(today, spd, esc, base, icons, machi_nums):
         if u:  # 12/30 いちばん人が来る形（山科のイオン 1本で25人）なのに、近くに家を持つ人の行き先が無かった
             # 12/31 よくある質問の後ろでは、半分の人が届く前に帰っていた → 「どんな店になる？」のすぐ後へ
             secs.insert(2 if x.get("kaiten") else 1, _sec(f"{re.sub(r'^(?:大阪|京都|神戸|堺|横浜|川崎|さいたま|千葉|相模原)市(?=.+区)', '', k)}の家と土地は、いまいくら？",
-                (f'<p class="sp-pt">{esc(num)}街全体の数字です。</p>' if num else "")
+                (f'<p class="sp-pt">{esc(_ty)}</p>' if (_ty := _tochi_meyasu(u, k)) else "")
+                + (f'<p class="sp-pt">{esc(num)}街全体の数字です。</p>' if num else "")
                 + f'<p class="sp-chk">近くに家や土地がある方は、いまの値段を無料で調べられます（外部の査定サイトへ移ります。広告です）。</p><p class="sp-more oki"><a href="{SELL_A8}" target="_blank" rel="nofollow sponsored noopener" data-k="あの工事｜いくらで売れる">いくらで売れるか、無料で調べる（広告） →</a></p>'
                 + f'<p class="sp-more"><a href="{u}" data-k="あの工事｜街の相場">街の相場をくわしく見る →</a></p>'))
         km = k or x["city"]; ck = _chikaku(km, today, spd)
