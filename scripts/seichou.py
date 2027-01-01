@@ -40,6 +40,7 @@ def week(a, b):
             if src in SKIP_SRC:
                 continue
             for k, c in items.items():
+                k = re.sub(r"^hp\|", "", k)  # 1/1 夜の見つけ：名前の頭に「hp|」が付く記録があり、解体の費用を見た数が0のままだった
                 # 12/28 夜：欄を触った数・表示・入口の記録まで「相談へ押された」に入り、7日で72（本当は1）と出ていた → 押した記録だけ数える。card は同じ押しの写しなので数えない
                 if any(w in k for w in ASK) and src not in ("入口", "card") and not re.search(r"(^|[|｜])(申し込み｜|表示：|入口[|｜])", k):
                     o["ask"] += c
@@ -49,7 +50,7 @@ def week(a, b):
                     opened += c
                 if k.endswith("申し込み｜送信"):
                     o["sent"] += c
-                if k.startswith(("buy", "goods", "tanka", "yado", "furusato")):
+                if src == "okaibuy" or k.startswith(("buy", "goods", "tanka", "yado", "furusato")):  # 1/1 おかいものの買うボタンは来た元の名前が okaibuy（v4|kp:…）
                     o["buy"] += c
         o["open"] += max(0, opened - bot)
     return o
