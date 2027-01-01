@@ -5504,8 +5504,8 @@
  "https://www.library.metro.tokyo.lg.jp/guide/event/various/7669_20261111.html": {
   "at": "2027-01-01",
   "ok": false,
-  "sec": 15.2,
-  "why": "The read operation timed out"
+  "sec": 6.7,
+  "why": "503"
  },
  "https://www.machikawa.co.jp/2026/11/05/10968/": {
   "at": "2026-12-30",
@@ -5575,15 +5575,17 @@
  },
  "https://www.mistore.jp/shopping/event/ginza_e/sweets_collection_51": {
   "at": "2027-01-01",
-  "ok": false,
-  "sec": 15.1,
-  "why": "The read operation timed out"
+  "mita": "2027-01-01",
+  "ok": true,
+  "sec": 0.1,
+  "why": "403"
  },
  "https://www.mistore.jp/shopping/feature/foods_f3/salon_du_chocolat_f_1": {
   "at": "2027-01-01",
-  "ok": false,
-  "sec": 15.1,
-  "why": "The read operation timed out"
+  "mita": "2027-01-01",
+  "ok": true,
+  "sec": 0.1,
+  "why": "403"
  },
  "https://www.mitsui-museum.jp/exhibition/schedule.html": {
   "at": "2026-12-30",
@@ -5595,7 +5597,7 @@
  "https://www.mizunokagaku.jp/event/270117_kids_science_rekishi/": {
   "at": "2027-01-01",
   "ok": false,
-  "sec": 0.4,
+  "sec": 0.5,
   "why": "503"
  },
  "https://www.modernart.museum.ibk.ed.jp/viewer/info.html?id=517": {
@@ -6293,7 +6295,7 @@
  "https://www.setabun.or.jp/exhibition/20261003-20270207_yamazakimari.html": {
   "at": "2027-01-01",
   "ok": false,
-  "sec": 0.8,
+  "sec": 0.7,
   "why": "503"
  },
  "https://www.setagayaartmuseum.or.jp/exhibition/special/detail.php?id=sp00232": {
