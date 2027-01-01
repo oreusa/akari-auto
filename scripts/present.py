@@ -7,9 +7,12 @@ from lib import _rakuten_search, _plain_url, _item_image, now_jst
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KIDS_NG = r"腕時計|スマートウォッチ|ブラシ|ヘア|コスメ|美容|ピアス|ネックレス|名刺|財布|定期入れ|パスケース|エプロン|タンブラー"
+XMAS = "10-15" <= now_jst().strftime("%m-%d") <= "12-25"  # 1/1 ほかの時期は「誕生日」で探す（nenmatsu.py の xmas() と同じ日）
+AKA_NG = KIDS_NG + r"|3D|実験|工作|小学生|中学生|[6-9]歳|1[0-2]歳|ピアノ|カメラ|ドローン"  # 1/1 0歳に3Dペン（小学生向け）と実験セットが出ていた
+TOSHI = {"b0": r"0歳|赤ちゃん|ベビー|[3-9]\s*[ヶかカケヵ]?月", "b1": r"1歳|一歳", "b2": r"[23]歳", "b4": r"[4-6]歳", "e1": r"小学生|[7-9]歳|1[0-2]歳"}  # 商品の名前にその年の言葉がある物だけ
 CATS = [  # key, 見出し, 検索の言葉, 値段の下限・上限, 名前に要る言葉, 名前にあってはいけない言葉（12/5 見直し：ペットに名刺入れ・0歳に腕時計が入っていた）
-    ("b0", "0歳（はじめてのクリスマス）", "0歳 クリスマスプレゼント 知育 おもちゃ", 1500, 15000, r"おもちゃ|玩具|積み木|つみき|ラトル|歯固め|絵本|ぬいぐるみ|ボード|メリー", KIDS_NG),
-    ("b1", "1歳", "1歳 クリスマスプレゼント おもちゃ", 1500, 15000, r"おもちゃ|玩具|積み木|つみき|絵本|ままごと|ボード|乗用|ぬいぐるみ|楽器|パズル", KIDS_NG),
+    ("b0", "0歳（はじめてのクリスマス）" if XMAS else "0歳", "0歳 クリスマスプレゼント 知育 おもちゃ", 1500, 15000, r"おもちゃ|玩具|積み木|つみき|ラトル|歯固め|絵本|ぬいぐるみ|ボード|メリー", AKA_NG),
+    ("b1", "1歳", "1歳 クリスマスプレゼント おもちゃ", 1500, 15000, r"おもちゃ|玩具|積み木|つみき|絵本|ままごと|ボード|乗用|ぬいぐるみ|楽器|パズル", AKA_NG),
     ("b2", "2〜3歳", "2歳 3歳 クリスマスプレゼント おもちゃ", 1500, 20000, r"おもちゃ|玩具|つみき|積み木|絵本|ままごと|パズル|ブロック|カメラ|English|乗用|ぬいぐるみ", KIDS_NG),
     ("b4", "4〜6歳", "4歳 5歳 6歳 クリスマスプレゼント おもちゃ", 1500, 20000, r"おもちゃ|玩具|ゲーム|キット|カメラ|ブロック|パズル|図鑑|English|知育", KIDS_NG),
     ("e1", "小学生", "小学生 クリスマスプレゼント おもちゃ", 1500, 20000, r"おもちゃ|玩具|ゲーム|キット|カメラ|ブロック|パズル|図鑑|実験|科学|プログラミング|ペンケース|文具", KIDS_NG),
@@ -29,6 +32,7 @@ def main():
     out = {"at": now_jst().strftime("%Y-%m-%d %H:%M"), "cats": []}
     used = set()  # 同じ商品は1つの年齢にだけ
     for key, title, kw, lo, hi, must, ng in CATS:
+        if not XMAS: kw = re.sub("クリスマス ?プレゼント", "誕生日プレゼント", kw)
         items, err = [], ""
         for pg in (1, 2, 3):  # 絞るので3ページ（90件）から選ぶ
             got, err = _rakuten_search({"keyword": kw, "minPrice": lo, "maxPrice": hi, "sort": "-reviewCount", "hits": 30, "page": pg, "availability": 1})
@@ -39,7 +43,7 @@ def main():
         seen, top = set(), []
         for it in sorted(items, key=score, reverse=True):
             nm = it.get("itemName", "")
-            if NG.search(nm) or not re.search(must, nm) or re.search(ng, nm) or it.get("itemCode") in used or (it.get("reviewCount") or 0) < 20 or (it.get("reviewAverage") or 0) < 4.0: continue
+            if NG.search(nm) or not re.search(must, nm) or not re.search(TOSHI.get(key, "."), nm) or re.search(ng, nm) or it.get("itemCode") in used or (it.get("reviewCount") or 0) < 20 or (it.get("reviewAverage") or 0) < 4.0: continue
             if it.get("shopCode") in seen: continue
             if not (it.get("affiliateUrl") or "").startswith("https://hb.afl.rakuten.co.jp/"): continue
             seen.add(it.get("shopCode")); used.add(it.get("itemCode"))

@@ -12,6 +12,7 @@ KIND = [("ie", "家と土地", "#C0532B"), ("hito", "人口", "#2E8B6E"), ("akiy
 ODE_NAV = lambda cur: [dict(n, **({"cur": 1} if n["href"] == cur else {})) for n in [
     {"t": "開催中", "ic": "now", "href": "/odekake"}, {"t": "今週末", "ic": "we", "href": "/odekake?w=we"},
     {"t": "いまから", "ic": "map", "href": "/ima"}, {"t": "泊まり", "ic": "inn", "href": "/tomari"}]]
+KI = lambda rows: rows  # 季節が終わった行き先を外す（shin_kanto.py が thema.menu を入れる）
 THEMA = []  # 季節の行事ごとのまとめ（shin_kanto.py が入れる）
 ALSO = [["関東のおでかけ・イベント", "/odekake"], ["関東のイルミネーション", "/illumination"], ["関東の紅葉", "/koyo"],
         ["いまから行けるおでかけ", "/ima"], ["泊まりで行くおでかけ", "/tomari"], ["関東の初詣", "/hatsumode"], ["年末年始のごみ・役所", "/nenmatsu"], ["初売り・福袋2027", "/hatsuuri"]]
@@ -57,7 +58,7 @@ def build(write, cfg, IT, il, ky, ICONS, KINDS, R, S, TD, PREF, FULL, SLUG):
 
     def ode(fname, url, title, desc, page, its, cur):
         c = cfg(cur); c["nav"] = ODE_NAV(cur)
-        page.setdefault("also", [a for a in ALSO if a[1] != cur])
+        page.setdefault("also", [a for a in ALSO if a[1] != cur]); page["also"] = KI(page["also"])
         write(fname, url, title, c, {"items": its, "icons": ICONS, "page": page}, "list", desc)
         made.add(url)
 
@@ -140,9 +141,9 @@ def build(write, cfg, IT, il, ky, ICONS, KINDS, R, S, TD, PREF, FULL, SLUG):
         # 12/5 owner「10も」：クリスマスプレゼントを年齢で（/present・data/present.json）
         try:
             for nm_, url_, ti_, de_, pg_, its_ in NM.present(os.path.join(R, "data", "present.json"), "関東", "LIFE NOTE"):
-                c = cfg("/okaimono"); c["menu"] = {"k": "Shopping", "items": [["クリスマスプレゼント", "/present", 1]]}
+                c = cfg("/okaimono"); c["menu"] = {"k": "Shopping", "items": [[pg_["h1"], "/present", 1]]}
                 c["nav"] = [{"t": "おかいもの", "ic": "yen", "href": "/okaimono"}, {"t": "プレゼント", "ic": "gift", "href": "/present", "cur": 1}, {"t": "初売り", "ic": "now", "href": "/hatsuuri"}]
-                pg_.setdefault("also", [["クリスマスケーキ予約の締切", "/cake"], ["クリスマスの催し", "/christmas"], ["初売り・福袋2027", "/hatsuuri"], ["日用品の値段くらべ", "/okaimono"]])
+                pg_["also"] = KI([["クリスマスケーキ予約の締切", "/cake"], ["クリスマスの催し", "/christmas"], ["初売り・福袋2027", "/hatsuuri"], ["バレンタインの催し", "/valentine"], ["日用品の値段くらべ", "/okaimono"], ["お得な物", "/otoku"]])
                 write("present.html", url_, ti_, c, {"items": its_, "icons": ICONS, "page": pg_}, "list", de_)
                 made.add(url_)
         except Exception as _e:
@@ -160,7 +161,7 @@ def build(write, cfg, IT, il, ky, ICONS, KINDS, R, S, TD, PREF, FULL, SLUG):
             if nm_ == "hatsuuri":
                 c = cfg("/okaimono"); c["menu"] = {"k": "Shopping", "items": [["初売り・福袋", "/hatsuuri", 1]]}
                 c["nav"] = [{"t": "おかいもの", "ic": "yen", "href": "/okaimono"}, {"t": "初売り", "ic": "now", "href": "/hatsuuri", "cur": 1}, {"t": "年末年始", "ic": "we", "href": "/nenmatsu"}]
-                pg_.setdefault("also", [["年末年始のごみ・役所", "/nenmatsu"], ["関東の初詣", "/hatsumode"], ["日用品の値段くらべ", "/okaimono"], ["お得な物", "/otoku"]])
+                pg_.setdefault("also", [["年末年始のごみ・役所", "/nenmatsu"], ["関東の初詣", "/hatsumode"], ["日用品の値段くらべ", "/okaimono"], ["お得な物", "/otoku"]]); pg_["also"] = KI(pg_["also"])
                 write(nm_ + ".html", url_, ti_, c, {"items": its_, "icons": ICONS, "page": pg_}, "list", de_)
                 made.add(url_)
             else:

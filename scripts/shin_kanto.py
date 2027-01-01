@@ -314,7 +314,7 @@ SEC = {"Odekake": "/odekake", "Home & Land": "/fudosan-list", "Shopping": "/okai
 MENUS = {
     "Odekake": [["関東おでかけ", "/odekake"], ["イルミネーション", "/illumination"], ["紅葉", "/koyo"], ["いまから行ける", "/ima"], ["泊まり", "/tomari"], ["初詣", "/hatsumode"], ["クリスマス", "/christmas"], ["ケーキ予約の締切", "/cake"], ["除夜の鐘・年越し", "/toshikoshi"], ["どんど焼き", "/tondo"], ["出初式", "/dezome"], ["節分・豆まき", "/setsubun"], ["梅まつり", "/ume"], ["いちご狩り", "/ichigo"], ["ひなまつり", "/hina"], ["展覧会", "/tenrankai"], ["スケート・雪あそび", "/yuki"], ["バレンタイン", "/valentine"]],
     "Home & Land": [["家と土地の相場", "/fudosan-list"], ["地価ランキング", "/chika-kanto"], ["まちランキング", "/ranking"], ["家を売る前に", "/uru"], ["いくらで売れる？", "/ikura"], ["実家・空き家", "/jikka/"], ["解体の費用と補助金", "/kaitai"], ["年末年始のごみ・役所", "/nenmatsu"]],
-    "Shopping": [["日用品の値段くらべ", "/okaimono"], ["本当に安い？", "/nesage"], ["お得な物", "/otoku"], ["ふるさと納税", "/furusato"], ["初売り・福袋", "/hatsuuri"]],
+    "Shopping": [["日用品の値段くらべ", "/okaimono"], ["本当に安い？", "/nesage"], ["お得な物", "/otoku"], ["ふるさと納税", "/furusato"], ["プレゼント", "/present"], ["初売り・福袋", "/hatsuuri"]],
     "New Shops": [["関東の開店・閉店", "/kaiten"], ["あの工事、何ができる？", "/kaiten/kouji"]],
 }
 # 12/25 季節の行事のページは、その季節の間だけ MENU に出す（決まりは scripts/shin_thema.py の KISETSU・関西と同じ）。下の HTML の一覧には全部残す
@@ -808,6 +808,7 @@ def main():
     try:
         sys.path.insert(0, os.path.join(R, "scripts"))
         import shin_kanto_lists as SL
+        SL.KI = lambda rows: TM.menu(rows, TD)
         SL.THEMA = TM.pages("関東", "LIFE NOTE", [x for x in items(400) if x.get("o")], rd("data", "odekake_more.json").get("rows"), TD)
         SL.build(write, cfg, IT, il, ky, ICONS, KINDS, R, S, TD, PREF, FULL, SLUG)
     except Exception as e:
