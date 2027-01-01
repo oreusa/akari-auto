@@ -325,6 +325,16 @@ def _chans(p):
     return c or {"x", "threads"}
 
 
+def michi_problems(fp, data, d):
+    """2つ目の文に、うちのページ（kanto.townnote.app）への道が無い投稿は1日1本まで。
+    1/2：X 6本のうち4本が公式の URL だけで出る所だった（読んだ人が HP に来る道が無い）。同じ話の Threads と同じページでよい（X と Threads は別に数える）。"""
+    if d < date(2027, 1, 3):
+        return []
+    nai = [str(p.get("slot")) for p in data["posts"]
+           if not p.get("link") and not any("kanto.townnote.app" in str(t) for t in (p.get("x") if p.get("threads_off") else p.get("threads")) or [])]
+    return [f"{fp} {'・'.join(nai)}: 2つ目の文に HP への道が無い。同じ話の Threads と同じページ（https://kanto.townnote.app/…）を最後の行に足す（無くてよいのは1日1本まで）"] if len(nai) > 1 else []
+
+
 def repeat_problems(fp, data, d):
     """同じ公式ページの話を続けて出さない（10/27 オーナー「せめて文章変えるとか、違う投稿の後とかにしたい」）。
     ×：前の投稿から24時間たたないうちに同じページを使う／1行目の書き出しが前の回と同じ。"""
@@ -369,6 +379,7 @@ def check_file(fp):
         return probs + [f"{fp}: date が YYYY-MM-DD でない"]
     room_urls = {str(r.get("url", "")).split("?")[0].rstrip("/") for r in (data.get("room") or []) if isinstance(r, dict)}
     probs += repeat_problems(fp, data, d)
+    probs += michi_problems(fp, data, d)
     for p in data["posts"]:
         lk = p.get("link") or {}
         if lk.get("type") == "ichiba" and str(lk.get("url", "")).split("?")[0].rstrip("/") not in room_urls:
