@@ -5493,8 +5493,8 @@
  "https://www.library.metro.tokyo.lg.jp/guide/event/various/7669_20261111.html": {
   "at": "2027-01-02",
   "ok": false,
-  "sec": 15.2,
-  "why": "The read operation timed out"
+  "sec": 15.1,
+  "why": "503"
  },
  "https://www.machikawa.co.jp/2026/11/05/10968/": {
   "at": "2026-12-30",
@@ -6278,7 +6278,7 @@
  "https://www.setabun.or.jp/exhibition/20261003-20270207_yamazakimari.html": {
   "at": "2027-01-02",
   "ok": false,
-  "sec": 0.6,
+  "sec": 0.7,
   "why": "503"
  },
  "https://www.setagayaartmuseum.or.jp/exhibition/special/detail.php?id=sp00232": {
