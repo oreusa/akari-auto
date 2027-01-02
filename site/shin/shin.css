@@ -1179,7 +1179,7 @@ html.nt .rkx .rkl small em.u{color:#7FD9B6}html.nt .rkx .rkl small em.d{color:#F
 .dqz .again{display:block;margin:22px auto 0}
 html body .dqz .pn{background:none!important;-webkit-backdrop-filter:none;backdrop-filter:none;padding:0!important}
 /* 11/23 解体（yari.kaitai）：前のページの部品（kt-*）を新しい土台の見た目に。30秒の計算はそのまま */
-.dc .kzv{margin:4px 0 8px;padding:20px 18px 18px;border-radius:22px;background:var(--chip);position:relative;overflow:hidden}
+.dc .kzv{margin:4px 0 8px;padding:20px 18px 18px;border-radius:22px;background:var(--card);border:1px solid var(--line);position:relative;overflow:hidden}
 .dc .kzv::before{content:"";position:absolute;right:-40px;top:-50px;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle,rgba(110,214,200,.5),rgba(132,176,246,.3) 45%,rgba(196,176,240,0) 70%);pointer-events:none}
 .dc .kzn b{display:block;font:600 26px/1.3 var(--sans);letter-spacing:-.02em;position:relative}.dc .kzn b small{font-size:15px;margin-left:2px}.dc .kzn i{display:inline-block;font:600 12px/1 var(--sans);font-style:normal;padding:5px 9px;border-radius:999px;background:var(--on);color:var(--ont,#fff);margin-right:8px;vertical-align:5px}
 .dc .kzv p{font-size:13px;color:var(--sub);margin:8px 0 0;position:relative}.dc .kzv p>b{color:var(--ink);font-size:15px;font-weight:700}.dc .kzb{display:grid;gap:8px;margin-top:14px;position:relative}.dc .kzb a{margin:0!important}
