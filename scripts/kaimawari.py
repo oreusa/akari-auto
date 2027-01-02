@@ -260,7 +260,7 @@ ul{{list-style:none;margin:0;padding:0}}.it{{margin:0 0 10px}}
 .cd img{{flex:none;width:84px;height:84px;object-fit:contain;border-radius:3px;background:#fff}}
 .tx{{display:flex;flex-direction:column;gap:3px;min-width:0}}
 .nm{{font:600 13.5px/1.55 var(--go)}}.mt{{font-size:12px;color:var(--sub)}}.mt b{{font-size:14px;color:var(--ink)}}
-.sh{{font-size:11px;color:var(--mute)}}.go{{font-size:12px;color:var(--brown);margin-top:2px}}
+.sh{{font-size:11px;color:var(--mute)}}.tx .go{{display:inline-flex;align-self:flex-start;align-items:center;height:36px;padding:0 14px;margin-top:6px;border-radius:999px;font-size:13px;font-weight:600;line-height:1;white-space:nowrap;color:#fff}}
 .st{{display:block;font-weight:700;color:var(--red);margin-top:4px}}
 .pl{{background:#fff;border:1px solid var(--line);border-radius:4px;padding:14px;margin:18px 0 0}}
 .pl h2{{font:600 15px/1.4 var(--min);letter-spacing:.1em;margin:0 0 10px}}
@@ -276,7 +276,7 @@ ul{{list-style:none;margin:0;padding:0}}.it{{margin:0 0 10px}}
 .foot{{font-size:11.5px;line-height:1.9;color:var(--sub);border-top:1px solid var(--line2);margin-top:32px;padding-top:16px}}
 .back{{display:block;text-align:center;font:700 13px/1 var(--go);letter-spacing:.1em;border:1px solid var(--ink);border-radius:2px;padding:14px;margin:20px 0 0;background:#fff}}
 .sign{{text-align:center;font:400 11px/1 var(--en);letter-spacing:.3em;color:var(--brown);margin:24px 0 0}}
-</style><script src="/assets/night.js?v=14"></script><script src="/assets/menu.js?v=46" defer></script><link rel="stylesheet" href="/assets/sub.css?v=4"><script src="/assets/v2sub.js?v=11" defer></script></head>
+</style><script src="/assets/night.js?v=14"></script><script src="/assets/menu.js?v=46" defer></script><link rel="stylesheet" href="/assets/sub.css?v=5"><script src="/assets/v2sub.js?v=11" defer></script></head>
 <body><div class="wrap">
 <header class="head"><img src="logo-s.png" alt="うさぎ│LIFE NOTES のロゴ" width="64" height="64">
 <p class="en">KAIMAWARI</p>
