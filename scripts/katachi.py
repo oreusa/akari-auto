@@ -434,7 +434,9 @@ def fix(frag, seg, h1, pf, path):
         if na: big += f'<p class="dnote dnbx">公式の案内で確かめてほしい所：{"・".join(E(k) for k in na)}</p>'
         big += "<!--/kt-->"
     else:
-        big = '<!--kt--><div class="big">' + "".join(f'<div class="w"><span>{E(k)}</span><b>{E(v) if known(v) else NA}</b></div>' for k, v in rows) + "</div><!--/kt-->"
+        _b = BIG.search(inner)
+        dan = {un(k): v for k, v in ROW.findall(_b.group(1)) if 'class="ss"' in v} if _b else {}  # 日ごとに分けた欄（nenmatsu.py の sisetsu）は、分けた形のまま出す（字だけに戻すと「1/3休図書館」とくっつく）
+        big = '<!--kt--><div class="big">' + "".join(f'<div class="w"><span>{E(k)}</span><b>{dan.get(k) or (E(v) if known(v) else NA)}</b></div>' for k, v in rows) + "</div><!--/kt-->"
     ld = GH[1] if GH and kyou() < HATSU_SUE else lead(seg, h1, pf, rows, rv.get("案内", ""), GH) if seg in PLACE else ""
     ca = cal(seg, h1, pf, rows, url, path) if seg in PLACE and not GH else ""
     inner = re.sub(r'<!--kt-->.*?<!--/kt-->', '<div class="big"></div>', inner, count=1, flags=re.S)
