@@ -42,6 +42,12 @@ def fetch(u):
         return b.decode("utf-8", "replace")
 
 
+def img_id(u):
+    """PR TIMES は同じ絵でも発表ごとに番号が変わる（36736-221-〈絵の印〉・36736-225-〈同じ印〉）→ 絵の印で比べる"""
+    m = re.search(r"/\d+-\d+-([0-9a-f]{32})", u)
+    return m.group(1) if m else u
+
+
 def img_ng():
     """目で見て外した絵（ちらし・作品の絵）の一覧。kaiten_img_ng.txt に1行ずつ"""
     p = os.path.join(os.path.dirname(OUT), "kaiten_img_ng.txt")
@@ -94,9 +100,9 @@ def main():
     cnt = {}
     for v in db.values():
         if v.get("img"):
-            cnt[v["img"]] = cnt.get(v["img"], 0) + 1
+            cnt[img_id(v["img"])] = cnt.get(img_id(v["img"]), 0) + 1
     for v in db.values():
-        if v.get("img") and cnt[v["img"]] >= 3:
+        if v.get("img") and cnt[img_id(v["img"])] >= 3:
             v["img"] = ""; v["shared"] = 1
     json.dump(db, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
     print("new", n, "total", len(db), "img", sum(1 for v in db.values() if v.get("img")))

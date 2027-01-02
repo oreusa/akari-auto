@@ -284,7 +284,7 @@ def items(ahead=14):
         seen.add(key)
         it = {"t": t, "u": u, "p": p, "s": s or TD, "e": e, "a": x.get("place", ""), "v": _KY.sugi(x.get("place", ""), moji=True), "k": _KY.bunrui(kind(t, x.get("note", "")), t, int(TD[5:7]))}
         if x.get("free"): it["f"] = 1
-        if x.get("note"): it["ds"] = _KY.sugi(x["note"])
+        if x.get("note"): it["ds"] = _KY.sugi(x["note"], moji=True)
         if x.get("note") and hk_of(x["note"], t): it["hk"] = hk_of(x["note"], t)
         if x.get("opennote"): it["h"] = _KY.sugi(x["opennote"], moji=True)
         # 11/24 休館日：days（wd:…h＝祝日は開く・次の平日は休み）と文の「（11/16・11/24は休館）」→ shin.js の SHIN.shut で「きょうは休館」・いまから行けるから外す
