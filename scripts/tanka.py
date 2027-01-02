@@ -393,7 +393,7 @@ def hoshi(r, k):
     """12/26 レビューがまだ無い品に「★0.00　レビュー0件」と出て、悪い品に見えていた"""
     return f'★{r["av"]:.{k}f}　レビュー{r["rc"]:,}件' if r["rc"] else "レビューはまだありません"
 def esc(s):
-    return html.escape(str(s or ""), quote=True)
+    return html.escape(html.unescape(str(s or "")), quote=True)  # 1/2 Yahoo! の名前に「&amp;」が入って来て、画面に「Shu&amp;Shu」と出ていた
 
 
 # 11/9 夜#147：売り文句（クーポン・時刻・倍率）で商品名が切れて「米」「ジョージア 01:59まで コカ」になった → 切る前に外す
@@ -651,7 +651,7 @@ def fetch(cat):
                 continue
             seen.add(code)
             n_all += 1
-            name = it.get("itemName") or ""
+            name = html.unescape(it.get("itemName") or "")
             if any(w in name for w in ng) or not must_ok(key, name) or bad_word(key, name):
                 continue
             am = amount(key, name)
@@ -774,7 +774,7 @@ def amazon_rows(key, unit_lo_hi):
     lo, hi = unit_lo_hi
     out = []
     for asin, it in lib.amazon_checked().items():
-        name = str(it.get("name", ""))
+        name = html.unescape(str(it.get("name", "")))
         if not any(w in name for w in AMZ_WORDS.get(key, ())) or (key == "water" and "炭酸" in name):
             continue
         res = lib.amazon_link(asin, max_age_h=168)
@@ -820,7 +820,7 @@ def yahoo_rows(cat):
     time.sleep(1.1)
     out, shops = [], set()
     for it in hits:
-        name = it.get("name") or ""
+        name = html.unescape(it.get("name") or "")
         if any(w in name for w in ng) or not must_ok(key, name) or bad_word(key, name):
             continue
         am = amount(key, name)
