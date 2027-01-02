@@ -595,7 +595,7 @@ for sp in spots:
     sh = sakuhin.botan(nm)  # 12/28 人気の作品の催しに、作品の漫画などを楽天でさがす広告ボタンを1つ（1/2 下の段から公式ボタンの並びへ）
     near = [o for o in spots if o is not sp and o["pref"] == p][:6]
     lbl = sp["place"].split(" ")[0] if sp["place"] else nm
-    if len(lbl) >= 16: lbl = re.split(r"[・、（(]", lbl)[0]  # 長い名前は最初の会場だけ
+    if len(lbl) >= 16: lbl = re.split(r"[・、（(]|\s+(?:本館|新館)?\d+階", lbl)[0]  # 長い名前は最初の会場だけ
     lbl = lbl if 2 < len(lbl) < 16 else nm
     try:
         msvg = spot_map.render(p, sp["q"], "", lbl) if sp["q"] else ""
