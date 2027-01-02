@@ -276,6 +276,7 @@ def kaiten_tm(v, d="", today=None):
     today = today or (_dt.datetime.utcnow() + _dt.timedelta(hours=9)).date()
     if not isinstance(v, str) or not v: return v
     o = re.sub(r"20\d\d/(?=\d{1,2}/\d)", "", v)
+    o = v = re.sub(r"(?<![\d:])0(?=\d:\d\d)", "", o)  # 「08:00」→「8:00」
     def sugita(m):
         mo, dd = int(m.group(1)), int(m.group(2)); y = today.year + (1 if today.month >= 9 and mo <= 6 else -1 if today.month <= 3 and mo >= 9 else 0)
         try: return _dt.date(y, mo, dd) < today
