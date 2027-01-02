@@ -63,6 +63,14 @@ def where(title, city, pref):
     """会場の経度・緯度。燈は title に「地図の検索語」を渡す。"""
     g = GEO.get(f"{pref}｜{title}")
     if g and g[0]: return g[1], g[0], True
+    # 1/2 「都筑民家園」だけで市の無い催しの地図に印が出ていなかった → 同じ会場を住所つきで調べた位置があれば使う（番地まで分かった物が先）
+    nm = re.sub(rf"\s*{re.escape(pref)}(?:都|府|県)?$", "", title or "").strip()
+    if len(nm) >= 3:
+        c = [v for k, v in GEO.items() if k.startswith(f"{pref}｜{nm} ") and v and v[0]]
+        if c:
+            v = sorted(c, key=lambda v: 0 if len(v) > 2 and v[2] == "place" else 1)[0]
+            return v[1], v[0], True
+    city = city or title or ""
     for f in K["lab"]["features"]:
         pr = f["properties"]
         if pr.get("p") == pref and pr.get("n") and pr["n"] in city:
