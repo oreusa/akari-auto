@@ -141,7 +141,7 @@ def pages(region, site, items, more, td, minimum=5):
             r = mo.get(key(t)) or mo.get(re.sub(r"20\d\d$", "", key(t))) or {}
             it = {k: x[k] for k in ("t", "u", "p", "s", "e", "a", "v", "ds", "f", "o", "im", "cr", "cu", "th", "cl", "dy") if x.get(k)}
             if not it.get("ds") and r.get("note"): it["ds"] = _hitokoto(r["note"])  # 12/27 関西は一覧の元に説明が無く、押した板と HTML の一覧が場所と日だけだった
-            if it.get("ds"): it["ds"] = _KY.sugi(it["ds"])  # 1/2 「12/31は18:00まで」が年明けも残っていた
+            if it.get("ds"): it["ds"] = _KY.sugi(it["ds"], moji=True)  # 1/2 「12/31は18:00まで」が年明けも残っていた
             jikan, nedan = _kiru(_KY.sugi(r.get("time") or x.get("h")), 64), _kiru(r.get("price") or x.get("fe"), 40)
             bun = t + str(x.get("ds") or "") + str(r.get("note") or "") + str(r.get("time") or "")
             it["k"] = next(k for k, _, _, w in T["k"] if not w or re.search(w, bun))

@@ -660,6 +660,8 @@ def _nokori(hk, today):
             keep = d >= today.day or bool(re.match(r"1/1から", x)) or (d > 1 and bool(re.search(r"から$|〜$", x)))
         e = re.search(r"は1/(\d)まで$", x)
         if e and int(e.group(1)) < today.day: continue
+        k = re.match(r"(?:ほかは)?1/(\d)(?: \d{1,2}:\d\d(?:か\d{1,2}:\d\d)?)?から$", x)
+        if k and int(k.group(1)) < today.day: x = f"1/{k.group(1)}から営業しています"  # 1/3 に「1/2 11:00から」とだけ出て、もう開いているのか分からなかった
         if keep: out.append(re.sub(r"^ほかは(?=1/)", "", x))
     return "　".join(out)
 
