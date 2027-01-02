@@ -221,10 +221,11 @@ def bunrui(k, t, month):
 
 
 # 1/2 時間の欄に、もう過ぎた日だけの案内（「12/31は18:00まで」「12/26・27は10:00から」）が残っていた → その区切りだけ外す。きょう・これからの日と「〇日から」は残す
-_SUGI = re.compile(r"(^|[（(。、])((?:\d{1,2}/\d{1,2}(?:[（(][月火水木金土日・祝]+[)）])?)(?:[・〜～](?:\d{1,2}/)?\d{1,2}(?![:：\d]))*)は(?!じ)[^、。（）()]*(?=[、。）)]|$)")
+_SUGI = re.compile(r"(^|[（(。、])((?:\d{1,2}/\d{1,2}(?:[（(][月火水木金土日・祝]+[)）])?)(?:[・〜～](?:\d{1,2}/)?\d{1,2}(?![:：\d]))*)(?:は(?!じ)|も?(?=(?:休み|休館|休園|休業|閉館|閉園|休)(?:[、。）)]|$))|\s?(?=\d{1,2}[:：]\d\d[^、。（）()/]*(?:[、。）)]|$)))[^、。（）()]*(?=[、。）)]|$)")
 
 
-def sugi(t, today=None):
+def sugi(t, today=None, moji=False):
+    """moji＝会場の説明の文（時刻が無くなっても、残った会場の名前を返す）"""
     import datetime as _dt
     today = today or (_dt.datetime.utcnow() + _dt.timedelta(hours=9)).date()
     if "/" not in (t or ""): return t
@@ -234,16 +235,26 @@ def sugi(t, today=None):
         ds = re.sub(r"[（(][^）)]*[）)]", "", m.group(2)); mo = d = 0
         for a, b in re.findall(r"(?:(\d{1,2})/)?(\d{1,2})", ds): mo, d = int(a or mo), int(b)
         y = today.year + (1 if today.month >= 9 and mo <= 6 else -1 if today.month <= 3 and mo >= 9 else 0)
-        try: return m.group(1) + "\0" if _dt.date(y, mo, d) < today else m.group(0)
+        try: return m.group(1) + ("\2" if "円" in m.group(0) else "\1" if re.search(r"\d[:：]\d\d", m.group(0)) else "\0") if _dt.date(y, mo, d) < today else m.group(0)
         except ValueError: return m.group(0)
     def r2(m):  # 「12/31と1/11は18:00まで」→ 過ぎた方の日だけ外す
         mo, d = int(m.group(1)), int(m.group(2)); y = today.year + (1 if today.month >= 9 and mo <= 6 else -1 if today.month <= 3 and mo >= 9 else 0)
         try: return "" if _dt.date(y, mo, d) < today else m.group(0)
         except ValueError: return m.group(0)
     t = re.sub(r"(?<![\d/〜～])(\d{1,2})/(\d{1,2})(?:[（(][月火水木金土日・祝]+[)）])?と(?=\d{1,2}/\d{1,2})", r2, t)
+    def r3(m):  # 「月曜・12/29〜1/3休館」→「月曜休館」、「木曜休館・1/1休館」→「木曜休館」
+        mo, d = (int(m.group(4) or m.group(2)), int(m.group(5))) if m.group(5) else (int(m.group(2)), int(m.group(3)))
+        y = today.year + (1 if today.month >= 9 and mo <= 6 else -1 if today.month <= 3 and mo >= 9 else 0)
+        try:
+            if _dt.date(y, mo, d) >= today: return m.group(0)
+        except ValueError: return m.group(0)
+        return m.group(1) if m.group(1)[-1] in "休館園み業" else m.group(1) + m.group(6)
+    t = re.sub(r"([^\d\s、。・])・(?:年末年始は?)?(\d{1,2})/(\d{1,2})(?:[〜～](?:(\d{1,2})/)?(\d{1,2}))?(休み|休館|休園|休)(?=[、。）)]|$)", r3, t)
     n = _SUGI.sub(r, t); n = _SUGI.sub(r, n)
+    n = re.sub("\1(?:、(?:翌|[平金土日祝]+)?\\d{1,2}[:：]\\d\\d[^、。（）()/]*(?=[、。）)]|$))*", "\0", n)  # 「12/27は13:30から話、14:15から演奏」は続きの時刻も同じ日の事なので一緒に外す
+    n = re.sub("\2(?:、[^、。]*円[^、。]*)*", "\0", n)  # 「12/12〜1/3は大人2,300円、中学生以下1,700円」も続きの値段ごと外す
     if "\0" not in n: return t
     n = re.sub(r"\0[、。]?", "", n); n = re.sub(r"[、。](?=[）)])", "", n); n = re.sub(r"[（(][）)]", "", n); n = re.sub(r"([（(])[、。]+", r"\1", n)
     n = re.sub(r"[、。]{2,}", "。", n).strip("、 ")
     if not t.endswith("。"): n = n.rstrip("。")
-    return n if re.search(r"\d", n) else t
+    return n if re.search(r"\d", n) or (moji and len(n) != 1) else t
