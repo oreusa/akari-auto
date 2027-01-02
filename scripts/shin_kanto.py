@@ -282,7 +282,7 @@ def items(ahead=14):
         if key in seen: continue
         if _KY.mosu_sumi(t, TD): continue   # 12/23 申し込みが終わった催しは一覧に並べない（1件ページは残す）
         seen.add(key)
-        it = {"t": t, "u": u, "p": p, "s": s or TD, "e": e, "a": x.get("place", ""), "v": x.get("place", ""), "k": kind(t, x.get("note", ""))}
+        it = {"t": t, "u": u, "p": p, "s": s or TD, "e": e, "a": x.get("place", ""), "v": x.get("place", ""), "k": _KY.bunrui(kind(t, x.get("note", "")), t, int(TD[5:7]))}
         if x.get("free"): it["f"] = 1
         if x.get("note"): it["ds"] = x["note"]
         if x.get("note") and hk_of(x["note"], t): it["hk"] = hk_of(x["note"], t)
@@ -443,9 +443,28 @@ def kisetsu_dake(items, path):
         if (fuyu and it["im"] in _KISNG[0]) or (hikari and it["im"] not in _KISNG[1]):
             for k in ("im", "cr", "cu", "th", "vb", "nt", "wm", "ok", "hr", "lo"): it.pop(k, None)
 
+_KAIJO = None
+def kaijo_shashin(items, ok_path, ven_path):
+    """催しの写真が無い時は、会場の写真を出す（photo_ok.json の kaijo＝目で選んだ物だけ）。光の催しには出さない（夜の写真ではないので）。
+    1/2 新しい催しに写真を付ける所が無く、関西は628件中588件が印の絵だけになっていた"""
+    global _KAIJO
+    sq = lambda s: re.sub(r"\s", "", str(s or ""))
+    if _KAIJO is None:
+        with open(ok_path, encoding="utf-8") as f: ok = set(json.load(f).get("kaijo", []))
+        with open(ven_path, encoding="utf-8") as f: ven = json.load(f)
+        _KAIJO = sorted(((sq(k), v) for k, v in ven.items() if isinstance(v, dict) and v.get("img") in ok and len(sq(k)) >= 3), key=lambda x: -len(x[0]))
+    for it in items:
+        if not isinstance(it, dict) or it.get("im") or not (it.get("e") and "v" in it) or it.get("k") in ("light", "xmas"): continue
+        if re.search(r"イルミ|ライトアップ|ルミナリエ|光の|花火", it.get("t") or ""): continue
+        place = sq(it["t"]) + "|" + sq(it["v"])
+        v = next((v for k, v in _KAIJO if k in place), None)
+        if v: it.update({"im": v["img"], "cr": v.get("cr", ""), "cu": v.get("page", ""), "vb": PHB(v["img"])})
+
 
 def write(fname, url, title, cfg, data, js, desc):
-    if isinstance(data, dict) and isinstance(data.get("items"), list) and not fname.startswith("koyo"): kisetsu_dake(data["items"], os.path.join(os.path.dirname(os.path.abspath(__file__)), "photo_ok.json"))
+    if isinstance(data, dict) and isinstance(data.get("items"), list) and not fname.startswith("koyo"):
+        kisetsu_dake(data["items"], os.path.join(os.path.dirname(os.path.abspath(__file__)), "photo_ok.json"))
+        kaijo_shashin(data["items"], os.path.join(os.path.dirname(os.path.abspath(__file__)), "photo_ok.json"), os.path.join(R, "data", "venue_photos.json"))
     cfg["reg"] = REG
     if isinstance(data, dict) and isinstance(data.get("items"), list):
         FIT(data["items"], "illumination" if fname.startswith("illumination") else "koyo" if fname.startswith("koyo") else "")
