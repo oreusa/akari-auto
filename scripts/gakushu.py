@@ -270,7 +270,7 @@ def _michi(root):
             if not _re.match(r"(machi/|jikka/[^/]+\.html|kaitai|ranking|chika|uru|fudosan-list)", rel) or rel == "jikka/index.html": continue
             s = open(os.path.join(d, f), encoding="utf-8", errors="ignore").read()
             if 'http-equiv="refresh"' in s: continue
-            if "moushikomi" not in _re.sub(r"<nav.*?</nav>", "", s, flags=_re.S): bad.append(rel)
+            if not _re.search(r"moushikomi|px\.a8\.net", _re.sub(r"<nav.*?</nav>", "", s, flags=_re.S)): bad.append(rel)  # 1/2 関東の家のページは査定の広告（A8）へ送る形なので、それも道に数える（333枚が毎日 まちがって×になっていた）
     return sorted(bad)
 _bad = _michi(os.path.join(ROOT, "site"))
 item("michi", "申し込みへの道", f"家のページで道が無い {len(_bad)}枚" + (f"（例 {_bad[0]}）" if _bad else ""), "合格の線：0枚", "当たり" if not _bad else "外れ", "家・土地のページは、どれも申し込みへ1回で行ける事")
