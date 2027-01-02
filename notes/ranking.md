@@ -1,6 +1,6 @@
 # 楽天の売れ筋（毎晩 scripts/ranking.py が作る）
 
-取った時刻：2027-01-02 21:31（日本時間）
+取った時刻：2027-01-03 03:39（日本時間）
 夜の回はPR・HP・ROOMの商品をまずここの◎（レビュー1,000件以上・★4.0以上・1,000〜5,000円）から選ぶ。○は条件を満たすが値段帯の外。×は使わない。順位が高い＝いま人が買っている。
 
 ## 総合（ランキング）
@@ -17,6 +17,7 @@
 9｜○｜＼初売り 福袋！年末年始クーポン／N organic Basic 福袋2027 41%OF｜11,000円｜3,153｜4.41｜https://item.rakuten.co.jp/norganic/nr-luckybag2022/
 10｜○｜【ポイント10倍 1/1 0:00～1/8 09:59まで】アルティム8∞ ベストセラーキ｜13,200円｜37,135｜4.84｜https://item.rakuten.co.jp/shuuemura/shu30001jp/
 11｜×｜★1/1推選プレゼントあり＼53%OFF+ショップクーポンで4690円／【楽天限定福袋】R｜4,840円｜7｜5.00｜https://item.rakuten.co.jp/dongkook/sonocacollabo/
+12｜×｜公式 アンダーアーマー UNDER ARMOUR UA UA LUCKY BAG 2027｜16,500円｜0｜0.00｜https://item.rakuten.co.jp/underarmour/uluck27m0103/
 13｜◎｜[先着2027名]27%OFFクーポン1/1 0時～ NERUS ふわとろ毛布 Air A｜2,980円｜5,734｜4.72｜https://item.rakuten.co.jp/t-interior/htc50/
 14｜◎｜【1月12日より2,800円に価格改定】ジョージ ジェンセン ダマスク エジプト ティータ｜1,900円｜8,494｜4.73｜https://item.rakuten.co.jp/scope/gj-410400/
 15｜×｜【1/1 8:00発売開始】リンツ ニューイヤーラッキーバッグ 2027 15,000円【｜15,000円｜49｜4.41｜https://item.rakuten.co.jp/lindt-chocolate/9701936/
@@ -414,7 +415,6 @@
 
 順位｜印｜商品名｜税込｜レビュー｜★｜URL
 1｜×｜サイエンス ポータブル高圧洗浄機 ミラブル アクアブラスト T-PROFESSIONAL ｜38,280円｜0｜0.00｜https://item.rakuten.co.jp/yamada-denki/6853017011/
-2｜×｜ケルヒャー 　KARCHER　モバイル高圧洗浄機 OC 5 ハンディジェット　1.328-｜12,800円｜29｜4.03｜https://item.rakuten.co.jp/r-kojima/4066529179692/
 3｜×｜HID屋 公式 ブロワー MAX 強力 送風機 電動ブロワ ブロアー リーフブロワー 洗車｜16,980円｜99｜4.61｜https://item.rakuten.co.jp/auc-tradingtrade/gdetf51/
 4｜×｜【海外免税】鋏セット Scissors set(80)｜2,000円｜0｜0.00｜https://item.rakuten.co.jp/takisyo/xie2000yenset/
 5｜×｜ケルヒャー 高圧洗浄機 OC5ハンデイ_1.328-142.0 KARCHER　OC5 H｜12,800円｜127｜4.45｜https://item.rakuten.co.jp/jism/4066529179692-21-70943-n/
@@ -447,8 +447,11 @@
 ## スポーツ・アウトドア（ランキング）
 
 順位｜印｜商品名｜税込｜レビュー｜★｜URL
+1｜×｜公式 アンダーアーマー UNDER ARMOUR UA UA LUCKY BAG 2027（上と同じ）｜16,500円｜0｜0.00｜https://item.rakuten.co.jp/underarmour/uluck27m0103/
 2｜○｜1/1限定P5倍【正規品】年間ランキング1位！ ツイストエアロステッパー Premium （上と同じ）｜19,990円｜2,149｜4.41｜https://item.rakuten.co.jp/hf-rns/e-steper-suza/
 3｜×｜★15%OFF★クーポン配布中！アシックス ランニングシューズ メタスピード エッジ トウ｜26,900円｜1｜5.00｜https://item.rakuten.co.jp/step-sports/1013a163-102/
+4｜×｜公式 アンダーアーマー UNDER ARMOUR UA UA LUCKY BAG 2027｜11,000円｜0｜0.00｜https://item.rakuten.co.jp/underarmour/uluck27b0103/
+5｜×｜公式 アンダーアーマー UNDER ARMOUR UA UA LUCKY BAG 2027｜16,500円｜0｜0.00｜https://item.rakuten.co.jp/underarmour/uluck27w0103/
 6｜×｜【ポイント最大10倍キャンペーン・要エントリー 1/1 0:00 - 1/1 23:59】｜2,990円｜0｜0.00｜https://item.rakuten.co.jp/lbreath/109066004011/
 7｜○｜■先着50名限定 2.000円OFFクーポン配布中■ 【1番人気・満足度97％】 ランニン｜19,800円｜2,217｜4.46｜https://item.rakuten.co.jp/marketjapan/bw-wkm01/
 8｜×｜(EGOZARU） エゴザル 2027福袋　　EZAL27UFB001 トレジャーバッグ ｜14,850円｜1｜5.00｜https://item.rakuten.co.jp/takeda-sports/treasurebag2027/

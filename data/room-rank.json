@@ -1,5 +1,5 @@
 {
-"day": "2027-01-02",
+"day": "2027-01-03",
 "about": "楽天ランキング（scripts/ranking.py が毎晩）。room_auto.py が ROOM の台本の新しい商品に使う",
 "items": [
 {
@@ -111,6 +111,16 @@
 "av": 5.0,
 "url": "https://item.rakuten.co.jp/dongkook/sonocacollabo/",
 "shop": "Cen24楽天市場店"
+},
+{
+"genre": "総合",
+"rank": 12,
+"name": "公式 アンダーアーマー UNDER ARMOUR UA UA LUCKY BAG 2027 LUCK27M 新春 福袋 お年玉 お楽しみ袋 ラッキーバッグ 数量限定 メンズ スポーツ アウトドア ジム トレーニング 部活 運動",
+"price": 16500,
+"rc": 0,
+"av": 0.0,
+"url": "https://item.rakuten.co.jp/underarmour/uluck27m0103/",
+"shop": "アンダーアーマー公式 楽天市場店"
 },
 {
 "genre": "総合",
@@ -13054,306 +13064,6 @@
 },
 {
 "genre": "キッチン用品",
-"rank": 210,
-"name": "tower【 山崎実業 奥行伸縮排気口カバー タワー 60cmコンロ用 / 75cmコンロ用 】幅60cm 幅75cm フラット ガスコンロ奥 奥行き伸縮 伸び縮み グリル スライド IHカバー コンロカバー 調味料 鍋 油はねガード キッ",
-"price": 3300,
-"rc": 1532,
-"av": 4.67,
-"url": "https://item.rakuten.co.jp/yamayuu/yj-4562/",
-"shop": "くらしのもり"
-},
-{
-"genre": "キッチン用品",
-"rank": 209,
-"name": "【Makuake公式】 マクアケ Frello真空保存 M L 600ml 900ml ステンレス保存容器 保存容器 密閉容器 真空容器 真空保存 密閉保存 作り置き 保存 保管 時短調理 温め直し 抗菌 電子レンジ対応 IH対応 直火対応",
-"price": 6700,
-"rc": 30,
-"av": 4.73,
-"url": "https://item.rakuten.co.jp/makuake-store/mka10671/",
-"shop": "Makuake STORE 楽天市場店"
-},
-{
-"genre": "キッチン用品",
-"rank": 208,
-"name": "【エントリー＆抽選で最大700％ポイントバック】 サーモス KSD-8A-DR THERMOS フライパンセット 8点 IH ガス火 食洗機対応 オーブン可 24年発売 取っ手のとれる 18cm 22cm 24cm 26cm フタつき 焦げ",
-"price": 10980,
-"rc": 11,
-"av": 4.82,
-"url": "https://item.rakuten.co.jp/a-price/4562344401524/",
-"shop": "XPRICE楽天市場店"
-},
-{
-"genre": "キッチン用品",
-"rank": 207,
-"name": "イッタラ ティーマ プレート 12cm [ Iittala Teema ] 小皿 取り皿 北欧食器",
-"price": 2750,
-"rc": 884,
-"av": 4.84,
-"url": "https://item.rakuten.co.jp/scope/iitteep12/",
-"shop": "scope version.R"
-},
-{
-"genre": "キッチン用品",
-"rank": 206,
-"name": "サンクラフト パン切り包丁 せせらぎ 21cm MS-001 右利き用 日本製 関の刃物 パンナイフ SUNCRAFT キッチン用品",
-"price": 5500,
-"rc": 41,
-"av": 4.78,
-"url": "https://item.rakuten.co.jp/innclive/2201001-11/",
-"shop": "INNCLIVE"
-},
-{
-"genre": "キッチン用品",
-"rank": 205,
-"name": "＼ポイント5倍／ ティファール モカ フライパン ゴールド キッチンツール 6点セット ガス火 IH 対応 15584 | フライパンセット 福箱 福袋 2027 ターナー スプーン 20cm 26cm お知らせマーク エッグパン 卵焼き器",
-"price": 11000,
-"rc": 0,
-"av": 0.0,
-"url": "https://item.rakuten.co.jp/seikatsukukan/i054/",
-"shop": "生活空間"
-},
-{
-"genre": "キッチン用品",
-"rank": 204,
-"name": "貝印 軽いフライパン 26cm & 炒め鍋 28cm セット ( IH対応 ) | 2点セット 軽量 PFOAフリー PFOSフリー IH ih ガス ガス火 深型 シンプル 焦げ付かない 焦げにくい ガスコンロ フライパンセット フライパ",
-"price": 3980,
-"rc": 249,
-"av": 4.64,
-"url": "https://item.rakuten.co.jp/kai/ss0409/",
-"shop": "貝印公式オンラインストア"
-},
-{
-"genre": "キッチン用品",
-"rank": 203,
-"name": "スコープ キッチンツールキャニスター [ Scope ] キッチンツールスタンド 調理器具立て 箸立て",
-"price": 3900,
-"rc": 486,
-"av": 4.85,
-"url": "https://item.rakuten.co.jp/scope/pog-ca170/",
-"shop": "scope version.R"
-},
-{
-"genre": "キッチン用品",
-"rank": 202,
-"name": "【1/1 0時解禁！限定福袋＆お年玉クーポン】 水切りラック シンク上 伸縮 スリム ステンレス 折りたたみ 水切りかご キッチン ラック 食洗機 哺乳瓶 スタンド シンク 乾燥 食器 水筒 水切りスタンド シンクサイド 軽量 コップ立て ",
-"price": 2580,
-"rc": 1748,
-"av": 4.55,
-"url": "https://item.rakuten.co.jp/e-kit/ek-drr/",
-"shop": "e-kit（いーきっと）"
-},
-{
-"genre": "キッチン用品",
-"rank": 201,
-"name": "【1/4まで！クーポン使用で2180円】 ＼ 新発売 ／ オイルスプレー 下から出る 垂直 円形ミスト 底面スプレー 受け皿付き 液だれしない ガラス 料理用 オイルボトル オイルスプレーボトル 霧吹き 油 スプレー ノンフライヤー エアフ",
-"price": 3180,
-"rc": 66,
-"av": 4.61,
-"url": "https://item.rakuten.co.jp/e-kit/ek-vos/",
-"shop": "e-kit（いーきっと）"
-},
-{
-"genre": "キッチン用品",
-"rank": 200,
-"name": "ヒートシーラー 充電式 家庭用 ミニシーラー シーラー 袋 密封 開封 カッター付き 6段階温度調節 予熱不要 コードレス USB Type-C 1600mAh マグネット付き 食品保存 液漏れ防止 鮮度キープ 小型 コンパクト ポータブル",
-"price": 6080,
-"rc": 92,
-"av": 3.77,
-"url": "https://item.rakuten.co.jp/exception5251/ex-c01030/",
-"shop": "EXCEPTION本店"
-},
-{
-"genre": "キッチン用品",
-"rank": 199,
-"name": "楽天1位【Pアップ祭期間P10倍】 『LDK』A評価！ Riverline (リバーライン) オールステンレス 三徳包丁 16.5cm 研ぎ器 | 三徳 包丁 庖丁 さんとく ほうちょう ナイフ 万能包丁 文化包丁 ステンレス 食洗機 対応",
-"price": 3850,
-"rc": 2022,
-"av": 4.69,
-"url": "https://item.rakuten.co.jp/nagomi-ec/rl-st/",
-"shop": "包丁専門店 三星刃物"
-},
-{
-"genre": "キッチン用品",
-"rank": 198,
-"name": "［ マグネットレンジガード タワー 4枚パネル ］山崎実業 tower 折りたたみ 折り畳み 油はね防止 IH コンロ周り シリコン製 4面 マグネット 食洗機対応 キッチン 油はねガード 油よけ 油跳ね防止 天ぷら 揚げ物 飛び散り 油汚",
-"price": 7920,
-"rc": 806,
-"av": 4.67,
-"url": "https://item.rakuten.co.jp/roomy/ymz25may21h01/",
-"shop": "インテリアショップ roomy"
-},
-{
-"genre": "キッチン用品",
-"rank": 197,
-"name": "【激安！14点セットが11280円⇒8980円だけ！】CAROTE カローテ フライパン 14点 6点 セット 一年保証 IH ガス火対応 軽量 コンパクト収納 取っ手のとれる チタンコート 鍋18cm フライパン 26cm こびりつかずに",
-"price": 6980,
-"rc": 132,
-"av": 4.51,
-"url": "https://item.rakuten.co.jp/cookware-carote/j09629/",
-"shop": "CAROTEキッチン用品 shop"
-},
-{
-"genre": "キッチン用品",
-"rank": 196,
-"name": "★自然に減油、気づけばヘルシー★ オイルスプレー ＼楽天1位受賞／【ハレゾラTBP公式店】 ガラス オイルボトル 液だれしない 詰まり防止新設計 ノンフライヤー オイルスプレーボトル 油ポット 霧吹き 料理用 オリーブオイル サラダ油 クリ",
-"price": 1990,
-"rc": 6644,
-"av": 4.56,
-"url": "https://item.rakuten.co.jp/harezoratbp/pc205-2/",
-"shop": "ヒトメボレコーデ"
-},
-{
-"genre": "キッチン用品",
-"rank": 195,
-"name": "【期間限定★31％OFFクーポン 1/8 23:59迄】 キャップ付き★キッチンバサミ 分解 ステンレス キッチンばさみ 食洗機 持ち運び まな板いらず キッチンばさみ 食洗機対応 キッチンハサミ 料理はさみ 食洗器 料理ばさみ オールステ",
-"price": 2980,
-"rc": 3070,
-"av": 4.55,
-"url": "https://item.rakuten.co.jp/auc-risecreation/r0411/",
-"shop": "atRise（アットライズ）"
-},
-{
-"genre": "キッチン用品",
-"rank": 194,
-"name": "【365日出荷&当店限定特典付】 marna マーナ 傷がつきにくい 滑りにくい まな板 S M K807 K808 抗菌 食洗機対応 音のしない 立てかけ 溝付き 大きい 楕円 カッティングボード TPU キッチン マーナの定番品 GD賞",
-"price": 3300,
-"rc": 1614,
-"av": 4.68,
-"url": "https://item.rakuten.co.jp/apricot-r/3154-1310/",
-"shop": "ヤマソロ ホームライフ店"
-},
-{
-"genre": "キッチン用品",
-"rank": 193,
-"name": "象印 ステンレススープジャー シームレスせん SW-LA(1個)【象印マホービン（ZOJIRUSHI）】",
-"price": 3569,
-"rc": 208,
-"av": 4.67,
-"url": "https://item.rakuten.co.jp/rakuten24/405723/",
-"shop": "楽天24"
-},
-{
-"genre": "キッチン用品",
-"rank": 192,
-"name": "＼9/1発売／Web限定カラー タイガー 水筒 食洗機対応 パッキン一体 真空断熱ボトル 350ml 500ml 600ml MKR-V35N MKR-V50N MKR-V60N ワンプッシュ サハラ マグ らくらくキャップ スリム 軽量 ",
-"price": 2780,
-"rc": 715,
-"av": 4.68,
-"url": "https://item.rakuten.co.jp/tiger-online/mkr-wn/",
-"shop": "タイガー魔法瓶 楽天市場店"
-},
-{
-"genre": "キッチン用品",
-"rank": 191,
-"name": "ティファール フライパン セット インジニオ・ネオ IHマロンブラウン・アンリミテッド セット9点 L38591 エッグロースター+ウォックパン+取っ手+蓋 22/26cm 14点セット フライパン 卵焼き器 T-fal IH対応 ガス ガ",
-"price": 32299,
-"rc": 33,
-"av": 4.76,
-"url": "https://item.rakuten.co.jp/daily-3/tfa0098-2109c105/",
-"shop": "daily-3"
-},
-{
-"genre": "キッチン用品",
-"rank": 190,
-"name": "【ポイント5倍 初売り】【特典付】米とぎ ボウル 米とぎボウル ザルボウル 水切りボウル 3WAY ステンレス ボウル ザル 一体型 パンチングざる 米研ぎボウル お米洗い 野菜洗い 水切り 18-8ステンレス 直径22.5cm 1.6L ",
-"price": 2580,
-"rc": 419,
-"av": 4.63,
-"url": "https://item.rakuten.co.jp/ignis/2409sd848/",
-"shop": "霜山楽天市場店"
-},
-{
-"genre": "キッチン用品",
-"rank": 189,
-"name": "【TVで紹介】レイエ パパッと卵焼きターナー ワイド フライ返し 燕三条 日本製 食洗機対応 オークス 玉子焼き ヘラ お弁当 メール便対応",
-"price": 1100,
-"rc": 8,
-"av": 4.63,
-"url": "https://item.rakuten.co.jp/r-e-zakkaya/168032489/",
-"shop": "ココチのくらし雑貨店"
-},
-{
-"genre": "キッチン用品",
-"rank": 188,
-"name": "【1/1 0時解禁！限定福袋＆お年玉クーポン】 まな板 かまぼこ型 丸 グレージュ 黒 半月 まないた 食洗機対応 ゴム 丸いまな板 エラストマー 抗菌 滑らない カッティングボード 丸型 D型 丸まな板 円形 半円 かまぼこ 耐熱 薄型 ",
-"price": 1880,
-"rc": 7711,
-"av": 4.71,
-"url": "https://item.rakuten.co.jp/e-kit/ek-dcb/",
-"shop": "e-kit（いーきっと）"
-},
-{
-"genre": "キッチン用品",
-"rank": 187,
-"name": "貝印 SELECT100 T型 ピーラー | DH3000 食洗機対応 ステンレスピーラー 千切りピーラー ピューラー KAI セレクト100 皮むき器 じゃがいも 野菜 調理 キッチンツール プレゼント 一人暮らし 新生活 メール便対応 ",
-"price": 1200,
-"rc": 2472,
-"av": 4.86,
-"url": "https://item.rakuten.co.jp/kai/000dh3000/",
-"shop": "貝印公式オンラインストア"
-},
-{
-"genre": "キッチン用品",
-"rank": 186,
-"name": "【公式】【お湯を一度に注ぐだけ】 OXO オクソー オートドリップコーヒーメーカー (ホワイト/マットブラック) コーヒー ドリッパー コーヒーメーカー コーヒードリッパー ドリップコーヒー ハンドドリップ ギフト お祝い 【レビューキャン",
-"price": 3960,
-"rc": 240,
-"av": 4.63,
-"url": "https://item.rakuten.co.jp/oxojapan/oxr-00012004/",
-"shop": "OXO公式楽天市場店"
-},
-{
-"genre": "キッチン用品",
-"rank": 185,
-"name": "【新年 三が日限定☆最大700%Pバック】【豪華特典付き】SUNCRAFT サンクラフト パン切りナイフ せせらぎ 刃渡り21cm・刃渡り14cm MS-001・MS-002【日本製 ブレッドナイフ パン切り包丁 ナイフ コンパクト アウト",
-"price": 3300,
-"rc": 0,
-"av": 0.0,
-"url": "https://item.rakuten.co.jp/toolandmeal/105006127/",
-"shop": "TOOL＆MEAL"
-},
-{
-"genre": "キッチン用品",
-"rank": 184,
-"name": "象印 ステンレスマグ シームレスせん 水筒 SU-BA(1本)【象印マホービン（ZOJIRUSHI）】",
-"price": 2999,
-"rc": 162,
-"av": 4.79,
-"url": "https://item.rakuten.co.jp/rakuten24/406509/",
-"shop": "楽天24"
-},
-{
-"genre": "キッチン用品",
-"rank": 183,
-"name": "【3000円OFFクーポン 1/5 23:59迄】 ＼スライド小窓付き★3段調味料ラック／ スライド 引き出し 隠せる 隠す 調味料 収納 スリム おしゃれ 入れ ケース 棚 ストッカー キャビネット ラック コンロ横 コンロ奥 コンロサイ",
-"price": 14980,
-"rc": 139,
-"av": 4.32,
-"url": "https://item.rakuten.co.jp/auc-risecreation/r0681/",
-"shop": "atRise（アットライズ）"
-},
-{
-"genre": "キッチン用品",
-"rank": 182,
-"name": "【楽天1位】【無料ラッピング】【豪華特典付き】包丁 グローバル 三徳3点セット GST-B46 三徳包丁 ステンレス包丁 包丁セット 小型包丁 右利き 左利き 日本製 高級 オールステンレス 燕三条 GLOBAL [三徳包丁18cm G-4",
-"price": 23100,
-"rc": 6303,
-"av": 4.81,
-"url": "https://item.rakuten.co.jp/importshopaqua/glb-gst46set/",
-"shop": "セレクトショップ・AQUA（アクア）"
-},
-{
-"genre": "キッチン用品",
-"rank": 181,
-"name": "【T-fal公認ショップ】ティファール T-fal フライパンセット 5点 インジニオ・ネオ IHルージュ・アンリミテッド セット3 L38390 + ウォックパン26cm L38377 + バタフライガラス蓋26cm L99366 送料無",
-"price": 13990,
-"rc": 15,
-"av": 4.8,
-"url": "https://item.rakuten.co.jp/bellevie-harima/t-fal-472/",
-"shop": "ソムリエ＠ギフト"
-},
-{
-"genre": "キッチン用品",
 "rank": 240,
 "name": "【新年 三が日限定☆最大700%Pバック】【公認ショップ】当店限定カラー 富士ホーロー 角型天ぷら鍋 揚げざるセット 通常 ワイド IH対応 揚げ鍋 小さい 四角 スクエア 四角い天ぷら鍋 ほうろう 琺瑯 温度計付き お弁当 くすみカラー ",
 "price": 4950,
@@ -17301,16 +17011,6 @@
 "av": 4.62,
 "url": "https://item.rakuten.co.jp/a-price/2980000205750/",
 "shop": "XPRICE楽天市場店"
-},
-{
-"genre": "家電",
-"rank": 54,
-"name": "象印マホービン　ZOJIRUSHI　炊飯器 5.5合 豪熱大火力 圧力IHジャー 鉄 -くろがね仕込み- 豪炎かまど釜 ホワイト　NW-YD10-WA",
-"price": 30190,
-"rc": 3,
-"av": 4.33,
-"url": "https://item.rakuten.co.jp/r-kojima/4974305232328/",
-"shop": "コジマ楽天市場店"
 },
 {
 "genre": "家電",
@@ -33954,16 +33654,6 @@
 },
 {
 "genre": "花・ガーデン・DIY",
-"rank": 2,
-"name": "ケルヒャー 　KARCHER　モバイル高圧洗浄機 OC 5 ハンディジェット　1.328-142.0",
-"price": 12800,
-"rc": 29,
-"av": 4.03,
-"url": "https://item.rakuten.co.jp/r-kojima/4066529179692/",
-"shop": "コジマ楽天市場店"
-},
-{
-"genre": "花・ガーデン・DIY",
 "rank": 3,
 "name": "HID屋 公式 ブロワー MAX 強力 送風機 電動ブロワ ブロアー リーフブロワー 洗車 拭き上げ 洗車傷防止 大容量 バッテリー 24000mAh 風速68.3m/s 推力1200g 約70分連続稼働 LEDライト付 充電式 コードレス",
 "price": 16980,
@@ -34691,6 +34381,16 @@
 "av": 4.55,
 "url": "https://item.rakuten.co.jp/flowerkitchen/r-01/",
 "shop": "FlowerKitchenJIYUGAOKA"
+},
+{
+"genre": "花・ガーデン・DIY",
+"rank": 75,
+"name": "ミラブル (/BO) アクアブラスト 高圧洗浄機 コードレス タンク式 12L バケツ一体型 折り畳み ウルトラファインバブル 小型 MIRABLE AQUABLAST [FBHPM-AQB-GWSC]",
+"price": 37000,
+"rc": 0,
+"av": 0.0,
+"url": "https://item.rakuten.co.jp/date27/mirable-fbhpm-aqb-gwsc/",
+"shop": "ProShop伊達　楽天市場店"
 },
 {
 "genre": "花・ガーデン・DIY",
@@ -36941,6 +36641,26 @@
 "av": 5.0,
 "url": "https://item.rakuten.co.jp/step-sports/1013a163-102/",
 "shop": "ステップスポーツ楽天市場店"
+},
+{
+"genre": "スポーツ・アウトドア",
+"rank": 4,
+"name": "公式 アンダーアーマー UNDER ARMOUR UA UA LUCKY BAG 2027 LUCK27B 新春 福袋 お年玉 お楽しみ袋 ラッキーバッグ 数量限定 キッズ スポーツ アウトドア ジム トレーニング 部活 運動",
+"price": 11000,
+"rc": 0,
+"av": 0.0,
+"url": "https://item.rakuten.co.jp/underarmour/uluck27b0103/",
+"shop": "アンダーアーマー公式 楽天市場店"
+},
+{
+"genre": "スポーツ・アウトドア",
+"rank": 5,
+"name": "公式 アンダーアーマー UNDER ARMOUR UA UA LUCKY BAG 2027 LUCK27W 新春 福袋 お年玉 お楽しみ袋 ラッキーバッグ 数量限定 ウィメンズ スポーツ アウトドア ジム トレーニング 部活 運動",
+"price": 16500,
+"rc": 0,
+"av": 0.0,
+"url": "https://item.rakuten.co.jp/underarmour/uluck27w0103/",
+"shop": "アンダーアーマー公式 楽天市場店"
 },
 {
 "genre": "スポーツ・アウトドア",
