@@ -429,7 +429,19 @@ def _nv_k3(data):
             '<div class="k3grid">' + ''.join(out) + '</div></section>')
 
 
+_KISNG = None
+def kisetsu_dake(items, path):
+    """1/2 12〜2月に紅葉・花の写真が一覧に出ていた（浜離宮・高尾山・小石川後楽園 ほか）→ photo_ok.json の kisetsu_ng の写真は冬の間 一覧から外し、印の絵にする（ホームは ix.py が前から外している）"""
+    global _KISNG
+    if datetime.date.today().month not in (12, 1, 2): return
+    if _KISNG is None: _KISNG = set(json.load(open(path, encoding="utf-8")).get("kisetsu_ng", []))
+    for it in items:
+        if isinstance(it, dict) and it.get("im") in _KISNG:
+            for k in ("im", "cr", "cu", "th", "vb", "nt", "wm", "ok", "hr", "lo"): it.pop(k, None)
+
+
 def write(fname, url, title, cfg, data, js, desc):
+    if isinstance(data, dict) and isinstance(data.get("items"), list) and not fname.startswith("koyo"): kisetsu_dake(data["items"], os.path.join(os.path.dirname(os.path.abspath(__file__)), "photo_ok.json"))
     cfg["reg"] = REG
     if isinstance(data, dict) and isinstance(data.get("items"), list):
         FIT(data["items"], "illumination" if fname.startswith("illumination") else "koyo" if fname.startswith("koyo") else "")
