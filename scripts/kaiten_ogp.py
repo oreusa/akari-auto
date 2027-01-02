@@ -10,7 +10,7 @@ import json, os, re, sys, time, html, urllib.request, urllib.parse, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = os.environ.get("KAITEN_OGP") or os.path.join(ROOT, "tools/kaiten/ogp.json")
 SKIP_HOST = ("lawson.co.jp", "daiso-sangyo.co.jp", "mcdonalds.co.jp", "kfc.co.jp", "job-gear.net", "cando-web.co.jp")
-BAD_IMG = re.compile(r"logo|favicon|noimage|no_image|default|ogp_common|common/ogp|/og\.(png|jpg)$|apple-touch", re.I)
+BAD_IMG = re.compile(r"logo|favicon|noimage|no_image|default|ogp_common|common/ogp|/og\.(png|jpg)$|apple-touch|og-lalaport|lucua/images/icon/ogp|img/symbol/ogp|/css/img/ogp|assets-common/images/ogp|page-share\.line\.me|shimamura\.gr\.jp/shop|51381-350-e901890ba7|20261215_bunkamura_t", re.I)  # 1/2 後ろの9つ＝店ではなく館・市・会社の印や、グラフ・「店舗検索」の絵（400枚を並べて目で見た）
 UA = "Mozilla/5.0 (compatible; TownNoteBot/1.0; +https://townnote.app/)"
 
 

@@ -551,7 +551,7 @@ def doc_uru():
         hito = re.search(r'<p[^>]*>人に聞きたい方は <a href="([^"]+)"[^>]*>.*?</a></p>', sc, re.S)
         if ad and hito:
             sc = sc.replace(hito.group(0), "")
-            sc = sc.replace(ad.group(0), f'<a class="dbtn" href="{hito.group(1)}" data-k="売る前に｜申し込む">人に無料で売却相談（お名前は任意）<small>約1分・売るか決めていなくても大丈夫</small></a>'
+            sc = sc.replace(ad.group(0), f'<a class="dbtn" href="{hito.group(1)}" data-k="売る前に｜申し込む">人に無料で売却相談<span class="nw">（お名前は任意）</span><small>約1分・売るか決めていなくても大丈夫</small></a>'
                             f'<a class="dbtn2" {ad.group(1)} rel="nofollow sponsored noopener" target="_blank" data-k="売る前に｜AI査定">AIでざっくり値段を見る（無料）<small style="display:block;font-weight:400;font-size:12px;opacity:.7;margin-top:2px">ざっくりAI査定＋（広告）・電話ラッシュなし</small></a>' + (ad.group(2) or ""))
             sc = sc.replace("「いくらで売れそうか」を、無料のAI査定で見られます。", "「いくらで売れそうか」を、無料で人に聞けます。").replace("無料で人に聞けます。売るか決めていなくても大丈夫です。", "無料で人に聞けます。")
         out.append('<section class="dsec">' + sc + "</section>")
