@@ -3,6 +3,7 @@
 頭（題・フォント・night.js・menu.js）は関東の紅葉ページ（site/koyo.html）から借り、中身と見た目はここで全部書く。夜の色は night.js が作る。
 使い方: python3 scripts/kaiten.py                  （page.yml で koyo.py のあと。失敗してもHPは出す）
         python3 scripts/kaiten.py add '{"d":"2026-11-20","k":"open","p":"東京","n":"名前","pt":"新しい点","pl":"場所","tm":"","u":"https://..."}' …"""
+import kyukan as _KY
 import math
 import datetime, html, json, os, re, sys, urllib.parse
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
@@ -256,7 +257,7 @@ import unicodedata as _ud
 
 def hyouji(g, n):
     """1店のページに出す種類の名前。買取の店やワッツが「服・雑貨」と出ていた（1/2）"""
-    if re.search(r"買取|おたからや|大黒屋|なんぼや|バイセル|大吉", n): return "買取"
+    if re.search(r"買取|おたからや|大黒屋|なんぼや|バイセル|大吉|ベストライフ|エコリング|ジュエルカフェ|さすがや|ウリエル|ブランドオフ", n): return "買取"
     if g == "服・雑貨" and re.search(r"ダイソー|DAISO|セリア|Seria|キャンドゥ|Can★Do|ワッツ|Watts|THREEPPY", n): return "100円ショップ"
     if g == "服・雑貨" and re.search(r"書店|ブックオフ|BOOKOFF|ブックス", n): return "本"
     return g
@@ -1043,6 +1044,7 @@ def store_page(x, shell, near, nb=None):
         rows.append(("ジャンル", E(hyouji(g, x["n"]))))
     # 12/5 【夜 開店 詳しく】（kanri/yoru/kaiten_shosai.py）：オープン記念・駐車場・チラシ・営業時間を名前で付ける
     _sh = shosai(x["n"], x.get("d", ""), x)
+    _sh = {**_sh, "tm": _KY.kaiten_tm(_sh.get("tm") or "", x.get("d", ""), TODAY), "perk": _KY.kaiten_perk(_sh.get("perk") or "", x.get("d", ""), TODAY)}
     if _sh.get("tm") and not x.get("tm"):
         rows.insert(-1, ("営業時間", E(_sh["tm"])))
     # 12/23 館の公式のお知らせと案内から（kanri/kakunin/lala.py）：何階・扱う品・閉店セール・閉店後の問い合わせ先。閉まる店のページが日付と住所だけだった
@@ -1228,6 +1230,8 @@ def items_all():
     except Exception as _e:
         print("kaiten_fix.json を読めない", repr(_e))
     items = mclean_all(_raw)
+    for _x in items:
+        if _x.get("tm"): _x["tm"] = _KY.kaiten_tm(_x["tm"], _x.get("d", ""), TODAY)  # 1/3 開いた後に「初日は9時から」「12/31は18:00まで」が残っていた → 過ぎた日の案内を外す（kyukan.py）
     # 12/16 関東の外の店（会社の住所が東京で東京の区に化けた物）を落とす：data/kaiten_chiiki_out.json の names
     _outj = json.load(open(os.path.join(ROOT, "data", "kaiten_chiiki_out.json"), encoding="utf-8"))
     _out = set(_outj.get("names", []))
