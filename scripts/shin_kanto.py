@@ -901,7 +901,7 @@ def main():
             intro = _intro(og.get("desc", ""), x["n"])
             if it["id"][:8] != d.strftime("%Y%m%d"): it["dd"] = d.strftime("%Y%m%d")  # 12/22 開店日が変わった店はアドレスの日付（id）が古いまま → 本当の日は dd
             if it.get("dd") and re.search(r"\d月\d+日", intro) and f"{d.month}月{d.day}日" not in intro: intro = ""  # 12/22 変わる前の日付の発表文は出さない
-            if intro and len(it.get("hk") or "") < 40: it["hk"] = intro
+            if intro and len(it.get("hk") or "") < 40 and not (K.shosai(x["n"], x.get("d", ""), x) or {}).get("what"): it["hk"] = intro
             kt.append(it)
         # 12/4 同じ日・同じ店名（公式と PR TIMES の両方から入った物）は1つに。画面（list.js）だけで消していたので、上の件数・タブ・下の一覧の数が合わなかった
         def _nm(t):
