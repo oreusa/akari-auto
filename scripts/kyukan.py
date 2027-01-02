@@ -268,3 +268,75 @@ def sugi(t, today=None, moji=False):
     n = re.sub(r"[、。]{2,}", "。", n).strip("、 ")
     if not t.endswith("。"): n = n.rstrip("。")
     return n if re.search(r"\d", n) or (moji and len(n) != 1) else t
+
+
+def kaiten_tm(v, d="", today=None):
+    """1/3 お店の営業時間：開いた後は「初日は9時から」「（12/12・13は9:00開店）」「12/31は18:00まで」など、過ぎた日の案内を外す（全部消える時は元のまま）"""
+    import datetime as _dt
+    today = today or (_dt.datetime.utcnow() + _dt.timedelta(hours=9)).date()
+    if not isinstance(v, str) or not v: return v
+    o = re.sub(r"20\d\d/(?=\d{1,2}/\d)", "", v)
+    def sugita(m):
+        mo, dd = int(m.group(1)), int(m.group(2)); y = today.year + (1 if today.month >= 9 and mo <= 6 else -1 if today.month <= 3 and mo >= 9 else 0)
+        try: return _dt.date(y, mo, dd) < today
+        except ValueError: return False
+    if d and str(d)[:10] < today.isoformat():
+        if "そのあと24時間" in o: return "24時間"
+        o = re.sub(r"^[^／]*(?:初日|\d/\d)[^／]*／ふだんは ?", "", o)
+        o = re.sub(r"(^|[、。])\d{1,2}/\d{1,2}の?\d{1,2}:\d\dから(?=24時間)", r"\1", o)
+        o = re.sub(r"[（(](?:開店)?(?:初日|当日|開店日|オープン日)[^（）()]*[）)]", "", o)
+        o = re.sub(r"(^|[、。])(?:初日|開店日|オープン日)[^、。]*(?=[、。]|$)", "", o)
+    o = re.sub(r"(^|。)(\d{1,2})/(\d{1,2})まで[^。]*。", lambda m: m.group(1) if sugita(re.match(r".?(\d+)/(\d+)", m.group(0)) or m) else m.group(0), o)
+    o = re.sub(r"[（(](\d{1,2})/(\d{1,2})(?:最終日)?は?(?! ?以外)[^（）()/〜～]*[）)]", lambda m: "" if sugita(m) and not re.search(r"・\d", m.group(0)[:9]) else m.group(0), o)
+    o = re.sub(r"、[\d/・〜]+も同じ", "", o)
+    if 1 <= today.month <= 11 and (today.month, today.day) >= (1, 4): o = re.sub(r"[、。]年末年始(?:は変わります|等?変更あり|[\d/〜・は]+休み?)(?=[、。]|$)", "", o); o = re.sub(r"[（(]元日は休み[）)]", "", o)
+    o = (sugi(o, today) or "").strip("、。 ")
+    o = re.sub(r"^(?:通常は?|ふだんは?)(?=[\d平月日土])", "", o)
+    if d and str(d)[:10] < today.isoformat():
+        m = re.match(r"(\d{1,2})/(\d{1,2})(?:[ は]|だけ)[^、。]*$", o)
+        if m and sugita(m): return ""
+    return o if re.search(r"\d[:：時]|24時間|準", o) else v
+
+
+def kaiten_perk(v, d="", today=None):
+    """1/3 オープン記念：もう終わった日の記念（「12/15〜18、先着50人に…」「12/24までにWebで…」）を外す。日の無い物は開いて30日で外す"""
+    import datetime as _dt
+    today = today or (_dt.datetime.utcnow() + _dt.timedelta(hours=9)).date()
+    if not isinstance(v, str) or not v: return v
+    def hi(mo, dd):
+        y = today.year + (1 if today.month >= 9 and mo <= 6 else -1 if today.month <= 3 and mo >= 9 else 0)
+        try: return _dt.date(y, mo, dd)
+        except ValueError: return None
+    try: furui = bool(d) and (today - _dt.date.fromisoformat(str(d)[:10])).days > 30
+    except ValueError: furui = False
+    nokori = []; kesu = False  # 終わった記念の後ろに続く条件の文（日が無い文）も一緒に外す
+    for b in re.findall(r"[^。]+。?", v):
+        t = re.sub(r"(?:20\d\d/|20\d\d年)(?=\d)", "", re.sub(r"[（(][月火水木金土日祝・]+[)）]", "", b)).replace("月", "/") if re.search(r"\d月\d", b) else re.sub(r"20\d\d/(?=\d{1,2}/)", "", re.sub(r"[（(][月火水木金土日祝・]+[)）]", "", b))
+        ds = []; mo = None
+        for m in re.finditer(r"(?<![\d:：.,])(\d{1,2})/(\d{1,2})(?!\d)((?:[日]?[・〜～\-](?:\d{1,2}/)?\d{1,2}(?![\d:：時人名円%％点か]))*)(日?から|日?以降|より)?", t):
+            mo, dd = int(m.group(1)), int(m.group(2)); ds.append(hi(mo, dd))
+            for a, c in re.findall(r"[・〜～\-](?:(\d{1,2})/)?(\d{1,2})", m.group(3)): mo = int(a or mo); ds.append(hi(mo, int(c)))
+            if m.group(4): ds.append(None)
+        if not ds:
+            if not kesu: nokori.append((b, False))
+            continue
+        mk = re.search(r"から(\d{1,2})日間", t)
+        if mk and ds[0]: ds = [ds[0] + _dt.timedelta(days=int(mk.group(1)) - 1)]
+        kesu = None not in ds and max(ds) < today or None in ds and furui
+        if not kesu: nokori.append((b, True))
+    if furui and not any(h for _, h in nokori): return ""
+    return "".join(b for b, _ in nokori).strip()
+
+#KTM_END
+
+
+
+
+
+
+
+
+
+
+
+
