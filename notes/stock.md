@@ -1,6 +1,6 @@
-# HPの在庫（01/03 00:45 機械が数えた）
+# HPの在庫（01/03 05:17 機械が数えた）
 
-判定：× 新しい施設（もうすぐ・できた）が関東であと18件、開けないリンク16件
+判定：× 新しい施設（もうすぐ・できた）が関東であと18件、開けないリンク14件
 
 集め係・夜の回は、×の欄から埋める。数は投稿した物とHPだけの物を合わせた、今HPに並んでいる数。
 
@@ -68,8 +68,6 @@
 - おひなさまと浮世絵の源氏絵：https://www.seikado.or.jp/exhibition/schedule/（URLError）
 - 生け花アレンジメント教室 冬＆春：https://www.city.kawaguchi.lg.jp/soshiki/04010/020/8/6/gyojiyotei/5871.html（404）
 - 筑波山 初日の出 早朝運転：https://mt-tsukuba.com/2027%e5%b9%b4%e3%80%90%e5%85%83%e6%97%a6%e3%80%91%e5%88%9d%e6%97%a5%e3%81%ae%e5%87%ba%e6%97%a9%e6%9c%9d%e9%81%8b%e8%bb%a2/（404）
-- 自然と遊ぼう！：https://gunma-kodomonokuni.jp/xo_event/%E8%87%AA%E7%84%B6%E3%81%A8%E9%81%8A%E3%81%BC%E3%81%86%EF%BC%81-19/（TimeoutError）
-- 節分イベント：https://gunma-kodomonokuni.jp/xo_event/%E7%AF%80%E5%88%86%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88-9/（TimeoutError）
 - チョコレートパラダイス2027：https://www.sogo-seibu.jp/ikebukuro/topics/7f-fashion-goods-renewal（404）
 - 筑波山 コマ展望台 初日の出の屋上開放：https://mt-tsukuba.com/%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97%E5%B9%B4%E3%80%90%E5%85%83%E6%97%A6%E3%80%91%E6%97%A9%E6%9C%9D%E3%80%81%E3%82%B3%E3%83%9E%E5%B1%95%E6%9C%9B%E5%8F%B0%E5%BA%97%E5%B1%8B%E4%B8%8A%E3%81%AE%E9%96%8B/（404）
 - 銀座スイーツコレクション 2027：https://www.mistore.jp/shopping/event/ginza_e/sweets_collection_51（TimeoutError）

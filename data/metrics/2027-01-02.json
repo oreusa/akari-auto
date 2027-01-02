@@ -1,6 +1,6 @@
 {
   "day": "2027-01-02",
-  "fetchedAt": "2027-01-03T00:45+09:00",
+  "fetchedAt": "2027-01-03T05:17+09:00",
   "posts": [
     {
       "service": "threads",
@@ -11,9 +11,9 @@
       "img": 1,
       "metrics": {
         "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0,
+        "comments": 1,
+        "engagementRate": 0.55,
+        "views": 182,
         "quotes": 0,
         "reposts": 0,
         "shares": 0
@@ -44,9 +44,9 @@
       "img": 1,
       "metrics": {
         "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0,
+        "comments": 2,
+        "engagementRate": 0.51,
+        "views": 390,
         "quotes": 0,
         "reposts": 0,
         "shares": 0
@@ -76,10 +76,10 @@
       "url": "https://www.threads.com/@usagichan_ai_si/post/Dhq9Yl1mpgt",
       "img": 1,
       "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0,
+        "reactions": 1,
+        "comments": 1,
+        "engagementRate": 0.59,
+        "views": 339,
         "quotes": 0,
         "reposts": 0,
         "shares": 0
@@ -94,9 +94,9 @@
       "img": 1,
       "metrics": {
         "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0,
+        "comments": 1,
+        "engagementRate": 0.7,
+        "views": 142,
         "quotes": 0,
         "reposts": 0,
         "shares": 0
@@ -127,9 +127,9 @@
       "img": 1,
       "metrics": {
         "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0,
+        "comments": 1,
+        "engagementRate": 0.78,
+        "views": 128,
         "quotes": 0,
         "reposts": 0,
         "shares": 0
@@ -160,9 +160,9 @@
       "img": 1,
       "metrics": {
         "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0,
+        "comments": 1,
+        "engagementRate": 8.33,
+        "views": 12,
         "quotes": 0,
         "reposts": 0,
         "shares": 0
@@ -177,9 +177,9 @@
       "img": 1,
       "metrics": {
         "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0,
+        "comments": 1,
+        "engagementRate": 2.7,
+        "views": 37,
         "quotes": 0,
         "reposts": 0,
         "shares": 0
@@ -193,10 +193,10 @@
       "url": "https://www.threads.com/@usagichan_ai_si/post/DhrtdHiHJiA",
       "img": 1,
       "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0,
+        "reactions": 1,
+        "comments": 1,
+        "engagementRate": 1.74,
+        "views": 115,
         "quotes": 0,
         "reposts": 0,
         "shares": 0
@@ -226,10 +226,10 @@
       "url": "https://www.threads.com/@usagichan_ai_si/post/DhsCEhdG5T_",
       "img": 1,
       "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0,
+        "reactions": 2,
+        "comments": 3,
+        "engagementRate": 3.42,
+        "views": 146,
         "quotes": 0,
         "reposts": 0,
         "shares": 0
@@ -260,9 +260,9 @@
       "img": 1,
       "metrics": {
         "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0,
+        "comments": 2,
+        "engagementRate": 3.7,
+        "views": 54,
         "quotes": 0,
         "reposts": 0,
         "shares": 0
@@ -277,9 +277,9 @@
       "img": 1,
       "metrics": {
         "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0,
+        "comments": 1,
+        "engagementRate": 0.48,
+        "views": 210,
         "quotes": 0,
         "reposts": 0,
         "shares": 0
@@ -329,9 +329,9 @@
       "img": null,
       "metrics": {
         "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0,
+        "comments": 1,
+        "engagementRate": 5,
+        "views": 20,
         "quotes": 0,
         "reposts": 0,
         "shares": 0
