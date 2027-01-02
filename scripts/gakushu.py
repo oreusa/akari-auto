@@ -235,10 +235,23 @@ for k, v in VAL.items():
         h = [x for x in hist.setdefault(k, []) if x[0] != today.isoformat()]; h.append([today.isoformat(), v]); hist[k] = h[-30:]
 yatta = load(P("data", "yatta.json"), {"about": "やった手の帳面。回が、指令をやったら {day, item, what} を1行足す（item は台帳の項目の id：hp・post-threads・post-twitter・come・ig・money・city・lead）。before・after・result は機械が入れる", "rows": []})
 name_of = {i["id"]: i["name"] for i in items}
+# 1/2 答えは1つの手に1回だけ（公開の回で yatta.json の保存が抜けるので、公開のたびに同じ答えが足されて7,202行になっていた）。
+# やった日より前の数が無い手（12/4 より前）は、きょうの数どうしを比べるしかない＝効いたとも効かなかったとも言えないので、答えから外す
+_hajime = {k: v[0][0] for k, v in hist.items() if v}
+_dasu = {y["what"]: y for y in yatta["rows"]}
+_kotae, _nokosu = {}, []
+for m in manabi["rows"]:
+    if m.get("kind") != "手の答え": _nokosu.append(m); continue
+    if m["what"] in _kotae or _dasu.get(m["what"], {}).get("day", "9") < _hajime.get(m["id"], ""): continue
+    _kotae[m["what"]] = m; _nokosu.append(m)
+manabi["rows"] = _nokosu
 for y in yatta["rows"]:
     if "before" not in y:
         xs = [v for d, v in hist.get(y.get("item"), []) if d <= y.get("day", "")]
-        y["before"] = xs[-1] if xs else VAL.get(y.get("item"))
+        y["before"] = xs[-1] if xs else VAL.get(y.get("item")) if y.get("day", "") >= today.isoformat() else None
+    if y.get("day", "") < _hajime.get(y.get("item"), ""): y["before"], y["result"] = None, "未確認"
+    if "result" not in y and y["what"] in _kotae:
+        m = _kotae[y["what"]]; y["before"], y["after"], y["result"] = m["before"], m["after"], m["result"]
     if "result" not in y and y.get("day", "9") <= (today - timedelta(days=7)).isoformat() and VAL.get(y.get("item")) is not None and y.get("before") is not None:
         y["after"] = VAL[y["item"]]
         y["result"] = "効いた" if y["after"] >= y["before"] * 1.2 and y["after"] - y["before"] >= 1 else "効かなかった"
