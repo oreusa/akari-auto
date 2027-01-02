@@ -95,20 +95,19 @@ _dead = [w for w in ("koma4/D.json", "凪の明日の目標", "旅先4コマ", "
 item("tejun", "夜の手順の長さ", f"{_kb}KB・やめた仕事の言葉 {len(_dead)}" + (f"（{'・'.join(_dead)}）" if _dead else ""), "46KB より短い・やめた仕事の言葉 0", "当たり" if _kb <= 46 and not _dead else "外れ", "毎晩ぜんぶ読む。やめた決まりが残ると、上と下でぶつかる")
 if _kb > 46 or _dead: order("月", "tejun", f"夜の手順（docs/nightly-prompt.md）が {_kb}KB" + (f"・やめた仕事の言葉が残っている（{'・'.join(_dead)}）" if _dead else "") + "。足した決まりと同じ数だけ、古い決まりを docs/history へ移す", "足すだけだと毎晩の費用が増え、ぶつかる決まりで間違える")
 
-# 5 担当（雫・汐・凪）— notes/gpt-runs.md の ○× を機械が数える
-runs = [l for l in open(P("notes", "gpt-runs.md"), encoding="utf-8").read().splitlines() if re.match(r"- 20\d\d-\d\d-\d\d", l) and l[2:12] > d7] if os.path.exists(P("notes", "gpt-runs.md")) else []
-if runs:
-    miss = {}
-    for l in runs:
-        for who, pat in (("雫", r"雫6:40([○×？])"), ("汐", r"汐7:45([○×？])"), ("凪", r"20:20([○×？])")):
-            m = re.search(pat, l)
-            if not m or m.group(1) != "○": miss[who] = miss.get(who, 0) + 1
-    item("gpt", "担当（雫・汐・凪）", f"{len(runs)}日のうち出なかった日：" + ("・".join(f"{w} {c}日" for w, c in miss.items()) or "なし"), "出なかった日 0", "当たり" if not miss else "外れ", "notes/gpt-runs.md")
-    for w, c in miss.items():
-        if c >= 2: order("月", "gpt", f"{w}が{c}日出していない。指示書を半分の長さにして、やる事を1つに絞る。次の週も出なければ、その仕事を機械に移す", "出ない指示書は長すぎるか難しすぎる")
+# 5 担当（雫のROOM）— 載せた数は data/room-done.json（報告を読んだ月が毎時足す）から数える。
+#   1/2：汐・凪の仕事は夜へ移り、雫の20:20 も休みなのに、○× の行が無い日を「出なかった」と数え、指示書を半分にする指令まで出していた（夜の指摘）
+_rd = json.load(open(P("data", "room-done.json"), encoding="utf-8")).get("urls", {}) if os.path.exists(P("data", "room-done.json")) else {}
+_cnt = {}
+for v in _rd.values():
+    m = re.search(r"(\d{1,2})/(\d{1,2})", str(v))
+    if m: _cnt[(int(m[1]), int(m[2]))] = _cnt.get((int(m[1]), int(m[2])), 0) + 1
+_hi = [today - timedelta(days=k) for k in range(6, 0, -1)]   # きょうは途中なので数えない
+_kz = [_cnt.get((h.month, h.day), 0) for h in _hi]
+if not any(_kz):
+    item("gpt", "担当（雫のROOM）", "未確認", "1日60件", "未確認", "data/room-done.json にこの6日の行が無い")
 else:
-    item("gpt", "担当（雫・汐・凪）", "未確認", "出なかった日 0", "未確認", "notes/gpt-runs.md に行が無い")
-    order("燈の夜", "gpt", "notes/gpt-runs.md に、きょうの 雫6:40・汐7:45・凪20:20 の ○× を1行で書く（機械が数える）", "担当の出来が未確認")
+    item("gpt", "担当（雫のROOM）", f"きのうまでの6日で {sum(_kz)}件（0件の日 {_kz.count(0)}日）", "0件の日なし", "当たり" if 0 not in _kz else "外れ", "data/room-done.json。汐・凪の仕事は夜が持つ（ここでは数えない）")
 
 # 6 お金（買い物・宿が押された数は機械。成果は data/seika.json に汐の月曜の写しを入れる）
 sk = load(P("data", "seika.json"), {}).get("rows", [])

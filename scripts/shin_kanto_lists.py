@@ -23,6 +23,12 @@ CENTERS, FAR_KM = [(35.6812, 139.7671), (35.6896, 139.7006), (35.4658, 139.6223)
 HATSU_HI = "三が日" if __import__("datetime").datetime.now(__import__("datetime").timezone(__import__("datetime").timedelta(hours=9))).strftime("%Y%m%d%H") >= "2027010106" else "大晦日・三が日"
 
 
+def hatsu_d(hi):
+    """初詣の札の日（1/2）：年が明けても「大晦日〜三が日」のままだった。過ぎた日は書かない"""
+    md = hi.strftime("%m%d")
+    return "三が日（1/3まで）" if "0101" <= md <= "0103" else ("1月の参拝" if md < "0201" else "大晦日〜三が日")
+
+
 def _dist(a, b, c, d):
     r = math.pi / 180
     return 6371 * math.hypot((d - b) * r * math.cos((a + c) / 2 * r), (c - a) * r)
@@ -100,7 +106,7 @@ def build(write, cfg, IT, il, ky, ICONS, KINDS, R, S, TD, PREF, FULL, SLUG):
             it = {"t": n, "p": p, "a": city, "k": "hatsu", "u": url, "ub": "公式の案内を見る", "id": hashlib.sha1(n.encode()).hexdigest()[:6],
                   "bg": "2027年の案内" if yr == "2027年" else ("昨年の案内" if yr == "昨年" else "例年の案内"), "bgc": "" if yr == "2027年" else "off",
                   "rows": [["時間", tm]] + ([["車・混雑", tr]] if tr not in ("", "—") else []) + [["案内", "2027年の案内" if yr == "2027年" else f"{yr}の案内（2027年の案内が出たら書き換えます）"]],
-                  "d": "大晦日〜三が日", "mq": f"{n} {city}"}
+                  "d": hatsu_d(datetime.date.today()), "mq": f"{n} {city}"}
             # 12/10 owner「分かりやすく・触りやすく」：公式の文から短い札と「条件でしぼる」（hatsu_chips.py・関西と同じ）
             _cx = HC(tm, tr); _cs = [c[0] for c in _cx]
             _ks = list(dict.fromkeys(k for k, kk in (("yo", "yo"), ("car", "pk"), ("den", "np"), ("den", "kk"), ("den", "dn")) if kk in _cs))
