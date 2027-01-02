@@ -163,7 +163,7 @@ def pages(today, spd, esc, base, icons, machi_nums):
 
     def li(x):
         d = _d(x["d"]); itsu = "開く日はまだ分かっていません" if sugi(x, today) else x["kou"]["t"] + ("の見込み" if x["kou"].get("h") else "の予定") if x.get("kou") else f"{'早くて' if haya(x) else ''}{d.year}年{d.month}/{d.day}{'' if haya(x) else 'の予定'}"
-        hint = x["ekin"] + "の近く" if x.get("ekin") else f"{'建物' if x.get('shi') else '売り場'}{x['m2']:,}㎡"
+        hint = x["ekin"] + "の近く" if x.get("ekin") else f"{x.get('hiron') or ('建物' if x.get('shi') else '売り場')}{x['m2']:,}㎡"
         return (f'<a href="/kaiten/kouji-{x["id"]}" data-k="あの工事｜1件">{esc(_basho(x))} → {esc(x["mise"])}'
                 f'<small>{itsu}・{esc(x["kata"])}・{esc(hint)}</small></a>')
 
@@ -192,7 +192,7 @@ def pages(today, spd, esc, base, icons, machi_nums):
         rows = [("できる物", esc(x["mise"] if x.get("nani") else f"{x['mise']}（{x['kata']}）")), ("いつ", f'{esc(kou["t"])}の{"見込み" if kh else "予定"}（<a href="{esc(kou["u"])}" target="_blank" rel="noopener" data-k="あの工事｜会社の発表">{"伝えた記事" if kh else "発表のくわしい内容"} ↗</a>）' if kou and not kou.get("s") else f'{esc(kou["t"])}の予定' if kou else esc(f"正式な日はまだ分かっていません（届け出では{_j(d)}から開けます）" if sg else (f"早くて {_j(d)}（{W[d.weekday()]}）" if hy else f"{_j(d)}（{W[d.weekday()]}）の予定"))), ("場所", esc(x["p"] + "・" + x["ad"]))]
         if x.get("eki"): rows.append(("駅から", esc(x["eki"])))
         if x.get("tm"): rows.append(("営業時間", esc(x["tm"] + "の予定")))
-        rows.append(("建物の広さ" if x.get("shi") else "売り場の広さ", esc(hiro)))
+        rows.append((x["hiron"] + "の広さ" if x.get("hiron") else "建物の広さ" if x.get("shi") else "売り場の広さ", esc(hiro)))
         if x.get("car"): rows.append(("駐車場", f"{x['car']}台" + (f"（{esc(x['cart'])}）" if x.get("cart") else "") + (f"・自転車{x['bike']}台" if x.get("bike") else "")))
         if x.get("bike") and not x.get("car"): rows.append(("自転車置き場", f"{x['bike']}台"))
         sho = [("事業の名前" if x.get("sai") else "書類の店名", esc(x["na"]))]  # 12/31 書類だけの事は下の段へ（関西 kouji.py と同じ）
@@ -245,7 +245,7 @@ def pages(today, spd, esc, base, icons, machi_nums):
                   {"@type": "ListItem", "position": 1, "name": "関東の開店・閉店ニュース", "item": base + "kaiten"},
                   {"@type": "ListItem", "position": 2, "name": "あの工事、何ができる？", "item": base + "kaiten/kouji"},
                   {"@type": "ListItem", "position": 3, "name": h1, "item": url}]}]
-        desc = (f"{lead}{'建物' if x.get('shi') else '売り場'}は{x['m2']:,}㎡" + (f"、駐車場は{x['car']}台" if x.get("car") else "") + (f"、営業は{x['tm']}の予定" if x.get("tm") else "") + "。")[:150]
+        desc = (f"{lead}{x.get('hiron') or ('建物' if x.get('shi') else '売り場')}は{x['m2']:,}㎡" + (f"、駐車場は{x['car']}台" if x.get("car") else "") + (f"、営業は{x['tm']}の予定" if x.get("tm") else "") + "。")[:150]
         name = f"kouji-{x['id']}"
         open(os.path.join(spd, name + ".html"), "w", encoding="utf-8").write(
             _page(shell, esc, base, name, title, h1, desc, x["kata"], ic(x), _when(x), lead, rows, btn, secs, ld)); made.append(name)
