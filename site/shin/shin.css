@@ -1132,7 +1132,8 @@ html.nt .rkx .rkl small em.u{color:#7FD9B6}html.nt .rkx .rkl small em.d{color:#F
 .dc .jn b{font:600 26px/1.15 var(--sans);letter-spacing:-.02em;font-variant-numeric:tabular-nums;display:block}.dc .jn b small{font-size:13px;font-weight:500;margin-left:2px}.dc .jn span{display:block;font-size:12px;letter-spacing:-.02em;word-break:keep-all;color:var(--ink);margin-top:6px;line-height:1.5}
 .dc .dsec>.drel{margin-bottom:6px}
 .dc .djp{margin:16px -16px 6px;padding:0 16px 2px}
-.dc .dli{list-style:none;margin:0;padding:0}.dc .dli a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.dc .dli{list-style:none;margin:0;padding:2px 16px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
+.dc .dli li:last-child a{border-bottom:0}.dc .dli a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
 .dc .dli b{font:600 16px/1.35 var(--sans)}.dc .dli small{font-size:13px;color:var(--sub);white-space:nowrap}.dc .dli small::after{content:" →";color:var(--mut)}
 .dc .djp{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.dc .djp::-webkit-scrollbar{display:none}.dc .djp button{flex:0 0 auto}
 .dc .dbtn2 small{display:block;font-weight:400;font-size:12px;opacity:.7;margin-top:2px}
@@ -1275,13 +1276,14 @@ html body .dqz .pn{background:none!important;-webkit-backdrop-filter:none;backdr
 .big .ss{display:block;padding:8px 0;font-size:14px;font-weight:400;line-height:1.7;color:var(--sub)}
 .big .ss+.ss{border-top:1px solid var(--line)}
 .big .ss i{display:block;font-style:normal;font-weight:600;color:var(--ink)}
+.dc .kmw.osp+.dsec:not(.kmw){padding:18px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
 .dc .kms,.dc .kmw.osp>.dtx{margin:0 0 12px;padding:16px 18px;border-radius:20px;background:var(--card);border:1px solid var(--line);font-size:14px;line-height:1.8}.dc .kms .st{display:block;font-weight:600;margin-top:4px}
 .dc .kme{margin:6px 0 4px}.dc .kmw .cpn{margin-top:8px}
 .dc .kpl ol{list-style:none;margin:0;padding:0}.dc .kpl li{padding:12px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.8;color:var(--sub)}.dc .kpl li>b{display:block;color:var(--ink);font-size:15px}
 .dc .kpl .sm,.dc .kcalc .sm{font-size:12px;color:var(--mut);margin:8px 0 0}.dc .kpl .tot{margin:12px 0 0;font-size:14px}.dc .kpl .tot b{font-size:18px}
 .dc .s10 li{padding:0}.dc .s10 .r{display:flex;gap:10px;align-items:center;padding:11px 0;color:var(--ink);text-decoration:none}.dc .s10 .r i{flex:none;width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--bg);font:600 12px/24px var(--sans);text-align:center;font-style:normal}
 .dc .s10 .r span{flex:1;min-width:0;font-size:14px;line-height:1.5}.dc .s10 .r small{display:block;font-size:12px;color:var(--sub)}.dc .s10 .r>b{flex:none;font-size:14px}
-.dc .kcalc{padding:18px;border-radius:20px;background:var(--chip)}.dc .kcalc h2{margin-top:0}.dc .kcalc label{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;margin:8px 0}
+.dc .kcalc{margin-top:14px;padding:18px;border-radius:20px;background:var(--card);border:1px solid var(--line)}.dc .kcalc h2{margin-top:0}.dc .kcalc label{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;margin:8px 0}
 .dc .kcalc input{width:120px;font:500 16px/1 var(--sans);padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);text-align:right}.dc .kcalc .res{font-size:14px;line-height:1.8;margin:12px 0 0}.dc .kcalc .res b{font-size:20px}
 .dc .kmt{position:sticky;top:52px;z-index:3;margin:26px -16px 8px;padding:8px 16px;background:var(--bg);display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.dc .kmt::-webkit-scrollbar{display:none}.dc .kmt button{flex:none}.dc .kmt button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .dc .kmp .ps h2{display:flex;align-items:baseline;gap:8px}.dc .kmp .ps h2 .c{font-size:12px;color:var(--sub);font-weight:400}
@@ -1459,7 +1461,7 @@ table td>b{white-space:nowrap}
 html.sow:not(:has(.soh)) header.top{margin-bottom:40px}#main{min-height:100vh}
 /* 12/6 全部押す点検：1件ページ（おでかけ・開店）の写真が、一覧カード用の .kph（高さ146px・はみ出し隠す）に当たり、写真の上下が切れて「写真：〇〇（CC BY）」の表記が写真の下に隠れていた（表記は必ず見せる約束）→ figure は 4:3 の写真＋下に表記 */
 html body figure.kph{height:auto;display:block;overflow:visible;margin:0 0 16px}html body figure.kph>img{position:static;display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:20px}html body figure.kph>figcaption{font-size:12px;color:color-mix(in srgb,var(--ink) 74%,transparent);margin-top:6px;line-height:1.5}html body figure.kph>figcaption a{color:inherit}
-@media (min-width:900px){html body figure.kph>img{max-height:460px}}html body .dc p+figure.kph,html body p+figure.kph{margin-top:14px}.drel a{word-break:auto-phrase;overflow-wrap:anywhere}
+@media (min-width:900px){html body figure.kph>img{max-height:460px}}html body .dc p+figure.kph,html body p+figure.kph,html body .oact+figure.kph,html body .act+figure.kph{margin-top:14px}.drel a{word-break:auto-phrase;overflow-wrap:anywhere}
 /* 12/6 全部押す点検：1件ページの欄に切れ目の無い長い字（URLなど）が入ると、スマホの画面が725pxに広がり、字が右で切れて MENU が画面の外へ出ていた → どこでも折り返す */
 html body .big b,html body .dsec p,html body .dsec li{overflow-wrap:anywhere;word-break:normal}
 /* 12/9 owner「変なの一瞬写る」：JS が動く前の一瞬、ページ下の一覧（.ix）だけが白地の一番上に見えていた → shin.js が伏せる（sowt）か出す（sorv）まで隠す。JS が動かなくても2.6秒で出す */
