@@ -61,6 +61,7 @@ DAI_KOTOBA = _dai_kotoba()
 def iu(k, v):
     """12/24 時間・料金を文にする。「時間は6:30から入場できますです」「料金はお参りは無料です」のような二重の言い方を作らない（関西・関東で同じ）"""
     v = v.strip().rstrip("。")
+    v = re.sub(r"^(参加|入場|拝観|観覧|見学|入館|入園|来場|鑑賞|参拝)無料(?=$|[、。（])", r"\1は無料", v) if k else v   # 1/3 「料金は参加無料です」
     v = re.sub(r"(公式)(?:ページ|サイト)?(?:で確認|案内参照|の公式告知参照)$", r"公式ページで確かめてください", v)
     v = re.sub(r"^公式(?:ページ|サイト)?で確認(（[^）]*）)$", r"公式ページで確かめてください\1", v)
     v = re.sub(r"(変わ|違|異な|ちが)(る|う)(（[^）]*）)?$", lambda m: m[1] + ("ります" if m[2] == "る" else "います") + (m[3] or ""), v)   # 12/27「時期により変わるです」
@@ -75,6 +76,7 @@ def iu(k, v):
     return f"{atama}{v}{owari}。"
 def midashi(k, v):
     """12/26 検索に出る説明の「時間は時間は寺社によってちがう」の二重を作らない（iu と同じ見分け）"""
+    v = re.sub(r"^(参加|入場|拝観|観覧|見学|入館|入園|来場|鑑賞|参拝)無料(?=$|[、。（])", r"\1は無料", v)
     return v if re.match(r"[^、。（(0-9]{1,14}は", v) else f"{k}は{v}"
 def jikan_ok(v):
     """12/26 「時間は公開公園です」「時間は駐車場が無料です」「時間は月曜休みです」＝時間でない物は時間の欄に出さない（関西・関東で同じ）"""
@@ -509,7 +511,7 @@ for sp in spots:
     if _mm: _ct, _pl = _mm.group(1), _pl[:_mm.start()].strip()
     elif adr_of(sp): _pl, _ct, _ad = adr_of(sp)
     elif _pl and re.sub(r"[市区町村]$", "", note_city(sp)) not in _pl: _ct = note_city(sp)   # 12/23 「東京都の六本木ヒルズ」→「東京都港区の六本木ヒルズ」
-    where = fu + _ct + ("の" + _pl if _pl else "")
+    where = fu + (_pl if _ct and _pl.startswith(_ct) else _ct + ("の" + _pl if _pl else ""))  # 1/3 「常陸太田市の常陸太田市内の各所」
     _ds = [d for d in ((_ps or {}).get("days") or "").split(",") if re.fullmatch(r"\d{4}-\d\d-\d\d", d)]
     if not _ds: _ds = sorted((KAISAI.get(re.sub(r"\s+", "", nm)) or {}).get("days") or [])   # 12/23 開催日の表の日付も使う（関西と同じ・4日だけの催しを「12/23〜1/28」と書いていた）
     # 12/23 終わりの日が「5月中旬」「未発表」の催しに、仮の日付で「2/28まで・あと67日」・カレンダーの最終日を出していた → 分からない終わりは分からないと書く
