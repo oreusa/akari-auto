@@ -380,6 +380,25 @@ def sanpai(rows):
     return [(a, b) for a, b in out if b and b not in ("？", "休み")]
 
 
+def sisetsu(v, today):
+    """施設の休み（1/2）：「12/26〜12/27開、12/28〜1/4休：A・B／…」が1つの長い文で読めなかった → 日ごとに段を分け、過ぎた日は出さない"""
+    dan = []
+    for s in re.split(r"／", v or ""):
+        m = re.match(r"(.*?\d.*?)：(.+)$", s.strip(" ："))
+        if m: dan.append([m[1], m[2]])
+        elif dan and s.strip(" ：") and not re.match(r"[\d年]", s.strip()): dan[-1][1] += "・" + s.strip(" ：")   # 日から始まるのに「：」が無い物は、欄の長さで切れた続き
+    if len(dan) < 2: return _e(v)
+    def nokori(h):
+        out = []
+        for c in h.split("、"):
+            e = re.findall(r"(?<![\d:])(\d{1,2})/(\d{1,2})(?![\d:])", c)
+            if e and today.month == 1 and (int(e[-1][0]) >= 11 or (int(e[-1][0]) == 1 and int(e[-1][1]) < today.day)) and not re.search(r"から|以降", c): continue
+            out.append(c)
+        return "・".join(out)
+    dan = [(nokori(h), n) for h, n in dan]
+    return "".join(f'<span class="ss"><i>{_e(h)}</i>{_e(n)}</span>' for h, n in dan if h) or "年末年始の休みは終わりました"
+
+
 def gomi(path, region):
     its = []
     for _r in _rows(path, region):
@@ -880,7 +899,7 @@ def details(name, items, region, site, machi=None, today=None):
             title = f"{n}{' 2026-2027' if name == 'toshikoshi' and not re.search(r'20\d\d', n) else 'の初詣2027' if name == 'hatsumode' else ''}（終わりました）｜今回の時間の記録｜{it.get('a') or pf}｜{site}"
             sub, desc = sub + "・終わりました", "終わりました。次の案内は、年の終わりごろに公式で出ます。" + desc
         desc = desc[:150]
-        big = '<div class="big">' + "".join(f'<div class="w"><span>{_e(a)}</span><b>{_e(b)}</b></div>' for a, b in rows) + "</div>"
+        big = '<div class="big">' + "".join(f'<div class="w"><span>{_e(a)}</span><b>{sisetsu(b, today) if a == "施設の休み" else _e(b)}</b></div>' for a, b in rows) + "</div>"
         q = _up.quote(it.get("mq") or f"{n} {pf}")
         act = ('<div class="oact">' + (f'<a class="dbtn" href="{_e(it["u"])}" target="_blank" rel="noopener" data-k="1件｜公式">{_e(it.get("ub") or "公式の案内を見る")} ↗</a>' if it.get("u") else "")
                + f'<a class="dbtn2" href="https://www.google.com/maps/search/?api=1&amp;query={q}" target="_blank" rel="noopener" data-k="1件｜地図">地図アプリで開く</a></div>')
@@ -926,7 +945,7 @@ def details(name, items, region, site, machi=None, today=None):
         if mk: rel.append((f"{mk}の家と土地の相場", machi[mk]))
         html_ += ('<section class="dsec"><h2>あわせて見る</h2><div class="drel">'
                   + "".join(f'<a href="{u}" data-k="あわせて：{_e(l)}">{_e(l)}</a>' for l, u in rel) + "</div></section>")
-        out.append((f"{name}/{it['id']}", it["sp"], title, desc, {"h1": n, "sub": sub, "html": html_, "js": ""}))
+        out.append((f"{name}/{it['id']}", it["sp"], title, desc, {"h1": re.sub(r"（.*?）", "", n) + "の 年末年始のごみ・役所" if name == "nenmatsu" else n, "sub": sub, "html": html_, "js": ""}))
     return out
 
 
