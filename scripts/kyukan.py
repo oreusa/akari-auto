@@ -236,6 +236,11 @@ def sugi(t, today=None):
         y = today.year + (1 if today.month >= 9 and mo <= 6 else -1 if today.month <= 3 and mo >= 9 else 0)
         try: return m.group(1) + "\0" if _dt.date(y, mo, d) < today else m.group(0)
         except ValueError: return m.group(0)
+    def r2(m):  # 「12/31と1/11は18:00まで」→ 過ぎた方の日だけ外す
+        mo, d = int(m.group(1)), int(m.group(2)); y = today.year + (1 if today.month >= 9 and mo <= 6 else -1 if today.month <= 3 and mo >= 9 else 0)
+        try: return "" if _dt.date(y, mo, d) < today else m.group(0)
+        except ValueError: return m.group(0)
+    t = re.sub(r"(?<![\d/〜～])(\d{1,2})/(\d{1,2})(?:[（(][月火水木金土日・祝]+[)）])?と(?=\d{1,2}/\d{1,2})", r2, t)
     n = _SUGI.sub(r, t); n = _SUGI.sub(r, n)
     if "\0" not in n: return t
     n = re.sub(r"\0[、。]?", "", n); n = re.sub(r"[、。](?=[）)])", "", n); n = re.sub(r"[（(][）)]", "", n); n = re.sub(r"([（(])[、。]+", r"\1", n)
