@@ -848,7 +848,7 @@ def quick_next(x, sb, sc, nb, pages, items):
     hd = "同じ建物で新しく開くお店" if pick and all(any(y is z for z in sb) for y in pick) else f'{(_ct if pick else "") or x["p"]}で新しく開くお店'
     if len(pick) < 3 and "同じ建物" not in hd:
         _cn, _cm = chikai_mise(x, [y for y in items if slug(y) in pages], lambda y: where_parts(y)[4])
-        _cm = [y for y in _cm if y not in pick][:3 - len(pick)]
+        _cm = [y for y in _cm if y not in pick and y.get("k") != "pop"][:3 - len(pick)]  # 1/3 「決定戦」のような期間の催しが、新しく開くお店に並んでいた
         if _cm: pick += _cm; hd = f"{_cn}と近くの街で新しく開くお店"
     if pick: nb = []
     for y in nb:
@@ -861,7 +861,7 @@ def quick_next(x, sb, sc, nb, pages, items):
     li = ""
     for y in pick:
         dy = datetime.date.fromisoformat(y["d"])
-        li += (f'<li><a href="/kaiten/{slug(y)}" data-k="1店｜すぐ下 近くの新しいお店"><b>{dy.month}/{dy.day} {"閉店" if y["k"] == "close" else "開店"}</b>'
+        li += (f'<li><a href="/kaiten/{slug(y)}" data-k="1店｜すぐ下 近くの新しいお店"><b>{dy.month}/{dy.day} {"閉店" if y["k"] == "close" else "から" if y["k"] == "pop" else "開店"}</b>'
                f'<span>{E(y["n"])}</span></a></li>')
     n = sum(1 for y in items if y["p"] == x["p"] and slug(y) in pages and y.get("k") != "close" and y["d"] >= TODAY.isoformat())  # 12/15 夜：押した先（これから）と数をそろえる
     _c = where_parts(x)[3]
