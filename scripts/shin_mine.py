@@ -83,7 +83,7 @@ def build_q(od_items, kai_items, towns, gomi, td, path):
     Q = []
     WN = {"soon": "これから開く", "done": "開いた", "close": "閉店"}
     RK = {"soon": 0, "close": 1, "done": 2}
-    for x in sorted(kai_items, key=lambda x: (RK.get(x.get("w"), 3), x.get("id", "") if x.get("w") != "done" else "~" + "".join(chr(255 - ord(c)) if c.isdigit() else c for c in x.get("id", "")))):
+    for x in sorted(kai_items, key=lambda x: (RK.get(x.get("w"), 3), x.get("w") == "soon" and "/" not in (x.get("d") or ""), x.get("id", "") if x.get("w") != "done" else "~" + "".join(chr(255 - ord(c)) if c.isdigit() else c for c in x.get("id", "")))):
         if not x.get("sp"): continue
         Q.append(["k", x["t"], (WN.get(x.get("w"), "") + "・" + (x.get("d") or "")).strip("・") + "・" + _short(x.get("a") or x.get("p", "")), x["sp"], (x.get("a") or "") + " " + x.get("p", "") + " " + (x.get("k") or "")])
     for x in od_items:
