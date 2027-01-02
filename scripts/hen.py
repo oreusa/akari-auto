@@ -57,7 +57,7 @@ for f in files:
             mo, da, yo = int(d.group(1)), int(d.group(2)), d.group(3)
             ys = {TODAY.year}
             if mo < TODAY.month: ys.add(TODAY.year + 1)
-            if mo >= 9 and TODAY.month <= 4: ys.add(TODAY.year - 1)
+            if mo > TODAY.month: ys.add(TODAY.year - 1)  # 1/2 前の年から続く催し（7月〜）の曜日を763か所まちがいと数えていた
             _y = re.search(r"(20\d\d)年$", l[:d.start()])
             if _y: ys = {int(_y.group(1))}  # 12/31 「2030年12月1日（日）」を今年の曜日とくらべていた
             cand = set()

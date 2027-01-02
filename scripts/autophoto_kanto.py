@@ -11,6 +11,7 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(R, "scripts"))
 os.environ.setdefault("PW", "1200")
 import photo_best as B
+import cr_name
 PH = os.path.join(R, "site", "assets", "ph")
 def lj(p, d):
     try: return json.load(open(p, encoding="utf-8"))
@@ -49,7 +50,7 @@ def pick(q, theme):
         t = "File:" + e["p18"]; ii = (B.info([t]).get(t) or {}).get("ii") or {}
         md = ii.get("extmetadata", {}); lic = md.get("LicenseShortName", {}).get("value", "")
         if any(lic.startswith(x) for x in B.OK) and ii.get("width", 0) >= 800 and ii.get("width", 0) >= ii.get("height", 1):
-            c = {"thumb": ii.get("thumburl"), "page": ii.get("descriptionurl"), "license": lic, "artist": re.sub(r"<[^>]+>", "", md.get("Artist", {}).get("value", "")).strip(), "title": t}
+            c = {"thumb": ii.get("thumburl"), "page": ii.get("descriptionurl"), "license": lic, "artist": cr_name.nm(md.get("Artist", {}).get("value", "")), "title": t}
     return c
 
 n, got = 0, 0

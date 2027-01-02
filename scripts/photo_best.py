@@ -7,6 +7,8 @@
 使い方: python3 tools/photo/best.py <一覧.tsv> <保存先>   一覧＝「名前<TAB>探す言葉1|言葉2」（cover.py と同じ）
 結果: 保存先/best.json（1件に候補3つ）と NNN-0.jpg NNN-1.jpg NNN-2.jpg。最後は目で見て決める。"""
 import json, math, os, re, sys, time, urllib.parse, urllib.request
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import cr_name
 PW = int(os.environ.get("PW", "640"))
 OK = ("CC0", "Public domain", "CC BY 2.0", "CC BY 2.1", "CC BY 2.5", "CC BY 3.0", "CC BY 4.0", "CC BY-SA 2.0", "CC BY-SA 2.1", "CC BY-SA 2.5", "CC BY-SA 3.0", "CC BY-SA 4.0")
 UA = {"User-Agent": "TownNotePhotoBot/1.0 (https://kansai.townnote.app/)"}
@@ -123,7 +125,7 @@ def score(title, o, theme):
         if bad and re.search(bad, text, re.I): s -= 45; why.append("季節違い")
     if re.search(BAD, text, re.I): s -= 40; why.append("記録写真")
     if re.search(GOOD, text, re.I): s += 6
-    art = re.sub(r"<[^>]+>", "", m.get("Artist", {}).get("value", "")).strip()
+    art = cr_name.nm(m.get("Artist", {}).get("value", ""))
     return {"title": title, "page": ii.get("descriptionurl"), "thumb": ii.get("thumburl"), "license": lic, "artist": art[:80], "w": w, "h": h, "score": round(s, 1), "why": why}
 
 
