@@ -8,9 +8,11 @@ html body .head:before{width:170px;height:170px;left:-60px;top:6px;background:#F
 html body .head:after{width:120px;height:120px;right:-34px;top:-6px;background:#DCE8F2;opacity:.8}
 html body .head img{background:transparent}
 /* タブ：トップと同じ、下線の切り替え */
-html body .tabs{gap:0;margin:22px 0 10px;padding:0;border-top:1px solid #DEDEDE;border-bottom:1px solid #DEDEDE}
-html body .tabs button{background:none;border:0;border-radius:0;color:var(--pc,#6B6058);padding:15px 12px 12px;border-bottom:3px solid transparent;font-size:14px}
-html body .tabs button.on{background:none;color:#231E1B;border-bottom-color:#231E1B}
+html body .tabs{display:flex!important;gap:8px;flex-wrap:nowrap;overflow-x:auto;margin:18px -16px 10px;padding:4px 16px;border:0;background:none;position:static}
+html body .tabs button{flex:none;min-height:44px;background:rgba(255,255,255,.82);border:1px solid rgba(60,70,90,.14);border-radius:999px;color:#1D1D1F;padding:0 16px;font-size:14px;white-space:nowrap}
+html body .tabs button.on{background:#fff;border:1.5px solid #1D1D1F;font-weight:700}
+html.nt body .tabs button{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.14)}
+html.nt body .tabs button.on{background:rgba(255,255,255,.2);border-color:#fff}
 /* 見出し：左に色の線（都県の色・ないときは茶） */
 html body .ps h2{border-bottom:0;padding:2px 0 2px 12px;border-left:4px solid var(--pc,#B98A6B);margin:30px 0 12px}
 /* カード：枠なしの白に薄い影 */
