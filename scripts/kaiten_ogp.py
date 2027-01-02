@@ -42,6 +42,13 @@ def fetch(u):
         return b.decode("utf-8", "replace")
 
 
+def img_ng():
+    """目で見て外した絵（ちらし・作品の絵）の一覧。kaiten_img_ng.txt に1行ずつ"""
+    p = os.path.join(os.path.dirname(OUT), "kaiten_img_ng.txt")
+    if not os.path.exists(p): return []
+    return [x.split("｜")[0].strip() for x in open(p, encoding="utf-8") if x.strip() and not x.startswith("#")]
+
+
 def main():
     db = json.load(open(OUT, encoding="utf-8")) if os.path.exists(OUT) else {}
     today = datetime.date.today().isoformat()
@@ -80,6 +87,9 @@ def main():
         if n % 20 == 0:  # 途中で止まっても集めた分は残す
             json.dump(db, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
         time.sleep(0.6)
+    ng = img_ng()
+    for v in db.values():
+        if v.get("img") and any(k in v["img"] for k in ng): v["img"] = ""
     # 同じ絵がいくつもの店に付いた（施設や会社の共通の絵）なら使わない
     cnt = {}
     for v in db.values():
