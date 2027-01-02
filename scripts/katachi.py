@@ -306,6 +306,7 @@ def lead(seg, h1, pf, rows, an="", GH_=None):
         if re.match(r"1/\d|元日", i_):  # 12/26 「〇〇店は、大阪府の初売り・福袋です。日にちは…」→ 探している人への答えを1文で
             m_ = re.fullmatch(r"([^（]+)（([^）]*休み)）", i_)
             hi = "元日（1/1）から" if i_.endswith("から営業") else m_[1] if m_ else i_
+            hi = re.sub(r"^(1/\d)(?:・(?:1/)?\d)+(?:（通常営業）)?$", r"\1から", hi)  # 1/3 「年始の営業は1/2・1/3です」＝その2日しか開かないように読めた
             s = f"{h1}{f'（{pf}）' if pf else ''}の、2027年の{'年始の営業' if NEN else '初売り'}は{hi}です。" + (f"{m_[2]}です。" if m_ else ""); i_ = ""
     if seg == "hatsumode" and (kyou() >= "2027-01-02" and re.match(r"大晦日|12/31|元日", i_) or kyou() == "2027-01-01" and re.match(r"大晦日|12/31", i_)):  # 1/2 年が明けても「大晦日の夜からです」と言っていた（下鴨神社）
         s, i_ = f"{h1}{f'（{pf}）' if pf else ''}の、2027年の初詣の案内です。", ""
@@ -329,7 +330,7 @@ def lead(seg, h1, pf, rows, an="", GH_=None):
         if "（終わりました）" in (d.get(k) or "") and "終わりました" not in v:  # 12/26 かっこを外すので「福袋は締切 12/20」とまだ間に合うように読めた
             m_ = re.match(r"締切 (1[0-2]/\d+)", d[k]); v = f"福袋の予約は{m_[1]}で終わりました" if m_ and k == "福袋" else ""
         if v and v not in seen:
-            s += "予約はいりません。" if k == "予約" and v.startswith("予約なし") else f"{v}。" if v.startswith(k) or re.match(r"[^\d、。（]{1,8}は", v) or k == "予約" and re.match(r"(?:先着|整理券)", v) or k == "駐車場" and "駐車場" in v else f"{k}は{v}。"; seen += v
+            s += f"最寄りのバス停は{v}。" if k == "最寄り駅" and "バス" in v and "駅" not in v and "モノレール" not in v else "予約はいりません。" if k == "予約" and v.startswith("予約なし") else f"{v}。" if v.startswith(k) or re.match(r"[^\d、。（]{1,8}は", v) or k == "予約" and re.match(r"(?:先着|整理券)", v) or k == "駐車場" and "駐車場" in v else f"{k}は{v}。"; seen += v
     if seg == "christmas" and known(d.get("終わる日")): s += f"{d['終わる日']}までです。"
     if seg == "hatsumode" and re.match(r"昨年|例年", an) and re.search(r"\d(?:時|:\d\d)", s): s += f"時間は{an[:2]}の案内です（2027年の案内が出たら書き換えます）。"
     return re.sub(r"。+", "。", s)
@@ -381,7 +382,7 @@ def faq(seg, h1, rows):
     if known(d.get("料金")): qa.append(("料金はいくら？", d["料金"]))
     if known(d.get("福袋")) and not (seg == "hatsuuri" and kyou() >= HATSU_SUE): qa.append(("福袋はある？", d["福袋"]))
     if known(d.get("予約")): qa.append(("予約はいる？", d["予約"]))
-    if known(d.get("最寄り駅")): qa.append(("最寄り駅は？", d["最寄り駅"]))
+    if known(d.get("最寄り駅")): qa.append(("最寄りのバス停は？" if "バス" in d["最寄り駅"] and "駅" not in d["最寄り駅"] and "モノレール" not in d["最寄り駅"] else "最寄り駅は？", d["最寄り駅"]))
     if known(d.get("駐車場")): qa.append(("駐車場はある？", d["駐車場"]))
     if known(d.get("終わる日")) and seg == "christmas": qa.append(("いつまで？", d["終わる日"] + "まで"))
     return qa[:6] if len(qa) >= 2 else []
@@ -498,6 +499,7 @@ for seg in SEGS:
                 dj = json.dumps(D, ensure_ascii=False).replace("</", "<\\/")
                 dm = re.search(r'(<script id="d" type="application/json">)(.*?)(</script>)', s, re.S)
                 s = s[:dm.start(2)] + dj + s[dm.end(2):]
+            s = re.sub(r"最寄り駅(?=<\\?/span><b>(?:(?!駅|モノレール)[^<])*バス(?:(?!駅)[^<])*<)", "最寄りのバス停", s)  # 1/3 「最寄り駅 箱根登山バス 元箱根」
             if s != s0:
                 open(p, "w", encoding="utf-8").write(s); n += 1
 print(f"1件ページの形をそろえた {n}ページ")
