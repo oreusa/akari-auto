@@ -567,7 +567,7 @@ for sp in spots:
     for lb, v in (("時間", _t), ("最終・受付", _t2), ("料金", _pr), ("予約・申込", _pr2), ("申し込み", KY.mosu_bun(nm, D0)), ("休み", KY.yasumi_bun(KAISAI.get(re.sub(r"\s+", "", nm)), D0, sp["st"], sp["en"]) if sp["st"] and re.fullmatch(r"\d{4}-\d\d-\d\d", sp["en"] or "") and sp["en"] >= TODAY else ""), ("駐車場", mo.get("park"))):
         if v: big += f'<div class="w"><span>{lb}</span><b style="font-size:15px;font-family:\'Zen Kaku Gothic New\';font-weight:700;line-height:1.7">{e(v)}</b></div>'
     big += f'<div class="w"><span>場所</span><b>{e(where + (f"（{_ad}）" if _ad else ""))}</b></div>'
-    act = f'<a class="o" href="{e(sp["url"])}" target="_blank" rel="noopener">公式ページで最新の情報を見る</a>'
+    act = f'<a class="o" href="{e(sp["url"])}" target="_blank" rel="noopener">公式ページで最新の情報を見る</a>'  # 1/2 ボタンは表のすぐ下（前は地図と文の下＝2画面下で、押された数がほぼ0だった）
     for _lb, _u in mo.get("links", []): act += f'<a class="g" href="{e(_u)}" target="_blank" rel="noopener">{e(_lb)}</a>'  # 11/27 夜の文書：秩父夜祭の市の案内・臨時電車など
     if sp["q"] and not re.search(r"内\d+か所", sp["q"]): act += f'<a class="g" href="https://www.google.com/maps/search/?api=1&amp;query={e(urllib.parse.quote(sp["q"]))}" target="_blank" rel="noopener">地図で場所を見る</a>'
     # 11/27 関西と同じ「カレンダーに入れる」（3日までは行く日・長い催しは終わる日。日付が公式で決まっている物だけ・広告ではない）
@@ -592,7 +592,7 @@ for sp in spots:
         ads = True
         li = "".join(f'<li><a href="{e(h["u"])}" target="_blank" rel="nofollow noopener sponsored">{e(h["n"])}<span>{"すぐそば" if h.get("km", 1) < 0.1 else str(h.get("km")) + "km"}{"・★" + str(h["r"]) if h.get("r") else ""}{"・" + format(int(h["min"]), ",") + "円〜" if h.get("min") else ""}</span></a></li>' for h in Y[sp["key"]][:3])
         yh = f'<h2>近くの宿</h2><p class="cap">楽天トラベルの評価の高い宿を、ここからの近さで選びました（PR）</p><ul class="yl">{li}</ul>'
-    sh = sakuhin.dan(nm)  # 12/28 人気の作品の催しは、作品の漫画などを楽天でさがす広告リンクを1つ
+    sh = sakuhin.botan(nm)  # 12/28 人気の作品の催しに、作品の漫画などを楽天でさがす広告ボタンを1つ（1/2 下の段から公式ボタンの並びへ）
     near = [o for o in spots if o is not sp and o["pref"] == p][:6]
     lbl = sp["place"].split(" ")[0] if sp["place"] else nm
     lbl = lbl if len(lbl) < 16 else nm
@@ -639,10 +639,10 @@ for sp in spots:
     page = head(title, desc, canon, {"@context": "https://schema.org", "@graph": graph}, pc)
     page += f"""<div class="head"><img src="/logo-s.png" width="60" height="60" alt="LIFE NOTE のロゴ"><div class="en">{SLUG[p].upper()} ─ ODEKAKE</div>
 <h1>{e(nm)}<span>{"" if re.search(r'20[23]\d', nm) else yr + " "}日程・場所</span></h1><p class="sub">{e(where)}</p><div class="upd">{UPD} 確認</div></div>
-<div class="big">{big}</div>{mapd}<p class="lead">{e(lead)}</p><div class="act">{act}</div>{ih}{xs}{sh}{yh}{xs2}
+<div class="big">{big}</div><div class="act">{act}{sh}</div>{mapd}<p class="lead">{e(lead)}</p>{ih}{xs}{yh}{xs2}
 <h2>{e(p)}のほかのおでかけ</h2>{"".join(card(o) for o in near)}{nx1(_city, mk)}{prefnav(p)}
 <a class="back" href="/odekake-{SLUG[p]}">{e(p)}おでかけリストへ</a><a class="back" href="/odekake" style="margin-top:14px">関東おでかけリストへ</a>
-<div class="note">日程や料金は変わることがあります。出かける前に、必ず公式ページで確かめてください。{"<br>「近くの宿」のリンクは広告です。" if ads else ""}{"<br>「楽天市場」のリンクは広告です。" if sh else ""}</div>
+<div class="note">日程や料金は変わることがあります。出かける前に、必ず公式ページで確かめてください。{"<br>「近くの宿」のリンクは広告です。" if ads else ""}{"<br>「楽天」のボタンは広告です。" if sh else ""}</div>
 <div class="ft">LIFE NOTE ─ 関東おでかけリスト</div></div></body></html>
 """
     open(os.path.join(S, "o", sp["id"] + ".html"), "w", encoding="utf-8").write(page)
