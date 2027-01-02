@@ -5,6 +5,10 @@
 import json
 import os
 import re
+import sys
+
+sys.path[:0] = [os.path.dirname(os.path.abspath(__file__)), os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")]
+import kyukan as _KY  # 過ぎた日だけの時間の案内を外す sugi()
 
 W = "月火水木金土日"
 # 道・題・題で選ぶ形・外す形・種類 [(鍵, 名前, 色, 題と説明にある言葉)]（上から当てる・最後は「それ以外」）
@@ -137,12 +141,13 @@ def pages(region, site, items, more, td, minimum=5):
             r = mo.get(key(t)) or mo.get(re.sub(r"20\d\d$", "", key(t))) or {}
             it = {k: x[k] for k in ("t", "u", "p", "s", "e", "a", "v", "ds", "f", "o", "im", "cr", "cu", "th", "cl", "dy") if x.get(k)}
             if not it.get("ds") and r.get("note"): it["ds"] = _hitokoto(r["note"])  # 12/27 関西は一覧の元に説明が無く、押した板と HTML の一覧が場所と日だけだった
-            jikan, nedan = _kiru(r.get("time") or x.get("h"), 64), _kiru(r.get("price") or x.get("fe"), 40)
+            if it.get("ds"): it["ds"] = _KY.sugi(it["ds"])  # 1/2 「12/31は18:00まで」が年明けも残っていた
+            jikan, nedan = _kiru(_KY.sugi(r.get("time") or x.get("h")), 64), _kiru(r.get("price") or x.get("fe"), 40)
             bun = t + str(x.get("ds") or "") + str(r.get("note") or "") + str(r.get("time") or "")
             it["k"] = next(k for k, _, _, w in T["k"] if not w or re.search(w, bun))
             if it.get("f"): it["ks"] = [it["k"], "muryo"]
             it["hk"] = "／".join(v for v in (jikan, nedan) if v) or "時間は公式ページで確認"
-            it["rows"] = [[a, b] for a, b in (("時間", _kiru(r.get("time") or x.get("h"), 160)), ("料金", _kiru(r.get("price") or x.get("fe"), 160))) if b]
+            it["rows"] = [[a, b] for a, b in (("時間", _kiru(_KY.sugi(r.get("time") or x.get("h")), 160)), ("料金", _kiru(r.get("price") or x.get("fe"), 160))) if b]
             it["id"] = x.get("o") or key(t)[:20]
             its.append(it)
         if len(its) < minimum: continue
