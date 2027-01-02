@@ -67,6 +67,7 @@ un = lambda s: html.unescape(re.sub(r"<[^>]+>", "", s or "")).strip()
 
 def cl(v):
     """「不明」「当年条件」の区切りは外す（分からない事は書かない）"""
+    if v: v = re.sub(r"（([^（）]+)（([^（）]+)））", r"（\1・\2）", v)  # 1/2 「（徒歩約10分（神戸公式観光案内））」
     if not v or "不明" not in v: return v
     return "、".join(c for c in re.split(r"[、]", v) if not re.search(r"不明", c)).strip("、 ") or NA
 
@@ -306,6 +307,10 @@ def lead(seg, h1, pf, rows, an="", GH_=None):
             m_ = re.fullmatch(r"([^（]+)（([^）]*休み)）", i_)
             hi = "元日（1/1）から" if i_.endswith("から営業") else m_[1] if m_ else i_
             s = f"{h1}{f'（{pf}）' if pf else ''}の、2027年の{'年始の営業' if NEN else '初売り'}は{hi}です。" + (f"{m_[2]}です。" if m_ else ""); i_ = ""
+    if seg == "hatsumode" and (kyou() >= "2027-01-02" and re.match(r"大晦日|12/31|元日", i_) or kyou() == "2027-01-01" and re.match(r"大晦日|12/31", i_)):  # 1/2 年が明けても「大晦日の夜からです」と言っていた（下鴨神社）
+        s, i_ = f"{h1}{f'（{pf}）' if pf else ''}の、2027年の初詣の案内です。", ""
+        j_ = "・".join(c for c in re.split(r"・(?!\d+日)", j_) if not re.match(r"(?:大晦日|12/31|元日|1/1(?!\d))(?![〜～])", c))
+        if re.search(r"大晦日|12/31|元日|1/1(?!\d)", j_) and not re.search(r"1/(?:[2-9]|1\d|2\d|3[01])|(?<!\d)[2-9]日|[〜～][2-9]", re.sub(r"\d+時?[〜～]\d+時?", "", j_)) or re.fullmatch(r"\d+時に?開門", j_): j_ = ""  # 過ぎた日だけの時間
     if seg in ("hatsumode", "toshikoshi") and i_:  # 12/26 「真如堂の除夜の鐘は、京都府の年越し・除夜の鐘です。日にちは…」→ 答えを1文目に
         s = f"{h1}{f'（{pf}）' if pf else ''}{'の、2027年の初詣' if seg == 'hatsumode' else ''}は、{i_}です。"; i_ = ""
         if seg == "toshikoshi" and j_ and j_ != sh("12/31"): j_ = re.sub(r"^(?:2026/)?12/31[\sは]*(?=\D*\d)(?![〜の])", "", j_)
@@ -326,7 +331,7 @@ def lead(seg, h1, pf, rows, an="", GH_=None):
         if v and v not in seen:
             s += "予約はいりません。" if k == "予約" and v.startswith("予約なし") else f"{v}。" if v.startswith(k) or re.match(r"[^\d、。（]{1,8}は", v) or k == "予約" and re.match(r"(?:先着|整理券)", v) or k == "駐車場" and "駐車場" in v else f"{k}は{v}。"; seen += v
     if seg == "christmas" and known(d.get("終わる日")): s += f"{d['終わる日']}までです。"
-    if seg == "hatsumode" and re.match(r"昨年|例年", an): s += f"時間は{an[:2]}の案内です（2027年の案内が出たら書き換えます）。"
+    if seg == "hatsumode" and re.match(r"昨年|例年", an) and re.search(r"\d(?:時|:\d\d)", s): s += f"時間は{an[:2]}の案内です（2027年の案内が出たら書き換えます）。"
     return re.sub(r"。+", "。", s)
 
 

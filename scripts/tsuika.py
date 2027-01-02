@@ -89,11 +89,13 @@ def _clean(v):
     if isinstance(v, list): return [_clean(x) for x in v]
     if isinstance(v, dict): return {k: _clean(x) for k, x in v.items()}
     return v
+import datetime as _dt
+SUGI_TOSHI = "2027-01-02" <= (_dt.datetime.now(_dt.timezone.utc) + _dt.timedelta(hours=9)).date().isoformat() < "2027-09-01"
 n = 0
 def block(r):
     r = _clean(r)
     out = []
-    miru = [x for x in (r.get("miru") or []) if x][:3]
+    miru = [x for x in (r.get("miru") or []) if x and not (SUGI_TOSHI and re.match(r"大晦日|元日|除夜|12/31|1/1(?!\d)", x))][:3]  # 1/2 初詣のページに「大晦日は師走大祓式」と、過ぎた日の見どころが残っていた
     if miru:
         li = "".join(f"<li>{html.escape(x)}</li>" for x in miru)
         ex = "".join(f'<div class="w"><span>{k}</span><b>{html.escape(v)}</b></div>' for k, v in (("所要", r.get("jikan", "")), ("おすすめの時間", r.get("osusume", ""))) if v)
