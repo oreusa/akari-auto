@@ -522,7 +522,7 @@ for sp in spots:
     if sp["free"]: lead += "入場は無料です。"
     mo = MORE.get(sp["key"], {})
     if sp["free"] and mo.get("price") and not _YEN.search(mo["price"]): mo = {k: v for k, v in mo.items() if k != "price"}  # 「入場無料」だけなら上の「入場：無料」で分かる
-    if mo.get("time"): mo = {**mo, "time": time_only(mo["time"], sp["st"], sp["en"])}
+    if mo.get("time"): mo = {**mo, "time": time_only(KY.sugi(mo["time"]), sp["st"], sp["en"])}
     if mo.get("time") and not jikan_ok(mo["time"]): mo = {k: v for k, v in mo.items() if k != "time"}
     has = [x for x, k in (("時間", "time"), ("料金", "price"), ("駐車場", "park")) if mo.get(k)]
     has = has[:1] + DAI_KOTOBA.get(re.sub(r"\s+", "", nm), []) + has[1:]
