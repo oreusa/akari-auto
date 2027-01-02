@@ -65,7 +65,7 @@ def add(name, p, s, e, u, m, oid=""):
         o["vn"] = {"GINZA": "銀座", "SHIBUYA": "渋谷"}.get(o["vn"], o["vn"])
         # 1/3 催しの名前で選んだ写真に「会場：マザー牧場 アグロドーム30周年」と出ていた → 会場の名前に
         if vn == name and m and re.search(r"\d+周年|20\d\d|シーズン|イルミ|ミナミルミ|ページェント", name):
-            o["vn"] = re.sub(r"\s.*$", "", re.sub(r"^.{1,12}?[都県市区町村]の", "", m.strip()))[:20] or o["vn"]
+            o["vn"] = re.sub(r"\s.*$", "", re.sub(r"^.{1,12}?[都県市区町村](?:の|[｜|])", "", m.strip()))[:20] or o["vn"]
         if re.search(r"駅$|市$|町$|(?<!ドイツ)村$|区$|温泉郷?$|中心部$|^(銀座|渋谷|丸の内|丸の内仲通り|表参道|新豊洲|湯河原|さいたま新都心|流山おおたかの森)$", o["vn"]): o["vk"] = 1
     else: o["vr"] = FULL if " " in FULL else vn   # 写真の無い会場（調べ用・画面では使わない）
     g = IG.get(key)
