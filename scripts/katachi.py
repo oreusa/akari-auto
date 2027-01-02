@@ -340,6 +340,11 @@ HATSU_SUE = "2027-01-08"  # 1/1 初売りは1/7でどの店も終わり。この
 SUE = {"toshikoshi": "2027-01-01", "hatsumode": "2027-01-20"}  # この日から1文目で「終わりました」（nenmatsu.py の SUE と同じ日）
 
 
+def mijika(v):
+    """半分の幅の欄：「大晦日（12/31）の／夜」と1字だけ残って折れていた（1/2）"""
+    return v.replace("大晦日（12/31）の", "大晦日の").replace("元日（1/1）の", "元日の")
+
+
 def cal(seg, h1, pf, rows, url, path):
     d = dict(rows)
     if seg == "christmas":
@@ -357,7 +362,7 @@ def cal(seg, h1, pf, rows, url, path):
         y, m, dd = x[0]; a = f"{y or 2027}{m:02d}{dd:02d}"; _w = "年始の営業" if NEN or EIGYO.search(d.get("福袋", "")) else "初売り"; lbl = f"{m}/{dd}の{_w}をカレンダーに入れる"; t = f"{_w}：{h1}"
     else: return ""
     import datetime as dt
-    if a < kyou().replace("-", ""): return ""  # 1/1 過ぎた日の「カレンダーに入れる」は出さない
+    if a <= kyou().replace("-", ""): return ""  # 1/1 過ぎた日・きょうの「カレンダーに入れる」は出さない
     b = (dt.date(int(a[:4]), int(a[4:6]), int(a[6:])) + dt.timedelta(days=1)).strftime("%Y%m%d")
     det = (f"公式ページ：{url}\n" if url else "") + (f"{SITE}：{HOST}{path}" if HOST else SITE)
     q = up.urlencode({"action": "TEMPLATE", "text": t, "dates": f"{a}/{b}", "ctz": "Asia/Tokyo", "location": f"{h1} {pf}".strip(), "details": det}, quote_via=up.quote)
@@ -424,7 +429,7 @@ def fix(frag, seg, h1, pf, path):
         na = [k for k, v in rows if not known(v)]
         if len(sh) % 2: lo = [sh.pop()] + lo  # 2列がそろうように
         big = '<!--kt-->' + ('<div class="big">' + "".join(f'<div class="w"><span>{E(k)}</span><b>{E(v)}</b></div>' for k, v in HI) + "</div>" if HI else "")
-        if sh: big += '<div class="big">' + "".join(f'<div><span>{E(k)}</span><b style="font-size:17px">{E(v)}</b></div>' for k, v in sh) + "</div>"
+        if sh: big += '<div class="big">' + "".join(f'<div><span>{E(k)}</span><b style="font-size:17px">{E(mijika(v))}</b></div>' for k, v in sh) + "</div>"
         if lo: big += '<div class="big">' + "".join(f'<div class="w"><span>{E(k)}</span><b>{gyou(k, v)}</b></div>' for k, v in lo) + "</div>"
         if na: big += f'<p class="dnote dnbx">公式の案内で確かめてほしい所：{"・".join(E(k) for k in na)}</p>'
         big += "<!--/kt-->"
