@@ -8,12 +8,15 @@ S = os.path.join(R, "site")
 FU = ("東京", "神奈川", "埼玉", "千葉", "茨城", "栃木", "群馬")
 lj = lambda p, d: json.load(open(p, encoding="utf-8")) if os.path.exists(p) else d
 VP = lj(os.path.join(R, "data", "venue_photos.json"), {})
+ALLV = VP
 VP = {k: v for k, v in VP.items() if not v.get("auto") or v.get("me")}   # 11/30 owner「全部適当に付けるなよ」：自動で付いた写真は月が目で見た物（me）だけ
 try:   # 月が目で見て「場所違い・季節違い」と決めた物は写真なし（usagi tools/photo/override.json と同じ考え）
     NOPH = {re.sub(r"\s+", "", x) for x in json.load(open(os.path.join(R, "data", "photo_none.json"), encoding="utf-8"))}
 except Exception:
     NOPH = set()
 AL = lj(os.path.join(R, "data", "venue_alias.json"), {})
+_OKP = set(lj(os.path.join(R, "scripts", "photo_ok.json"), {}).get("kaijo", []))  # 目で選んだ会場の写真
+KAIJO = sorted((k for k, v in ALLV.items() if isinstance(v, dict) and v.get("img") in _OKP and len(re.sub(r"\s", "", k)) >= 3), key=lambda k: -len(re.sub(r"\s", "", k)))
 IG = lj(os.path.join(R, "data", "ig.json"), {})  # 11/18 主催者の公式インスタ（公式ページから igfind.py で拾った物。写真の無い催しの1件ページに埋め込む）
 
 
@@ -50,9 +53,17 @@ def add(name, p, s, e, u, m, oid=""):
             for t in (c, c + "駅" if not c.endswith("駅") else c):
                 if t in VP: vn = t; break
             if vn in VP: break
-    if vn in VP:
-        v = VP[vn]; o.update(im=v["img"], cr=v["cr"], cu=v.get("page", ""), vn=re.sub(r"\s*\(.*\)$", "", vn))
-        if re.search(r"駅$|市$|町$|村$|区$", o["vn"]): o["vk"] = 1
+    # 1/2 一覧には会場の写真が出るのに、押した先の1件ページには無かった（108件中45件）→ 一覧と同じ決まり（shin_kanto.py の kaijo_shashin）で選ぶ
+    if vn not in VP and not re.search(r"イルミ|ライトアップ|ルミナリエ|光の|花火", name):
+        q = key + "|" + re.sub(r"\s", "", m or "")
+        kj = next((k for k in KAIJO if re.sub(r"\s", "", k) in q), None)
+        vn = kj or vn
+    else: kj = None
+    if (kj or vn in VP) and not re.search(r"[都県]$", vn):  # 1/2 「埼玉県」だけで さいたま新都心の写真を出さない
+        v = ALLV[vn]; o.update(im=v["img"], cr=v["cr"], cu=v.get("page", ""), vn=re.sub(r"\s*\(.*\)$", "", vn))
+        # 1/2 GINZA SIX の催しに銀座の角の写真が「会場：GINZA」と出ていた → 街の名前の物は「場所：銀座」
+        o["vn"] = {"GINZA": "銀座", "SHIBUYA": "渋谷"}.get(o["vn"], o["vn"])
+        if re.search(r"駅$|市$|町$|(?<!ドイツ)村$|区$|温泉郷?$|中心部$|^(銀座|渋谷|丸の内|丸の内仲通り|表参道|新豊洲|湯河原|さいたま新都心|流山おおたかの森)$", o["vn"]): o["vk"] = 1
     else: o["vr"] = FULL if " " in FULL else vn   # 写真の無い会場（調べ用・画面では使わない）
     g = IG.get(key)
     if g:
