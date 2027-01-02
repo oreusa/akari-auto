@@ -968,6 +968,27 @@ def shosai(n, d="", x=None):
 _ALL = []  # 館のまとめ（kaiten_kan.py）に渡す今の全部の行
 
 
+_BANCHI = re.compile(r"(?:(?:東京都|大阪府|京都府|(?:兵庫|奈良|滋賀|和歌山|神奈川|埼玉|千葉|茨城|栃木|群馬)県))?(?:[^\d\s（(・]{1,5}?[市区町村郡])[^\d（(・]{0,24}?\d+(?:丁目|番地|番|号|丁|の|[-－‐−ー])?(?:\d+(?:丁目|番地|番|号|の|[-－‐−ー])?)*")
+
+
+def chizu_q(pf, ad, pl):
+    """地図で探す言葉（番地まで。無ければ館の名前、それも無ければ市）と、番地が分からない印"""
+    ken = lambda s: s if s.startswith(pf) else pf + s
+    if re.match(r"(JR大阪駅[^・]{0,4})?(ルクア|LUCUA)", ad or ""): return "大阪府大阪市北区梅田3丁目1-3", False   # 名前だけだと候補がいくつも出る
+    for s in (ad, pl):
+        for m in _BANCHI.finditer(s or ""):
+            if re.match(r"\s*(階|F\b|年|月|分|店|か所|号館)", (s or "")[m.end():]): continue   # 「梅田 2階」は番地ではない
+            return ken(m[0].rstrip("-－‐−ーの")), False
+    if not ad: return "", False
+    if re.fullmatch(r"(.{1,4}?[都道府県])?.{1,8}?[市区町村郡]", ad):
+        kan = re.sub(r"\s*(地下)?\d+階.*|\s*B?\d+F\b.*|[（(].*", "", (pl or "").split("・", 1)[1]).strip() if "・" in (pl or "") else ""   # 「大阪市北区・阪急うめだ本店 7階」→ 館の名前で
+        if len(kan) >= 4 and not re.search(r"駅|線|徒歩|近く|周辺|エリア|未定", kan): return ken(ad) + " " + kan, False
+        return ken(ad), True
+    eki = re.search(r"(JR)?(新大阪駅|京都駅|大阪駅|東京駅|品川駅|新宿駅|上野駅|三ノ宮駅)(?=構内| |　|$)", ad)
+    if eki: return "JR" + eki[2], False
+    return (ken(ad) if re.search(r"[市区町村郡]", ad[:8]) else ad + " " + pf), False
+
+
 def store_page(x, shell, near, nb=None):
     d = datetime.date.fromisoformat(x["d"])
     g, ic = genre(x)
@@ -988,11 +1009,11 @@ def store_page(x, shell, near, nb=None):
     _ad = re.sub(r"[（(][^（）()]{0,30}[）)]", "", pl2 or "")
     _ad = re.sub(r"・?[^・]{0,20}(駅|線)[^・]{0,20}徒歩\d+分|・?[^・]{0,16}駅直結", "", _ad)
     _ad = re.sub(r"\s*(地下)?\d+階|\s*B?\d+F\b", "", _ad.split("・")[0].split("、")[0]).strip("・ 〜~")   # 「・」の後（駅・出口の案内）は地図の検索に入れない
+    # 1/2 21:50 新しい店は「住所＋店の名前」で探すと Google が見つけられず、いくつもの候補の真ん中（ちがう街）が映る物が4枚に1枚あった（番地だけなら 99% 印が立つ）→ 番地だけで探す
+    _adq = chizu_q(PF, _ad, pl2)
     _mlab = "地図アプリで開く"
-    if re.search(r"\d", _ad):   # 番地（2-4-7・前田17・五丁目）まで分かる → 住所で探す
-        q = urllib.parse.quote(PF + _ad + " " + re.sub(r"（.*?）|「|」", " ", x["n"]).strip())
-    elif re.fullmatch(r"(.{1,4}?[都道府県])?.{1,8}?[市区町村郡]", _ad or ""):   # 12/17 owner「かなり危ない」：市までしか分からない店は店名で探すと同じ名前の別の店へ行く → 市の地図だけ・ボタンにそう書く
-        q = urllib.parse.quote(PF + _ad if not _ad.startswith(PF) else _ad); _mlab = "この辺りの地図（番地は未発表）"
+    if _adq[1]: _mlab = "この辺りの地図（番地は未発表）"
+    q = urllib.parse.quote(_adq[0] or re.sub(r"（.*?）|「|」", " ", x["n"]).strip() + " " + PF)
     host = urllib.parse.urlparse(x["u"]).netloc.replace("www.", "")
     srcname = "PR TIMES（会社の発表）" if "prtimes" in host else ("ららぽーとの公式のお知らせ" if "mitsui-shopping-park" in host else host)
     lab = {"open": "開店", "pop": "期間限定", "close": "閉店"}[x["k"]]
