@@ -1780,7 +1780,8 @@ html.k6 .krw .ktx>b,html.k6 .nxmgc>b{word-break:keep-all;overflow-wrap:anywhere}
 /* 12/20 手本O：料金の札（写真の左上・無料は緑）・帯の札の横のきょうの時間 */html.k6 .cd .im>.yen,html.k6 #san .sac>.yen{position:absolute;left:8px;top:8px;z-index:2;font-style:normal;padding:3px 8px;border-radius:999px;background:rgba(255,255,255,.92);color:#1d2433;font-size:11px;font-weight:700;line-height:1.35;white-space:nowrap;box-shadow:0 1px 4px rgba(0,0,0,.18)}html.k6 .cd .im>.yen.fr,html.k6 #san .sac>.yen.fr{background:#1A7A4A;color:#fff}html.k6 #san .sac{position:relative}html.k6 #san .sahm{margin-left:6px;opacity:.85;font-weight:500}
 @media (max-width:379px){.nav a,.nav button{font-size:10px;letter-spacing:-.04em;flex:1 1 auto}html.mr .k5live{white-space:nowrap;gap:5px;padding:8px 9px;font-size:11.5px}html.mr .k5d b{font-size:46px}}
 /* 1/2 季節が終わって0件のページ：絞り込み・件数・地図を出さない（shin.js が html.kara を付ける） */
-html.kara #bar,html.kara .m2cnt,html.kara .knlb{display:none!important}
+html.kara #bar,html.kara #ch,html.kara .m2cnt,html.kara .knlb{display:none!important}
+.none.kofin{grid-column:1/-1;text-align:left;padding:6px 0 12px}.kofin p{margin:0 0 16px;font-size:15px;line-height:1.7;color:var(--ink)}.kofin a{display:flex;justify-content:space-between;align-items:center;margin:10px 0 0;padding:16px 18px;border-radius:16px;background:var(--card);border:1px solid var(--line);color:var(--ink);font-size:15px;font-weight:600;text-decoration:none}.kofin i{font-style:normal;color:var(--sub)}
 /* 1/2 初売りの「いつから開く」の表が、山の背景に直に乗って読みにくかった → ほかの一覧と同じ白い札に入れて、行の間に線 */
 .htc{margin:6px 0 16px;padding:4px 16px;border-radius:20px;background:var(--card);border:1px solid var(--line)}.htc table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.5}.htc td{word-break:auto-phrase;text-wrap:pretty}.htc tr+tr td{border-top:1px solid var(--line)}.htc td:last-child:nth-child(2){font-weight:600;text-wrap:balance}
 @media (min-width:900px){.htc{padding:6px 24px}}
