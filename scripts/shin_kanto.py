@@ -465,6 +465,7 @@ def write(fname, url, title, cfg, data, js, desc):
     if isinstance(data, dict) and isinstance(data.get("items"), list) and not fname.startswith("koyo"):
         kisetsu_dake(data["items"], os.path.join(os.path.dirname(os.path.abspath(__file__)), "photo_ok.json"))
         kaijo_shashin(data["items"], os.path.join(os.path.dirname(os.path.abspath(__file__)), "photo_ok.json"), os.path.join(R, "data", "venue_photos.json"))
+        if fname == "tomari.html": data["items"].sort(key=lambda x: not x.get("im"))  # 1/2 1画面目が印の絵ばかりだった → 写真のある所を先に（関西と同じ）
     cfg["reg"] = REG
     if isinstance(data, dict) and isinstance(data.get("items"), list):
         FIT(data["items"], "illumination" if fname.startswith("illumination") else "koyo" if fname.startswith("koyo") else "")
