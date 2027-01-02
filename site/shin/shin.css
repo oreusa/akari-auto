@@ -604,6 +604,9 @@ html.nt .cmap .pl{fill:#D9DDE6!important}html.nt .cmap .pn{fill:#F5F5F7}
 .dc .h1p b{color:var(--ink);font-weight:600}
 .dc .dsec{padding:28px 0;border-top:1px solid var(--line)}
 .dc .dsec:first-of-type{border-top:0}
+/* 1/2 「家を売る前に」の3つの段：字が山の背景に直に乗っていた → 段ごとに白い札 */
+.dc .dsec:has(>.dno){margin:16px 0 0;padding:20px 18px 22px;border:1px solid var(--line);border-radius:22px;background:var(--card)}
+.dc .dsec:has(>.dno)+.dsec:not(:has(>.dno)){border-top:0}
 .dc .dno{display:block;font-size:13px;color:var(--sub);letter-spacing:.02em;margin-bottom:6px;font-variant-numeric:tabular-nums}
 .dc h2{font:600 22px/1.35 var(--sans);letter-spacing:-.01em;margin:0 0 8px;color:var(--ink)}
 .dc p{font-size:15px;line-height:1.75;color:var(--sub);margin:0 0 14px}
