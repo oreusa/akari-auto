@@ -898,7 +898,7 @@ def main():
             # 12/4 owner「写真少なすぎ・紹介する気ある？一つ一つ」：公式の発表の絵と紹介文（scripts/kaiten_ogp.py が集める・関西と同じ）
             og = OGP.get(x["u"]) or {}
             if og.get("img"):
-                it.update({"im": og["img"], "cr": "画像：" + og.get("site", "発表元") + "（公式の発表より）", "cu": x["u"]}); it.pop("th", None)
+                it.update({"im": og["img"], "cr": og.get("site", "発表元") + "（公式の発表より）", "cu": x["u"]}); it.pop("th", None)
             intro = _intro(og.get("desc", ""), x["n"])
             if it["id"][:8] != d.strftime("%Y%m%d"): it["dd"] = d.strftime("%Y%m%d")  # 12/22 開店日が変わった店はアドレスの日付（id）が古いまま → 本当の日は dd
             if it.get("dd") and re.search(r"\d月\d+日", intro) and f"{d.month}月{d.day}日" not in intro: intro = ""  # 12/22 変わる前の日付の発表文は出さない
