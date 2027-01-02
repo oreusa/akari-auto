@@ -265,7 +265,9 @@ def hyouji(g, n):
 
 def sumi_bun(t, x):
     """もう開いた店の説明の文を、開いた後の言い方に（12/4 に開いた店が「できる。」のままだった・1/2）"""
-    if x.get("k") == "close" or not x.get("d") or x["d"] >= TODAY.isoformat(): return t
+    if not x.get("d") or x["d"] >= TODAY.isoformat(): return t
+    if x.get("k") == "close":  # 1/3 もう閉まった店が「この日で営業を終えます」のままだった
+        return re.sub(r"営業を終えます(?=。|$)", "営業を終えました", re.sub(r"閉まります(?=。|$)", "閉まりました", re.sub(r"(閉店|終了)(?:します|する予定です|の予定です)(?=。|$)", r"\1しました", t)))
     out = []
     for z in re.split(r"(?<=。)", t):
         if re.search(r"旬|これから|時期|プレオープン|初めて", z) and "予定" in z: out.append(z); continue
