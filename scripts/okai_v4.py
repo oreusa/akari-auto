@@ -764,7 +764,7 @@ def main():
             '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
             '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Jost:wght@400;500&display=swap">'
             + meta(r'<script src="/assets/night\.js[^"]*"></script>') + meta(r'<script src="/assets/menu\.js[^"]*"[^>]*></script>') +
-            '<link rel="stylesheet" href="/assets/sub.css?v=5"><script src="/assets/v2sub.js?v=11" defer></script>')
+            '<link rel="stylesheet" href="/assets/sub.css?v=6"><script src="/assets/v2sub.js?v=11" defer></script>')
     sale = okai_home.next_sale(os.path.join(R, "data", "sales.json"), datetime.now(JST))
     open(src, "w", encoding="utf-8").write(page(at, cats, head, sale))
     open(os.path.join(SITE, "otoku.html"), "w", encoding="utf-8").write(otoku_page(old, head, cats))
