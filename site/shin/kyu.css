@@ -510,6 +510,8 @@ html.sk.nt[data-k] .fsn a{color:var(--ink)!important;border:1px solid var(--ink)
 html.sk.nt[data-k] .fsn a span{color:var(--sub)!important}
 /* 11/20 夜：skin.css の色反転（前のページを夜にする仕組み）を kyu のページでは使わない。kyu は自分で夜の色を持つ */
 html.sk.night[data-k] body>*:not(.skc){filter:none!important}
+/* 1/3 夜に、値段くらべの品物の写真が白黒さかさまに出ていた（古い night.js が、ページごと反転する前提で写真だけ戻していた） */
+html.sk.night[data-k] img:not([src*="logo-s"]),html.sk.night[data-k] video,html.sk.night[data-k] picture,html.sk.night[data-k] svg image{filter:none}
 html.sk[data-k] body{color:var(--ink)}
 /* 11/20 見本v4「枠だけ」：owner 9:00「枠だけにするとか？」「白背景の最初の方が綺麗かも」。
    地は白（夜は今の夜空）のまま・字もボタンの中も白黒のまま。色は 枠の細い線 だけ（分野ごとのグラデーションの線） */
