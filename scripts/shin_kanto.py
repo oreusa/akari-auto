@@ -730,7 +730,7 @@ def main():
         print("shin_kanto: おでかけが少ないので書き替えない", len(IT)); return
     base = {"nav": [{"t": "開催中", "ic": "now", "a": "now"}, {"t": "今週末", "ic": "we", "a": "we"}, {"t": "地図", "ic": "map", "a": "map"}, {"t": "泊まり", "ic": "inn", "href": "/tomari"}],
             "menu": {"k": "Odekake", "items": [["関東おでかけ", "/odekake"], ["イルミネーション", "/illumination"], ["紅葉", "/koyo"], ["いまから行ける", "/ima"], ["泊まり", "/tomari"], ["初詣", "/hatsumode"]]},
-            "foot": "情報は各公式サイトで確かめてから出かけてください。写真の撮影者は各ページに書いています（ウィキメディア・コモンズ ほか）。<br>券・宿のリンクの一部は広告です。"}
+            "foot": "情報は各公式サイトで確かめてから出かけてください。写真の撮影者は各ページに書いています。<br>券・宿のリンクの一部は広告です。"}
     import copy
     def cfg(cur):
         c = copy.deepcopy(base)
@@ -923,7 +923,7 @@ def main():
             c = cfg("/kaiten")
             c["nav"] = [{"t": "これから", "ic": "now", "a": "w=soon"}, {"t": "開いた", "ic": "we", "a": "w=done"}, {"t": "閉まる", "ic": "down", "a": "w=close"}, {"t": "保存", "ic": "star", "a": "fav"}]
             c["menu"] = {"k": "New Shops", "items": [["関東の開店・閉店", "/kaiten", 1]]}
-            c["foot"] = "各社の公式の発表（プレスリリース・お店のお知らせ）から集めています。写真はお店の入る建物・場所の写真で、撮影者を各ページに書いています（ウィキメディア・コモンズ ほか）。"
+            c["foot"] = "各社の公式の発表（プレスリリース・お店のお知らせ）から集めています。写真はお店の入る建物・場所の写真で、撮影者を各ページに書いています。"
             write("kaiten.html", "/kaiten", "関東の開店・閉店ニュース｜新しいお店・閉まるお店を公式の発表で｜LIFE NOTE", c,
                   {"items": kt, "icons": ICONS, "page": {"h1": "関東の開店・閉店", "sub": "新しいお店・閉まるお店を、公式の発表で", "view": "list", "fav": 1, "id": "kaiten",
                                                          "K": {g: [g, GC[g]] for g in GC if any(x["k"] == g for x in kt)},
