@@ -293,7 +293,7 @@ def kaiten_tm(v, d="", today=None):
     o = (sugi(o, today) or "").strip("、。 ")
     o = re.sub(r"^(?:通常は?|ふだんは?)(?=[\d平月日土])", "", o)
     if d and str(d)[:10] < today.isoformat():
-        m = re.match(r"(\d{1,2})/(\d{1,2})(?:[ は]|だけ)[^、。]*$", o)
+        m = re.match(r"(\d{1,2})/(\d{1,2})(?:・\d{1,2})*(?:[ は]|だけ)[^、。]*$", o)
         if m and sugita(m): return ""
     return o if re.search(r"\d[:：時]|24時間|準", o) else v
 
